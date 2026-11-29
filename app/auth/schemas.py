@@ -77,6 +77,9 @@ class ProfilePatch(_Body):
     captions: Optional[bool] = None
     text_size: Optional[Literal["normal", "large", "larger"]] = None
     theme: Optional[Literal["light", "dark", "system"]] = None
+    voice_name: Optional[Literal["Charon", "Aoede"]] = None
+    # the study friend's name; empty goes back to Thunai
+    assistant_name: Optional[str] = Field(default=None, max_length=20, pattern=r"^[\p{L}\p{M} .'-]*$")
 
     _n = field_validator("display_name", "school", mode="before")(_strip_name)
 

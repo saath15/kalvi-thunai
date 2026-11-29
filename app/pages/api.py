@@ -33,6 +33,7 @@ class TodoIn(BaseModel):
     topic_id: Optional[str] = Field(default=None, max_length=60)
     due: Optional[str] = None
     time: Optional[str] = None
+    subject: Optional[str] = Field(default=None, max_length=10)
 
 
 class TodoPatch(BaseModel):
@@ -41,6 +42,13 @@ class TodoPatch(BaseModel):
     due: Optional[str] = None
     time: Optional[str] = None
     done: Optional[bool] = None
+    subject: Optional[str] = Field(default=None, max_length=10)
+
+
+class NotePatch(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    title: Optional[str] = Field(default=None, min_length=1, max_length=120)
+    text: Optional[str] = Field(default=None, max_length=2000)
 
 
 class NoteIn(BaseModel):
@@ -82,7 +90,7 @@ def add_todo(body: TodoIn, profile: Profile = Depends(get_current_profile),
              db: sqlite3.Connection = Depends(get_db)) -> dict:
     try:
         return S.add_todo(db, profile.id, kind=body.kind, title=body.title, topic_id=body.topic_id,
-                          due=body.due, time_=body.time)
+                          due=body.due, time_=body.time, subject=body.subject)
     except S.PagesError as exc:
         raise _err(exc) from None
 
@@ -130,6 +138,15 @@ def add_note(body: NoteIn, profile: Profile = Depends(get_current_profile),
         return S.add_note(db, profile.id, title=body.title, source=body.source, card=body.card,
                           text=body.text, topic_id=body.topic_id, page=body.page,
                           history_session_id=body.history_session_id)
+    except S.PagesError as exc:
+        raise _err(exc) from None
+
+
+@router.patch("/api/notes/{note_id}")
+def patch_note(note_id: int, body: NotePatch, profile: Profile = Depends(get_current_profile),
+               db: sqlite3.Connection = Depends(get_db)) -> dict:
+    try:
+        return S.update_note(db, profile.id, note_id, body.model_dump(exclude_unset=True))
     except S.PagesError as exc:
         raise _err(exc) from None
 

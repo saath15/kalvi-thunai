@@ -77,7 +77,7 @@ function StatusCard() {
   );
 }
 
-/** Running Sarvam spend from GET /api/admin/usage. Honest empty state until it exists. */
+/** Running speech spend from GET /api/admin/usage. Honest empty state until it exists. */
 function UsageCard() {
   const [u, setU] = useState<AdminUsage | null>(null);
   const [state, setState] = useState<"loading" | "ok" | "missing" | "error">("loading");
@@ -97,7 +97,7 @@ function UsageCard() {
       <div className="flex items-center gap-3">
         <GradientTile icon={IndianRupee} gradient={G.g2} />
         <div className="min-w-0 flex-1">
-          <b className="block">Sarvam spend</b>
+          <b className="block">Speech spend</b>
           <span className="block text-sm text-ink-2">Speech-to-text, voice and language model use</span>
         </div>
       </div>

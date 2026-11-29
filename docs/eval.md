@@ -12,7 +12,7 @@ Run it with `python -I scripts/book.py eval` (or `python -m app.book eval`). The
 | Tanglish | `data/eval/tanglish.json`: hand-written Tanglish paraphrases of real questions and real section topics, gold set by hand | 10 + 22 |
 
 **Gold labels.** Each usable question was labelled once with the section that answers it: one LLM
-call per unit (Gemini free tier, cached), given the unit's section titles, sub-topic titles and
+call per unit (a free text-model tier, cached), given the unit's section titles, sub-topic titles and
 opening text. Questions no section answers get null and are left out. **Spot check:** I checked 40
 labels by hand (15 Class 6, 25 Class 8, random sample). 39 were right; 1 was uncertain
 (c8-10-q13, "basic material to manufacture urea", labelled 10.2).

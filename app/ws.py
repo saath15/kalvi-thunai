@@ -22,7 +22,7 @@ from .telemetry import log_turn
 from .voice.session import VoiceSession
 from .security import wsguard
 from . import provider
-from .voice import screen as screen_mod
+from .voice import gemini_models, screen as screen_mod
 from .voice import gemini_live
 from .voice.public_errors import public_message
 from .voice.talk import SILENCE_MS as TALK_SILENCE_MS, Talk
@@ -205,6 +205,8 @@ async def handle_audio_socket(
                 terms = [t for t in terms if isinstance(t, str)] if isinstance(terms, list) else []
                 mode = str(payload.get("mode") or "answer")
                 start_request.update(keyterms=terms, mode=mode, heard_hello=payload.get("heard_hello") is True)
+                if hasattr(session.tts, "voice") and guard.student is not None:  # the voice chosen now
+                    session.tts.voice = gemini_models.voice_of(settings.db_file, guard.student.id)
                 if live is not None and live.closed:
                     live = None  # the last conversation ended (goodbye): this is a fresh start
                 about = gemini_live.clean_about(payload.get("topic"))

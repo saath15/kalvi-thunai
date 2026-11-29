@@ -29,7 +29,7 @@ log = logging.getLogger("kt.clips")
 # Said by the Gemini voice. Tanglish is the default; {name} is the student's first name.
 LINES = {
     "hello": {"tanglish": "Vanakkam {name}!", "english": "Hi {name}!", "tamil": "வணக்கம் {name}!"},
-    "practice": {"tanglish": "Seri, paakkalaam!", "english": "Okay, let us see!", "tamil": "சரி, பாக்கலாம்!"},
+    "practice": {"tanglish": "Ok, paakkalaam!", "english": "Okay, let us see!", "tamil": "ஓகே, பாக்கலாம்!"},
 }
 try:  # Hindi, Telugu, Malayalam, Kannada: generated once by scripts/gen_i18n.py --clips
     for _lang, _lines in json.loads(Path(__file__).with_name("clips_extra.json").read_text(encoding="utf-8")).items():
@@ -47,7 +47,7 @@ def _first_name(profile: Profile) -> str:
 
 
 @router.get("/api/clips/{name}")
-async def clip(name: str, request: Request,
+async def clip(name: str, request: Request, voice: str = "",
                profile: Profile = Depends(profile_limit("clips", 40))) -> Response:
     settings = request.app.state.settings
     if name not in LINES:
@@ -62,15 +62,16 @@ async def clip(name: str, request: Request,
             from .gemini_tts import GeminiTTS
 
             text = LINES[name][language].format(name=_first_name(profile)).replace(" !", "!")
-            voice = GeminiTTS(settings.gemini_api_key, cache_dir=settings.data_dir / "cache" / "tts",
-                              static_dir=settings.data_dir / "clips", log_dir=settings.log_dir)
+            reader = GeminiTTS(settings.gemini_api_key, cache_dir=settings.data_dir / "cache" / "tts",
+                               static_dir=settings.data_dir / "clips", log_dir=settings.log_dir, tts_models=(),
+                               voice=voice or profile.voice_name)  # `voice`: hearing one before choosing it
             try:
                 for sentence in split_sentences(text):  # the reading voice takes one sentence a call
-                    async for chunk in voice.stream(sentence, allow_latin=True):
+                    async for chunk in reader.stream(sentence, allow_latin=True):
                         pcm.extend(chunk)
             finally:
-                await voice.aclose()
-            rate = voice.sample_rate
+                await reader.aclose()
+            rate = reader.sample_rate
         else:
             phrase = load_phrases(phrases_path(settings)).get("hello") if name == "hello" else None
             if phrase is None:

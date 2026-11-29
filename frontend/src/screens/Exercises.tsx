@@ -63,7 +63,7 @@ export default function Exercises() {
   const [unit, setUnit] = useState<ExerciseUnit | null>(null);
   const parts = useLoad(() => (unit ? exercisesApi.parts(unit.unit_no) : Promise.resolve(null)), [unit?.unit_no]);
   const [part, setPart] = useState<ExercisePart | null>(null);
-  const qs = useLoad(() => (unit && part ? exercisesApi.questions(unit.unit_no, part.part_no) : Promise.resolve(null)), [unit?.unit_no, part?.part_no]);
+  const qs = useLoad(() => (unit && part ? exercisesApi.questions(unit.unit_no, part.part_no) : Promise.resolve(null)), [unit?.unit_no, part?.part_no], { live: false });
   const [qi, setQi] = useState(0);
   const [outcomes, setOutcomes] = useState<Record<number, "right" | "tried">>({});
   const [ideas, setIdeas] = useState<PractisedIdea[]>([]);

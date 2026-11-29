@@ -139,6 +139,6 @@ def test_noindex_everywhere(tmp_path, monkeypatch):
 def test_status_carries_the_gate_and_banner_text(on):
     body = TestClient(on).get("/api/evaluation").json()
     assert body["enabled"] is True and body["adult_confirmed"] is False
-    assert body["gate"].startswith("Kalvi Thunai prototype for the India Runs on Voice hackathon")
-    assert "18+" in body["gate"] and "Not for use by children yet." in body["gate"]
-    assert body["banner"].startswith("Prototype for adult evaluation.")
+    assert body["gate"].startswith("This hosted preview of Kalvi Thunai is for adult evaluators")
+    assert "18+" in body["gate"] and "verified parent consent" in body["gate"]
+    assert "third-party speech AI service" in body["banner"] and "Gemini" not in body["banner"] + body["gate"]

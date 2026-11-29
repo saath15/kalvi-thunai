@@ -33,6 +33,9 @@ export interface Me extends ProfileCard {
   talk_style?: "friend" | "teacher";
   start_language?: "auto" | "tamil" | "english";
   theme?: "light" | "dark" | "system";
+  voice_name?: "Charon" | "Aoede";
+  /** What this student calls the study friend ("Thunai" unless they chose). */
+  assistant_name?: string;
   parent_consent?: boolean;
 }
 
@@ -62,6 +65,8 @@ export interface Health {
   /** `voice` and `ai` say whether the voice and AI features have what they need. */
   keys: Record<string, boolean>;
   budget_exhausted?: boolean;
+  /** The speaking voice can be chosen in Settings. */
+  voice_choice?: boolean;
 }
 
 export interface KeyIdea {

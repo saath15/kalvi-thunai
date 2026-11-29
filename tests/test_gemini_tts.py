@@ -43,7 +43,7 @@ def test_reads_tanglish_and_tamil_verbatim_through_one_live_session(tmp_path):
     assert len(fake.sessions) == 1 and fake.sessions[0].texts == [TANGLISH, TAMIL]
     model, config = fake.connects[0]
     assert model == LIVE_MODELS[0]
-    assert config["speech_config"]["voice_config"]["prebuilt_voice_config"]["voice_name"] == VOICE == "Aoede"
+    assert config["speech_config"]["voice_config"]["prebuilt_voice_config"]["voice_name"] == VOICE == "Charon"
     assert "exactly as written" in config["system_instruction"]
     assert tts.sample_rate == 24000
     assert meter.used_inr == 0  # Gemini speech costs nothing on the Sarvam meter
@@ -89,7 +89,7 @@ def test_uses_the_tts_model_when_no_live_session_opens(tmp_path):
 
     tts, _ = make(tmp_path, fake, model_stream=model_stream)
     out = read(tts, TAMIL)
-    assert len(out) == 202 and asked == [("gemini-3.8-flash-tts", TAMIL, "Aoede")]
+    assert len(out) == 202 and asked == [("gemini-3.8-flash-tts", TAMIL, "Charon")]
 
 
 def test_a_provider_failure_is_only_ever_voice_resting(tmp_path):

@@ -15,7 +15,7 @@ Key values never travel on this socket. `keys` fields are booleans.
 | type | fields | effect |
 | --- | --- | --- |
 | `ping` | | server replies `pong` |
-| `start` | `keyterms`: list of English terms (up to 50, 64 chars each), `mode`: `"answer"` or `"teach"`, `profile` (optional, see below) | stores the profile if given, then opens the Sarvam STT stream (saaras:v4, codemix, ta-IN). Replies `stt.ready`, or `error` with `code: "key_not_set"` when there is no key, or `stt_unavailable` |
+| `start` | `keyterms`: list of English terms (up to 50, 64 chars each), `mode`: `"answer"` or `"teach"`, `profile` (optional, see below) | stores the profile if given, then opens the speech-to-text stream. Replies `stt.ready`, or `error` with `code: "key_not_set"` when there is no key, or `stt_unavailable` |
 | `profile` | `profile`: `{display_name, class, medium, talk_language}` | stores the student context without starting. Replies `profile` with the cleaned value |
 | `stop` | | closes the STT stream (the last final caption arrives first), then replies `stats` |
 | `mode` | `mode`: `"answer"` or `"teach"` | `teach` turns on the pause fillers ("mm", "aprom enna?") |
@@ -44,17 +44,17 @@ never written to the latency log.
 
 | type | fields | meaning |
 | --- | --- | --- |
-| `hello` | `phase`, `demo_mode`, `keys` {sarvam, gemini}, `voice` {stt, tts, phrases} | first message on every socket. `voice.stt == false` means the Talk button must say "key not set" and not open the mic |
+| `hello` | `phase`, `demo_mode`, `keys` (a yes or no per service), `voice` {stt, tts, phrases} | first message on every socket. `voice.stt == false` means the Talk button must say "key not set" and not open the mic |
 | `pong` | | reply to `ping` |
 | `profile` | `profile` | the cleaned profile the server kept (reply to a `profile` message) |
 | `stats` | `frames`, `bytes` | audio received since the last `stop` |
 | `stt.ready` | `reconnected`: bool | STT stream open. `reconnected: true` after a drop, transcript kept |
 | `stt.reconnecting` | `detail` | the STT socket dropped and is being reopened |
 | `stt.closed` | | the STT stream ended |
-| `vad` | `source: "stt"`, `event`, `utterance` | Sarvam's own VAD edges, relayed |
+| `vad` | `source: "stt"`, `event`, `utterance` | the speech service's own VAD edges, relayed |
 | `caption` | `kind: "partial"`, `text`, `utterance` | live partial transcript |
 | `caption` | `kind: "final"`, `text`, `utterance`, `transcript` | final transcript of one utterance, plus the whole transcript so far (survives reconnects) |
-| `caption` | `kind: "app"`, `text`, `phrase` (id or null), `id` | the line the app is about to speak. Shown even when TTS is down (captions fallback) |
+| `caption` | `kind: "app"`, `text`, `phrase` (id or null), `id` | the words of line `id`: always the **whole line so far**, so the page replaces that line's text and never appends. Shown even when TTS is down (captions fallback) |
 | `tts.start` | `id`, `seq`, `last`, `sample_rate`, `text`, `cached` | one sentence starts. Binary audio follows |
 | `tts.end` | `id`, `seq`, `last`, `ok`, `first_audio_ms`, `total_ms`, `audio_ms` | that sentence is fully sent. `ok: false` is followed by an `error` |
 | `tts.stopped` | `id`, `reason`: `"barge_in"` or `"replaced"` | the line was cut short. Drop any audio of that `id` still arriving |
@@ -65,9 +65,9 @@ never written to the latency log.
 
 | code | from | meaning |
 | --- | --- | --- |
-| `key_not_set` | stt, tts | `SARVAM_API_KEY` is not set. Cached clips still play |
+| `key_not_set` | stt, tts | the speech key is not set. Cached clips still play |
 | `stt_unavailable` | stt | could not open or reopen the STT socket |
-| `invalid_subscription_key`, `invalid_request`, `inactivity_timeout`, ... | stt | relayed from Sarvam's `error` event |
+| `invalid_subscription_key`, `invalid_request`, `inactivity_timeout`, ... | stt | relayed from the speech service's `error` event |
 | `tts_unavailable`, `http_<status>` | tts | the TTS request failed. The caption was already shown |
 | `not_tamil_script`, `too_long`, `empty_text` | tts | the line breaks the TTS rules (Tamil script only, 2500 chars max) |
 | `unknown_phrase`, `bad_phrase_values` | tts | bad `say` request |
@@ -81,7 +81,7 @@ never written to the latency log.
 - Barge-in is decided in the browser: 300 ms or more of loud speech (Silero VAD and RMS) plus at
   least one partial caption word since the line started. The browser stops playback at once,
   then sends `barge_in`.
-- The STT client sends 100 ms of silence when no mic audio has gone out for 15 s, so Sarvam's
+- The STT client sends 100 ms of silence when no mic audio has gone out for 15 s, so the service's
   60 s inactivity close never hits.
 
 ## Latency log
@@ -111,6 +111,13 @@ Starting and finishing are typed actions the voice model calls (`start_teaching`
 `app/voice/tools.py`), so there is no list of trigger phrases. The book's key points are judged from
 the words the student actually said (`app/voice/teaching.py`) and saved to their progress.
 
+## Lists and settings changed by voice
+
+| direction | message | what |
+| --- | --- | --- |
+| server to browser | `data.changed` `kinds`: [`todos`, `notes`, `progress`, `profile`] | refetch those at once |
+| server to browser | `data.added` `item`: {`kind`: `todo` or `note`, `id`, `title`, `due`?, `todo_kind`?} | a chip in the talk with Undo |
+
 ## Sign-in and limits (app/security/wsguard.py)
 
 - The handshake is refused for another site's Origin (4403).
@@ -127,14 +134,13 @@ the words the student actually said (`app/voice/teaching.py`) and saved to their
   12 second burst, 20 text messages a second after a burst of 120 (4429).
 - `KT_WS_ALLOW_ANON=1` lifts the sign-in rules for tests and local scripts. Never set it on a server.
 
-## Gemini voice (app/voice/gemini_live.py)
+## Live voice
 
 Used only through the provider gate (`app/provider.py`): adult evaluators behind the 18+ confirmation
-in the evaluation build (`KT_EVALUATION=1`), or the owner's own test on the same computer
-(`KT_GEMINI_ADULT_TEST=1`). Google's terms do not allow it for an under-18 audience.
-`start` (answer mode) opens it and answers `{"type":"notice","code":"gemini_test_voice"}`; the audio
-and caption messages are unchanged. If it cannot connect or drops, the server sends
-`{"type":"notice","code":"backup_voice"}` and continues on the Sarvam path.
+in the evaluation build (`KT_EVALUATION=1`), or the owner's own test on the same computer.
+`start` (talk mode) opens it and answers with a `notice`; the audio and caption messages are
+unchanged. If it cannot connect or drops, the server sends `{"type":"notice","code":"backup_voice"}`
+and continues on the other speech path.
 
 ## Talk mode (app/voice/talk.py)
 
@@ -148,7 +154,7 @@ closing `tts.end` with `last:true`). Turn end is 700 ms of silence. New words or
 the reply. Waiting is shown on screen (`orb` thinking), never spoken. The model starts early on a partial
 that stays unchanged for 0.4 s and is reused if the final words match.
 
-`{"type":"talk.card","card":{...}}` (server to browser, Gemini test voice): the unit, section or
+`{"type":"talk.card","card":{...}}` (server to browser, live voice): the unit, section or
 unit list the voice just opened, in the answer card shape of docs/api-explain.md. Shown in the
 thread; a card with the same title as the last one is not repeated.
 
@@ -171,7 +177,7 @@ Only the teach-back itself and probe answers need the student's voice; everythin
 (`tests/brain/test_rules.py::test_every_lesson_step_can_be_driven_by_taps`).
 
 
-## Ending a conversation and the screen (Gemini voice)
+## Ending a conversation and the screen (live voice)
 
 - `{"type":"session.ended"}` (server to browser): the student said goodbye (the model calls `end_session`),
   the goodbye was spoken in full, and the live voice is closed and summarised. The page stops the mic, lets the

@@ -31,7 +31,7 @@ client.subscribe(() => {
   if (s.latency.ttsFirstAudioMs !== prev.latency.ttsFirstAudioMs && s.latency.ttsFirstAudioMs !== null) log(`tts first audio ${s.latency.ttsFirstAudioMs} ms (say -> first chunk)`);
   if (s.latency.partialMs !== prev.latency.partialMs && s.latency.partialMs !== null) log(`stt partial ${s.latency.partialMs} ms (speech start -> first partial)`);
   if (s.error !== prev.error && s.error) log(`error: ${s.error}`);
-  if (s.keyNotSet && !prev.keyNotSet) log("key not set: voice needs SARVAM_API_KEY");
+  if (s.keyNotSet && !prev.keyNotSet) log("key not set: voice needs its speech key");
   prev = s;
 });
 

@@ -68,12 +68,12 @@ function ProfileTab({ me }: { me: Me }) {
   const v = { ...me, ...form };
   const dirty = Object.keys(form).length > 0;
   const save = async () => {
-    if (!v.display_name?.trim() || !(v.school ?? "").trim()) return toast("Name and school cannot be empty.");
+    if (!v.display_name?.trim()) return toast("The name cannot be empty.");
     setBusy(true);
     try {
       const body: Partial<Me> = { ...form };
       if (body.display_name) body.display_name = body.display_name.trim();
-      if (body.school) body.school = body.school.trim();
+      if (body.school !== undefined) body.school = body.school.trim() || undefined; // optional
       setMe(await api.updateMe(body));
       setForm({});
       toast.success("Saved");
@@ -93,7 +93,10 @@ function ProfileTab({ me }: { me: Me }) {
           <Seg label="Class" value={v.class} options={[6, 7, 8, 9, 10].map((c) => [c, `Class ${c}`] as [number, string])} onChange={(c) => setForm({ ...form, class: c })} />
           {me.credential_type === "pin" && ((v.class && !pinAllowed(v.class)) || me.pin_allowed === false) && <p className="m-0 text-sm text-on-amber-container">Your PIN keeps working. From Class 8 a password is safer: you can set one in the Password tab.</p>}
         </Row>
-        <Row label="School" stack>
+        <Row label="Study friend's name" sub="What you call your study friend. Leave it empty for Thunai." stack>
+          <Input value={v.assistant_name ?? ""} maxLength={20} placeholder="Thunai" onChange={(e) => setForm({ ...form, assistant_name: e.target.value })} aria-label="Study friend's name" />
+        </Row>
+        <Row label="School" sub="Optional" stack>
           <Input value={v.school ?? ""} maxLength={80} onChange={(e) => setForm({ ...form, school: e.target.value })} aria-label="School" />
         </Row>
         <Row label="Book medium" sub="Tamil Nadu state board books come in English medium and Tamil medium." stack>
@@ -142,6 +145,20 @@ function VoiceTab({ me }: { me: Me }) {
     }
   };
   const voice = useVoiceState();
+  const [hearing, setHearing] = useState(false);
+  const preview = async () => {
+    // the chosen voice saying hello; a server without that recording plays its saved greeting
+    setHearing(true);
+    try {
+      const r = health?.voice_choice && voice.playRecorded ? await fetch(`/api/clips/hello?voice=${me.voice_name ?? "Charon"}`, { credentials: "same-origin" }) : null;
+      if (r?.ok && r.status !== 204) await voice.playRecorded?.(await r.arrayBuffer());
+      else voice.say?.("greeting");
+    } catch {
+      voice.say?.("greeting");
+    } finally {
+      setHearing(false);
+    }
+  };
   const savePref = async (patch: Partial<Me>, label: string) => {
     try {
       const next = await api.updateMe(patch);
@@ -155,15 +172,20 @@ function VoiceTab({ me }: { me: Me }) {
   };
   return (
     <>
-      <Card title="How Thunai talks">
+      <Card title={`How ${me.assistant_name || "Thunai"} talks`}>
         <Row label="Talk style" sub="Friend is relaxed and chatty; Teacher is step by step" stack>
           <Seg<"friend" | "teacher"> label="Talk style" value={me.talk_style ?? "friend"} options={[["friend", "Friend"], ["teacher", "Teacher"]]} onChange={(v) => savePref({ talk_style: v }, "Talk style")} />
         </Row>
         <Row label="Language lock" sub="Auto follows what you speak. Lock it to always hear Tamil or English." stack>
           <Seg<"auto" | "tamil" | "english"> label="Start language" value={me.start_language ?? "auto"} options={[["auto", "Auto"], ["tamil", "Tamil only"], ["english", "English only"]]} onChange={(v) => savePref({ start_language: v }, "Language lock")} />
         </Row>
-        <Row label="Hear the voice" sub={voice.keyNotSet ? "Voice is off on this server" : "Plays a short saved greeting"}>
-          <Button variant="tonal" disabled={!voice.say || voice.keyNotSet} onClick={() => voice.say?.("greeting")}><Volume2 />Preview</Button>
+        {health?.voice_choice && (
+          <Row label="Voice" sub="Used from your next talk" stack>
+            <Seg<"Charon" | "Aoede"> label="Voice" value={me.voice_name ?? "Charon"} options={[["Charon", "Anna"], ["Aoede", "Akka"]]} onChange={(v) => savePref({ voice_name: v }, "Voice")} />
+          </Row>
+        )}
+        <Row label="Hear the voice" sub={voice.keyNotSet ? "Voice is off on this server" : "Plays a short greeting"}>
+          <Button variant="tonal" disabled={hearing || !voice.say || voice.keyNotSet} onClick={preview}><Volume2 />Preview</Button>
         </Row>
       </Card>
       <Card>

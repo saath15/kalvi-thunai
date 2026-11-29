@@ -103,14 +103,14 @@ export function Reports() {
   const lang = langOf(me?.talk_language);
   return (
     <>
-      <div className="flex shrink-0 flex-wrap items-end gap-3">
-        <div className="min-w-0 flex-1">
+      <div className="flex shrink-0 flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-end">
+        <div className="min-w-0 sm:flex-1">
           <h1 className="text-2xl font-bold">{me ? `${me.display_name.split(" ")[0]}'s report` : "Report"}</h1>
           <p className="m-0 mt-0.5 text-sm text-ink-2">What was practised and what to work on next</p>
         </div>
-        <div role="radiogroup" aria-label="Period" className="flex gap-1 rounded-full bg-surface-mid p-1">
+        <div role="radiogroup" aria-label="Period" className="no-scrollbar flex max-w-full gap-1 self-start overflow-x-auto rounded-full bg-surface-mid p-1 sm:self-auto">
           {(["week", "month", "all"] as Period[]).map((p) => (
-            <button key={p} type="button" role="radio" aria-checked={period === p} onClick={() => setPeriod(p)} className={cn("min-h-10 rounded-full px-3.5 text-[13px] font-semibold", period === p ? "bg-white text-primary shadow-sm" : "text-ink-2")}>
+            <button key={p} type="button" role="radio" aria-checked={period === p} onClick={() => setPeriod(p)} className={cn("min-h-10 shrink-0 rounded-full px-3.5 text-[13px] font-semibold", period === p ? "bg-white text-primary shadow-sm" : "text-ink-2")}>
               {p === "week" ? "This week" : p === "month" ? "This month" : "All time"}
             </button>
           ))}

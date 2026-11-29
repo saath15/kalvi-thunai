@@ -19,12 +19,30 @@ understood from your own words, and asks about the one thing you missed.
 
 <!-- demo video link goes here -->
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/media/flow-dark.svg">
-    <img src="docs/media/flow-light.svg" alt="You ask, it opens your book, it explains, you teach it back" width="100%">
-  </picture>
-</p>
+## The problem
+
+State Board students in Classes 6 to 10 often study in the evening, on a shared family phone, with
+nobody nearby to explain. They think and ask in Tamil, English or a mix, and a general chatbot doesn't know
+which book or page they are on. Tamil Nadu has about **1.25 crore school students in 57,935 schools**
+(UDISE+ 2024-25, as tabulated by Prof. Arun C. Mehta, Feb 2026); our estimate puts roughly 50 lakh of them in
+Classes 6 to 10 (5 of 12 grades, assuming equal cohorts).
+
+## How Kalvi Thunai solves it, live
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/moment-dark.svg">
+  <img src="docs/media/moment-light.svg" alt="One study moment: she asks about pressure, her book opens at page 26, it explains more simply, she teaches it back, a test date is added with Undo, and a parent sees the report" width="100%">
+</picture>
+
+## Why it works
+
+- **Voice first, in seven languages**: Tamil, Tanglish, English, Hindi, Telugu, Malayalam and Kannada. Typing works too.
+- **Your own textbook**: it opens the unit and page before it answers a textbook question.
+- **Learning by explaining**: what you say is checked against the book's key points, in your own words.
+- **Memory**: earlier talks, history, notes, and revisits on day 3, 7 and 21.
+- **By voice or by tap**: to-dos, test dates, notes and the study friend's name; what it adds by itself can be undone.
+- **Privacy and safety**: the student's voice recordings are not stored, personal details are stripped from history,
+  and words of distress lead to the Tele-MANAS helpline (14416).
 
 ## Try it
 
@@ -32,9 +50,9 @@ understood from your own words, and asks about the one thing you missed.
 2. **Create an account**: name, class, book medium, a password. Under a minute.
 3. Tap a topic in **Books**, or the mic, and talk: *"Why does a ship float?"* … then *"naan solli tharen"* and explain it back.
 
-> **A prototype for adult evaluation.** The hosted build runs on Gemini Live behind a first-visit
-> "I am 18 or older" confirmation, because Gemini's terms do not allow an under-18 audience. A version for
-> children would use a child-safe provider (the Sarvam path is in the code) with verified parent consent.
+> **A hosted preview for adult evaluators** (18+ confirmation on the first visit), for privacy and safety
+> compliance. A version for children will run with verified parent consent. Voice and typed words are processed
+> by a third-party speech AI service.
 
 ## What it does
 
@@ -46,7 +64,7 @@ understood from your own words, and asks about the one thing you missed.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/media/stats-dark.svg">
-    <img src="docs/media/stats-light.svg" alt="72 textbooks, 5 subjects for Classes 6 to 10, 7 talk languages, 386 science topics with key points, 938 automated tests" width="100%">
+    <img src="docs/media/stats-light.svg" alt="72 textbooks, 5 subjects for Classes 6 to 10, 7 talk languages, 386 science topics with key points, 951 automated tests" width="100%">
   </picture>
 </p>
 
@@ -71,9 +89,7 @@ The textbook PDFs and their full text are **not** in this repository (see [NOTIC
 flowchart LR
   S([Student]) -- voice / typing --> B[React app]
   B <-- WebSocket + REST --> A[FastAPI server]
-  A --> G{Provider gate}
-  G -- adult evaluator --> V[Gemini Live<br/>one voice]
-  G -- otherwise --> R[Sarvam path]
+  A --> V[Real-time speech AI service<br/>one voice]
   V -- tool calls --> T[Book tools<br/>open · search · exercise · teach]
   T --> K[(Book packs + index<br/>BM25 + e5 vectors)]
   A --> E[Doubt answers<br/>claim-checked cards]
@@ -115,11 +131,9 @@ pytest            # offline: no keys, no network
 
 | variable | what |
 | --- | --- |
-| `GEMINI_API_KEY` | the adult evaluation path (live voice, speech, text) and offline pack building |
-| `SARVAM_API_KEY` | speech and language model on the Sarvam path |
+| speech and AI service keys | named in [.env.example](.env.example) |
 | `KT_EVALUATION` | `1`: the evaluation build (18+ confirmation, no search indexing) |
 | `KT_DEMO_FAMILIES` | `1`: each new browser gets its own family |
-| `KT_VOICE_PROVIDER` | `sarvam` forces the Sarvam path for everyone |
 | `AUTH_ALLOWED_ORIGINS` | the public address of a hosted copy |
 | `KT_DAILY_*`, `KT_DEPLOYMENT_DAILY_*` | daily caps on AI calls, speech seconds and read-aloud characters |
 | `KT_TRUST_PROXY` | `1` only behind your own reverse proxy |
@@ -143,7 +157,7 @@ The full commented list is in [.env.example](.env.example). Never commit a real 
 <details>
 <summary><b>Tech stack and layout</b></summary>
 
-FastAPI (Python 3.12), SQLite, React 18 + Vite + TypeScript + Tailwind, WebSocket audio, Gemini Live,
+FastAPI (Python 3.12), SQLite, React 18 + Vite + TypeScript + Tailwind, WebSocket audio, a real-time speech AI service,
 fastembed (multilingual-e5-small) for book search, Docker.
 
 | path | what |

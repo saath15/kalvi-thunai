@@ -10,9 +10,8 @@ Times are targets. Lines in quotes are what you say. Lines in brackets are what 
 science. Kalvi Thunai is a voice study companion for State Board students. You ask your textbook
 out loud, in your own language, and then you teach it back."
 
-[Show the 18+ screen.] "This hosted build is a prototype for adult evaluators, so it asks for
-18 or older. A version for children would use a child-safe voice provider with verified parent
-consent." [Tick "I am 18 or older", then Continue.]
+[Show the 18+ screen.] "This hosted preview is for adult evaluators, for privacy and safety compliance. A version for
+children will run with verified parent consent." [Tick "I am 18 or older", then Continue.]
 
 ## 0:20 to 0:40: join
 

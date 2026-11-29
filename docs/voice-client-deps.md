@@ -39,7 +39,7 @@ is open; with no key it still unlocks audio output (cached clips play) and resol
 before it is heard), not at `tts.start`, and returns to listening, teaching or idle when playback
 ends or is interrupted.
 
-Call `start()` from a tap: it unlocks audio output and asks for the mic. With no Sarvam key the mic
+Call `start()` from a tap: it unlocks audio output and asks for the mic. With no speech key the mic
 is never opened and `keyNotSet` becomes true.
 
 Barge-in: while the app is speaking, 300 ms of loud speech (Silero speech frames, or RMS frames

@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { describeError } from "./api";
+import { useDataVersion } from "./dataBus";
 import { isMissing, type Load } from "./pages";
 
 export function useMediaQuery(query: string): boolean {
@@ -37,10 +38,27 @@ export const store = {
   },
 };
 
-/** Loads once (and on `reload()`): loading, ok, missing (route not built yet) or error. */
-export function useLoad<T>(fn: () => Promise<T>, deps: unknown[] = []) {
+/** Loads once (and on `reload()`): loading, ok, missing (route not built yet) or error. When data
+ *  changes elsewhere (lib/dataBus) it refetches quietly, keeping what is on screen; `live: false`
+ *  for things that must not change under the student's hands (a quiz). */
+export function useLoad<T>(fn: () => Promise<T>, deps: unknown[] = [], { live: follows = true }: { live?: boolean } = {}) {
   const [state, setState] = useState<Load<T>>({ state: "loading" });
   const [tick, setTick] = useState(0);
+  const version = useDataVersion();
+  const seen = useRef(version);
+  useEffect(() => {
+    if (version === seen.current) return;
+    seen.current = version;
+    if (!follows) return;
+    let live = true;
+    fn()
+      .then((data) => live && setState({ state: "ok", data }))
+      .catch(() => undefined); // the next visit loads it again
+    return () => {
+      live = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [version]);
   useEffect(() => {
     let live = true;
     setState({ state: "loading" });

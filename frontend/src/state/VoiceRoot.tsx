@@ -87,8 +87,8 @@ function RealVoiceProvider({ children, useVoice }: { children: ReactNode; useVoi
   useEffect(() => v.onMessage?.((m) => { if (m.type === "stt.ready" || m.type === "error" || m.type === "stt.closed") setConnecting(false); }), [v.onMessage]); // eslint-disable-line react-hooks/exhaustive-deps
   const micOpen = (v as { listening?: boolean }).listening;
   useEffect(() => { if (v.state === "idle" && !micOpen) setConnecting(false); }, [v.state, micOpen]);
-  // Opening lines (GET /api/clips/{hello,lesson,practice}) are fetched once after sign-in (again when
-  // the talk language changes), so a start button plays one at the tap, before any round trip.
+  // Opening lines (GET /api/clips/{hello,practice}) are fetched once after sign-in (again when
+  // the talk language or the voice changes), so a start button plays one at the tap, before any round trip.
   // No clip (404 or 204) is skipped silently.
   const clips = useRef<Record<string, ArrayBuffer | null>>({});
   useEffect(() => {
@@ -96,13 +96,13 @@ function RealVoiceProvider({ children, useVoice }: { children: ReactNode; useVoi
     if (!me) return;
     let live = true;
     for (const name of CLIP_NAMES) {
-      fetch(`/api/clips/${name}`, { credentials: "same-origin" })
+      fetch(`/api/clips/${name}?voice=${me.voice_name ?? ""}`, { credentials: "same-origin" })
         .then((r) => (r.ok && r.status !== 204 ? r.arrayBuffer() : null))
         .then((b) => { if (live) clips.current[name] = b && b.byteLength > 44 ? b : null; })
         .catch(() => undefined);
     }
     return () => { live = false; };
-  }, [me?.id, me?.talk_language]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [me?.id, me?.talk_language, me?.voice_name]); // eslint-disable-line react-hooks/exhaustive-deps
   const lastClip = useRef({ name: "", at: 0 });
   const playClip = useCallback((name: string): boolean => {
     const b = clips.current[name];

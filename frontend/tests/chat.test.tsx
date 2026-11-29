@@ -18,6 +18,7 @@ describe("chat thread reducer", () => {
       { type: "caption", kind: "app", text: "NASA oru space agency.", id: "s1" },
       { type: "tts.start", id: "s1", seq: 0, last: false, text: "NASA oru space agency." },
       { type: "tts.end", id: "s1", seq: 0, last: false },
+      { type: "caption", kind: "app", text: "NASA oru space agency. Adhu rocket anuppum.", id: "s1" },
       { type: "tts.start", id: "s1", seq: 1, last: false, text: "Adhu rocket anuppum." },
       { type: "tts.end", id: "s1", seq: 1, last: true },
     ]);
@@ -25,7 +26,37 @@ describe("chat thread reducer", () => {
     expect(s.thinking).toBe(false);
     expect(s.messages).toHaveLength(2);
     expect(s.messages[0]).toMatchObject({ role: "student", text: "NASA enna?", via: "voice" });
-    expect(s.messages[1]).toMatchObject({ role: "thunai", kind: "speech", sentences: ["NASA oru space agency.", "Adhu rocket anuppum."], open: false });
+    expect(s.messages[1]).toMatchObject({ role: "thunai", kind: "speech", sentences: ["NASA oru space agency. Adhu rocket anuppum."], open: false });
+  });
+
+  it("captions that grow with the line replace its bubble: the words show once", () => {
+    const grow = ["Ha Kavya,", "Ha Kavya, nalla kekudhu.", "Ha Kavya, nalla kekudhu. Physical quantities", "Ha Kavya, nalla kekudhu. Physical quantities pathi pesalaam."];
+    const s = run([
+      { type: "tts.start", id: "g1", seq: 0, last: false, text: "" },
+      ...grow.slice(0, 2).map((text) => ({ type: "caption", kind: "app", text, id: "g1" })),
+      { type: "caption", kind: "final", text: "hm", utterance: 0 }, // their words land mid-reply
+      ...grow.slice(2).map((text) => ({ type: "caption", kind: "app", text, id: "g1" })),
+      { type: "tts.end", id: "g1", seq: 0, last: true },
+      { type: "caption", kind: "app", text: "Of course,", id: "g2" },
+      { type: "caption", kind: "app", text: "Of course, Kavya.", id: "g2" },
+    ]);
+    const spoken = s.messages.filter((m) => m.role === "thunai");
+    expect(spoken).toMatchObject([
+      { sentences: [grow[3]], open: false },
+      { sentences: ["Of course, Kavya."], open: true },
+    ]);
+    expect(s.messages).toHaveLength(3);
+  });
+
+  it("a line spoken sentence by sentence shows no sentence twice", () => {
+    const s = run([
+      { type: "caption", kind: "app", text: "One. Two. Three.", id: "s1" },
+      ...["One.", "Two.", "Three."].map((text, seq) => ({ type: "tts.start", id: "s1", seq, last: seq === 2, text })),
+      { type: "tts.end", id: "s1", seq: 2, last: true },
+      { type: "hello" },
+      { type: "caption", kind: "app", text: "Again.", id: "s1" }, // a new connection reuses the number
+    ]);
+    expect(s.messages).toMatchObject([{ sentences: ["One. Two. Three."], done: true }, { sentences: ["Again."], open: true }]);
   });
 
   it("a barge-in marks the bubble stopped, and the next line starts a new bubble", () => {

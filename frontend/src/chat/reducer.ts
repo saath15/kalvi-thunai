@@ -2,6 +2,15 @@
 // teaching) plus local actions for typed questions and their answer cards.
 import { parseCard, type AnswerCard } from "@/lib/card";
 
+/** Something the voice put on a list while talking. */
+export interface AddedItem {
+  kind: "todo" | "note";
+  id: number;
+  title: string;
+  due?: string | null;
+  todo_kind?: string;
+}
+
 export interface TaughtPoint {
   point: string;
   status: "covered" | "partly" | "missing";
@@ -9,11 +18,14 @@ export interface TaughtPoint {
 
 export type ChatMsg =
   | { id: string; role: "student"; text: string; via: "voice" | "typed" }
-  | { id: string; role: "thunai"; kind: "speech"; sentences: string[]; open: boolean; stopped?: boolean }
+  // one bubble per spoken line: `line` is the server's id for it, `captioned` means the server sent
+  // the line's words (then `sentences` holds the latest of them), `done` that its sound has ended
+  | { id: string; role: "thunai"; kind: "speech"; sentences: string[]; open: boolean; stopped?: boolean; line?: string; captioned?: boolean; done?: boolean }
   | { id: string; role: "thunai"; kind: "card"; question: string; card: AnswerCard | null; pending: boolean; error?: string | null; refusal?: string | null; fromVoice?: boolean }
   | { id: string; role: "thunai"; kind: "teach"; topic: string; state: "listening" | "done"; points: TaughtPoint[] }
   | { id: string; role: "thunai"; kind: "notice"; code: string; text: string }
-  | { id: string; role: "thunai"; kind: "ended" };
+  | { id: string; role: "thunai"; kind: "ended" }
+  | { id: string; role: "thunai"; kind: "added"; item: AddedItem; undone: boolean };
 
 export interface ChatState {
   messages: ChatMsg[];
@@ -34,6 +46,7 @@ export type ChatAction =
   | { type: "local.cardPending"; id: string }
   | { type: "local.cardError"; id: string; error: string }
   | { type: "local.clear" }
+  | { type: "local.undone"; id: string }
   | ({ type: string } & Record<string, unknown>);
 
 const TAMIL = /[஀-௿]/g;
@@ -55,22 +68,64 @@ export function showPartialAsDots(s: ChatState): boolean {
 const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 const statusOf = (v: unknown): TaughtPoint["status"] => (v === "covered" || v === "partly" ? v : "missing");
 
-function appendThunai(s: ChatState, text: string): ChatState {
-  if (!text) return s;
-  const last = s.messages[s.messages.length - 1];
-  if (last && last.role === "thunai" && last.kind === "speech" && last.open) {
-    if (last.sentences.includes(text)) return s; // the caption and the audio of one line
-    const next = { ...last, sentences: [...last.sentences, text] };
-    return { ...s, thinking: false, messages: [...s.messages.slice(0, -1), next] };
+type Speech = Extract<ChatMsg, { kind: "speech" }>;
+const isSpeech = (m: ChatMsg | undefined): m is Speech => !!m && m.role === "thunai" && m.kind === "speech";
+
+/** Where the bubble of a line still being spoken is (it may sit just above the student's words). */
+function lineAt(s: ChatState, line: string): number {
+  for (let i = s.messages.length - 1; line && i >= 0 && i >= s.messages.length - 6; i--) {
+    const m = s.messages[i];
+    if (isSpeech(m) && m.line === line && !m.done) return i;
   }
-  const id = `t${s.seq + 1}`;
-  return { ...s, seq: s.seq + 1, thinking: false, messages: [...s.messages, { id, role: "thunai", kind: "speech", sentences: [text], open: true }] };
+  return -1;
+}
+
+const put = (s: ChatState, at: number, m: ChatMsg): ChatState => ({ ...s, messages: [...s.messages.slice(0, at), m, ...s.messages.slice(at + 1)] });
+
+function newSpeech(s: ChatState, text: string, line: string, captioned: boolean): ChatState {
+  const s1 = closeSpeech(s);
+  const n = s1.seq + 1;
+  const bubble: Speech = { id: `t${n}`, role: "thunai", kind: "speech", sentences: [text], open: true, line: line || undefined, captioned };
+  return { ...s1, seq: n, thinking: false, messages: [...s1.messages, bubble] };
+}
+
+/** A caption holds the whole line so far, so it replaces what the line's bubble showed. */
+function captionThunai(s: ChatState, text: string, line: string): ChatState {
+  if (!text) return s;
+  let at = lineAt(s, line);
+  const last = s.messages[s.messages.length - 1];
+  if (at < 0 && isSpeech(last) && last.open && (!line || !last.line)) at = s.messages.length - 1;
+  if (at < 0) return newSpeech(s, text, line, true);
+  const m = s.messages[at] as Speech;
+  return { ...put(s, at, { ...m, sentences: [text], captioned: true, line: m.line || line || undefined }), thinking: false };
+}
+
+/** The sound of a sentence starts. Its words are added only to a line that no caption has described. */
+function spokenThunai(s: ChatState, text: string, line: string): ChatState {
+  if (!text) return s;
+  let at = lineAt(s, line);
+  const last = s.messages[s.messages.length - 1];
+  if (at < 0 && isSpeech(last) && last.open && (!line || !last.line)) at = s.messages.length - 1;
+  if (at < 0) return newSpeech(s, text, line, false);
+  const m = s.messages[at] as Speech;
+  if (m.captioned || m.sentences.includes(text)) return s;
+  return { ...put(s, at, { ...m, sentences: [...m.sentences, text] }), thinking: false };
 }
 
 function closeSpeech(s: ChatState, stopped = false): ChatState {
   const last = s.messages[s.messages.length - 1];
-  if (!last || last.role !== "thunai" || last.kind !== "speech" || !last.open) return s;
-  return { ...s, messages: [...s.messages.slice(0, -1), { ...last, open: false, stopped: stopped || last.stopped }] };
+  if (!isSpeech(last) || !last.open) return s;
+  return put(s, s.messages.length - 1, { ...last, open: false, stopped: stopped || last.stopped });
+}
+
+/** A line's sound is over (or was cut): nothing that arrives later belongs to its bubble. */
+function endSpeech(s: ChatState, line: string, stopped = false): ChatState {
+  let at = lineAt(s, line);
+  const last = s.messages[s.messages.length - 1];
+  if (at < 0 && isSpeech(last) && last.open) at = s.messages.length - 1;
+  if (at < 0) return s;
+  const m = s.messages[at] as Speech;
+  return put(s, at, { ...m, open: false, done: true, stopped: stopped || m.stopped });
 }
 
 const MAX_MESSAGES = 200;
@@ -117,15 +172,17 @@ export function chatReducer(s: ChatState, a: ChatAction): ChatState {
           messages: [...s1.messages, { id: `s${n}`, role: "student", text, via: "voice" }],
         });
       }
-      if (a.kind === "app") return trim(appendThunai(s, str(a.text)));
+      if (a.kind === "app") return trim(captionThunai(s, str(a.text), str(a.id)));
       return s;
     }
     case "tts.start":
-      return trim(appendThunai(s, str(a.text)));
+      return trim(spokenThunai(s, str(a.text), str(a.id)));
     case "tts.end":
-      return a.last ? closeSpeech(s) : s;
+      return a.last ? endSpeech(s, str(a.id)) : s;
     case "tts.stopped":
-      return closeSpeech(s, true);
+      return endSpeech(s, str(a.id), true);
+    case "hello": // a new connection counts its lines afresh
+      return { ...s, messages: s.messages.map((m) => (isSpeech(m) && !m.done ? { ...m, open: false, done: true } : m)) };
     case "orb":
       return { ...s, thinking: a.state === "thinking" };
     case "talk.card": {
@@ -153,6 +210,15 @@ export function chatReducer(s: ChatState, a: ChatAction): ChatState {
       const n = s1.seq + 1;
       return trim({ ...s1, seq: n, messages: [...s1.messages, { id: `h${n}`, role: "thunai", kind: "teach", topic, state, points }] });
     }
+    case "data.added": {
+      const item = a.item as Partial<AddedItem> | undefined;
+      if (!item || (item.kind !== "todo" && item.kind !== "note") || typeof item.id !== "number") return s;
+      const n = s.seq + 1;
+      const added: ChatMsg = { id: `a${n}`, role: "thunai", kind: "added", undone: false, item: { kind: item.kind, id: item.id, title: str(item.title), due: str(item.due) || null, todo_kind: str(item.todo_kind) || undefined } };
+      return trim({ ...s, seq: n, messages: [...s.messages, added] });
+    }
+    case "local.undone":
+      return { ...s, messages: s.messages.map((m) => (m.id === a.id && m.role === "thunai" && m.kind === "added" ? { ...m, undone: true } : m)) };
     case "session.ended": {
       const s1 = closeSpeech(s);
       const n = s1.seq + 1;

@@ -1,7 +1,9 @@
 // To-dos, Study Coach and Notes (docs/api-pages.md). Until a route exists the page says "coming
 // while loading" and shows only what real data gives (due revisits, this week's report, weak ideas).
 import { useState, type FormEvent } from "react";
-import { CalendarCheck2, CalendarDays, Check, NotebookPen, Plus, Target, Trash2 } from "lucide-react";
+import { CalendarCheck2, CalendarDays, Check, NotebookPen, Pencil, Plus, Target, Trash2 } from "lucide-react";
+import { NoteEditor, removeNote, removeTodo, SubjectSelect, SUBJECT_NAMES, TodoEditor } from "@/components/ListEdit";
+import { dataChanged } from "@/lib/dataBus";
 import { toast } from "sonner";
 import { AnswerCardView } from "@/components/AnswerCard";
 import { GlassCard, Ring, Soon } from "@/components/glass";
@@ -32,6 +34,8 @@ function Head({ title, sub }: { title: string; sub: string }) {
 function TodoRow({ t, onToggle, onDelete }: { t: Todo; onToggle?: () => void; onDelete?: () => void }) {
   const { me } = useSession();
   const tt = todoTitle(t, me?.medium, useT().d === "en");
+  const [editing, setEditing] = useState(false);
+  if (editing) return <TodoEditor todo={t} onDone={() => setEditing(false)} />;
   return (
     <li className="flex min-h-12 items-center gap-3 rounded-[16px] border border-outline-variant bg-white px-3 py-2">
       <button type="button" onClick={onToggle} disabled={!onToggle} aria-pressed={t.done} aria-label={t.done ? "Mark not done" : "Mark done"} className={cn("grid size-7 shrink-0 place-items-center rounded-full border-2", t.done ? "border-primary bg-primary text-white" : "border-outline")}>
@@ -39,8 +43,13 @@ function TodoRow({ t, onToggle, onDelete }: { t: Todo; onToggle?: () => void; on
       </button>
       <span className="min-w-0 flex-1">
         <span className={cn("block truncate text-[15px]", tt.tamil && "ta", t.done && "text-ink-2 line-through")} lang={tt.tamil ? "ta" : undefined}>{tt.text}</span>
-        <span className="text-xs text-ink-2">{KIND[t.kind] ?? t.kind}{t.time ? ` · ${t.time}` : ""}{t.due ? ` · ${fmtDate(t.due)}` : ""}</span>
+        <span className="text-xs text-ink-2">{KIND[t.kind] ?? t.kind}{t.subject ? ` · ${SUBJECT_NAMES[t.subject] ?? t.subject}` : ""}{t.time ? ` · ${t.time}` : ""}{t.due ? ` · ${fmtDate(t.due)}` : ""}</span>
       </span>
+      {t.source !== "revisit" && (
+        <button type="button" onClick={() => setEditing(true)} className="grid size-10 shrink-0 place-items-center rounded-full text-ink-2 hover:bg-surface-mid" aria-label="Edit">
+          <Pencil className="size-4" />
+        </button>
+      )}
       {onDelete && t.source !== "revisit" && (
         <button type="button" onClick={onDelete} className="grid size-10 shrink-0 place-items-center rounded-full text-ink-2 hover:bg-surface-mid" aria-label="Delete">
           <Trash2 className="size-4" />
@@ -58,16 +67,17 @@ export function TodosPage() {
   const [title, setTitle] = useState("");
   const [kind, setKind] = useState("homework");
   const [due, setDue] = useState("");
+  const [subject, setSubject] = useState("");
 
   const add = async (e: FormEvent) => {
     e.preventDefault();
     if (!title.trim()) return;
     try {
       // No date means today, so a ticked item stays on today's list instead of vanishing.
-      await pagesApi.addTodo({ kind, title: title.trim(), due: due || todos.state === "ok" && todos.data.today || new Date().toISOString().slice(0, 10) });
+      await pagesApi.addTodo({ kind, title: title.trim(), subject: subject || null, due: due || todos.state === "ok" && todos.data.today || new Date().toISOString().slice(0, 10) });
       setTitle("");
       setDue("");
-      todos.reload();
+      dataChanged();
     } catch (err) {
       toast.error(describeError(err).en);
     }
@@ -75,19 +85,12 @@ export function TodosPage() {
   const toggle = async (t: Todo) => {
     try {
       await pagesApi.updateTodo(t.id, { done: !t.done });
-      todos.reload();
+      dataChanged();
     } catch (err) {
       toast.error(describeError(err).en);
     }
   };
-  const remove = async (t: Todo) => {
-    try {
-      await pagesApi.deleteTodo(t.id);
-      todos.reload();
-    } catch (err) {
-      toast.error(describeError(err).en);
-    }
-  };
+  const remove = (t: Todo) => void removeTodo(t);
 
   const data = todos.state === "ok" ? todos.data : null;
   const today = data?.today ?? new Date().toISOString().slice(0, 10);
@@ -132,6 +135,7 @@ export function TodosPage() {
                 <option value="exam">Exam date</option>
                 <option value="own">Reminder</option>
               </select>
+              <SubjectSelect value={subject} onChange={setSubject} />
               <input type="date" className="h-11 rounded-full border-[1.5px] border-outline bg-white px-3" aria-label="Due date" value={due} required={kind === "exam"} onChange={(e) => setDue(e.target.value)} />
               <Button type="submit" disabled={!title.trim()}><Plus />Add</Button>
             </form>
@@ -167,6 +171,36 @@ export function TodosPage() {
   );
 }
 
+/** The test dates the plan is built around: add, change, tick and remove them. */
+function TestDates() {
+  const todos = useLoad(() => pagesApi.todos(62), []);
+  const [title, setTitle] = useState("");
+  const [due, setDue] = useState("");
+  const [subject, setSubject] = useState("");
+  const tests = todos.state === "ok" ? todos.data.items.filter((t) => t.kind === "exam").sort((a, b) => (a.due ?? "").localeCompare(b.due ?? "")) : [];
+  const run = (work: Promise<unknown>) => work.then(dataChanged).catch((err) => toast.error(describeError(err).en));
+  const add = (e: FormEvent) => {
+    e.preventDefault();
+    if (!title.trim() || !due) return;
+    void run(pagesApi.addTodo({ kind: "exam", title: title.trim(), due, subject: subject || null }).then(() => { setTitle(""); setDue(""); }));
+  };
+  return (
+    <GlassCard title="Test dates" icon={CalendarCheck2}>
+      <form onSubmit={add} aria-label="Add a test date" className="flex flex-wrap gap-2">
+        <input className="h-11 min-w-0 flex-1 basis-48 rounded-full border-[1.5px] border-outline bg-white px-4 outline-none focus:border-primary" placeholder="Test name" aria-label="Test name" maxLength={120} value={title} onChange={(e) => setTitle(e.target.value)} />
+        <SubjectSelect value={subject} onChange={setSubject} />
+        <input type="date" className="h-11 rounded-full border-[1.5px] border-outline bg-white px-3" aria-label="Test date" required value={due} onChange={(e) => setDue(e.target.value)} />
+        <Button type="submit" disabled={!title.trim() || !due}><Plus />Add test</Button>
+      </form>
+      {tests.length ? (
+        <ul className="m-0 flex list-none flex-col gap-1.5 p-0">{tests.map((t) => <TodoRow key={t.id} t={t} onToggle={() => void run(pagesApi.updateTodo(t.id, { done: !t.done }))} onDelete={() => void removeTodo(t)} />)}</ul>
+      ) : (
+        <p className="m-0 text-sm text-ink-2">{todos.state === "loading" ? "Loading…" : "No test dates in the next two months."}</p>
+      )}
+    </GlassCard>
+  );
+}
+
 export function CoachPage() {
   const talkAbout = useTalkAbout();
   const tr = useT();
@@ -185,7 +219,7 @@ export function CoachPage() {
               <p className="m-0 text-sm text-ink-2">{fmtDate(coach.data.next_test.due)} · in {coach.data.next_test.days_left} days</p>
             </>
           ) : (
-            <p className="m-0 text-sm text-ink-2">{"Add a test date in To-dos and it shows here."}</p>
+            <p className="m-0 text-sm text-ink-2">Add a test date below, or just tell your study friend about it.</p>
           )}
         </GlassCard>
         <GlassCard title="This week" icon={CalendarDays}>
@@ -212,6 +246,7 @@ export function CoachPage() {
           )}
         </GlassCard>
       </div>
+      <TestDates />
       <GlassCard title="Week planner" icon={CalendarDays}>
         {coach.state === "ok" ? (
           coach.data.week.every((d) => d.items.length === 0) ? (
@@ -242,13 +277,33 @@ export function CoachPage() {
 export function NotesPage() {
   const [q, setQ] = useState("");
   const notes = useLoad(() => pagesApi.notes(q.trim()), [q]);
+  const [editing, setEditing] = useState<number | null>(null);
+  const [title, setTitle] = useState("");
+  const [text, setText] = useState("");
+  const add = async (e: FormEvent) => {
+    e.preventDefault();
+    if (!title.trim() || !text.trim()) return;
+    try {
+      await pagesApi.addNote({ title: title.trim(), text: text.trim(), source: "own" });
+      setTitle("");
+      setText("");
+      dataChanged();
+    } catch (err) {
+      toast.error(describeError(err).en);
+    }
+  };
   return (
     <>
-      <Head title="Notes" sub="Answers you saved from Talk" />
+      <Head title="Notes" sub="Your own notes and the answers you saved" />
       {notes.state === "missing" ? (
         <Soon>{friendlyError("generic")}</Soon>
       ) : (
         <>
+          <form onSubmit={add} aria-label="Write a note" className="flex flex-wrap gap-2">
+            <input className="h-11 min-w-0 flex-1 basis-40 rounded-full border-[1.5px] border-outline bg-white px-4 outline-none focus:border-primary" placeholder="Note title" aria-label="Note title" maxLength={120} value={title} onChange={(e) => setTitle(e.target.value)} />
+            <input className="ta h-11 min-w-0 flex-[2] basis-56 rounded-full border-[1.5px] border-outline bg-white px-4 outline-none focus:border-primary" placeholder="Write the note" aria-label="New note text" maxLength={2000} value={text} onChange={(e) => setText(e.target.value)} />
+            <Button type="submit" disabled={!title.trim() || !text.trim()}><Plus />Add note</Button>
+          </form>
           <input className="ta h-11 rounded-full border-[1.5px] border-outline bg-white px-4 outline-none focus:border-primary" lang="ta" placeholder="Search notes" aria-label="Search notes" value={q} onChange={(e) => setQ(e.target.value)} />
           {notes.state === "ok" && notes.data.notes.length === 0 && <p className="m-0 text-ink-2">No notes yet.</p>}
           <ul className="m-0 grid list-none grid-cols-1 gap-3 p-0 xl:grid-cols-2">
@@ -257,22 +312,18 @@ export function NotesPage() {
                 const card = n.card ? parseCard(n.card) : null;
                 return (
                   <li key={n.id} className="flex min-w-0 flex-col gap-2">
-                    {card?.ok ? <AnswerCardView card={card.card} /> : <div className="rounded-[20px] border border-outline-variant bg-white p-3"><b>{n.title}</b>{n.text && <p className="ta m-0" lang="ta">{n.text}</p>}</div>}
-                    <Button
-                      variant="ghost"
-                      className="self-start"
-                      onClick={async () => {
-                        try {
-                          await pagesApi.deleteNote(n.id);
-                          notes.reload();
-                        } catch (e) {
-                          toast.error(describeError(e).en);
-                        }
-                      }}
-                    >
-                      <Trash2 />
-                      Delete
-                    </Button>
+                    {editing === n.id ? (
+                      <NoteEditor note={n} onDone={() => setEditing(null)} />
+                    ) : (
+                      <>
+                        {card?.ok ? <AnswerCardView card={card.card} /> : null}
+                        {(!card?.ok || n.text) && <div className="rounded-[20px] border border-outline-variant bg-white p-3"><b>{n.title}</b>{n.text && <p className="ta m-0 whitespace-pre-wrap" lang="ta">{n.text}</p>}</div>}
+                        <div className="flex gap-1">
+                          <Button variant="ghost" onClick={() => setEditing(n.id)}><Pencil />Edit</Button>
+                          <Button variant="ghost" onClick={() => void removeNote(n)}><Trash2 />Delete</Button>
+                        </div>
+                      </>
+                    )}
                   </li>
                 );
               })}

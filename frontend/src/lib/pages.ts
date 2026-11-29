@@ -29,6 +29,8 @@ export interface Todo {
   done: boolean;
   source?: string;
   revisit_id?: number | null;
+  /** "" or science, maths, social, english, tamil. */
+  subject?: string;
   /** Revision items: `title` is the Tamil title when the book has one, `title_en` the English. */
   title_en?: string | null;
 }
@@ -60,7 +62,7 @@ export const pagesApi = {
   familyHistory: (profileId: number | string) => request<{ sessions: HistorySession[] }>(`/api/family/history?profile_id=${encodeURIComponent(String(profileId))}&limit=20`),
 
   todos: (days = 7, from?: string) => request<TodosResponse>(`/api/todos?days=${days}${from ? `&from=${from}` : ""}`),
-  addTodo: (t: { kind: string; title: string; due?: string | null; time?: string | null; topic_id?: string | null }) => request<Todo>("/api/todos", { method: "POST", body: t }),
+  addTodo: (t: { kind: string; title: string; due?: string | null; time?: string | null; topic_id?: string | null; subject?: string | null }) => request<Todo>("/api/todos", { method: "POST", body: t }),
   updateTodo: (id: number, patch: Partial<Todo>) => request<Todo>(`/api/todos/${id}`, { method: "PATCH", body: patch }),
   deleteTodo: (id: number) => request<{ deleted: number }>(`/api/todos/${id}`, { method: "DELETE", body: {} }),
 
@@ -68,6 +70,7 @@ export const pagesApi = {
 
   notes: (q = "", limit = 50) => request<{ notes: Note[] }>(`/api/notes?limit=${limit}${q ? `&q=${encodeURIComponent(q)}` : ""}`),
   addNote: (n: { title: string; card?: AnswerCard | null; text?: string | null; topic_id?: string | null; page?: number | null; source: string }) => request<Note>("/api/notes", { method: "POST", body: n }),
+  updateNote: (id: number, patch: { title?: string; text?: string }) => request<Note>(`/api/notes/${id}`, { method: "PATCH", body: patch }),
   deleteNote: (id: number) => request<{ deleted: number }>(`/api/notes/${id}`, { method: "DELETE", body: {} }),
 };
 

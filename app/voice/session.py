@@ -49,7 +49,7 @@ def default_tts(settings: Settings) -> Any:
         from .gemini_tts import GeminiTTS
 
         return GeminiTTS(settings.gemini_api_key, cache_dir=settings.data_dir / "cache" / "tts",
-                         static_dir=settings.data_dir / "clips", log_dir=settings.log_dir)
+                         static_dir=settings.data_dir / "clips", log_dir=settings.log_dir, tts_models=())
     return SarvamTTS(
         settings.sarvam_api_key,
         cache_dir=settings.data_dir / "cache" / "tts",
@@ -329,6 +329,8 @@ class VoiceSession:
         if self._ahead is None:
             self._ahead = default_tts(self.settings)
         voice = self._ahead
+        if hasattr(self.tts, "voice"):
+            voice.voice = self.tts.voice
         voice.charge = getattr(self.tts, "charge", None)
         voice.pace = getattr(self.tts, "pace", 1.0)
         queues: list[asyncio.Queue] = [asyncio.Queue() for _ in sentences]

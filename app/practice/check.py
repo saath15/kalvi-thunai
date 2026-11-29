@@ -64,13 +64,13 @@ LINES: dict[str, dict[str, Any]] = {
         "english": "That's okay, let's work it out together. Here's how it goes.",
     },
     "help_hint": {
-        "tanglish": "Sari, oru chinna hint tharen.",
-        "tamil": "சரி, ஒரு சின்ன hint தரேன்.",
+        "tanglish": "Ok, oru chinna hint tharen.",
+        "tamil": "ஓகே, ஒரு சின்ன hint தரேன்.",
         "english": "Sure, here's a small hint.",
     },
     "help_explain": {
-        "tanglish": "Sari, serndhu purinjukalaam.",
-        "tamil": "சரி, சேர்ந்து புரிஞ்சுக்கலாம்.",
+        "tanglish": "Ok, serndhu purinjukalaam.",
+        "tamil": "ஓகே, சேர்ந்து புரிஞ்சுக்கலாம்.",
         "english": "Okay, let's understand it together.",
     },
     "unsure": {

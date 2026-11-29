@@ -366,6 +366,16 @@ MIGRATIONS: list[str] = [
     ALTER TABLE profiles ADD COLUMN theme TEXT NOT NULL DEFAULT 'system'
         CHECK (theme IN ('light', 'dark', 'system'));
     """,
+    # 16: the speaking voice each student chose.
+    """
+    ALTER TABLE profiles ADD COLUMN voice_name TEXT NOT NULL DEFAULT 'Charon'
+        CHECK (voice_name IN ('Charon', 'Aoede'));
+    """,
+    # 17: the subject a to-do belongs to (empty when it has none).
+    """
+    ALTER TABLE todos ADD COLUMN subject TEXT NOT NULL DEFAULT ''
+        CHECK (subject IN ('', 'science', 'maths', 'social', 'english', 'tamil'));
+    """,
 ]
 
 SCHEMA_VERSION = len(MIGRATIONS)

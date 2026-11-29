@@ -9,8 +9,8 @@ import { Button } from "@/components/ui/button";
 import { describeError } from "@/lib/api";
 import { evaluationApi, useEvaluation } from "@/lib/evaluation";
 
-const GATE = "Kalvi Thunai prototype for the India Runs on Voice hackathon. For evaluators and adults only (18+). Not for use by children yet.";
-const BANNER = "Prototype for adult evaluation. A production version for children would use a child-safe voice provider with verified parent consent.";
+const GATE = "This hosted preview of Kalvi Thunai is for adult evaluators (18+), for privacy and safety compliance. A version for children will run with verified parent consent.";
+const BANNER = "Your voice and typed words are processed by a third-party speech AI service to answer you. Voice recordings of the student are not stored.";
 
 export function EvaluationGate({ children }: { children: ReactNode }) {
   const status = useEvaluation();

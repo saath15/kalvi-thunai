@@ -92,11 +92,18 @@ export function useDisplay(): Display {
   return current;
 }
 
+/** The student's own name for the study friend in place of "Thunai" (the app keeps its name). */
+export function named(text: string, name?: string | null): string {
+  if (!name || name === "Thunai") return text;
+  return text.replace(/(?<!Kalvi )Thunai/g, name).replace(/(?<!கல்வித் )துணை(?![ா-்])/g, name);
+}
+
 export function useT() {
   const d = useDisplay();
+  const name = useOptionalSession()?.me?.assistant_name;
   return {
     d,
-    t: (key: StringKey, vars?: Record<string, string | number>) => translate(d, key, vars),
+    t: (key: StringKey, vars?: Record<string, string | number>) => format(named(translate(d, key), name), vars),
     pick: (enText?: string | null, taText?: string | null) => pickText(d, enText, taText),
     /** `lang` attribute for text in the display language. */
     lang: langOf(d),

@@ -140,7 +140,7 @@ class UsageMeter:
             "llm_tokens_out": s["llm_tokens_out"],
             "sarvam_calls": s["calls"],
             "other_provider_llm_tokens": other,
-            "note": "Estimates from published prices; the Sarvam dashboard is the source of truth.",
+            "note": "Estimates from published prices; the provider's dashboard is the source of truth.",
         }
 
 

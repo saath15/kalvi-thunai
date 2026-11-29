@@ -1,7 +1,10 @@
 // Holds the conversation for the whole signed-in app (it survives route changes) and turns typed
 // questions into answer cards through POST /api/explain.
 import { createContext, useCallback, useContext, useEffect, useMemo, useReducer, useRef, type ReactNode } from "react";
-import { request } from "@/lib/api";
+import { ApiError, request } from "@/lib/api";
+import { toast } from "sonner";
+import { dataChanged } from "@/lib/dataBus";
+import { pagesApi } from "@/lib/pages";
 import { fallbackCard, parseCard, type AnswerCard } from "@/lib/card";
 import { describeError } from "@/lib/api";
 import { useVoiceState } from "@/state/voice";
@@ -11,6 +14,7 @@ interface ChatValue {
   state: ChatState;
   ask(text: string): Promise<void>;
   simpler(cardMsgId: string): Promise<void>;
+  undo(addedMsgId: string): Promise<void>;
   clear(): void;
 }
 
@@ -86,6 +90,19 @@ export function ChatProvider({ children }: { children: ReactNode }) {
     }
   }, [state.messages]);
 
-  const value = useMemo<ChatValue>(() => ({ state, ask, simpler, clear: () => dispatch({ type: "local.clear" }) }), [state, ask, simpler]);
+  // Undo takes back what the voice just added.
+  const undo = useCallback(async (id: string) => {
+    const msg = state.messages.find((m) => m.id === id);
+    if (!msg || msg.role !== "thunai" || msg.kind !== "added" || msg.undone) return;
+    try {
+      await (msg.item.kind === "todo" ? pagesApi.deleteTodo(msg.item.id) : pagesApi.deleteNote(msg.item.id));
+    } catch (err) {
+      if (!(err instanceof ApiError && err.kind === "not_found")) return void toast.error(describeError(err).en);
+    }
+    dispatch({ type: "local.undone", id });
+    dataChanged();
+  }, [state.messages]);
+
+  const value = useMemo<ChatValue>(() => ({ state, ask, simpler, undo, clear: () => dispatch({ type: "local.clear" }) }), [state, ask, simpler, undo]);
   return <ChatContext.Provider value={value}>{children}</ChatContext.Provider>;
 }

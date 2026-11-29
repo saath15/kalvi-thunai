@@ -31,8 +31,8 @@ GET /api/todos?from=2026-11-29&days=7
 
 | route | body | answer |
 | --- | --- | --- |
-| `POST /api/todos` | `{kind, title (1-120), topic_id?, due?, time?}` | `201` item |
-| `PATCH /api/todos/{id}` | any of `{title, due, time, done}` | `200` item |
+| `POST /api/todos` | `{kind, title (1-120), topic_id?, due?, time?, subject?}` | `201` item |
+| `PATCH /api/todos/{id}` | any of `{title, due, time, subject, done}` | `200` item |
 | `DELETE /api/todos/{id}` | | `{"deleted": id}` |
 
 `kind: "exam"` items are exam dates (`due` required). A revisit item can only be marked done
@@ -76,6 +76,7 @@ GET /api/notes?q=&limit=50&offset=0
 | route | body | answer |
 | --- | --- | --- |
 | `POST /api/notes` | `{title (1-120), card? (AnswerCard JSON, validated server-side), text? (<= 2000), topic_id?, page?, source, history_session_id?}` | `201` note |
+| `PATCH /api/notes/{id}` | any of `{title, text}` (a saved answer card stays as it was) | `200` note |
 | `DELETE /api/notes/{id}` | | `{"deleted": id}` |
 | `DELETE /api/notes` | `{"confirm": true}` | `{"deleted": n}` |
 
@@ -95,3 +96,6 @@ renders it as text nodes only.
 
 Parent controls (parent cookie): `PATCH /api/family/settings {daily_minutes: 15-240 | null,
 weekly_report: bool}` -> `200 {daily_minutes, weekly_report}`; `GET /api/family/settings`.
+
+The voice does the same through typed actions (`app/voice/tools.py`) and the page is told at once
+(`data.changed`, and `data.added` for the chip with Undo; see `docs/ws-protocol.md`).

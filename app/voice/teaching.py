@@ -21,7 +21,7 @@ QUOTE_MATCH = 75  # how closely a quote must match the student's own words
 
 LISTEN = ("Now you are the student and they are the teacher. Say one very short line inviting them to start, "
           "then listen. While they pause, answer with only a tiny sound or two words in their language (\"mm\", "
-          "\"sari, aprom?\"). Do not correct, explain or finish their sentences. When they say they are done, "
+          "\"ok, aprom?\"). Do not correct, explain or finish their sentences. When they say they are done, "
           "or ask how they did, call finish_teaching with what you understood from THEIR words.")
 AFTER = ("Answer them now in their language, in a few spoken sentences: first what they got right, using "
          "their own words; then the ONE most important thing missing or mistaken, as a gentle question. If "

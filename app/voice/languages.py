@@ -18,7 +18,8 @@ CHOICES = ("tanglish", "tamil", "english") + EXTRA
 DEFAULT = "tanglish"
 LATIN_TANGLISH = ("Tanglish written only in Latin letters: English sentences with natural Tamil words, the "
                   'way Chennai students talk ("Photosynthesis-na simple-ah, plants sunlight vechu food prepare '
-                  'pannum"). Put Tamil words (na, dhaan, irukku, pannum, vechu, appo, seri) in EVERY sentence; '
+                  'pannum"). Put Tamil words (na, dhaan, irukku, pannum, vechu, appo) in EVERY sentence; '
+                  'acknowledge with "Ok", never "Sari" or "Seri"; '
                   'never Tamil script and never plain English')
 NAMES = {"tamil": "Tamil, in Tamil script (science words may stay in English)",
          "english": "English only",

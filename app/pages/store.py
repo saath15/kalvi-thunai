@@ -18,6 +18,7 @@ from ..reports.catalog import Catalog
 from ..security.sanitize import clean_text, strip_pii
 
 IST = timezone(timedelta(seconds=19800))
+SUBJECTS = ("science", "maths", "social", "english", "tamil")
 TODO_KINDS = ("homework", "revision", "exam", "own")
 NOTE_SOURCES = ("doubt", "lesson", "own")
 _DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -62,6 +63,13 @@ def _check_date(value: Optional[str], field: str) -> Optional[str]:
     return str(value)
 
 
+def _check_subject(value: Optional[str]) -> str:
+    subject = str(value or "").strip().lower()
+    if subject and subject not in SUBJECTS:
+        raise PagesError("invalid", "subject must be science, maths, social, english or tamil")
+    return subject
+
+
 def _check_time(value: Optional[str]) -> Optional[str]:
     if value is None or value == "":
         return None
@@ -74,6 +82,7 @@ def _check_time(value: Optional[str]) -> Optional[str]:
 
 def _todo(r: sqlite3.Row) -> dict:
     return {"id": r["id"], "kind": r["kind"], "title": r["title"], "topic_id": r["topic_id"],
+            "subject": r["subject"],
             "due": r["due"], "time": r["time"], "done": bool(r["done"]), "done_at": r["done_at"],
             "source": r["source"], "revisit_id": None, "created_at": r["created_at"]}
 
@@ -87,7 +96,7 @@ def get_todo(conn: sqlite3.Connection, profile_id: int, todo_id: int) -> dict:
 
 def add_todo(conn: sqlite3.Connection, profile_id: int, *, kind: str, title: str,
              topic_id: Optional[str] = None, due: Optional[str] = None, time_: Optional[str] = None,
-             source: str = "student", now: Optional[float] = None) -> dict:
+             source: str = "student", now: Optional[float] = None, subject: Optional[str] = None) -> dict:
     if kind not in TODO_KINDS:
         raise PagesError("invalid", "kind must be homework, revision, exam or own")
     title = _text(title, 120)
@@ -97,10 +106,10 @@ def add_todo(conn: sqlite3.Connection, profile_id: int, *, kind: str, title: str
     if kind == "exam" and not due:
         raise PagesError("invalid", "an exam needs a due date")
     cur = conn.execute(
-        "INSERT INTO todos (profile_id, kind, title, topic_id, due, time, source, created_at)"
-        " VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+        "INSERT INTO todos (profile_id, kind, title, topic_id, due, time, source, created_at, subject)"
+        " VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
         (profile_id, kind, title, (topic_id or None) and _text(topic_id, 60), due,
-         _check_time(time_), source, _now(now)))
+         _check_time(time_), source, _now(now), _check_subject(subject)))
     conn.commit()
     return get_todo(conn, profile_id, int(cur.lastrowid))
 
@@ -136,6 +145,9 @@ def update_todo(conn: sqlite3.Connection, profile_id: int, todo_id: int, changes
         if not title:
             raise PagesError("invalid", "title is required")
         conn.execute("UPDATE todos SET title = ? WHERE id = ? AND profile_id = ?", (title, todo_id, profile_id))
+    if "subject" in changes:
+        conn.execute("UPDATE todos SET subject = ? WHERE id = ? AND profile_id = ?",
+                     (_check_subject(changes["subject"]), todo_id, profile_id))
     if "due" in changes:
         due = _check_date(changes["due"], "due")
         if cur["kind"] == "exam" and not due:
@@ -194,7 +206,7 @@ def list_todos(conn: sqlite3.Connection, profile_id: int, cat: Optional[Catalog]
         items.append({"id": -r["id"], "kind": "revision", "title": card["title_ta"] or card["title_en"],
                       "title_en": card["title_en"], "topic_id": r["topic_id"], "due": due.isoformat(),
                       "time": None, "done": False, "done_at": None, "source": "revisit",
-                      "revisit_id": r["id"], "created_at": r["due_at"]})
+                      "revisit_id": r["id"], "created_at": r["due_at"], "subject": ""})
     return {"today": today(now).isoformat(), "items": items, "checkins": checkins(conn, profile_id, t0, days)}
 
 
@@ -257,6 +269,26 @@ def list_notes(conn: sqlite3.Connection, profile_id: int, q: Optional[str] = Non
         rows = conn.execute("SELECT * FROM notes WHERE profile_id = ? ORDER BY created_at DESC, id DESC"
                             " LIMIT ? OFFSET ?", (profile_id, int(limit), int(offset)))
     return [_note(r) for r in rows]
+
+
+def update_note(conn: sqlite3.Connection, profile_id: int, note_id: int, changes: dict) -> dict:
+    """Change a note's title or the student's own words on it (a saved answer card stays as it was)."""
+    r = conn.execute("SELECT * FROM notes WHERE id = ? AND profile_id = ?", (note_id, profile_id)).fetchone()
+    if r is None:
+        raise PagesError("not_found", "No such note.")
+    title, body = r["title"], r["text"]
+    if "title" in changes:
+        title = _text(changes["title"], 120)
+        if not title:
+            raise PagesError("invalid", "title is required")
+    if "text" in changes:
+        body = _text(changes["text"], 2000) if changes["text"] else None
+        if not body and not r["card"]:
+            raise PagesError("invalid", "a note needs a card or text")
+    conn.execute("UPDATE notes SET title = ?, text = ? WHERE id = ? AND profile_id = ?",
+                 (title, body, note_id, profile_id))
+    conn.commit()
+    return _note(conn.execute("SELECT * FROM notes WHERE id = ?", (note_id,)).fetchone())
 
 
 def delete_note(conn: sqlite3.Connection, profile_id: int, note_id: int) -> int:

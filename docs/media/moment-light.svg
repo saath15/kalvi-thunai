@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="652" viewBox="0 0 1200 652" role="img" aria-label="One study moment: a Class 9 student asks about pressure, the book opens at page 26, it explains more simply, she teaches it back, a test date is added, and a parent sees the report">
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans','Noto Sans Tamil','Nirmala UI',sans-serif}
+.dash{stroke-dasharray:5 8;animation:march 1.2s linear infinite}
+.row{animation:up .7s ease-out both}
+@keyframes march{to{stroke-dashoffset:-26}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="652" rx="26" fill="#ffffff" stroke="#c9dcc2"/><path class="dash" d="M180 62V590" stroke="#2e7d32" stroke-width="3" fill="none"/><g class="row" style="animation-delay:0.00s">
+<text x="140" y="69" text-anchor="end" font-size="19" font-weight="700" fill="#3d4a3a">8:00 pm</text>
+<circle cx="180" cy="62" r="17" fill="#2e7d32"/><text x="180" y="68" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">1</text>
+<text x="224" y="56" font-size="22" font-weight="750" fill="#122015">She asks</text>
+<text x="224" y="86" font-size="17" fill="#2e7d32">“Pressure-na enna? Simple-a sollu”</text>
+<rect x="612" y="28" width="560" height="68" rx="16" fill="#e3f4dc"/>
+<text x="634" y="54" font-size="13" font-weight="700" fill="#3d4a3a">ON SCREEN</text>
+<text x="634" y="80" font-size="17" fill="#122015">Her words appear; the answer comes aloud in her language</text></g><g class="row" style="animation-delay:0.35s">
+<text x="140" y="174" text-anchor="end" font-size="19" font-weight="700" fill="#3d4a3a">8:00 pm</text>
+<circle cx="180" cy="167" r="17" fill="#2e7d32"/><text x="180" y="173" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">2</text>
+<text x="224" y="161" font-size="22" font-weight="750" fill="#122015">Her book opens</text>
+<text x="224" y="191" font-size="17" fill="#2e7d32">No need to say which unit or page</text>
+<rect x="612" y="133" width="560" height="68" rx="16" fill="#e3f4dc"/>
+<text x="634" y="159" font-size="13" font-weight="700" fill="#3d4a3a">ON SCREEN</text>
+<text x="634" y="185" font-size="17" fill="#122015">A page chip: Unit 3, Fluids · page 26 of her Class 9 book</text></g><g class="row" style="animation-delay:0.70s">
+<text x="140" y="279" text-anchor="end" font-size="19" font-weight="700" fill="#3d4a3a">8:01 pm</text>
+<circle cx="180" cy="272" r="17" fill="#2e7d32"/><text x="180" y="278" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">3</text>
+<text x="224" y="266" font-size="22" font-weight="750" fill="#122015">She is stuck</text>
+<text x="224" y="296" font-size="17" fill="#2e7d32">“Puriyala, innum simple-a”</text>
+<rect x="612" y="238" width="560" height="68" rx="16" fill="#e3f4dc"/>
+<text x="634" y="264" font-size="13" font-weight="700" fill="#3d4a3a">ON SCREEN</text>
+<text x="634" y="290" font-size="17" fill="#122015">One level simpler, with an everyday kitchen example</text></g><g class="row" style="animation-delay:1.05s">
+<text x="140" y="384" text-anchor="end" font-size="19" font-weight="700" fill="#3d4a3a">8:03 pm</text>
+<circle cx="180" cy="377" r="17" fill="#2e7d32"/><text x="180" y="383" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">4</text>
+<text x="224" y="371" font-size="22" font-weight="750" fill="#122015">She teaches it back</text>
+<text x="224" y="401" font-size="17" fill="#2e7d32">“Naan solli tharen”</text>
+<rect x="612" y="343" width="560" height="68" rx="16" fill="#e3f4dc"/>
+<text x="634" y="369" font-size="13" font-weight="700" fill="#3d4a3a">ON SCREEN</text>
+<text x="634" y="395" font-size="17" fill="#122015">It listens, then lists: explained, almost, still to cover</text></g><g class="row" style="animation-delay:1.40s">
+<text x="140" y="489" text-anchor="end" font-size="19" font-weight="700" fill="#3d4a3a">8:06 pm</text>
+<circle cx="180" cy="482" r="17" fill="#2e7d32"/><text x="180" y="488" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">5</text>
+<text x="224" y="476" font-size="22" font-weight="750" fill="#122015">Plans, in passing</text>
+<text x="224" y="506" font-size="17" fill="#2e7d32">“Friday maths test irukku”</text>
+<rect x="612" y="448" width="560" height="68" rx="16" fill="#e3f4dc"/>
+<text x="634" y="474" font-size="13" font-weight="700" fill="#3d4a3a">ON SCREEN</text>
+<text x="634" y="500" font-size="17" fill="#122015">Test date added for Study Coach, with Undo</text></g><g class="row" style="animation-delay:1.75s">
+<text x="140" y="594" text-anchor="end" font-size="19" font-weight="700" fill="#3d4a3a">Later</text>
+<circle cx="180" cy="587" r="17" fill="#2e7d32"/><text x="180" y="593" text-anchor="middle" font-size="17" font-weight="800" fill="#ffffff">6</text>
+<text x="224" y="581" font-size="22" font-weight="750" fill="#122015">A parent looks in</text>
+<text x="224" y="611" font-size="17" fill="#2e7d32">Reports, behind the parent PIN</text>
+<rect x="612" y="553" width="560" height="68" rx="16" fill="#e3f4dc"/>
+<text x="634" y="579" font-size="13" font-weight="700" fill="#3d4a3a">ON SCREEN</text>
+<text x="634" y="605" font-size="17" fill="#122015">What she practised and what to work on next</text></g>
+</svg>

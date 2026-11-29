@@ -141,73 +141,8 @@ without apt packages. The student's browser already has Tamil fonts and shapes t
 correctly. The frontend's "Download PDF" button should open `/report/print?period=...` in a new
 tab (or an iframe) and call `print()`.
 
-## POST /api/voice/command
+## Router model
 
-Turns one transcript into one typed app command. It needs a student session. Cross-site
-`Origin` gets `403 bad_origin`.
-
-```json
-{"transcript": "intha maasam report kaattu", "context": {"screen": "learn"}}
-```
-
-`context` is optional. The server always replaces `context.profile` with the signed-in student
-(name, class, medium, talk language). When the client sends no `topics`, the server adds the
-topic titles for the student's class from `data/topics.json`. It also adds the other family
-profile names for `switch_profile`. The client may send `screens` (the screen names valid
-right now, a subset of the list below) and `topics` (`[{id, title_en, title_ta}]`).
-
-```json
-200 {"action": "show_report", "args": {"period": "month"}, "confidence": 0.93,
-     "needs_confirmation": false, "readback": "இந்த மாத report காட்டுறேன்.", "say": "",
-     "refused": null}
-```
-
-| `action` | `args` |
-| --- | --- |
-| `navigate` | `{"screen": "learn" \| "doubt" \| "revise" \| "progress" \| "reports" \| "settings" \| "library"}` |
-| `start_lesson` | `{"topic": "<title or words said>", "topic_id": "<id when it matched a context topic exactly, else null>"}` |
-| `ask_doubt` | `{"text": "..."}` |
-| `revise` | `{"chapter": 3 \| "<name>" \| null}` |
-| `show_report` | `{"period": "week" \| "month" \| "all"}` |
-| `switch_profile` | `{"name": "<name>" \| null}` (null means log out to the profile picker) |
-| `change_setting` | `{"field": "name" \| "class" \| "school" \| "medium" \| "talk_language" \| "voice_speed", "value": ...}` (class 6 to 10, medium tamil/english, talk_language tamil/tanglish/english, voice_speed 0.5 to 2.0) |
-| `repeat`, `slower`, `stop`, `help`, `none` | `{}` |
-
-- `needs_confirmation` is set by the server, never by the model. It's true for
-  `switch_profile` (including log out) and for `change_setting` of `name` or `class`. Speak
-  `readback` (in the talk language) and act only after a yes. Apply changes with the existing
-  `PATCH /api/me`.
-- `confidence` (0 to 1) is the model's own estimate. The app may ask before acting on a low
-  one.
-- `action: "none"` comes with `say`, a fixed spoken line in the talk language: not understood,
-  or voice commands unavailable (no key, provider down).
-- **Passwords and PINs are typed only.** If the words try to say, set or change a password or
-  PIN, the answer is `action: "none"`, `refused: "secret"` and a fixed `say` asking the student
-  to type it. Whatever the model wrote is dropped, so a spoken secret is never echoed back,
-  and no action can set one. Deleting a profile is not a voice action either: it stays behind
-  the parent PIN in Settings.
-- How it works: LLM function calling over the typed action enum (no regex, no phrase lists).
-  The function list goes in the prompt (the shared client has no native tools parameter), and
-  JSON mode plus pydantic check the call. A reply that doesn't validate gets one retry, then
-  `none`. Transcripts are not logged.
-
-From Python (the WebSocket session): `from app.voice.router import route;
-route(transcript, context) -> Command`. It's sync, so run it in a thread from async code. It
-never raises.
-
-### Provider and latency
-
-Measured with `KT_LIVE=1 python scripts/router_latency.py` on 28 Nov 2026, over 20 utterances
-written as a student would say them (Tamil, Tanglish, English, every action, plus a spoken
-password):
-
-| provider | correct | p50 | p95 |
-| --- | --- | --- | --- |
-| sarvam-105b-conversations, reasoning off | 18/20, then 20/20 after sharper function descriptions | 1.3 to 1.6 s | 1.6 to 1.8 s |
-| Gemini flash (3.x) | not measurable: 429 quota exhausted / 503 high demand on every flash model | | |
-
-Sarvam is the default (`DEFAULT_PROVIDER` in `app/voice/router.py`, override with
-`KT_ROUTER_PROVIDER=gemini`). The free Gemini tier allows about 20 requests per model per day,
-which can't carry a call on every utterance. The two measurement runs cost 0.34 rupees of
-Sarvam, logged in `logs/usage.jsonl`. Router replies skip the shared LLM disk cache, so a
-reply to a spoken secret is never written anywhere.
+The router asks the configured text model for one typed function call (`DEFAULT_PROVIDER` in
+`app/voice/router.py`). Router replies skip the shared LLM disk cache, so a fresh answer is given
+every time.

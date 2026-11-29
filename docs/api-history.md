@@ -15,7 +15,7 @@ and English alike and needs at least 3 letters.
 
 | source | how |
 | --- | --- |
-| open conversation (`app/voice/talk.py`) | `TalkMemory`: every reply records the student's words and Thunai's reply. When talking stops, the session is closed with a summary and follow-ups from one cheap Sarvam call (`max_tokens` 150). If that call fails, the student's first line is used. |
+| open conversation (`app/voice/talk.py`) | `TalkMemory`: every reply records the student's words and Thunai's reply. When talking stops, the session is closed with a summary and follow-ups from one cheap text-model call (`max_tokens` 150). If that call fails, the student's first line is used. |
 | `POST /api/explain` | one `doubt` session per question: the question and what was spoken. The summary is the question (no extra model call). |
 | lessons and revision (`app/brain`) | call `HistoryStore(conn).start_session(pid, "lesson", topic_id=...)`, `add_turn(sid, "student" or "thunai", text)` and `end_session(sid, summarize=llm_summarize)` |
 

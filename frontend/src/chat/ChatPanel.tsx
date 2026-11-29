@@ -3,7 +3,7 @@
 // inline, and a composer that takes typing or talking. The talk dock (orb, state, mute, live
 // caption) sits at the bottom of the thread.
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { BookOpen, Hand, Mic, MicOff, NotebookPen, Phone, SendHorizontal, Square } from "lucide-react";
+import { BookOpen, Hand, Mic, MicOff, NotebookPen, Phone, SendHorizontal, Square, ListChecks } from "lucide-react";
 import { toast } from "sonner";
 import { describeError } from "@/lib/api";
 import type { AnswerCard } from "@/lib/card";
@@ -40,8 +40,24 @@ function EndedCard({ onAgain }: { onAgain: () => void }) {
   );
 }
 
-function Bubble({ m, onSimpler, onAgain }: { m: ChatMsg; onSimpler: (id: string) => void; onAgain: () => void }) {
+function AddedChip({ m, onUndo }: { m: Extract<ChatMsg, { kind: "added" }>; onUndo: (id: string) => void }) {
+  const what = m.item.kind === "note" ? "Saved to notes" : m.item.todo_kind === "exam" ? "Test date added" : m.item.todo_kind === "revision" ? "Added to revise" : "Added to your to-dos";
+  const due = m.item.due ? new Date(`${m.item.due}T00:00:00`).toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" }) : "";
+  return (
+    <li data-added={m.item.kind} role="status" className="flex w-full max-w-[640px] items-center gap-2 rounded-[18px] border-[1.5px] border-primary bg-primary-container py-1.5 pl-3 pr-1.5 text-on-primary-container">
+      <ListChecks className="size-5 shrink-0" aria-hidden />
+      <span className="min-w-0 flex-1">
+        <span className="block text-[12px] font-semibold">{m.undone ? "Removed" : what}</span>
+        <span className={cn("block truncate text-[14px]", m.undone && "line-through")}>{m.item.title}{due ? ` · ${due}` : ""}</span>
+      </span>
+      {!m.undone && <Button variant="ghost" onClick={() => onUndo(m.id)}>Undo</Button>}
+    </li>
+  );
+}
+
+function Bubble({ m, onSimpler, onAgain, onUndo }: { m: ChatMsg; onSimpler: (id: string) => void; onAgain: () => void; onUndo: (id: string) => void }) {
   if (m.role === "thunai" && m.kind === "ended") return <EndedCard onAgain={onAgain} />;
+  if (m.role === "thunai" && m.kind === "added") return <AddedChip m={m} onUndo={onUndo} />;
   if (m.role === "student") {
     return (
       <li className="flex justify-end">
@@ -141,7 +157,7 @@ function DistressCard({ service, helpline }: { service: string; helpline: string
 
 export function ChatPanel({ suggestions = [], className, floatingDock = false }: { suggestions?: Suggestion[]; className?: string; floatingDock?: boolean }) {
   const talkAbout = useTalkAbout();
-  const { state, ask, simpler } = useChat();
+  const { state, ask, simpler, undo } = useChat();
   const { t, d, lang, taClass, pick } = useT();
   const v = useVoiceState();
   const { me } = useSession();
@@ -186,7 +202,7 @@ export function ChatPanel({ suggestions = [], className, floatingDock = false }:
   const empty = state.messages.length === 0;
 
   return (
-    <section aria-label="Conversation with Thunai" className={cn("flex min-h-0 flex-col overflow-hidden rounded-[28px] bg-white shadow-soft", className)}>
+    <section aria-label={`Conversation with ${me?.assistant_name || "Thunai"}`} className={cn("flex min-h-0 flex-col overflow-hidden rounded-[28px] bg-white shadow-soft", className)}>
       <div ref={scroller} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 py-4 sm:px-4" aria-live="polite">
         {empty && (
           <div className="flex flex-col items-center gap-3 px-2 py-6 text-center">
@@ -208,7 +224,7 @@ export function ChatPanel({ suggestions = [], className, floatingDock = false }:
         )}
         <ul className="m-0 flex list-none flex-col gap-2.5 p-0">
           {state.messages.map((m) => (
-            <Bubble key={m.id} m={m} onSimpler={simpler} onAgain={() => { void v.start(); }} />
+            <Bubble onUndo={undo} key={m.id} m={m} onSimpler={simpler} onAgain={() => { void v.start(); }} />
           ))}
           {showLive && (
             <li className="flex justify-end">

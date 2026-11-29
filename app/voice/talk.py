@@ -38,7 +38,7 @@ STABLE_PARTIAL_S = 0.4  # words unchanged this long: start thinking before the f
 SAME_WORDS = 88  # how alike the final must be (0-100) to keep that head start
 HISTORY = 12  # messages sent in full: the last 6 turns
 MIN_SENTENCE = 12
-MIN_OPENING = 6  # "Seri, paaru." may be spoken at once
+MIN_OPENING = 6  # "Ok, paaru." may be spoken at once
 SILENCE_MS = 700
 _SENTENCE = re.compile(r"(.+?(?:[.!?।]+(?=\s|$)|\n))\s*", re.S)
 _TAMIL = re.compile(r"[஀-௿]")

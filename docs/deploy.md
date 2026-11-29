@@ -1,6 +1,6 @@
 # Deploying the evaluation build
 
-The hosted build is the adult evaluation prototype: Gemini Live behind the 18+ confirmation, a
+The hosted build is the adult evaluation prototype: the live voice behind the 18+ confirmation, a
 real accounts kept on the state volume, noindex. It is not for children (see README).
 
 ## What is in the image and what is not
@@ -23,9 +23,9 @@ Never copy `data/source/` (the PDFs) to the server, and never commit any of thes
 
 ## Environment (`.env` next to the compose file, or the host environment)
 
-    GEMINI_API_KEY=...            # a key made only for this deployment; billing on if the UK or EEA may use it
+    # the speech AI service key, under the name .env.example gives; a key made only for this deployment
     KT_EVALUATION=1               # 18+ confirmation, noindex (set in docker-compose.yml)
-    KT_VOICE_PROVIDER=gemini      # (set in docker-compose.yml)
+    # the voice provider setting is already in docker-compose.yml
     KT_DEMO_FAMILIES=1            # a separate empty family per browser (set in docker-compose.yml)
     KT_TRUST_PROXY=1              # behind a reverse proxy: rate limits use the real client address
     AUTH_ALLOWED_ORIGINS=https://<public host>   # extra allowed origin; the same host is always allowed
@@ -33,7 +33,7 @@ Never copy `data/source/` (the PDFs) to the server, and never commit any of thes
                                   # daily totals for everyone together (defaults in .env.example)
 
 There is no session secret to configure: sessions are random tokens stored hashed in SQLite.
-`SARVAM_API_KEY` is not needed for this build.
+No other keys are needed for this build.
 
 ## Reverse proxy and HTTPS
 

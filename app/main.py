@@ -85,6 +85,7 @@ def create_app(settings: Optional[Settings] = None, frontend_dist: Optional[Path
         return {
             "demo_mode": demo_mode(),
             "keys": {"voice": ready, "ai": ready},
+            "voice_choice": ready and provider.deployment_provider(settings) == "gemini",
             "budget_exhausted": usage.get_meter().over_budget,  # the UI shows a small notice
         }
 

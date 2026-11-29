@@ -68,6 +68,7 @@ class Profile:
     captions: bool = True
     text_size: str = "normal"
     theme: str = "system"
+    voice_name: str = "Charon"
     sample: bool = False  # kept for older databases; new students are never sample data
     assistant_nickname: str = ""  # what this student calls the study friend; empty means Thunai
 
@@ -82,7 +83,8 @@ class Profile:
             voice_speed=float(row["voice_speed"]), parent_consent=bool(row["parent_consent"]),
             consent_at=row["consent_at"], created_at=row["created_at"], updated_at=row["updated_at"],
             **{k: (bool(row[k]) if k == "captions" else row[k])
-               for k in ("talk_style", "start_language", "captions", "text_size", "theme") if k in row.keys()},
+               for k in ("talk_style", "start_language", "captions", "text_size", "theme", "voice_name")
+               if k in row.keys()},
             sample=bool(row["sample"]) if "sample" in row.keys() else False,
             assistant_nickname=row["assistant_nickname"] if "assistant_nickname" in row.keys() else "",
         )
@@ -105,14 +107,15 @@ class Profile:
             "consent_at": self.consent_at, "created_at": self.created_at,
             "updated_at": self.updated_at, "talk_style": self.talk_style,
             "start_language": self.start_language, "captions": self.captions,
-            "text_size": self.text_size, "theme": self.theme, "sample": self.sample,
+            "text_size": self.text_size, "theme": self.theme, "voice_name": self.voice_name,
+            "sample": self.sample,
             "assistant_name": self.assistant_nickname or "Thunai",
         }
 
 
 _COLS = ("id, family_id, display_name, username, credential_type, class, school, board, medium, "
          "talk_language, avatar, voice_speed, parent_consent, consent_at, created_at, updated_at, "
-         "talk_style, start_language, captions, text_size, sample, assistant_nickname, talk_extra, theme")
+         "talk_style, start_language, captions, text_size, sample, assistant_nickname, talk_extra, theme, voice_name")
 
 
 def list_profiles(db: sqlite3.Connection) -> list[Profile]:
@@ -153,7 +156,7 @@ def create_profile(db: sqlite3.Connection, *, family_id: int, display_name: str,
 
 
 _PATCHABLE = {"display_name", "class", "school", "medium", "talk_language", "voice_speed", "avatar",
-              "talk_style", "start_language", "captions", "text_size", "theme"}
+              "talk_style", "start_language", "captions", "text_size", "theme", "voice_name", "assistant_nickname"}
 
 
 EXTRA_TALK = ("hindi", "telugu", "malayalam", "kannada")
@@ -171,6 +174,9 @@ def set_talk_language(db: sqlite3.Connection, profile_id: int, value: str) -> No
 
 
 def update_profile(db: sqlite3.Connection, profile_id: int, changes: dict) -> None:
+    if "assistant_name" in changes:  # "Thunai" (or nothing) is the default, stored as empty
+        name = " ".join(str(changes.pop("assistant_name") or "").split())
+        changes["assistant_nickname"] = "" if name.casefold() == "thunai" else name
     changes = {k: v for k, v in changes.items() if k in _PATCHABLE}
     if "talk_language" in changes:
         base, extra = split_talk(changes.pop("talk_language"))

@@ -55,7 +55,7 @@ export default function Revise() {
   const bucket = BUCKETS.find((b) => b.id === params.get("bucket"))?.id ?? null;
   const charts = useLoad(() => (bucket ? chartsApi.get() : Promise.resolve(null)), [bucket]);
   const bucketTopics = bucket && charts.state === "ok" && charts.data ? charts.data.buckets[bucket] ?? [] : [];
-  const quiz = useLoad(() => quizApi.questions(5), []);
+  const quiz = useLoad(() => quizApi.questions(5), [], { live: false });
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<string | null>(null);
   const [result, setResult] = useState<QuizResult | null>(null);

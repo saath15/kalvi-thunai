@@ -19,6 +19,7 @@ import { HAS_REAL_VOICE } from "@/state/VoiceRoot";
 import { ALL_DESTS, destForPath, MAIN_DESTS } from "./nav";
 import { api } from "@/lib/api";
 import { ChatProvider } from "@/chat/ChatProvider";
+import { dataChanged } from "@/lib/dataBus";
 import { ScreenReporter } from "@/state/screen";
 import type { Suggestion } from "@/chat/ChatPanel";
 
@@ -220,6 +221,7 @@ function TopBar({ onMenu }: { onMenu: () => void }) {
   const { t, lang, taClass } = useT();
   const { me } = useSession();
   const nav = useNavigate();
+  const { pathname } = useLocation();
   return (
     <header className="sticky top-0 z-20 border-b border-[rgba(194,201,189,.5)] bg-[rgba(247,251,242,.88)] pt-[env(safe-area-inset-top,0px)] backdrop-blur-md md:ml-24">
       <div className="gutter flex h-16 items-center gap-2">
@@ -227,7 +229,7 @@ function TopBar({ onMenu }: { onMenu: () => void }) {
           <Menu className="size-6" />
         </button>
         <div className="flex min-w-0 flex-1 flex-col">
-          <b className="truncate text-lg leading-tight">Kalvi Thunai</b>
+          <b className="truncate text-lg leading-tight">{pathname.startsWith("/app/talk") ? me?.assistant_name || "Thunai" : "Kalvi Thunai"}</b>
           <span className={cn("truncate text-xs text-ink-2", taClass)} lang={lang}>{t("brand.sub")}</span>
         </div>
         {me && (
@@ -254,7 +256,7 @@ export function OrbPanel({ compact = false, fill = false }: { compact?: boolean;
   const studentWords = hearing ? v.partial : v.partial || v.final;
   const appSpeaking = v.state === "speaking" || v.state === "thinking";
   const caption = appSpeaking ? v.appCaption : studentWords || (hearing ? "" : v.appCaption);
-  const who = appSpeaking || (!studentWords && !hearing && v.appCaption) ? "Kalvi Thunai" : me?.display_name || "You";
+  const who = appSpeaking || (!studentWords && !hearing && v.appCaption) ? me?.assistant_name || "Thunai" : me?.display_name || "You";
   return (
     <section aria-label="Voice" className={cn("flex shrink-0 flex-col items-center gap-3 rounded-[28px] bg-gradient-to-b from-white to-[#eef8ea] shadow-soft", compact ? "px-4 py-4" : "px-4 py-5", fill && "h-full justify-center gap-5 px-6 py-8")}>
       <Orb state={v.state} size={compact ? 84 : fill ? 200 : 140} level={v.level} hearing={hearing} />
@@ -314,9 +316,26 @@ function PageTransition() {
   );
 }
 
+/** What the voice changed (to-dos, notes, progress, the profile) shows at once. */
+function DataRefresher() {
+  const voice = useVoiceState();
+  const { refresh } = useSession();
+  useEffect(
+    () =>
+      voice.onMessage?.((m) => {
+        if (m.type !== "data.changed") return;
+        if (Array.isArray(m.kinds) && m.kinds.includes("profile")) void refresh();
+        dataChanged();
+      }),
+    [voice.onMessage, refresh], // eslint-disable-line react-hooks/exhaustive-deps
+  );
+  return null;
+}
+
 export function AppShell() {
   return (
     <ChatProvider>
+      <DataRefresher />
       <ScreenReporter />
       <ShellLayout />
     </ChatProvider>
@@ -390,7 +409,7 @@ function ShellLayout() {
           {(creditOut || health?.budget_exhausted) && (
             <div role="status" className="flex shrink-0 items-start gap-3 rounded-[20px] bg-tertiary-container px-4 py-3 text-[14px] text-on-tertiary-container">
               <MicOff className="mt-0.5 size-5 shrink-0" aria-hidden />
-              <p className="m-0"><b>Thunai's voice credit is used up for now.</b> You can still type your doubts and read your notes.</p>
+              <p className="m-0"><b>The voice credit is used up for now.</b> You can still type your doubts and read your notes.</p>
             </div>
           )}
           <div className="grid min-w-0 grid-cols-1">

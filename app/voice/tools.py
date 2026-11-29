@@ -71,6 +71,7 @@ class Tools:
         self.subject = "science"  # the subject being discussed; the map lists its units
         self.teaching: Optional[dict] = None  # the student is explaining something (app/voice/teaching.py)
         self._teach_event: Optional[dict] = None
+        self._events: list[dict] = []  # what the page must refresh, and what was just added
 
     # ---- the student -----------------------------------------------------------------------
     @property
@@ -480,19 +481,38 @@ class Tools:
             conn.close()
         return {"today": listed["today"],
                 "items": [{"id": i["id"], "title": i.get("title_en") or i["title"], "kind": i["kind"],
-                           "due": i["due"], "done": i["done"]} for i in listed["items"][:15]]}
+                           "subject": i.get("subject", ""), "due": i["due"], "done": i["done"]}
+                          for i in listed["items"][:25]]}
 
-    def add_todo(self, title: str, kind: str = "own", due: str = "") -> dict:
+    def _changed(self, *kinds: str) -> None:
+        self._events.append({"type": "data.changed", "kinds": list(kinds)})
+
+    def _added(self, kind: str, item_id: int, title: str, **more: Any) -> None:
+        """A chip in the talk says what was added, with Undo."""
+        self._events.append({"type": "data.added", "item": {"kind": kind, "id": item_id, "title": title, **more}})
+        self._changed(f"{kind}s")
+
+    def take_events(self) -> list[dict]:
+        events, self._events = self._events, []
+        return events
+
+    def add_todo(self, title: str, kind: str = "own", due: str = "", subject: str = "") -> dict:
         from ..pages.store import PagesError, add_todo
 
         conn = self._db()
         try:
+            same = " ".join(str(title).split()).casefold()
+            for old in conn.execute("SELECT id, title, due FROM todos WHERE profile_id = ? AND done = 0",
+                                    (self.profile.id,)):
+                if old["title"].casefold() == same and (not due or old["due"] == str(due)):
+                    return {"added": False, "id": old["id"], "note": "It is already on their list. Do not add it twice."}
             item = add_todo(conn, self.profile.id, kind=str(kind or "own"), title=str(title),
-                            due=str(due) or None, source="student")
+                            due=str(due) or None, source="student", subject=_subject_or_none(subject))
         except PagesError as exc:
             return {"added": False, "note": str(exc)}
         finally:
             conn.close()
+        self._added("todo", item["id"], item["title"], due=item.get("due"), todo_kind=item["kind"])
         return {"added": True, "id": item["id"], "title": item["title"], "due": item.get("due")}
 
     def tick_todo(self, todo_id: Any) -> dict:
@@ -508,7 +528,90 @@ class Tools:
             return {"done": False, "note": str(exc)}
         finally:
             conn.close()
+        self._changed("todos")
         return {"done": True, "id": number}
+
+    def update_todo(self, todo_id: Any, title: str = "", due: str = "", subject: str = "",
+                    done: Optional[bool] = None) -> dict:
+        from ..pages.store import PagesError, update_todo
+
+        number = _int(todo_id)
+        changes: dict = {k: str(v) for k, v in (("title", title), ("due", due)) if v}
+        if _subject_or_none(subject):
+            changes["subject"] = _subject_or_none(subject)
+        if done is not None:
+            changes["done"] = bool(done)
+        if number is None or not changes:
+            return {"changed": False, "note": "Call list_todos first, then give the item's id and what to change."}
+        conn = self._db()
+        try:
+            item = update_todo(conn, self.profile.id, number, changes)
+        except PagesError as exc:
+            return {"changed": False, "note": str(exc)}
+        finally:
+            conn.close()
+        self._changed("todos")
+        return {"changed": True, "id": number, "title": item.get("title"), "due": item.get("due"),
+                "done": item.get("done")}
+
+    def delete_todo(self, todo_id: Any) -> dict:
+        from ..pages.store import PagesError, delete_todo
+
+        number = _int(todo_id)
+        if number is None or number < 0:
+            return {"deleted": False, "note": "Call list_todos first and use the item's id. Revisions can only be ticked."}
+        conn = self._db()
+        try:
+            delete_todo(conn, self.profile.id, number)
+        except PagesError as exc:
+            return {"deleted": False, "note": str(exc)}
+        finally:
+            conn.close()
+        self._changed("todos")
+        return {"deleted": True, "id": number}
+
+    def list_notes(self, about: str = "") -> dict:
+        from ..pages.store import list_notes
+
+        conn = self._db()
+        try:
+            notes = list_notes(conn, self.profile.id, str(about) or None, limit=10)
+        finally:
+            conn.close()
+        return {"notes": [{"id": n["id"], "title": n["title"], "text": (n["text"] or "")[:300]} for n in notes]}
+
+    def update_note(self, note_id: Any, title: str = "", text: str = "") -> dict:
+        from ..pages.store import PagesError, update_note
+
+        number = _int(note_id)
+        changes = {k: str(v) for k, v in (("title", title), ("text", text)) if v}
+        if number is None or not changes:
+            return {"changed": False, "note": "Call list_notes first, then give the note's id and what to change."}
+        conn = self._db()
+        try:
+            update_note(conn, self.profile.id, number, changes)
+        except PagesError as exc:
+            return {"changed": False, "note": str(exc)}
+        finally:
+            conn.close()
+        self._changed("notes")
+        return {"changed": True, "id": number}
+
+    def delete_note(self, note_id: Any) -> dict:
+        from ..pages.store import PagesError, delete_note
+
+        number = _int(note_id)
+        if number is None:
+            return {"deleted": False, "note": "Call list_notes first and use the note's id."}
+        conn = self._db()
+        try:
+            delete_note(conn, self.profile.id, number)
+        except PagesError as exc:
+            return {"deleted": False, "note": str(exc)}
+        finally:
+            conn.close()
+        self._changed("notes")
+        return {"deleted": True, "id": number}
 
     def save_note(self, title: str, text: str) -> dict:
         from ..pages.store import PagesError, add_note
@@ -516,12 +619,13 @@ class Tools:
         conn = self._db()
         try:
             node = self._nodes[-1] if self._nodes else {}
-            add_note(conn, self.profile.id, title=str(title)[:120], text=str(text)[:2000], source="doubt",
-                     topic_id=node.get("topic_id"), page=node.get("page"))
+            note = add_note(conn, self.profile.id, title=str(title)[:120], text=str(text)[:2000], source="doubt",
+                            topic_id=node.get("topic_id"), page=node.get("page"))
         except PagesError as exc:
             return {"saved": False, "note": str(exc)}
         finally:
             conn.close()
+        self._added("note", note["id"], note["title"])
         return {"saved": True, "title": str(title)[:120]}
 
     def titles(self, topic_ids: list[str]) -> list[str]:
@@ -629,6 +733,8 @@ class Tools:
             judged = [{"point": k, "status": status, "evidence": q if teaching.said_it(q, words) else ""}
                       for status, report in (("covered", covered), ("partly", partly), ("missing", missing))
                       for k, q in teaching.parse_lines(report)][:teaching.MAX_POINTS]
+        if saved:
+            self._changed("progress", "todos")  # revisits are planned on the to-do list
         self._teach_event = {"type": "talk.teach", "state": "done", "topic": lesson["topic"],
                              "points": [{"point": j["point"], "status": j["status"]} for j in judged]}
         return {"ok": True, "saved": saved > 0, "mistakes": str(mistakes)[:600],
@@ -650,6 +756,7 @@ class Tools:
         saved = self._update_profile("talk_language", wanted)
         if saved:
             language_audit.changed(self.settings.log_dir, self.profile.id, before, wanted, "voice_tool")
+            self._changed("profile")
         return {"ok": True, "saved": saved, "now": languages.rule(wanted)}
 
     def get_screen(self) -> dict:
@@ -687,6 +794,8 @@ class Tools:
         if wanted.casefold() in student:
             return {"ok": False, "note": "That is the student's own name. Ask for a different name for you."}
         saved = self._update_profile("assistant_nickname", wanted)
+        if saved:
+            self._changed("profile")
         return {"ok": True, "saved": saved, "your_name": wanted}
 
     # ---- what the screen and the history get -----------------------------------------------
@@ -753,10 +862,24 @@ TOOLS: tuple = (
     ("recall_history", "What the two of you talked about or studied before.",
      {"when": ("string", "today, yesterday, week or any."), "about": ("string", "A topic word.")}, ()),
     ("list_todos", "Their homework and revision list.", {}, ()),
-    ("add_todo", "Add a homework, revision, exam or own reminder.",
+    ("add_todo", "Put something on their list: homework, a test date (kind exam, needs due), a topic to revise "
+                 "(kind revision) or a reminder. Also use it when they mention one of these in passing.",
      {"title": ("string", "Short title."), "kind": ("string", "homework, revision, exam or own."),
-      "due": ("string", "Date as YYYY-MM-DD.")}, ("title",)),
+      "due": ("string", "Date as YYYY-MM-DD."),
+      "subject": ("string", "science, maths, social, english or tamil, when it has one.")}, ("title",)),
     ("tick_todo", "Mark a to-do done.", {"todo_id": ("integer", "id from list_todos.")}, ("todo_id",)),
+    ("update_todo", "Change a to-do or test date: its title, date or subject, or mark it done or not done.",
+     {"todo_id": ("integer", "id from list_todos."), "title": ("string", "New title."),
+      "due": ("string", "New date as YYYY-MM-DD."), "subject": ("string", "New subject."),
+      "done": ("boolean", "true when done, false to put it back.")}, ("todo_id",)),
+    ("delete_todo", "Remove a to-do or test date, only when they ask for it to be removed.",
+     {"todo_id": ("integer", "id from list_todos.")}, ("todo_id",)),
+    ("list_notes", "Their saved notes.", {"about": ("string", "A word to look for.")}, ()),
+    ("update_note", "Change a saved note's title or text, when they ask.",
+     {"note_id": ("integer", "id from list_notes."), "title": ("string", "New title."),
+      "text": ("string", "The note's new text.")}, ("note_id",)),
+    ("delete_note", "Remove a saved note, only when they ask for it to be removed.",
+     {"note_id": ("integer", "id from list_notes.")}, ("note_id",)),
     ("get_screen", "What the student is looking at right now: page, unit, lesson step, or the exercise question "
                    "with its options. Call it whenever they say this, that, here, this question or this page, "
                    "or give a question number.", {}, ()),
@@ -798,6 +921,12 @@ def gemini_declarations() -> list[dict]:
             entry["parameters"]["required"] = list(required)
         functions.append(entry)
     return [{"function_declarations": functions}]
+
+
+def _subject_or_none(value: Any) -> Optional[str]:
+    """The subject as the lists keep it, or nothing (the model's other words are not stored)."""
+    subject = str(value or "").strip().lower()
+    return subject if subject in ("science", "maths", "social", "english", "tamil") else None
 
 
 def _has_exercises() -> bool:

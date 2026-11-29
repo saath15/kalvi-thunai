@@ -345,3 +345,51 @@ def test_the_spoken_reply_is_kept_with_its_turn_and_a_chat_can_be_continued(sett
     again = GeminiVoice(None, None, settings, kid, None)
     text = again.config()["system_instruction"]
     assert "The chat they are continuing" in text and "pressure na enna" in text and again._continuing
+
+
+def test_a_growing_reply_has_one_id_for_its_words_and_sound_and_is_stored_once(settings):
+    from fastapi.testclient import TestClient
+
+    from app.main import create_app
+    from tests.helpers import sign_up
+
+    client = sign_up(TestClient(create_app(settings)))
+    me = client.get("/api/me").json()
+    profile_id = (me.get("profile") or me)["id"]
+    kid = NS(id=profile_id, klass=9, medium="english", display_name="Kavya", talk_language="tanglish")
+    sent = []
+
+    def sound():
+        return NS(parts=[NS(inline_data=NS(data=bytes(4)))])
+
+    async def go():
+        async def send(m):
+            sent.append(m)
+
+        voice = GeminiVoice(send, send, settings, kid, send)
+        for m in (message(input_transcription=NS(text="pressure na enna")),
+                  message(output_transcription=NS(text="Ok Kavya, ")),  # words before the first sound
+                  message(model_turn=sound()),
+                  message(output_transcription=NS(text="pressure paakalaam.")), message(model_turn=sound()),
+                  message(turn_complete=True),
+                  message(output_transcription=NS(text="Next line.")), message(model_turn=sound()),
+                  message(turn_complete=True)):
+            await voice._handle(m)
+        await voice.close()
+
+    asyncio.run(go())
+    said = [m for m in sent if isinstance(m, dict)]
+    captions = [(m["id"], m["text"]) for m in said if m.get("type") == "caption" and m.get("kind") == "app"]
+    starts = [m["id"] for m in said if m.get("type") == "tts.start"]
+    first, second = starts
+    assert first != second
+    assert captions == [(first, "Ok Kavya,"), (first, "Ok Kavya, pressure paakalaam."), (second, "Next line.")]
+    assert [m["id"] for m in said if m.get("type") == "tts.end"] == [first, second]
+    conn = db.connect(settings.db_file)
+    try:
+        store = HistoryStore(conn)
+        turns = store.turns(store.sessions(profile_id, limit=1)[0]["id"])
+    finally:
+        conn.close()
+    kept = " | ".join(t["text"] for t in turns if t["role"] == "thunai")
+    assert kept.count("Ok Kavya") == 1 and kept.count("pressure paakalaam") == 1

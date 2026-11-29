@@ -42,7 +42,7 @@ _LINE_IDS = itertools.count(1)
 BACK_AGAIN_S = 120.0
 # letters English and Tanglish never use: seeing them means the words were mis-heard as another language
 _ACCENTED = re.compile("[\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u024f\u00bf\u00a1]")
-VOICE = "Aoede"
+TEMPERATURE = 0.7  # lively, human delivery (the owner's own assistant uses the same)
 INPUT_RATE, OUTPUT_RATE = 16000, 24000
 SILENCE_MS, PREFIX_MS = 800, 300  # patient: a child pausing to think has not finished
 CONNECT_TIMEOUT_S = 6.0
@@ -52,7 +52,8 @@ CONTINUE = ("(They came back to continue the earlier chat shown above. Welcome t
 GREET_AFTER_HELLO = ("(They tapped to talk and have just heard a short hello. Say one friendly sentence using "
                      "their first name, without saying hi again.)")
 MAX_REPLY_BYTES = OUTPUT_RATE * 2 * 90  # at most 90 seconds of a reply is kept
-ACTIONS = frozenset({"add_todo", "tick_todo", "save_note", "set_language", "rename_assistant", "end_session", "start_teaching",
+ACTIONS = frozenset({"add_todo", "tick_todo", "update_todo", "delete_todo", "save_note", "update_note",
+                     "delete_note", "set_language", "rename_assistant", "end_session", "start_teaching",
                      "finish_teaching"})
 
 Send = Callable[[Any], Awaitable[None]]
@@ -104,7 +105,9 @@ class GeminiVoice:
         self._session: Any = None
         self._reader: Optional[asyncio.Task] = None
         self._ids = _LINE_IDS  # one count for every talk: a restarted talk never reuses a line number
+        self.voice: str = ""  # chosen once per talk, so it never changes in the middle
         self._line: Optional[str] = None  # the line being spoken
+        self._sounding: Optional[str] = None  # the line whose sound has started
         self._said = ""
         self._heard = ""
         self._heard_at: Optional[float] = None
@@ -179,9 +182,12 @@ class GeminiVoice:
 
     def config(self) -> dict:
         topics = self._optional(self.tools.recent_titles, [])
+        if not self.voice:
+            self.voice = gemini_models.voice_of(self.settings.db_file, getattr(self.profile, "id", None))
         instruction = system_instruction(
             self.profile, topics, book_map=self._optional(lambda: self.tools.book_map(), ""),
-            memory=self._optional(self.memory.brief, ""), today=today().strftime("%A %Y-%m-%d"))
+            memory=self._optional(self.memory.brief, ""), today=today().strftime("%A %Y-%m-%d"),
+            companion="anna" if self.voice == "Charon" else "akka")
         instruction += self._optional(self._earlier_chat, "")
         here = screen_mod.describe(getattr(self.tools, "screen", {}) or {})
         if here:
@@ -189,7 +195,9 @@ class GeminiVoice:
         return {
             "response_modalities": ["AUDIO"],
             "system_instruction": instruction,
-            "speech_config": {"voice_config": {"prebuilt_voice_config": {"voice_name": VOICE}}},
+            # no language_code: the voice model hears and speaks whichever language is used
+            "speech_config": {"voice_config": {"prebuilt_voice_config": {"voice_name": self.voice}}},
+            "temperature": TEMPERATURE,
             "input_audio_transcription": {},
             "output_audio_transcription": {},
             "realtime_input_config": {"automatic_activity_detection": {
@@ -333,16 +341,18 @@ class GeminiVoice:
                 await self.send_json({"type": "tts.stopped", "id": self._line, "reason": "replaced"})
                 return
             await self._finish_hearing()
+            # the whole reply so far, under one id from its first words: the page replaces its bubble
             await self.send_json({"type": "caption", "kind": "app", "text": self._said.strip(),
-                                  "phrase": None, "id": self._line})
+                                  "phrase": None, "id": self._line_id()})
         turn = getattr(content, "model_turn", None)
         for part in (getattr(turn, "parts", None) or []):
             data = getattr(getattr(part, "inline_data", None), "data", None)
             if data and not self._muted:
                 await self._finish_hearing()
-                if self._line is None:
-                    self._line = f"g{next(self._ids)}"
-                    await self.send_json({"type": "tts.start", "id": self._line, "seq": 0, "last": False,
+                line = self._line_id()
+                if self._sounding != line:
+                    self._sounding = line
+                    await self.send_json({"type": "tts.start", "id": line, "seq": 0, "last": False,
                                           "sample_rate": OUTPUT_RATE, "text": "", "cached": False})
                 if len(self._pcm) < MAX_REPLY_BYTES:
                     self._pcm += data
@@ -356,6 +366,12 @@ class GeminiVoice:
                 await self.send_json({"type": "tts.end", "id": self._line, "seq": 0, "last": True, "ok": True})
             await self._remember()
             self._line, self._said, self._muted = None, "", False
+
+    def _line_id(self) -> str:
+        """The id of the reply being spoken: one for its captions and its sound."""
+        if self._line is None:
+            self._line = f"g{next(self._ids)}"
+        return self._line
 
     def _allowed_scripts(self) -> set[str]:
         """The chosen language's own script (and Hindi when it was asked for in this talk)."""
@@ -440,6 +456,8 @@ class GeminiVoice:
             event = getattr(self.tools, "take_teach_event", lambda: None)()
             if event:
                 await self.send_json(event)
+            for event in getattr(self.tools, "take_events", list)():
+                await self.send_json(event)  # the page refreshes its lists at once
         if replies and self._session is not None:
             await self._session.send_tool_response(function_responses=replies)
 
