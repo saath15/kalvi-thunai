@@ -53,6 +53,6 @@ describe("evaluation prototype gate", () => {
     fireEvent.click(go);
     await waitFor(() => expect(screen.getByText("the app")).toBeTruthy());
     expect(posts).toEqual(["/api/evaluation/adult"]);
-    expect(screen.getByRole("note").textContent).toContain("BANNER TEXT");
+    expect(screen.queryByRole("note")).toBeNull(); // no strip across the pages
   });
 });

@@ -523,14 +523,13 @@ html[data-text-size="larger"] body {
   }
 }
 
-/* Evaluation banner (Evaluation.tsx): on laptops it is one 2rem line, so full-height screens below
-   it lose 2rem and a page that fits the screen still fits. Unlayered, so it wins over .min-h-dvh. */
-@media (min-width: 1024px) {
-  .eval-on .min-h-dvh {
-    min-height: calc(100dvh - 2rem);
-  }
-}
 /* Dark chart labels that sit across a coloured bar and its light track stay readable. */
 .halo {
   text-shadow: 0 0 3px #ffffff, 0 0 2px #ffffff, 0 0 1px #ffffff;
+}
+/* Laptops with a short screen (768 high): Home drops extra rows so it fits without scrolling. */
+@media (min-width: 1024px) and (max-height: 820px) {
+  .short-hide {
+    display: none;
+  }
 }

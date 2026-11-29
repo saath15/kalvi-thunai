@@ -1,0 +1,92 @@
+/* Dark theme: the same Material 3 roles from the same seed, in their dark tones. Screens use the role
+   names (surface, ink, primary-container, ...) so most of them follow with no change; `white` is the
+   card colour here. The few light tints written as hex values are re-toned below, in one place. */
+:root.dark {
+  color-scheme: dark;
+
+  --m3-primary-container: #1d5122;
+  --m3-on-primary-container: #c3f5bd;
+  --m3-secondary: #b9ccb4;
+  --m3-secondary-container: #354a33;
+  --m3-on-secondary-container: #d8ebd2;
+  --m3-tertiary: #3f7378;
+  --m3-tertiary-container: #1d4a4e;
+  --m3-on-tertiary-container: #c6f1f5;
+  --m3-surface: #0f140e;
+  --m3-surface-low: #171d16;
+  --m3-surface-mid: #222a20;
+  --m3-surface-high: #2c352a;
+  --m3-on-surface: #e2e7dc;
+  --m3-on-surface-variant: #c2cabd;
+  --m3-outline: #8d9589;
+  --m3-outline-variant: #3d463b;
+  --m3-error: #ffb4ab;
+  --m3-error-container: #7a1210;
+  --m3-on-error-container: #ffdad6;
+  --m3-amber: #ffb95c;
+  --m3-on-amber-container: #ffdfbb;
+  --m3-amber-container: #573800;
+
+  --color-white: #19201a;
+  --background: #19201a;
+  --card: #19201a;
+  --popover: #1f271f;
+  --destructive: #b3261e;
+
+  --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-lift: 0 18px 44px rgba(0, 0, 0, 0.6);
+}
+
+/* Filled green, red and teal areas keep white writing; green writing itself is a light green. */
+:root.dark .text-white {
+  color: #ffffff;
+}
+:root.dark .text-primary {
+  color: #93db8d;
+}
+:root.dark .text-tertiary {
+  color: #9fd6da;
+}
+:root.dark input,
+:root.dark textarea,
+:root.dark select {
+  color-scheme: dark;
+}
+:root.dark .border-\[\#9ccf98\] { border-color: #3f7a3d; }
+:root.dark .bg-\[\#dff5dc\], :root.dark .bg-\[\#c9f4c3\], :root.dark .bg-\[\#a6e3a0\] { background-color: #1f4a23; }
+:root.dark .bg-\[\#d5e8cf\] { background-color: #354a33; }
+:root.dark .hover\:bg-\[\#c8ddc1\]:hover { background-color: #42593f; }
+:root.dark .bg-\[\#c8ddc1\] { background-color: #42593f; }
+:root.dark .bg-\[\#bcebef\], :root.dark .bg-\[\#d9f2ee\], :root.dark .bg-\[\#dcefe9\] { background-color: #1d4a4e; }
+:root.dark .bg-\[\#fff4d6\], :root.dark .bg-\[\#fff1d6\] { background-color: #4d3a0b; }
+:root.dark .bg-\[\#fde3df\] { background-color: #55201b; }
+:root.dark .bg-\[\#e6f4d2\] { background-color: #31451b; }
+:root.dark .bg-\[\#f1f8ec\] { background-color: #182117; }
+:root.dark .bg-\[rgba\(247\,251\,242\,\.88\)\], :root.dark .bg-\[rgba\(247\,251\,242\,\.9\)\] { background-color: rgba(15, 20, 14, 0.9); }
+:root.dark .border-\[rgba\(194\,201\,189\,\.5\)\], :root.dark .border-\[rgba\(194\,201\,189\,\.7\)\] { border-color: rgba(120, 132, 114, 0.35); }
+:root.dark .text-\[\#7a4a00\], :root.dark .text-\[\#5c4300\] { color: #ffd596; }
+:root.dark .text-\[\#7a1d12\] { color: #ffc1b8; }
+:root.dark .text-\[\#3f8a2a\], :root.dark .text-\[\#1f6b2b\], :root.dark .text-\[\#3f6b12\] { color: #9fdc8b; }
+:root.dark .text-\[\#24585a\], :root.dark .text-\[\#1e6b60\] { color: #9fd9d0; }
+
+/* Soft card gradients (hero blocks, subject tiles, brand panel) start from a dark tint. */
+:root.dark .from-\[\#e3f6df\] { --tw-gradient-from: #1c331a; }
+:root.dark .from-\[\#ddeff5\] { --tw-gradient-from: #142f38; }
+:root.dark .from-\[\#fdeedb\] { --tw-gradient-from: #38280f; }
+:root.dark .from-\[\#ebe5f7\] { --tw-gradient-from: #2a2340; }
+:root.dark .from-\[\#f8e3ec\] { --tw-gradient-from: #3a1c2b; }
+:root.dark .to-\[\#e4f5dd\], :root.dark .to-\[\#eef8ea\] { --tw-gradient-to: #15261a; }
+
+/* Charts are drawn with fixed fills: the same marks in dark tones. */
+:root.dark svg [fill="#e5eae0"], :root.dark svg [fill="#eef1ea"] { fill: #2c352a; }
+:root.dark svg [stroke="#e5eae0"] { stroke: #2c352a; }
+:root.dark svg text[fill="#1b3a1d"], :root.dark svg text[fill="#1b2a1c"] { fill: #e2e7dc; text-shadow: none; }
+:root.dark svg text[fill="#5b6657"] { fill: #b3bcae; }
+:root.dark svg text[fill="#1f6b2b"] { fill: #93db8d; }
+:root.dark svg [stroke="#ffffff"] { stroke: #19201a; }
+:root.dark svg text { text-shadow: none; }
+
+/* Book figures are scans on white paper: keep them on paper so they stay readable. */
+:root.dark img[src^="/api/figures"] {
+  background: #ffffff;
+}

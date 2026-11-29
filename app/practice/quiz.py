@@ -129,7 +129,7 @@ class QuizBuilder:
             title_ta = topic.get("title_ta") or topic.get("title_en")
             return self._finish(qtype, topic, key, seed, key, right,
                                 [{"en": i["en"], "ta": i["ta"]} for i in pool],
-                                f'Which of these is from the lesson "{topic.get("title_en")}"?',
+                                f'Which of these is from the topic "{topic.get("title_en")}"?',
                                 f'"{title_ta}" பாடத்துல வர்றது எது?', idea.get("page") or topic.get("page"))
         if qtype == "term_tamil":
             terms = [t for t in self._pack(topic_id).get("terms") or [] if t.get("en") and t.get("ta")]

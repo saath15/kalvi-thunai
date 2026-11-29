@@ -13,6 +13,7 @@ import time
 from pathlib import Path
 from typing import Any, Optional
 
+from . import teaching
 from . import languages
 from .. import language_audit
 
@@ -68,6 +69,8 @@ class Tools:
         self._tree: Any = None
         self._store: Any = None
         self.subject = "science"  # the subject being discussed; the map lists its units
+        self.teaching: Optional[dict] = None  # the student is explaining something (app/voice/teaching.py)
+        self._teach_event: Optional[dict] = None
 
     # ---- the student -----------------------------------------------------------------------
     @property
@@ -100,7 +103,7 @@ class Tools:
 
     def use_subject(self, subject: Any = None) -> Optional[dict]:
         """Switch to the subject they named. None when that subject has a book here, else the
-        "coming soon" answer for it."""
+        plain answer saying there is no book for it."""
         if subject:
             from ..book.booktree import SUBJECTS
 
@@ -112,15 +115,15 @@ class Tools:
             if key != self.subject:
                 self.subject, self.current = key, {}
         if not self.tree.classes(self.subject):
-            return self.coming_soon()
+            return self.no_book_here()
         return None
 
-    def coming_soon(self) -> dict:
+    def no_book_here(self) -> dict:
         from ..book.booktree import SUBJECT_NAMES
 
         name = SUBJECT_NAMES.get(self.subject, self.subject)
-        return {"found": False, "coming_soon": True, "subject": self.subject,
-                "note": f"There is no {name} book here yet. Say the {name} book is coming soon, then "
+        return {"found": False, "no_book": True, "subject": self.subject,
+                "note": f"There is no {name} book here. Say you do not have the {name} book here, then "
                         "answer simply from your own general knowledge."}
 
     def subject_name(self) -> str:
@@ -142,7 +145,7 @@ class Tools:
                                                   "in their own class."}
         if want not in self.tree.classes(self.subject):
             if not self.tree.classes(self.subject):
-                return None, self.coming_soon()
+                return None, self.no_book_here()
             have = [c for c in self.tree.classes(self.subject) if c <= self.klass]
             return None, {"found": False, "note": f"There is no class {want} book here. Books here: classes {have}. "
                                                   "Answer from your own knowledge."}
@@ -376,8 +379,9 @@ class Tools:
             return {"passages": []}
         query = str(query)[:300]
         classes = list(range(6, self.klass + 1))
-        hits = retriever.hybrid(query, k=30, classes=classes, medium=self.medium) \
-            or retriever.hybrid(query, k=30, classes=classes)
+        media = [self.medium, "both"]  # the English and Tamil language books serve both media
+        hits = retriever.hybrid(query, k=30, classes=classes, medium=media, subject=self.subject) \
+            or retriever.hybrid(query, k=30, classes=classes, subject=self.subject)
         chunks = [c for c in (retriever.chunk(h.chunk_id) for h in hits)
                   if c.get("subject", "science") == self.subject]
         unit = _int(unit_no)
@@ -402,7 +406,7 @@ class Tools:
                         "otherwise answer from your own knowledge, simply."}
 
     def find_exercise(self, unit_no: Any = None, part: Any = None, q_no: Any = None, page: Any = None,
-                      klass: Any = None, subject: Any = None) -> dict:
+                      klass: Any = None, subject: Any = None, exercise: Any = None) -> dict:
         try:
             from ..book import exercises
         except ImportError:
@@ -415,6 +419,12 @@ class Tools:
             return problem
         if unit_no is None and self.current.get("class") != want:
             self.current = {}
+        label = exercises.exercise_label(exercise) if exercise not in (None, "") else None
+        if label is None and self.subject == "maths" and exercises.exercise_label(part):
+            label = exercises.exercise_label(part)  # "part 2.3" said for "exercise 2.3"
+        if label is not None:
+            return exercises.find_exercise(self.settings, want, self.medium, q_no=_int(q_no), page=_int(page),
+                                           subject=self.subject, exercise=f"{label[0]}.{label[1]}")
         return exercises.find_exercise(self.settings, want, self.medium, unit_no=_int(unit_no) or
                                        self.current.get("unit"), part=part, q_no=_int(q_no), page=_int(page),
                                        subject=self.subject)
@@ -446,11 +456,19 @@ class Tools:
         try:
             found = recall_text(conn, self.profile, when if when in RECALL_WHEN else "any",
                                 str(about)[:100] or None)
+            sessions = []
+            for n, s in enumerate(found["sessions"][:5]):
+                entry = {"summary": s.get("summary") or s.get("title"), "kind": s.get("kind")}
+                if n < 3 and s.get("id") is not None:  # what was actually said in the latest ones
+                    rows = conn.execute(
+                        "SELECT role, text FROM history_turns WHERE session_id = ? AND profile_id = ?"
+                        " ORDER BY ts DESC, id DESC LIMIT 8", (s["id"], self.profile.id)).fetchall()
+                    entry["said"] = [f"{r['role']}: {str(r['text'])[:200]}" for r in reversed(rows)]
+                sessions.append(entry)
         finally:
             conn.close()
-        return {"answer": found["text"],
-                "sessions": [{"summary": s.get("summary") or s.get("title"), "kind": s.get("kind")}
-                             for s in found["sessions"][:5]]}
+        return {"answer": found["text"], "sessions": sessions,
+                "note": "Tell them what was really said, from these lines, in their language."}
 
     def list_todos(self) -> dict:
         from ..pages.store import list_todos
@@ -550,6 +568,76 @@ class Tools:
             said = plain(self.heard_text())
         wanted = plain(quote)
         return len(wanted) >= 3 and bool(said) and (wanted in said or fuzz.partial_ratio(wanted, said) >= 85)
+
+    # ---- they teach, we listen --------------------------------------------------------------
+    def start_teaching(self, topic: str, heard: str = "") -> dict:
+        if not self._asked_for(heard):
+            return {"ok": False, "note": "They have not said they will teach it. Carry on the conversation."}
+        wanted = " ".join(str(topic).split())[:120]
+        if not self.current and wanted:
+            self._guess_place(wanted)
+        points, text = [], ""
+        if self.current:
+            klass, unit = self.current["class"], self.current["unit"]
+            if self.subject == "science":
+                points = teaching.book_points(self._packs(klass, unit), str(self.current.get("section") or ""))
+            if not points:
+                pair = self.tree.unit(klass, unit, self.medium, self.subject)
+                text = self._text(pair[0], unit)[:4000] if pair else ""
+        self.teaching = {"topic": wanted or (self.current.get("title") or "this"), "points": points, "words": []}
+        self._teach_event = {"type": "talk.teach", "state": "listening", "topic": self.teaching["topic"]}
+        out: dict = {"ok": True, "now": teaching.LISTEN}
+        if points:
+            out["book_points"] = [{"id": p["id"], "point": p["point"], "page": p["page"]} for p in points]
+        elif text:
+            out["book_text"] = text
+        return out
+
+    def _guess_place(self, topic: str) -> None:
+        try:
+            self.search_book(topic)
+        except Exception:  # noqa: BLE001 - teaching works without a book place
+            log.warning("no book place for what they teach", exc_info=True)
+
+    def finish_teaching(self, covered: str = "", partly: str = "", missing: str = "", mistakes: str = "") -> dict:
+        lesson = self.teaching
+        if lesson is None:
+            return {"ok": False, "note": "They were not teaching. Carry on the conversation."}
+        words = " ".join([*lesson["words"], self.heard_text()])
+        if len(words.split()) < 4:
+            return {"ok": False, "note": "They have hardly said anything yet. Ask them to carry on explaining."}
+        self.teaching = None
+        judged = []
+        if lesson["points"]:
+            # the book points are judged against their own words; the voice's report is the fallback
+            assessed = teaching.assess(lesson["points"], words)
+            if assessed is not None:
+                judged, wrong = assessed
+                mistakes = wrong or mistakes
+            else:
+                judged = teaching.judge(lesson["points"], words, covered, partly, missing)
+        saved = 0
+        if judged and getattr(self.profile, "id", None) is not None:
+            conn = self._db()
+            try:
+                saved = teaching.save(conn, self.profile.id, judged)
+            except Exception:  # noqa: BLE001 - the talk goes on even if progress could not be written
+                log.warning("teach-back not saved", exc_info=True)
+            finally:
+                conn.close()
+        if not judged:  # no pack for this topic: report what the voice understood, with their words only
+            judged = [{"point": k, "status": status, "evidence": q if teaching.said_it(q, words) else ""}
+                      for status, report in (("covered", covered), ("partly", partly), ("missing", missing))
+                      for k, q in teaching.parse_lines(report)][:teaching.MAX_POINTS]
+        self._teach_event = {"type": "talk.teach", "state": "done", "topic": lesson["topic"],
+                             "points": [{"point": j["point"], "status": j["status"]} for j in judged]}
+        return {"ok": True, "saved": saved > 0, "mistakes": str(mistakes)[:600],
+                "understood": [{"point": j["point"], "status": j["status"], "their_words": j["evidence"]}
+                               for j in judged], "now": teaching.AFTER}
+
+    def take_teach_event(self) -> Optional[dict]:
+        event, self._teach_event = self._teach_event, None
+        return event
 
     def set_language(self, choice: str, heard: str = "") -> dict:
         wanted = str(choice).strip().lower()
@@ -655,9 +743,11 @@ TOOLS: tuple = (
       "unit_no": ("integer", "Search only this unit."), "subject": _SUBJECT}, ("query",)),
     ("get_page", "Read a printed page of the textbook.",
      {"page": ("integer", "Printed page number."), "klass": _CLASS, "subject": _SUBJECT}, ("page",)),
-    ("find_exercise", "Find a book-back exercise question by unit, part and number, or by page.",
+    ("find_exercise", "Find a book-back exercise question by unit, part and number, or by page. Maths "
+                      "sums by their exercise: \"exercise 2.3, 5th sum\" is exercise 2.3, q_no 5.",
      {"unit_no": ("integer", "Unit number."), "part": ("string", "Part such as I or II."),
-      "q_no": ("integer", "Question number."), "page": ("integer", "Printed page."), "klass": _CLASS,
+      "q_no": ("integer", "Question (sum) number."), "page": ("integer", "Printed page."),
+      "exercise": ("string", 'Maths exercise number such as "2.3".'), "klass": _CLASS,
       "subject": _SUBJECT}, ()),
     ("get_progress", "What this student studied recently and finds hard.", {}, ()),
     ("recall_history", "What the two of you talked about or studied before.",
@@ -670,6 +760,16 @@ TOOLS: tuple = (
     ("get_screen", "What the student is looking at right now: page, unit, lesson step, or the exercise question "
                    "with its options. Call it whenever they say this, that, here, this question or this page, "
                    "or give a question number.", {}, ()),
+    ("start_teaching", "The student says they will now explain or teach the topic to you (\"now I'll teach you\", "
+                       "\"naan solren, kelu\", in any words or language). Call it at once, then only listen.",
+     {"topic": ("string", "What they are going to explain, in a few words."),
+      "heard": ("string", "Their exact words saying they will explain.")}, ("topic", "heard")),
+    ("finish_teaching", "They have finished explaining, or ask how they did. Report what you understood from THEIR "
+                        "words, one line per point as: point id (or the point) :: their exact words.",
+     {"covered": ("string", "Points they explained correctly, one per line with their words."),
+      "partly": ("string", "Points they only touched or half explained, one per line with their words."),
+      "missing": ("string", "Important points they did not explain, one per line."),
+      "mistakes": ("string", "Anything they said that is wrong, in their words, with the correct idea.")}, ()),
     ("end_session", "Only when they clearly mean to finish the conversation now: goodbye, thanks that is all, "
                     "see you tomorrow, I am done for today, in any language. Not for a pause, a topic switch, "
                     "or a goodbye to one topic.", {}, ()),

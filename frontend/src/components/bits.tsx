@@ -1,6 +1,7 @@
 // Small shared pieces: avatar tile, brand mark, hint chip, empty state, key banner, particles.
 import type { ReactNode } from "react";
 import { Mic, KeyRound, type LucideIcon } from "lucide-react";
+import { useDisplay } from "@/i18n";
 import { avatarById } from "@/lib/avatars";
 import { EmptyPicture } from "@/components/visuals";
 import { cn } from "@/components/ui/utils";
@@ -66,6 +67,8 @@ export const G = {
 
 /** Honest empty state: says what is missing and when it comes. No fake content. */
 export function EmptyState({ icon, gradient = G.g1, title, titleTa, children, action }: { icon: LucideIcon; gradient?: string; title: string; titleTa?: string; children?: ReactNode; action?: ReactNode }) {
+  // The Tamil line only for a Tamil display language: English and Tanglish show no Tamil script.
+  if (useDisplay() !== "ta") titleTa = undefined;
   return (
     <div className="flex shrink-0 flex-col items-center gap-3 rounded-[28px] border border-outline-variant bg-white px-5 py-8 text-center shadow-soft">
       <span className="relative">

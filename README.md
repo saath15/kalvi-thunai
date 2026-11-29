@@ -1,155 +1,174 @@
-# Kalvi Thunai (கல்வி துணை)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/hero-dark.svg">
+    <img src="docs/media/hero-light.svg" alt="Kalvi Thunai: a voice study friend for Tamil Nadu State Board students, Classes 6 to 10" width="100%">
+  </picture>
+</p>
 
-A Tamil voice study companion for Tamil Nadu State Board students, Classes 6 to 10. A student
-talks to it in Tamil, English or Tanglish (a mix of both). It tells a lesson as a short everyday
-story, then flips the roles: the student explains the lesson back. Kalvi Thunai checks which key
-ideas they covered, using their own words as evidence, and gently asks about the ones they missed.
-Doubts are answered from the student's own textbook, with the printed page number.
+<p align="center">
+  <a href="https://kalvithunai.duckdns.org"><img alt="Live demo" src="https://img.shields.io/badge/live%20demo-kalvithunai.duckdns.org-2e7d32?style=for-the-badge"></a>
+  <img alt="Docker" src="https://img.shields.io/badge/docker-compose%20up-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-Python%203.12-009688?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React%2018-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white">
+</p>
 
-Built for the "India Runs on Voice" hackathon.
+**Kalvi Thunai** (study companion) is a voice-first study friend for students who have a textbook, a phone and
+nobody nearby to ask. Say what you are stuck on, in your own language; it opens your class book, explains it
+in small steps with the page, and when you say *"now I'll teach you"*, it listens, works out what you really
+understood from your own words, and asks about the one thing you missed.
 
-> **Prototype on Gemini Live for adult evaluation (18+ gate).** A version for children would use
-> a child-safe provider (for example Sarvam) with verified parent consent. The hosted prototype
-> asks every visitor to confirm they are 18 or older. Gemini is used only behind that
-> confirmation, or by the owner on their own computer. It never serves students.
+<!-- demo video link goes here -->
 
-![Picker with the fictional demo family](docs/screenshots/phone-profiles.png)
-![Home screen of a fictional demo student](docs/screenshots/laptop-home.png)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/flow-dark.svg">
+    <img src="docs/media/flow-light.svg" alt="You ask, it opens your book, it explains, you teach it back" width="100%">
+  </picture>
+</p>
 
-More screens are in `docs/screenshots/`: the 18+ gate, progress, history, Study Coach and
-reports. They were taken with no keys set (hence the "Key not set" notice) and show the
-fictional demo family (Kavya and Arun, sample data).
+## Try it
 
-## Run it
+1. Open **[kalvithunai.duckdns.org](https://kalvithunai.duckdns.org)** and confirm you are 18 or older (see the note below).
+2. **Create an account**: name, class, book medium, a password. Under a minute.
+3. Tap a topic in **Books**, or the mic, and talk: *"Why does a ship float?"* … then *"naan solli tharen"* and explain it back.
+
+> **A prototype for adult evaluation.** The hosted build runs on Gemini Live behind a first-visit
+> "I am 18 or older" confirmation, because Gemini's terms do not allow an under-18 audience. A version for
+> children would use a child-safe provider (the Sarvam path is in the code) with verified parent consent.
+
+## What it does
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/features-dark.svg">
+  <img src="docs/media/features-light.svg" alt="Talk in seven languages, answers from your own book with the page, teach it back, exercises with hints, memory of past talks, parent reports" width="100%">
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/stats-dark.svg">
+    <img src="docs/media/stats-light.svg" alt="72 textbooks, 5 subjects for Classes 6 to 10, 7 talk languages, 386 science topics with key points, 938 automated tests" width="100%">
+  </picture>
+</p>
+
+## The books
+
+All five subjects for Classes 6 to 10 are imported. Units found, English medium / Tamil medium
+(the English and Tamil language books are shared by both):
+
+| Class | Science | Maths | Social Science | English | Tamil |
+| :-: | :-: | :-: | :-: | :-: | :-: |
+| **6** | 19 / 20 | 16 / 15 | 25 / 25 | 8 | 8 |
+| **7** | 19 / 19 | 17 / 17 | 27 / 26 | 8 | 8 |
+| **8** | 23 / 23 | 7 / 7 | 25 / 21 | 7 | 8 |
+| **9** | 25 / 25 | 9 / 9 | 30 / 30 | 7 | 7 |
+| **10** | 19 / 19 | 8 / 8 | 27 / 27 | 7 | 7 |
+
+The textbook PDFs and their full text are **not** in this repository (see [NOTICE](NOTICE)).
+
+## How it works
+
+```mermaid
+flowchart LR
+  S([Student]) -- voice / typing --> B[React app]
+  B <-- WebSocket + REST --> A[FastAPI server]
+  A --> G{Provider gate}
+  G -- adult evaluator --> V[Gemini Live<br/>one voice]
+  G -- otherwise --> R[Sarvam path]
+  V -- tool calls --> T[Book tools<br/>open · search · exercise · teach]
+  T --> K[(Book packs + index<br/>BM25 + e5 vectors)]
+  A --> E[Doubt answers<br/>claim-checked cards]
+  E --> K
+  A --> D[(SQLite<br/>accounts · history · progress)]
+```
+
+- **Looked up, not remembered.** The voice opens the unit, section, page or exercise before it answers a textbook
+  question. Typed doubts go through a claim check: each science sentence names its source, code checks it
+  against that text (every number must appear there), and a sentence that fails is not shown.
+- **Teaching back is judged on your words.** The book's key points are compared with what you actually said;
+  a point only counts as explained when your own words back it up.
+- **No phrase lists.** The model understands requests and calls typed actions (open a topic, add a to-do,
+  switch language, "I'm teaching now").
+
+<details>
+<summary><b>Run it locally</b></summary>
 
 ```
 docker compose up
 ```
 
-Open http://localhost:8000. The app starts with **no `.env` and no keys**. Everything that needs
-a key shows "Key not set" instead of failing, and the screens, sign-up, the demo family, history
-and to-dos still work. `docker-compose.yml` turns on the evaluation prototype
-(`KT_EVALUATION=1`: 18+ gate, demo family, banner, no search indexing) and one family per browser
-(`KT_DEMO_FAMILIES=1`).
+Open http://localhost:8000. It starts with **no `.env` and no keys**: sign-up, the book map, to-dos, notes and
+history work, and anything that needs a key says so instead of failing. To add keys, copy `.env.example` to
+`.env`. Hosting notes: [docs/deploy.md](docs/deploy.md).
 
-To add keys, copy `.env.example` to `.env` and fill in what you have. Every variable is optional.
-
-### Without Docker
+Without Docker:
 
 ```
 pip install -r requirements-dev.txt
-cd frontend && npm ci && npm run build && cd ..      # the React app, served at /
+cd frontend && npm ci && npm run build && cd ..
 uvicorn app.main:create_app --factory --port 8000
-pytest                                               # offline suite: no keys, no network calls
+pytest            # offline: no keys, no network
 ```
+</details>
 
-On the first start outside Docker, the search embedding model (multilingual-e5-small, through
-fastembed) is downloaded once into the local cache. The Docker image bakes it in at build time.
-
-## How it works
-
-```
- browser (React, Vite)                     server (FastAPI, Python 3.12, SQLite)
- ─────────────────────                     ─────────────────────────────────────────────
- mic -> local VAD -> 16 kHz PCM ──/ws──>   voice session ── speech to text (provider gate)
- orb, captions, cards   <──────────────    persona + talk ── LLM (provider gate) ── LeakGuard
-                                           lesson brain: story -> teach back -> score ideas
-                                             -> gap questions -> early-class prerequisite
-                                           explanation ladder: book -> everyday example
-                                             -> as to a child -> break down; claim check
- REST /api/* (session cookie) <──────────> book retrieval: BM25 + e5 vectors over packs
-                                           progress, reports, history (FTS), to-dos, notes
-                                           app/provider.py: Gemini only behind the 18+ gate
-                                           or the owner's own computer; everyone else Sarvam
- data/topics.json, data/packs/  (key ideas in our own words, page numbers, from the books)
-```
-
-- **Book content.** `data/packs/` holds one pack per textbook section: key ideas written in our
-  own words (Tamil and English), probe questions, terms, prerequisite links that can reach lower
-  classes, printed page numbers and one-sentence evidence quotes. `data/topics.json` is the index.
-  The textbook PDFs and their full text are not in the repository.
-- **Voice routing.** A spoken command ("progress kaattu", "innum simple-a sollu") is routed by
-  LLM function calling over a typed list of app actions, not by phrase lists
-  (`app/voice/router.py`).
-- **No hallucination by design.** Each science sentence of an explanation carries the claims it
-  makes and the source each claim comes from. Code checks each claim against that source text
-  (fuzzy match plus term overlap, and every number must appear in the source). A sentence that
-  fails is never spoken (`app/explain/`). Questions outside the books are answered from another
-  class's book, a few allowlisted sites (Wikipedia first), or plain general knowledge. Those
-  answers are labelled on the card as not from the student's book.
-- **Safety.** Prompts are built in layers, with student text and book text fenced as data. A
-  LeakGuard checks every output, and there are strict security headers and a CSP. Paid AI calls
-  have per-student and per-server daily caps. Personal details are stripped from history.
-  Distress words lead to the Tele-MANAS helpline (14416).
-
-## What works
-
-| area | status |
-| --- | --- |
-| Sign-up (typed or spoken), profiles, parent PIN, sign-in by username, a family per browser | works |
-| Talk with Thunai by voice or text (provider gate; Sarvam path for students) | works with keys |
-| Lesson: story, teach back, scoring with quoted evidence, gap questions, idea map | works with keys |
-| Doubts: explanation ladder (4 levels), answer cards, claim check, page citations | works with keys |
-| Voice commands over the typed action list | works with keys |
-| Progress map, reports (student, parent view, print to PDF from the browser) | works |
-| History as chats: titles, unit chips, search (Tamil and English), resume, delete | works |
-| To-dos, Study Coach week plan, Notes | works |
-| Evaluation prototype: 18+ gate, fictional demo family, banner, noindex | works (`KT_EVALUATION=1`) |
-
-Measured on this build (live Gemini checks, Class 9 Science, on the owner's computer):
-- 30 textbook questions routed to the right unit and page: 26 in one full run, 29 of 30 after fixes when two
-  runs are combined (so not one clean run).
-- 10 of 10 deep questions inside units read a page that carries the key terms and were answered from it;
-  3 of 3 off-book questions got a helpful answer.
-- A goodbye ends the session in 4 of 4 cases; "this question" is answered from the screen in 2 of 2.
-- First audio on the Gemini talk path had a median of about 0.75 s.
-- Exercise answer keys (Class 9, English medium): 152 of 234 multiple-choice style questions have a key
-  built from three agreeing votes; the others say "let's check this one together".
-
-What does not, or not yet:
-
-- Without keys there is no speech, no AI answers and no lesson scoring. The screens explain why.
-- On a fresh clone there is no full book index and no book exercise text (both are built locally
-  by the admin from copies of the books). Search uses the packs, and "question 3 of unit 2"
-  lookups answer that the exercises are not loaded.
-- Reply audio in history is stored as WAV in the Docker image (no Opus encoder there).
-- Tamil text drafted by a language model needs proofreading by a Tamil teacher.
-- Only Science has book content so far: packs for Class 8 (94 topics), Class 9 (80) and part of Class 6 (13).
-  Maths, Social Science, English and Tamil for Classes 6 to 10 are listed as coming soon; their textbooks
-  are downloaded but the unit reader for them is not finished, so those subjects answer from general knowledge.
-- Exercise answer keys exist only for Class 9 (English medium) so far.
-
-## Environment variables
-
-All are optional. Copy `.env.example` for the full, commented list.
+<details>
+<summary><b>Environment variables</b> (all optional)</summary>
 
 | variable | what |
 | --- | --- |
-| `SARVAM_API_KEY` | speech to text, text to speech and the LLM for students |
-| `GEMINI_API_KEY` | the adult evaluation path and offline pack building only |
-| `KT_EVALUATION` | `1`: evaluation prototype (18+ gate, demo family, banner, noindex) |
-| `KT_DEMO_FAMILIES` | `1`: each new browser gets its own empty family |
+| `GEMINI_API_KEY` | the adult evaluation path (live voice, speech, text) and offline pack building |
+| `SARVAM_API_KEY` | speech and language model on the Sarvam path |
+| `KT_EVALUATION` | `1`: the evaluation build (18+ confirmation, no search indexing) |
+| `KT_DEMO_FAMILIES` | `1`: each new browser gets its own family |
 | `KT_VOICE_PROVIDER` | `sarvam` forces the Sarvam path for everyone |
-| `DEMO_MODE` | `on`, `off` or `auto` (replays recorded audio when there is no key) |
-| `SARVAM_BUDGET_INR` | soft cap on estimated Sarvam spend |
-| `KT_DAILY_*`, `KT_DEPLOYMENT_DAILY_*` | daily caps on AI calls, speech seconds and TTS characters |
-| `DATA_DIR`, `DB_PATH`, `LOG_DIR`, `PORT` | where things live |
+| `AUTH_ALLOWED_ORIGINS` | the public address of a hosted copy |
+| `KT_DAILY_*`, `KT_DEPLOYMENT_DAILY_*` | daily caps on AI calls, speech seconds and read-aloud characters |
 | `KT_TRUST_PROXY` | `1` only behind your own reverse proxy |
+| `DATA_DIR`, `DB_PATH`, `LOG_DIR`, `PORT` | where things live |
 
-Never commit a real `.env`.
+The full commented list is in [.env.example](.env.example). Never commit a real `.env`.
+</details>
 
-## Repository layout
+<details>
+<summary><b>Privacy and safety</b></summary>
+
+- Each account is protected by a password (or a PIN for Classes 6 and 7); a parent PIN guards reports and
+  resets a forgotten password. Repeated wrong tries are locked out.
+- The student's voice recordings are not stored. Conversation text is kept so the study friend can remember
+  it; personal details are stripped from it, and it can be deleted in Settings.
+- Student and book text are fenced as data in prompts, every reply passes a leak guard, the page runs under a
+  strict Content-Security-Policy, and paid AI calls have daily caps.
+- Words of distress are answered with the Tele-MANAS helpline (14416).
+</details>
+
+<details>
+<summary><b>Tech stack and layout</b></summary>
+
+FastAPI (Python 3.12), SQLite, React 18 + Vite + TypeScript + Tailwind, WebSocket audio, Gemini Live,
+fastembed (multilingual-e5-small) for book search, Docker.
 
 | path | what |
 | --- | --- |
-| `app/` | FastAPI backend: `auth`, `voice`, `brain` (lesson), `explain`, `book` (packs, retrieval), `progress`, `reports`, `history`, `pages`, `security`, `evaluation` |
-| `frontend/` | React app (Vite, TypeScript, Tailwind) |
-| `data/` | `topics.json`, `packs/`, fixed phrases and their clips, tips, the distress word list |
-| `docs/` | API contracts (`api-*.md`), evaluation notes, the pitch deck (`docs/deck/`), the demo script |
-| `tests/` | pytest suite (offline; live tests need `KT_LIVE=1`) |
+| `app/` | backend: `auth`, `voice` (talk, tools, teaching), `explain`, `book`, `practice`, `progress`, `reports`, `history`, `pages`, `security`, `evaluation` |
+| `frontend/` | React app and browser checks (`frontend/scripts/`) |
+| `data/` | book map, packs, fixed spoken lines, tips |
+| `docs/` | API notes, deployment, the pitch deck (`docs/deck/`) |
+| `tests/` | offline test suite |
+</details>
 
-## Content notice
+## Honest limits
 
-The packs and topic index are derived from the Tamil Nadu State Board science textbooks for
-Classes 6 to 10. They are used for non-commercial educational purposes, and all rights in the
-textbooks remain with their owners. See [NOTICE](NOTICE).
+- Without keys there is no speech and no AI answers.
+- Some Tamil-medium Social Science and Class 10 Tamil-medium Science text is garbled by the books' PDF fonts,
+  and a few units are missing in some Tamil-medium books. Fractions and roots drawn as graphics in maths books
+  are partly lost.
+- Exercise answer keys are sure for 152 of 234 Class 9 questions, 194 of 242 Class 8 and only 51 of 240
+  Class 10; the others are checked "together".
+- Teaching back is scored against key points for Science of Classes 8 and 9 and part of Class 6; elsewhere the
+  voice compares your explanation with the book text.
+- Tamil text drafted by a language model still needs a Tamil teacher's proofreading.
+
+## Credits and content notice
+
+The packs and book map are derived from the Tamil Nadu State Board textbooks (SCERT Tamil Nadu), used for
+non-commercial educational purposes; all rights in the textbooks remain with their owners. See [NOTICE](NOTICE).
+Built for the "India Runs on Voice" hackathon.

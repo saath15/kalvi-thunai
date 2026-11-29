@@ -2,7 +2,7 @@
 // the student's own book packs (weak ideas, due revisits, recent topics). Tap an option; POST
 // /api/quiz/answer scores it, records progress and may schedule revisits. No language model.
 import { useState } from "react";
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { useSearchParams } from "react-router-dom";
 import { BUCKETS, bucketLabel, chartsApi } from "@/lib/charts";
 import { ArrowRight, Check, RefreshCw, X } from "lucide-react";
 import { Ring, Soon, GlassCard } from "@/components/glass";
@@ -10,7 +10,10 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/components/ui/utils";
 import { describeError, request } from "@/lib/api";
 import { useLoad } from "@/lib/hooks";
+import { useT } from "@/i18n";
 import { useVoiceState } from "@/state/voice";
+import { friendlyError } from "@/lib/errors";
+import { useTalkAbout } from "@/lib/talkAbout";
 
 export interface QuizOption { id: string; text_en?: string | null; text_ta?: string | null }
 export interface QuizQuestion {
@@ -42,7 +45,11 @@ const SOURCE: Record<string, string> = { weak: "from the ideas you find hard", r
 
 export default function Revise() {
   const voice = useVoiceState();
-  const nav = useNavigate();
+  const talkAbout = useTalkAbout();
+  // Server texts come in both languages: an English display shows only the English ones.
+  const { d, pick } = useT();
+  const showTa = d !== "en";
+  // Book text that only exists in Tamil (no English line) still shows; it is the book's own text.
   const [params] = useSearchParams();
   // From the Home donut: /app/revise?bucket=needs_practice lists that bucket's topics above the quiz.
   const bucket = BUCKETS.find((b) => b.id === params.get("bucket"))?.id ?? null;
@@ -94,7 +101,7 @@ export default function Revise() {
             <ul className="m-0 flex list-none flex-wrap gap-2 p-0">
               {bucketTopics.map((t) => (
                 <li key={t.topic_id}>
-                  <button type="button" onClick={() => { voice.playClip?.("lesson"); nav(`/app/lesson?topic=${encodeURIComponent(t.topic_id)}`); }} className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-outline-variant bg-white px-3.5 text-[14px] font-semibold hover:bg-surface-low">
+                  <button type="button" onClick={() => talkAbout({ topic_id: t.topic_id })} className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-outline-variant bg-white px-3.5 text-[14px] font-semibold hover:bg-surface-low">
                     {t.title}
                     <ArrowRight className="size-4 text-primary" aria-hidden />
                   </button>
@@ -109,9 +116,9 @@ export default function Revise() {
       {quiz.state === "loading" ? (
         <div className="h-40 animate-pulse rounded-[24px] bg-surface-mid" />
       ) : quiz.state !== "ok" ? (
-        <Soon>{quiz.state === "error" ? quiz.message : "Quiz me is not available on this server yet."}</Soon>
+        <Soon>{quiz.state === "error" ? quiz.message : friendlyError("generic")}</Soon>
       ) : qs.length === 0 ? (
-        <Soon>No questions right now. Your book for this class is not loaded yet.</Soon>
+        <Soon>No questions right now. Talk about a topic and your quiz fills up.</Soon>
       ) : !q ? (
         <GlassCard title="Done" icon={Check}>
           <div className="flex items-center gap-3">
@@ -122,9 +129,9 @@ export default function Revise() {
         </GlassCard>
       ) : (
         <GlassCard title={`Question ${i + 1} of ${qs.length}`} icon={RefreshCw}>
-          {(q.topic_title_ta || q.topic_title_en) && <p className="ta m-0 text-xs font-semibold text-primary" lang="ta">{q.topic_title_ta || q.topic_title_en}{q.page ? ` · page ${q.page}` : ""}</p>}
-          {q.prompt_ta && <p className="ta m-0 text-[22px] leading-relaxed" lang="ta">{q.prompt_ta}</p>}
-          {q.prompt_en && <p className="m-0 text-[15px] text-ink-2">{q.prompt_en}</p>}
+          {(q.topic_title_ta || q.topic_title_en) && <p className={cn("m-0 text-xs font-semibold text-primary", d === "ta" && "ta")} data-bilingual-term={!showTa && !q.topic_title_en ? "" : undefined}>{pick(q.topic_title_en, q.topic_title_ta)}{q.page ? ` · page ${q.page}` : ""}</p>}
+          {(showTa || !q.prompt_en) && q.prompt_ta && <p className="ta m-0 text-[22px] leading-relaxed" lang="ta" data-bilingual-term={showTa ? undefined : ""}>{q.prompt_ta}</p>}
+          {q.prompt_en && <p className={cn("m-0", showTa ? "text-[15px] text-ink-2" : "text-[20px] leading-relaxed")}>{q.prompt_en}</p>}
           <div className="flex flex-col gap-2" role="group" aria-label="Options">
             {q.options.map((o) => {
               const isRight = result && o.id === result.correct_option;
@@ -143,8 +150,8 @@ export default function Revise() {
                 >
                   <b className="mt-0.5 text-primary">{o.id})</b>
                   <span className="min-w-0">
-                    {o.text_ta && <span className="ta block text-[17px]" lang="ta">{o.text_ta}</span>}
-                    {o.text_en && <span className="block text-[14px] text-ink-2">{o.text_en}</span>}
+                    {(showTa || !o.text_en) && o.text_ta && <span className="ta block text-[17px]" lang="ta" data-bilingual-term={showTa ? undefined : ""}>{o.text_ta}</span>}
+                    {o.text_en && <span className={cn("block", showTa ? "text-[14px] text-ink-2" : "text-[16px]")}>{o.text_en}</span>}
                   </span>
                 </button>
               );
@@ -154,7 +161,7 @@ export default function Revise() {
           {result && (
             <div className={cn("flex flex-col gap-1 rounded-[18px] px-4 py-3", result.correct ? "bg-primary-container text-on-primary-container" : "bg-amber-container text-on-amber-container")}>
               <p className="m-0 flex items-center gap-2 font-bold">{result.correct ? <Check className="size-5" /> : <X className="size-5" />}{result.correct ? "Semma! That's right." : `Not this time. The answer is ${result.correct_option}).`}</p>
-              {result.explanation_ta && <p className="ta m-0 text-[17px]" lang="ta">{result.explanation_ta}</p>}
+              {(showTa || !result.explanation_en) && result.explanation_ta && <p className="ta m-0 text-[17px]" lang="ta" data-bilingual-term={showTa ? undefined : ""}>{result.explanation_ta}</p>}
               {result.explanation_en && <p className="m-0 text-sm">{result.explanation_en}</p>}
               <p className="m-0 text-xs font-semibold">
                 {result.page ? `See page ${result.page}` : ""}

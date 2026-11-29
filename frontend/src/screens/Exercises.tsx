@@ -2,6 +2,7 @@
 // question (components/ExercisePractice.tsx checks each answer through POST /api/exercises/check).
 // A doubt about a question goes to POST /api/explain with the question text and its options.
 // Routes: GET /api/exercises (catalog, with today's practised ideas), docs/api-practice.md.
+import { Link } from "react-router-dom";
 import { useEffect, useRef, useState } from "react";
 import { PencilLine, Sparkles, VolumeX } from "lucide-react";
 import { AnswerCardView } from "@/components/AnswerCard";
@@ -16,6 +17,7 @@ import { mergeIdeas, type PractisedIdea } from "@/lib/exercise";
 import { store, useLoad } from "@/lib/hooks";
 import { useSession } from "@/state/session";
 import { useVoiceState } from "@/state/voice";
+import { friendlyError } from "@/lib/errors";
 
 export interface ExerciseUnit { unit_no: number; parts: number; questions: number; pages?: number[] }
 export interface ExercisePart { part_no: number; title: string; kind: string; questions: number }
@@ -124,9 +126,9 @@ export default function Exercises() {
       {units.state === "loading" ? (
         <div className="h-24 animate-pulse rounded-[24px] bg-surface-mid motion-reduce:animate-none" />
       ) : units.state !== "ok" ? (
-        <Soon>{units.state === "error" ? units.message : "Exercises are not available on this server yet."}</Soon>
+        <Soon>{units.state === "error" ? units.message : friendlyError("generic")}</Soon>
       ) : !u || !u.available ? (
-        <Soon>{(u as Unavailable | null)?.reason ? `Not available: ${(u as Unavailable).reason}.` : "No exercises are loaded for your class yet."} You can still ask about any exercise in Talk.</Soon>
+        <Soon>No book exercises here. You can ask Thunai about any exercise: <Link to="/app/doubt" className="font-semibold text-primary underline">Ask a doubt</Link>.</Soon>
       ) : (
         <div className="grid min-w-0 grid-cols-1 gap-3 xl:grid-cols-[minmax(300px,380px)_minmax(0,1fr)]">
           <div className="flex min-w-0 flex-col gap-3">

@@ -56,7 +56,7 @@ def test_booktree_is_keyed_class_subject_unit_and_keeps_books_not_parsed_here(tm
     assert [u["no"] for _b, u in t.units(9, subject="maths")] == [1, 2, 3]
     m = t.map_text(9, subject="maths")
     assert m.startswith("Class 9 Maths, 3 units: 1 Placeholder unit 1;")
-    assert "Social Science (book coming soon)" in m and "Science," in m
+    assert "Social Science (no book here)" in m and "Science," in m
 
 
 def test_maths_exercise_sets_are_numbered_by_unit_and_set():
@@ -108,13 +108,13 @@ def _tools(tmp_path, klass=9):
     return Tools(settings, NS(id=None, klass=klass, medium="english", display_name="Test", talk_language="tanglish"))
 
 
-def test_a_subject_with_no_book_is_coming_soon(tmp_path):
+def test_a_subject_with_no_book_says_so_and_helps_anyway(tmp_path):
     tools = _tools(tmp_path)
     out = tools.call("list_units", {"subject": "social"})
     if tools.tree.classes("social"):
         pytest.skip("a social science book is present here")
-    assert out["found"] is False and out["coming_soon"] and "general knowledge" in out["note"]
-    assert tools.call("search_book", {"query": "placeholder", "subject": "social"})["coming_soon"]
+    assert out["found"] is False and out["no_book"] and "general knowledge" in out["note"]
+    assert tools.call("search_book", {"query": "placeholder", "subject": "social"})["no_book"]
     assert tools.call("list_units", {"subject": "science"})["subject"] == "science"  # back to science
 
 

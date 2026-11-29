@@ -102,7 +102,7 @@ function UsageCard() {
         </div>
       </div>
       {state === "loading" && <div className="h-10 animate-pulse rounded-2xl bg-surface-mid" />}
-      {state === "missing" && <p className="m-0 text-sm text-ink-2">Usage tracking is not on this server yet. The running total shows here once it is.</p>}
+      {state === "missing" && <p className="m-0 text-sm text-ink-2">No usage recorded for this server.</p>}
       {state === "error" && <p className="m-0 text-sm text-ink-2">Could not load usage right now.</p>}
       {state === "ok" && u && (
         <>
@@ -189,7 +189,7 @@ export default function AdminLibrary() {
       toast.success(b ? `Re-index started for ${b.title || b.id}` : "Re-index started for all books");
       if (b) setBooks((list) => list.map((x) => (x.id === b.id ? { ...x, status: r.status ?? "queued" } : x)));
     } catch (e) {
-      toast.error(e instanceof ApiError && e.kind === "not_ready" ? "Re-index is not available on the server yet." : describeError(e).en);
+      toast.error(e instanceof ApiError && e.kind === "not_ready" ? "The server could not re-index just now." : describeError(e).en);
     } finally {
       setBusy(null);
     }
@@ -242,8 +242,8 @@ export default function AdminLibrary() {
         {phase === "checking" && <div className="h-24 animate-pulse rounded-[24px] bg-surface-mid" />}
 
         {phase === "awaiting" && (
-          <EmptyState icon={ServerOff} gradient={G.amber} title="Waiting for the admin backend">
-            The admin endpoints are not on this server yet. This screen fills in by itself once they are.
+          <EmptyState icon={ServerOff} gradient={G.amber} title="The admin service did not answer">
+            Check that the server is running, then reload this page.
           </EmptyState>
         )}
 

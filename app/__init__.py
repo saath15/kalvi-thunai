@@ -1,3 +1,3 @@
-"""Kalvi Thunai: a Tamil voice study companion where the student teaches the lesson back."""
+"""Kalvi Thunai: a Tamil voice study companion: ask the textbook, then teach it back."""
 
 __version__ = "0.1.0"

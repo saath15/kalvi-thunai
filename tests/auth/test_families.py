@@ -77,16 +77,17 @@ def test_demo_new_families_are_capped_per_address(app, demo, monkeypatch):
     assert res.status_code == 429 and res.json()["error"] == "too_many_families"
 
 
-def test_demo_abandoned_families_are_cleaned(app, demo):
+def test_only_empty_abandoned_families_are_cleaned_a_students_work_is_kept(app, demo):
     a = TestClient(app)
     kid = a.post("/api/profiles", json=class6(), headers=ORIGIN).json()
+    assert TestClient(app).get("/api/profiles").status_code == 200  # a visitor who never signed up
     conn = dbmod.connect(app.state.settings.db_file)
     try:
         conn.execute("UPDATE family SET last_seen = ?", (time.time() - 8 * 86400,))
         conn.commit()
-        assert families.cleanup(conn) == 1
-        assert conn.execute("SELECT COUNT(*) FROM profiles WHERE id = ?", (kid["id"],)).fetchone()[0] == 0
-        assert conn.execute("SELECT COUNT(*) FROM family_cookies").fetchone()[0] == 0
+        assert families.cleanup(conn) == 1  # the empty one only
+        assert conn.execute("SELECT COUNT(*) FROM profiles WHERE id = ?", (kid["id"],)).fetchone()[0] == 1
+        assert conn.execute("SELECT COUNT(*) FROM family").fetchone()[0] == 1
     finally:
         conn.close()
 

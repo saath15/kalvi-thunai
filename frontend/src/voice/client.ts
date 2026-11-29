@@ -7,7 +7,6 @@ import { VoiceSocket, defaultSocketUrl } from "./socket";
 import { RmsVad, Vad, VadEvents, VadMode, createSileroVad } from "./vad";
 
 /** Shown when the voice provider cannot answer (quota, credit or network). */
-export const VOICE_RESTING = "Thunai's voice is resting. Try again in a minute.";
 
 export interface BargeInOptions {
   /** Loud speech needed while the app talks before it stops. Spec: 300 ms. */
@@ -151,14 +150,14 @@ export class VoiceClient {
    * Open the mic and start STT. Call from a user gesture (it also unlocks audio output).
    * With no Sarvam key the mic stays closed and keyNotSet becomes true.
    */
-  async start(profile?: Profile, opts: { keyterms?: string[]; mode?: Mode; heardHello?: boolean } = {}): Promise<void> {
+  async start(profile?: Profile, opts: { keyterms?: string[]; mode?: Mode; heardHello?: boolean; topic?: Record<string, unknown> } = {}): Promise<void> {
     this.mode = opts.mode ?? this.mode;
     const opened = await this.openMic();
     if (!opened) {
       if (profile && this.snap.keyNotSet) this.socket.send({ type: "profile", profile });
       return;
     }
-    this.socket.sendRaw({ type: "start", keyterms: opts.keyterms ?? [], mode: this.mode, profile, ...(opts.heardHello ? { heard_hello: true } : {}) });
+    this.socket.sendRaw({ type: "start", keyterms: opts.keyterms ?? [], mode: this.mode, profile, ...(opts.heardHello ? { heard_hello: true } : {}), ...(opts.topic ? { topic: opts.topic } : {}) });
   }
 
   /** Close the mic and the STT stream (the last final caption still arrives). */
@@ -182,7 +181,7 @@ export class VoiceClient {
       return false;
     }
     if (this.snap.keyNotSet) {
-      this.update({ error: "key not set", state: this.player.playing ? "speaking" : "idle" });
+      this.update({ error: "key_not_set", state: this.player.playing ? "speaking" : "idle" });
       return false;
     }
     if (this.mic.running) return true;
@@ -367,7 +366,6 @@ export class VoiceClient {
         /* a listener error must not break the voice loop */
       }
     }
-    if ((m as { type: string }).type === "lesson.listen") this.sttRunning = true;
     switch (m.type) {
       case "stt.ready":
         this.sttRunning = true;
@@ -415,9 +413,10 @@ export class VoiceClient {
         this.update({ state: m.state });
         break;
       case "error":
-        if (m.code === "key_not_set") this.update({ keyNotSet: true, error: "key not set" });
-        else if (m.code === "voice_resting") this.update({ error: VOICE_RESTING });
-        else this.update({ error: m.detail ? `${m.code}: ${m.detail}` : m.code });
+        // The error is the code only: the page words it in the display language (lib/errors.ts) and
+        // never shows the code, a protocol name or the server's detail text.
+        if (m.code === "key_not_set") this.update({ keyNotSet: true, error: "key_not_set" });
+        else this.update({ error: m.code || "unknown" });
         if (m.feature === "stt" && (m.code === "key_not_set" || m.fatal || m.code === "stt_unavailable")) {
           void this.stop();
         }

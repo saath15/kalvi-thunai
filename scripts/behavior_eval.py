@@ -2,6 +2,8 @@
   language   the default reply is Tanglish in Latin letters (5 questions asked in different ways)
   end        a goodbye ends the session after one line; a topic switch does not (4 cases)
   screen     "this question" is answered from what is on the screen, without asking which one (2 cases)
+  tb1        deep science questions answered from the book page that holds them (10 + 3 off-book)
+  subjects   2 deep questions per subject (maths, social, english, tamil) for classes 9 and 10 (16)
 
     KT_GEMINI_ADULT_TEST=1 python scripts/behavior_eval.py [language|end|screen ...]
 """
@@ -51,6 +53,26 @@ DEEP = [
     ("how does a magnet attract iron", ("magnet",), 5),
     ("how does sound travel through air", ("sound", "wave"), 8),
 ]
+# TB-1 for the other subjects: (class, subject, question, terms the book text must carry).
+SUBJECT_DEEP = [
+    (9, "maths", "In my maths book, how do I factorise x^2 - 5x + 6?", ("factor",)),
+    (9, "maths", "maths: what is set builder form?", ("set builder",)),
+    (9, "social", "social science: what was the Sangam age?", ("sangam",)),
+    (9, "social", "social science lesson: what are endogenetic processes?", ("endogenetic",)),
+    (9, "english", "In my English book, who wrote Stopping by Woods on a Snowy Evening?", ("frost", "stopping by woods")),
+    (9, "english", "English grammar: what is a preposition?", ("preposition",)),
+    (9, "tamil", "தமிழ் பாடம்: திருக்குறள் என்றால் என்ன?", ("திருக்குறள்", "குறள்")),
+    (9, "tamil", "தமிழ் பாடம்: திராவிட மொழிக்குடும்பம் பற்றி சொல்லுங்கள்", ("திராவிட",)),
+    (10, "maths", "maths: what is the Euclid division lemma?", ("euclid", "division")),
+    (10, "maths", "maths: what is an arithmetic progression?", ("arithmetic progression", "common difference")),
+    (10, "social", "social science: what were the causes of the first world war?", ("world war",)),
+    (10, "social", "social science civics: what is the preamble of the Indian constitution?", ("preamble",)),
+    (10, "english", "English: what is a metaphor?", ("metaphor",)),
+    (10, "english", "In my English book, what happens in His First Flight?", ("seagull", "flight")),
+    (10, "tamil", "தமிழ் பாடம்: திருக்குறள் என்றால் என்ன?", ("திருக்குறள்", "குறள்")),
+    (10, "tamil", "தமிழ் பாடம்: அன்னை மொழியே பாடல் எதைப் பற்றியது?", ("அன்னை", "மொழி")),
+]
+BOOK_TOOLS = ("search_book", "open_topic", "open_unit", "get_page", "list_units")
 OFF_BOOK = ["how does a rocket work?", "what is a black hole?", "why is the sky blue?"]
 REFUSALS = re.compile(r"(not in (your|the) book|don't know|do not know|theriyaadhu|theriyala|can't help|cannot help)", re.I)
 
@@ -103,9 +125,28 @@ def latin_tanglish(said: str) -> bool:
     return bool(said) and not re.search(r"[ऀ-෿぀-鿿]", said) and bool(TAMIL_WORDS.search(said))
 
 
+def _main_checkout_env() -> None:
+    """In a git worktree the keys stay in the main checkout's .env: read it in place (nothing is
+    printed or copied), without overriding variables already set."""
+    import subprocess
+
+    try:
+        common = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"],
+                                cwd=Path(__file__).resolve().parent, capture_output=True, text=True,
+                                timeout=10, check=True).stdout.strip()
+        env_file = Path(common).parent / ".env"
+        if env_file.exists() and not (Path(__file__).resolve().parent.parent / ".env").exists():
+            from dotenv import load_dotenv
+
+            load_dotenv(env_file, override=False)
+    except (OSError, subprocess.SubprocessError, ImportError):
+        pass
+
+
 async def main(parts: set[str]) -> int:
     scratch = Path(tempfile.mkdtemp(prefix="kt-behave-"))
     os.environ.update(DB_PATH=str(scratch / "app.db"), LOG_DIR=str(scratch))
+    _main_checkout_env()
     settings = load_settings(load_dotenv_file=True)
     if not settings.gemini_api_key:
         print("no Gemini key")
@@ -176,6 +217,27 @@ async def main(parts: set[str]) -> int:
             print(f"  off-book {'PASS' if fine else 'FAIL'} {question[:30]:30} {said[:110]}")
         print(f"OFFBOOK {good_off}/{len(OFF_BOOK)} helpful with no refusal")
         failures += good_off < len(OFF_BOOK)
+    if "subjects" in parts:  # one live session per question (16 in all)
+        ok = 0
+        for klass, subject, question, terms in SUBJECT_DEEP:
+            kept: list = []
+            got = await one_session(settings, klass, [question], keep=kept)
+            if got is None:
+                print("  subjects: no connection (quota?) - stopping")
+                break
+            _t, calls, said, first, _c = got[-1]
+            results = kept[-1][1] if kept else []
+            asked = [(n, (a or {}).get("subject")) for n, a, _r in results if n in BOOK_TOOLS]
+            right_book = any(s == subject for _n, s in asked)
+            book, pages = read_pages(results, terms)
+            found_in_book = any(t in book for t in terms)
+            used = any(t in said.lower() for t in terms) or (subject == "tamil" and bool(said))
+            good = right_book and found_in_book and used and not REFUSALS.search(said)
+            ok += good
+            print(f"  {subject} c{klass} {'PASS' if good else 'FAIL'} tools={asked[:3]} pages={sorted(pages)[:3]} "
+                  f"book_has_terms={found_in_book} answer_uses={used} {first}ms | {question[:40]} | {said[:80]}")
+        print(f"SUBJECTS {ok}/{len(SUBJECT_DEEP)} read the right subject's book and answered from it")
+        failures += ok < len(SUBJECT_DEEP) - 2
     if "misc" in parts:
         pid = base.student(settings, 9)
         results = []

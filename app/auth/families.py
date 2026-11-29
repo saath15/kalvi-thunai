@@ -116,16 +116,18 @@ def parent_family_ok(request: Request, db: sqlite3.Connection, family_id: int) -
 
 
 def cleanup(db: sqlite3.Connection, now: Optional[float] = None) -> int:
-    """Delete demo families nobody has used for 7 days (profiles and their data cascade)."""
+    """Delete the empty families of browsers that visited and never signed up (unused for 7 days).
+    A family with a student is real and is kept: nobody's progress is ever thrown away."""
     t = time.time() if now is None else now
-    n = db.execute("DELETE FROM family WHERE demo = 1 AND COALESCE(last_seen, 0) < ?",
+    n = db.execute("DELETE FROM family WHERE demo = 1 AND COALESCE(last_seen, 0) < ?"
+                   " AND NOT EXISTS (SELECT 1 FROM profiles WHERE profiles.family_id = family.id)",
                    (t - ABANDONED_AFTER_S,)).rowcount
     db.commit()
     return n
 
 
 def ensure_demo_family(request: Request, response: Response, db: sqlite3.Connection) -> sqlite3.Row:
-    """The demo family of this browser, created (empty, no PIN yet) on the first visit."""
+    """This browser's own family, created (empty, no PIN yet) on the first visit."""
     fam = current_family(request, db)
     if fam is not None:
         return fam

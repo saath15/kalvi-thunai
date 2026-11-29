@@ -11,9 +11,9 @@ import Sessions from "@/screens/Sessions";
 import Exercises from "@/screens/Exercises";
 import Revise from "@/screens/Revise";
 import { CoachPage, NotesPage, TodosPage } from "@/screens/StudyPages";
-import Lesson from "@/screens/Lesson";
 import Login from "@/screens/Login";
-import { Doubt, VoiceHelp } from "@/screens/Placeholders";
+import { VoiceHelp } from "@/screens/Placeholders";
+import { DoubtPage } from "@/screens/DoubtPage";
 import { Progress } from "@/screens/ProgressPage";
 import { Reports } from "@/screens/Reports";
 import Profiles from "@/screens/Profiles";
@@ -29,6 +29,12 @@ function RequireStudent({ children }: { children: ReactNode }) {
   if (loading) return <SplashView />;
   if (!me) return <Navigate to="/profiles" replace />;
   return <>{children}</>;
+}
+
+/** An old lesson link now opens the talk on that topic. */
+function OldLessonLink() {
+  const topic = new URLSearchParams(useLocation().search).get("topic");
+  return <Navigate to={topic ? `/app/talk?topic=${encodeURIComponent(topic)}` : "/app/talk"} replace />;
 }
 
 /** Fade/slide between top-level screens (~300 ms), like the reference app. */
@@ -71,10 +77,10 @@ function AppRoutes() {
           <Route path="home" element={<Overview />} />
           <Route path="learn" element={<Navigate to="/app/home" replace />} />
           <Route path="lessons" element={<Lessons />} />
-          <Route path="lesson" element={<Lesson />} />
+          <Route path="lesson" element={<OldLessonLink />} />
           <Route path="talk" element={<Sessions live />} />
           <Route path="chat" element={<Navigate to="/app/talk" replace />} />
-          <Route path="doubt" element={<Doubt />} />
+          <Route path="doubt" element={<DoubtPage />} />
           <Route path="revise" element={<Revise />} />
           <Route path="progress" element={<Progress />} />
           <Route path="reports" element={<Reports />} />

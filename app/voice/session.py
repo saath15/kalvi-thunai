@@ -101,6 +101,7 @@ class VoiceSession:
         self.profile: dict[str, Any] = {}
         # Lesson glue (app/brain): sinks that see captions, VAD edges, barge-in and playback,
         # and per-line timing so a lesson knows when the browser has finished playing a line.
+        self._ahead: Any = None  # the second reading voice (story read-ahead)
         self.sinks: list[Callable[[dict], None]] = []
         self.lines: dict[str, dict[str, Any]] = {}
 
@@ -321,6 +322,61 @@ class VoiceSession:
         self._speak_task = asyncio.create_task(self._speak(speech_id, text, phrase_id, allow_latin))
         return speech_id
 
+    def _read_ahead(self, sentences: list[str], allow_latin: bool) -> tuple[list, "asyncio.Task"]:
+        """Read the later sentences of a story with a second reading voice while the first one
+        plays: the Live voice reads about as fast as it is heard, so without a head start there
+        is a pause before every sentence."""
+        if self._ahead is None:
+            self._ahead = default_tts(self.settings)
+        voice = self._ahead
+        voice.charge = getattr(self.tts, "charge", None)
+        voice.pace = getattr(self.tts, "pace", 1.0)
+        queues: list[asyncio.Queue] = [asyncio.Queue() for _ in sentences]
+
+        async def produce() -> None:
+            for queue, sentence in zip(queues, sentences):
+                try:
+                    async for chunk in voice.stream(sentence, allow_latin=allow_latin,
+                                                    language=speech_language(sentence)):
+                        queue.put_nowait(chunk)
+                    queue.put_nowait(None)
+                except TTSError as exc:
+                    queue.put_nowait(exc)
+                except Exception:  # noqa: BLE001 - the waiting line must always hear back
+                    queue.put_nowait(TTSError("voice_resting"))
+
+        return queues, asyncio.create_task(produce())
+
+    @staticmethod
+    async def _drain(queue: "asyncio.Queue") -> AsyncIterator[bytes]:
+        while True:
+            item = await queue.get()
+            if item is None:
+                return
+            if isinstance(item, Exception):
+                raise item
+            yield item
+
+    async def speak_parts(self, parts: list[str], *, allow_latin: bool = False) -> str:
+        """Several story sentences as ONE line: their audio is queued back to back, and part_now()
+        says which of the given parts is being heard."""
+        pieces = [(i, s) for i, part in enumerate(parts) for s in split_sentences(part)]
+        speech_id = await self.speak(" ".join(parts), allow_latin=allow_latin)
+        self.lines[speech_id]["pieces"] = pieces  # read by _speak, which has not run yet
+        self.lines[speech_id]["marks"] = []
+        return speech_id
+
+    def part_now(self, speech_id: Optional[str]) -> int:
+        """The part (index into speak_parts) the browser is playing now, by the audio sent."""
+        line = self.lines.get(speech_id or "")
+        if not line:
+            return 0
+        now, current = self.clock(), 0
+        for part, at in line.get("marks", []):
+            if at <= now:
+                current = part
+        return current
+
     def line_busy(self, speech_id: Optional[str], grace_s: float = 0.4) -> bool:
         """True while a line is still streaming or (estimated) still playing in the browser.
 
@@ -333,6 +389,8 @@ class VoiceSession:
         line = self.lines.get(speech_id)
         if line is None:
             return False
+        if "ends" in line:
+            return self.clock() < line["ends"] + grace_s
         if line["audio_ms"] > 0:
             length = line["audio_ms"] / 1000.0
         else:
@@ -345,9 +403,11 @@ class VoiceSession:
         if phrase is None:
             await self._error("tts", "unknown_phrase", phrase_id)
             return None
+        if language is None and self.gemini:  # the Gemini voice reads every talk language
+            language = (self.profile or {}).get("talk_language")
         try:
             text = phrase.fill(language, **{k: str(v) for k, v in (values or {}).items()})
-            if language == "english" and phrase.en:
+            if language and language != "tamil":
                 allow_latin = True
         except PhrasesError:
             await self._error("tts", "bad_phrase_values", phrase_id)
@@ -397,10 +457,22 @@ class VoiceSession:
 
     async def _speak(self, speech_id: str, text: str, phrase_id: Optional[str],
                      allow_latin: bool = False) -> None:
-        sentences = split_sentences(text)
+        pieces = self.lines.get(speech_id, {}).get("pieces")
+        sentences = [s for _part, s in pieces] if pieces else split_sentences(text)
         await self._send_json(
             {"type": "caption", "kind": "app", "text": text, "phrase": phrase_id, "id": speech_id}
         )
+        feeds, reader = None, None
+        if pieces and len(sentences) > 1 and self.gemini:
+            feeds, reader = self._read_ahead(sentences[1:], allow_latin)
+        try:
+            await self._speak_each(speech_id, sentences, pieces, feeds, phrase_id, allow_latin)
+        finally:
+            if reader is not None and not reader.done():
+                reader.cancel()
+
+    async def _speak_each(self, speech_id: str, sentences: list[str], pieces: Any, feeds: Any,
+                          phrase_id: Optional[str], allow_latin: bool) -> None:
         for seq, sentence in enumerate(sentences):
             t0 = self.clock()
             cached = self.tts.is_cached(sentence)
@@ -411,10 +483,15 @@ class VoiceSession:
                  "sample_rate": self.tts.sample_rate, "text": sentence, "cached": cached}
             )
             try:
-                async for chunk in self.tts.stream(sentence, allow_latin=allow_latin,
-                                                   language=speech_language(sentence)):
+                source = self._drain(feeds[seq - 1]) if feeds and seq else \
+                    self.tts.stream(sentence, allow_latin=allow_latin, language=speech_language(sentence))
+                async for chunk in source:
                     if first_ms is None:
                         first_ms = round((self.clock() - t0) * 1000, 1)
+                        if pieces and speech_id in self.lines:  # when the browser will start this one
+                            at = max(self.clock(), self.lines[speech_id].get("at_end", 0.0))
+                            self.lines[speech_id]["at_start"] = at
+                            self.lines[speech_id]["marks"].append((pieces[seq][0], at))
                     size += len(chunk)
                     await self._send_bytes(chunk)
             except TTSError as exc:
@@ -429,6 +506,11 @@ class VoiceSession:
             audio_ms = round(size / 2 / self.tts.sample_rate * 1000)
             if speech_id in self.lines:
                 self.lines[speech_id]["audio_ms"] += audio_ms
+                if pieces:
+                    line = self.lines[speech_id]
+                    line["at_end"] = line.get("at_start", self.clock()) + audio_ms / 1000.0
+                    if seq == len(sentences) - 1:
+                        line["ends"] = line["at_end"]
             await self._send_json(
                 {"type": "tts.end", "id": speech_id, "seq": seq, "last": seq == len(sentences) - 1,
                  "ok": True,
@@ -540,5 +622,7 @@ class VoiceSession:
             pass
         try:
             await self.tts.aclose()
+            if self._ahead is not None:
+                await self._ahead.aclose()
         except Exception:
             pass

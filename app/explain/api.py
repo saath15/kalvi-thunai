@@ -8,6 +8,7 @@ POST /api/explain/check    {"answer"}                          score the check q
 from __future__ import annotations
 
 import json
+import logging
 import sqlite3
 import threading
 import time
@@ -24,6 +25,7 @@ from ..auth.errors import ApiError
 from ..auth.store import Profile
 from ..progress.store import ProgressStore
 
+log = logging.getLogger("kt.explain")
 router = APIRouter(dependencies=[Depends(security.check_origin)])
 
 _TTL = 30 * 60
@@ -96,6 +98,23 @@ def _dump(ev: dict) -> dict:
     return ev
 
 
+def _calm(events: Iterator[dict], ladder: Any) -> Iterator[dict]:
+    """Whatever goes wrong inside the ladder (a provider timeout, a failed lookup) ends as one calm
+    card, never an HTTP 500 and never the provider's words. The cause is logged."""
+    try:
+        yield from events
+    except Exception as exc:  # noqa: BLE001
+        log.warning("explain failed: %s: %s", type(exc).__name__, str(exc)[:200])
+        from .ladder import LINES
+        from .types import AnswerCard, Explanation
+        talk = getattr(ladder, "talk", "tamil")
+        text = (LINES["try_again"].get(talk) or LINES["try_again"]["tamil"])
+        card = AnswerCard(title=(getattr(ladder, "question", "") or "")[:60] or "-", short_answer=text,
+                          level=1, language=talk, from_model=False)
+        yield {"type": "final", "explanation": Explanation(question=getattr(ladder, "question", "") or "",
+                                                          sentences=[text], card=card, unavailable=True)}
+
+
 def _respond(events: Iterator[dict], stream: bool):
     if stream:
         def sse():
@@ -150,6 +169,55 @@ def _remember(request: Request, profile_id: int, question: str, exp: Any, kind: 
         pass
 
 
+_EXTRACT = (
+    "A school student typed a doubt. If it names a textbook exercise or question by number (for example "
+    "'exercise 1.2, 3rd sum', 'unit 2 question 5', 'page 40 q 3'), reply JSON only: "
+    '{"lookup": true, "subject": "maths|science|social|english|tamil", "exercise": "<set label like 2.3 or null>", '
+    '"unit": <number or null>, "part": <number or null>, "q": <question number>, "page": <number or null>}. '
+    'Otherwise reply {"lookup": false}. Never answer the question itself.')
+
+
+def _typed_exercise(request: Request, profile: Profile, question: str) -> Optional[str]:
+    """A doubt that names a book exercise by number ("exercise 1.2, 3rd sum"): the same lookup the
+    voice tool and the Exercises page use, then the exercise itself is what gets explained. None when
+    the doubt does not name one, or the numbers do not match a single question."""
+    if not any(ch.isdigit() for ch in question) or len(question) > 200:
+        return None
+    try:
+        from ..book import llm
+        from ..book.exercises import find_exercise
+        from ..security.policy import build_messages
+
+        raw = llm.complete(build_messages(_EXTRACT, {"STUDENT DOUBT": question}, "Reply now."),
+                           json_mode=True, max_tokens=120, temperature=0.0, timeout=12.0).text
+        ref = llm.parse_json(raw)
+        if not isinstance(ref, dict) or not ref.get("lookup") or not ref.get("q"):
+            return None
+
+        def num(v: Any) -> Optional[int]:
+            try:
+                return int(v) if v is not None else None
+            except (TypeError, ValueError):
+                return None
+
+        subject = ref.get("subject") if ref.get("subject") in ("maths", "science", "social", "english", "tamil") \
+            else "maths" if ref.get("exercise") else "science"
+        got = find_exercise(request.app.state.settings, int(profile.klass), "ta" if profile.medium == "tamil" else "en",
+                            unit_no=num(ref.get("unit")), part=num(ref.get("part")), q_no=num(ref.get("q")),
+                            page=num(ref.get("page")), subject=subject,
+                            exercise=str(ref["exercise"]) if ref.get("exercise") else None)
+    except Exception as exc:  # noqa: BLE001 - a failed lookup means the doubt is simply answered as typed
+        log.warning("typed exercise lookup failed: %s: %s", type(exc).__name__, str(exc)[:150])
+        return None
+    if not got.get("found"):
+        return None
+    m = got["match"]
+    opts = " ".join(f"({chr(97 + i)}) {o}" for i, o in enumerate((m.get("options") or [])[:4]))
+    label = f"Exercise {m['exercise']}, " if m.get("exercise") else ""
+    return (f"Explain step by step how to work out this textbook question ({label}question {m['q_no']}, page "
+            f"{m.get('page')}): {m['question']} {opts}")[:500]
+
+
 @router.post("/api/explain")
 def explain(body: ExplainIn, request: Request, profile: Profile = Depends(get_current_profile),
             db: sqlite3.Connection = Depends(get_db),
@@ -160,8 +228,10 @@ def explain(body: ExplainIn, request: Request, profile: Profile = Depends(get_cu
     question = body.question
     if body.exercise is not None:
         question = _exercise_doubt(request, profile, ladder, body)
+    else:
+        question = _typed_exercise(request, profile, question) or question
     _put(profile.id, ladder)
-    events = _recorded(ladder.stream_start(question, level=level), request, profile.id, question)
+    events = _recorded(_calm(ladder.stream_start(question, level=level), ladder), request, profile.id, question)
     return _respond(events, body.stream)
 
 
@@ -195,7 +265,7 @@ def simpler(body: Optional[SimplerIn] = None, profile: Profile = Depends(get_cur
     if ladder is None or not getattr(ladder, "level", 0):
         raise ApiError(409, "no_explanation", "Ask a doubt first.", "முதலில் ஒரு சந்தேகம் கேளுங்கள்.")
     ladder.progress = ProgressStore(db)
-    return _respond(ladder.stream_simpler(), bool(body and body.stream))
+    return _respond(_calm(ladder.stream_simpler(), ladder), bool(body and body.stream))
 
 
 @router.post("/api/explain/check")

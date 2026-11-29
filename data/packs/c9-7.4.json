@@ -39,7 +39,7 @@
    "terms": [
     "specific heat capacity"
    ],
-   "evidence": "Specific heat capacity of water is 4200 JKg–1 K–1.",
+   "evidence": "Specific heat capacity of water is 4200 JKg^–1 K^–1.",
    "chunk_id": "en-c9-7.4-02",
    "page": 85,
    "evidence_score": 68.4
@@ -52,7 +52,7 @@
    "terms": [
     "specific heat capacity"
    ],
-   "evidence": "The SI unit of specific heat capacity is Jkg-1 K-1.",
+   "evidence": "The SI unit of specific heat capacity is Jkg^-1 K^-1.",
    "chunk_id": "en-c9-7.4-02",
    "page": 85,
    "evidence_score": 66.7

@@ -8,7 +8,7 @@ services:
     env_file:
       - path: .env
         required: false
-    # Evaluation prototype for the hackathon: 18+ gate, fictional demo family, banner, noindex,
+    # Evaluation prototype for the hackathon: 18+ confirmation, noindex,
     # and a separate empty family per browser. Remove both for a real family install.
     environment:
       KT_EVALUATION: "1"
@@ -27,14 +27,17 @@ services:
       # Named volumes (not bind mounts) so the unprivileged user can write to them on a fresh start.
       - kt-state:/app/data/state   # family profiles and sessions (SQLite)
       - kt-cache:/app/data/cache   # run-time speech cache and research cache
-      - kt-index:/app/data/index   # full book search index, when an admin has ingested the books
-      - kt-book:/app/data/book     # ingested book text (never committed to the repository)
       - kt-logs:/app/logs
+      # Built on the admin's computer from the textbooks and copied to the server (never in git).
+      # Read-only; an empty or missing folder is fine: search then uses the packs only, exercise
+      # lookup says it is not loaded, and figures are not shown. See docs/deploy.md.
+      - ./data/book:/app/data/book:ro            # ingested book text
+      - ./data/index:/app/data/index:ro          # full book search index
+      - ./data/exercises:/app/data/exercises:ro  # exercise text and answer keys (exercises/keys/)
+      - ./data/figures:/app/data/figures:ro      # page figures
     restart: unless-stopped
 
 volumes:
   kt-state:
   kt-cache:
-  kt-index:
-  kt-book:
   kt-logs:

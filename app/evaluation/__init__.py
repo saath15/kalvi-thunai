@@ -3,7 +3,6 @@
 The prototype is for adult evaluators of the hackathon, not for children yet:
   - an 18+ gate: the confirmation is only a server-issued httpOnly cookie whose SHA-256 and time
     are stored (no birth date). Sign-up, spoken sign-up and the voice socket refuse without it;
-  - "Try the demo family": two fictional students with sample progress (app/evaluation/sample.py);
   - a banner, an /about page, and noindex everywhere (meta, X-Robots-Tag, robots.txt).
 None of this changes which voice or AI provider is used.
 """

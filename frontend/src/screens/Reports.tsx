@@ -12,7 +12,9 @@ import { cn } from "@/components/ui/utils";
 import { request } from "@/lib/api";
 import { useLoad } from "@/lib/hooks";
 import { reportsApi, type Report } from "@/lib/progress";
+import { useT } from "@/i18n";
 import { useSession } from "@/state/session";
+import { friendlyError } from "@/lib/errors";
 
 type Period = "week" | "month" | "all";
 interface FullReport extends Report {
@@ -21,6 +23,7 @@ interface FullReport extends Report {
 }
 
 function ReportBody({ r }: { r: FullReport }) {
+  const { d, pick } = useT();
   const total = r.ideas.covered + r.ideas.partly + r.ideas.missing;
   return (
     <div className="flex min-w-0 flex-col gap-3">
@@ -44,7 +47,7 @@ function ReportBody({ r }: { r: FullReport }) {
             <ul className="m-0 flex list-none flex-col gap-1.5 p-0">
               {r.weakest.map((w) => (
                 <li key={w.idea_id} className="text-[14px]">
-                  <span className="ta block" lang="ta">{w.idea_ta || w.idea_en}</span>
+                  <span className={cn("block", d === "ta" && "ta")}>{pick(w.idea_en, w.idea_ta)}</span>
                   <span className="text-xs text-ink-2">{w.topic_title_en}{w.page ? ` · page ${w.page}` : ""}{w.label ? ` · ${w.label.en}` : ""}</span>
                 </li>
               ))}
@@ -55,16 +58,16 @@ function ReportBody({ r }: { r: FullReport }) {
         </GlassCard>
         <GlassCard title="Next topics" icon={BookOpen}>
           {r.next_topics.length ? (
-            <ul className="m-0 flex list-none flex-col gap-1 p-0 text-[14px]">{r.next_topics.map((t) => <li key={t.topic_id} className="ta" lang="ta">{t.title_ta || t.title_en}{t.page ? ` · p${t.page}` : ""}</li>)}</ul>
+            <ul className="m-0 flex list-none flex-col gap-1 p-0 text-[14px]">{r.next_topics.map((t) => <li key={t.topic_id} className={cn(d === "ta" && "ta")}>{pick(t.title_en, t.title_ta)}{t.page ? ` · p${t.page}` : ""}</li>)}</ul>
           ) : (
             <p className="m-0 text-sm text-ink-2">Nothing planned yet.</p>
           )}
         </GlassCard>
         <GlassCard title="Tips" icon={Lightbulb}>
           {r.tips && r.tips.length ? (
-            <ul className="m-0 flex list-none flex-col gap-1.5 p-0 text-[14px]">{r.tips.map((t) => <li key={t.id}><span className="ta block" lang="ta">{t.ta}</span><span className="text-ink-2">{t.en}</span></li>)}</ul>
+            <ul className="m-0 flex list-none flex-col gap-1.5 p-0 text-[14px]">{r.tips.map((t) => <li key={t.id}>{d !== "en" && t.ta && <span className="ta block" lang="ta">{t.ta}</span>}<span className={cn(d !== "en" && "text-ink-2")}>{t.en}</span></li>)}</ul>
           ) : (
-            <p className="m-0 text-sm text-ink-2">Tips appear after a few lessons.</p>
+            <p className="m-0 text-sm text-ink-2">Tips appear after a few talks.</p>
           )}
         </GlassCard>
       </div>
@@ -75,7 +78,7 @@ function ReportBody({ r }: { r: FullReport }) {
 function ParentReports({ period }: { period: Period }) {
   const fam = useLoad(() => request<{ children: { profile: { id: number; display_name: string; class: number }; report: FullReport }[] }>(`/api/family/reports?period=${period}`), [period]);
   if (fam.state === "loading") return <div className="h-32 animate-pulse rounded-[24px] bg-surface-mid" />;
-  if (fam.state !== "ok") return <Soon>{fam.state === "error" ? fam.message : "The family view is not available on this server."}</Soon>;
+  if (fam.state !== "ok") return <Soon>{fam.state === "error" ? fam.message : friendlyError("generic")}</Soon>;
   return (
     <div className="flex flex-col gap-4">
       {fam.data.children.map((c) => (
@@ -130,7 +133,7 @@ export function Reports() {
       ) : rep.state === "ok" ? (
         <ReportBody r={rep.data} />
       ) : (
-        <Soon>{rep.state === "error" ? rep.message : "Reports are not available on this server."}</Soon>
+        <Soon>{rep.state === "error" ? rep.message : friendlyError("generic")}</Soon>
       )}
       <div className="flex shrink-0 flex-wrap gap-2">
         <Button asChild variant="tonal">

@@ -218,3 +218,13 @@ def test_sessions_need_a_session(app):
     c = TestClient(app)
     for path in ("/api/sessions", "/api/sessions/1", "/api/sessions/1/turns", "/api/sessions/turns/1/audio"):
         assert c.get(path).status_code == 401
+
+
+def test_a_greeting_never_becomes_the_title():
+    from app.history.sessions import auto_title
+
+    turns = [{"role": "student", "text": "Hi."}, {"role": "thunai", "text": "Hello!"},
+             {"role": "student", "text": "why does ice float on water"}]
+    assert auto_title(None, turns) == "why does ice float on"
+    assert auto_title("Hi.", [{"role": "student", "text": "Hi."}]) == "Chat"
+    assert auto_title(None, []) == "Chat"

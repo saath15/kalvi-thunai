@@ -9,7 +9,7 @@ committed, so a fresh clone knows every unit, including units with no pack:
 
 At run time the packs give each section its key ideas and terms. A unit's full text comes from
 the local parsed books when they are present, and from the packs' checked sentences otherwise.
-Subjects with no book yet are listed as "coming soon".
+Subjects with no book are listed as such.
 """
 
 from __future__ import annotations
@@ -124,7 +124,7 @@ class BookTree:
 
     def subjects_text(self, klass: int) -> str:
         have = self.subjects(klass)
-        names = [SUBJECT_NAMES[s] if s in have else f"{SUBJECT_NAMES[s]} (book coming soon)" for s in SUBJECTS]
+        names = [SUBJECT_NAMES[s] if s in have else f"{SUBJECT_NAMES[s]} (no book here)" for s in SUBJECTS]
         return f"Class {klass} subjects: " + ", ".join(names) + "."
 
     def map_text(self, klass: int, medium: str = "en", subject: str = "science") -> str:
@@ -137,7 +137,7 @@ class BookTree:
         names = []
         for book, unit in pairs:
             title = unit["title"]
-            if book["medium"] != "en":
+            if book["medium"] == "ta":
                 english = self.english_title(klass, unit["no"], subject)
                 title = f"{title} ({english})" if english else title
             names.append(f"{unit['no']} {title}")

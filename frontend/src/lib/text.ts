@@ -11,11 +11,15 @@ export const ideasN = (n: number) => plural(n, "idea");
 export interface Titled { title_en?: string | null; title_ta?: string | null }
 export interface MediumTitle { main: string; mainTamil: boolean; sub: string | null; subTamil: boolean }
 
-/** The title in the book's medium, with the other language as an optional subtitle. */
-export function titleIn(t: Titled, medium?: Medium | null): MediumTitle {
+/**
+ * The title in the book's medium, with the other language as an optional subtitle. `english`
+ * (an English display language) puts the English title first whatever the medium; the Tamil one is
+ * then only a subtitle, which callers wrap in a data-bilingual-term element.
+ */
+export function titleIn(t: Titled, medium?: Medium | null, english = false): MediumTitle {
   const en = (t.title_en ?? "").trim();
   const ta = (t.title_ta ?? "").trim();
-  const tamil = medium === "tamil";
+  const tamil = medium === "tamil" && !english;
   const first = tamil ? ta || en : en || ta;
   const mainTamil = first !== "" && first === ta && first !== en;
   const other = mainTamil ? en : ta;

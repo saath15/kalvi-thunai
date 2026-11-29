@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-label="What it does: talk in seven languages, answers from your book, teach it back, exercises with hints, memory, parents">
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans','Noto Sans Tamil','Nirmala UI',sans-serif}
+.card{animation:up .8s ease-out both}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g class="card" style="animation-delay:0.00s">
+<rect x="16" y="16" width="378" height="134" rx="20" fill="#17241a" stroke="#2f4a31"/>
+<circle cx="68" cy="68" r="30" fill="#1f3322"/>
+<g transform="translate(68 68)" fill="none" stroke="#8fdc87" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-7" y="-16" width="14" height="22" rx="7"/><path d="M-13 -2a13 13 0 0 0 26 0M0 11v7M-7 18h14"/></g>
+<text x="114" y="62" font-size="21" font-weight="750" fill="#eef6ea">Talk in 7 languages</text>
+<text x="114" y="94" font-size="16" fill="#b9c9b3">Tamil, Tanglish, English,</text>
+<text x="114" y="117" font-size="16" fill="#b9c9b3">Hindi, Telugu, Malayalam, Kannada</text></g><g class="card" style="animation-delay:0.12s">
+<rect x="410" y="16" width="378" height="134" rx="20" fill="#17241a" stroke="#2f4a31"/>
+<circle cx="462" cy="68" r="30" fill="#1f3322"/>
+<g transform="translate(462 68)" fill="none" stroke="#8fdc87" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-17 -13c7-3 13-2 17 2 4-4 10-5 17-2v26c-7-3-13-2-17 2-4-4-10-5-17-2zM0 -11v26"/></g>
+<text x="508" y="62" font-size="21" font-weight="750" fill="#eef6ea">Answers from your book</text>
+<text x="508" y="94" font-size="16" fill="#b9c9b3">Your class textbook,</text>
+<text x="508" y="117" font-size="16" fill="#b9c9b3">with the page it came from</text></g><g class="card" style="animation-delay:0.24s">
+<rect x="804" y="16" width="378" height="134" rx="20" fill="#17241a" stroke="#2f4a31"/>
+<circle cx="856" cy="68" r="30" fill="#1f3322"/>
+<g transform="translate(856 68)" fill="none" stroke="#8fdc87" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="-6" cy="-8" r="6"/><path d="M-17 15c1-8 6-12 11-12s10 4 11 12M8 -14h10v14H9"/></g>
+<text x="902" y="62" font-size="21" font-weight="750" fill="#eef6ea">Teach it back</text>
+<text x="902" y="94" font-size="16" fill="#b9c9b3">Say you will explain it:</text>
+<text x="902" y="117" font-size="16" fill="#b9c9b3">it listens and finds the gaps</text></g><g class="card" style="animation-delay:0.36s">
+<rect x="16" y="166" width="378" height="134" rx="20" fill="#17241a" stroke="#2f4a31"/>
+<circle cx="68" cy="218" r="30" fill="#1f3322"/>
+<g transform="translate(68 218)" fill="none" stroke="#8fdc87" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle r="16"/><path d="M-8 0l6 6 11-12"/></g>
+<text x="114" y="212" font-size="21" font-weight="750" fill="#eef6ea">Exercises with hints</text>
+<text x="114" y="244" font-size="16" fill="#b9c9b3">The book's own questions,</text>
+<text x="114" y="267" font-size="16" fill="#b9c9b3">checked as practice</text></g><g class="card" style="animation-delay:0.48s">
+<rect x="410" y="166" width="378" height="134" rx="20" fill="#17241a" stroke="#2f4a31"/>
+<circle cx="462" cy="218" r="30" fill="#1f3322"/>
+<g transform="translate(462 218)" fill="none" stroke="#8fdc87" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle r="16"/><path d="M0 -9v10l7 4"/></g>
+<text x="508" y="212" font-size="21" font-weight="750" fill="#eef6ea">Remembers your talks</text>
+<text x="508" y="244" font-size="16" fill="#b9c9b3">What you asked last time,</text>
+<text x="508" y="267" font-size="16" fill="#b9c9b3">history, notes and to-dos</text></g><g class="card" style="animation-delay:0.60s">
+<rect x="804" y="166" width="378" height="134" rx="20" fill="#17241a" stroke="#2f4a31"/>
+<circle cx="856" cy="218" r="30" fill="#1f3322"/>
+<g transform="translate(856 218)" fill="none" stroke="#8fdc87" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 14V-2L0 -15 16 -2v16zM-6 14V3H6v11"/></g>
+<text x="902" y="212" font-size="21" font-weight="750" fill="#eef6ea">For parents</text>
+<text x="902" y="244" font-size="16" fill="#b9c9b3">Reports, a parent PIN,</text>
+<text x="902" y="267" font-size="16" fill="#b9c9b3">light and dark themes</text></g>
+</svg>

@@ -26,6 +26,18 @@ def test_the_committed_recording_plays_with_no_key(tmp_path):
 
 def test_other_lines_have_no_free_recording_and_unknown_names_are_refused(tmp_path):
     client = sign_up(TestClient(app_for(tmp_path)))
-    assert client.get("/api/clips/lesson").status_code == 204  # no committed recording, never a paid call
+    assert client.get("/api/clips/practice").status_code == 204  # no committed recording, never a paid call
+    assert client.get("/api/clips/lesson").status_code == 404  # there are no pre-made lessons
     assert client.get("/api/clips/..%2F..%2Fenv").status_code == 404
     assert client.get("/api/clips/anything").status_code == 404
+
+
+def test_every_opening_line_renders_one_sentence_at_a_time():
+    """The reading voice refuses more than one sentence per call: each clip must split cleanly."""
+    from app.voice.clips_api import LINES
+    from app.voice.tts import split_sentences
+
+    for name, variants in LINES.items():
+        for talk, line in variants.items():
+            parts = split_sentences(line.format(name="Meena"))
+            assert parts and all(len(split_sentences(p)) == 1 for p in parts), (name, talk)

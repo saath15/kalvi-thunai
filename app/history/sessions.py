@@ -41,9 +41,14 @@ def auto_title(model_title: Any, turns: list[dict]) -> str:
     words = strip_pii(clean_text(str(model_title or ""), 80)).split()
     if 2 <= len(words) <= 7:
         return " ".join(words[:5])
-    first = next((t["text"] for t in turns if t["role"] == "student"), turns[0]["text"] if turns else "")
-    words = first.split()
-    return " ".join(words[:5]) or "Chat"
+    # a greeting or one word ("Hi.") is not a topic: the first line with at least three words is,
+    # otherwise the longest line of two or more, otherwise "Chat" (no phrase list: only length)
+    lines = [str(t.get("text") or "") for t in turns if t.get("role") == "student"]
+    pick = next((x for x in lines if len(x.split()) >= 3), None)
+    if pick is None:
+        longest = max(lines, key=lambda x: len(x.split()), default="")
+        pick = longest if len(longest.split()) >= 2 else ""
+    return " ".join(strip_pii(clean_text(pick, 80)).split()[:5]) or "Chat"
 
 
 def units_from_turns(turns: list[dict], catalog: Any = None) -> list[dict]:

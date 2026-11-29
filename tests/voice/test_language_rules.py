@@ -111,10 +111,10 @@ def test_signup_and_settings_accept_the_wider_set(settings):
 
 @pytest.mark.parametrize("choice,code", [("tanglish", "en-IN"), ("english", "en-IN"), ("tamil", "ta-IN"),
                                          ("", "en-IN")])
-def test_the_voice_is_set_to_the_chosen_language(settings, choice, code):
+def test_every_language_keeps_the_one_voice(settings, choice, code):
     kid = NS(id=None, klass=9, medium="english", display_name="Kavya", talk_language=choice)
     voice = GeminiVoice(None, None, settings, kid, None)
-    assert voice.config()["speech_config"]["language_code"] == code
+    assert voice.config()["speech_config"].get("language_code") is None  # one voice for every language
 
 
 def message(**content):

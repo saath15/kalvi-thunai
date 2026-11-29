@@ -126,7 +126,7 @@ def answer_messages(question: str, chunks: list[dict]) -> list:
 def not_in_book(index: BookIndex, question: str, nearest: Optional[dict]) -> dict:
     text = NOT_IN_BOOK_TA
     if nearest:
-        text += f" பக்கத்துல இருக்கற பாடம்: {nearest.get('title_ta') or nearest['title_en']} (பக்கம் {nearest['page']})."
+        text += f" பக்கத்துல இருக்கற தலைப்பு: {nearest.get('title_ta') or nearest['title_en']} (பக்கம் {nearest['page']})."
     return {"answer": text, "grounded": False, "in_book": False, "nearest_topic": nearest}
 
 
@@ -219,7 +219,7 @@ def answer(index: BookIndex, question: str, **kw) -> dict:
     return final
 
 
-def in_book(index, question: str, *, classes=None, klass=None, medium=None) -> dict:
+def in_book(index, question: str, *, classes=None, klass=None, medium=None, k: int = TOP_K) -> dict:
     """Is this question answered by the book? Stable helper for other packages.
 
     Returns {"in_book": bool, "coverage": float, "cos": float, "hits": [search dicts]}.
@@ -230,4 +230,4 @@ def in_book(index, question: str, *, classes=None, klass=None, medium=None) -> d
     sig = confidence_signals(index, question, hits)
     return {"in_book": sig["confident"], "coverage": sig["coverage"], "cos": sig["cos"],
             "index": index.mode,
-            "hits": index.search(question, k=TOP_K, klass=klass, medium=medium, classes=classes)}
+            "hits": index.search(question, k=max(k, TOP_K), klass=klass, medium=medium, classes=classes)}

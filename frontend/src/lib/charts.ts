@@ -1,6 +1,6 @@
 // Home charts data (GET /api/progress/charts, docs/api-home.md) and the one plain sentence under
 // each chart, in the student's talk language. Sentences come only from the returned numbers.
-import { request, type TalkLanguage } from "./api";
+import { request } from "./api";
 import { ideasN, plural } from "./text";
 
 export interface WeekDay { date: string; day: string; minutes: number; is_today: boolean }
@@ -23,8 +23,10 @@ export interface Charts {
 
 export const chartsApi = { get: () => request<Charts>("/api/progress/charts") };
 
-export type Lang = TalkLanguage;
-export const langOf = (l?: string | null): Lang => (l === "tamil" || l === "english" ? l : "tanglish");
+/** Sentence language = the display language: Tamil, Tanglish (also when unset), else English
+ *  (English and the talk-only languages Hindi, Telugu, Malayalam, Kannada). */
+export type Lang = "tanglish" | "tamil" | "english";
+export const langOf = (l?: string | null): Lang => (l === "tamil" ? "tamil" : !l || l === "tanglish" ? "tanglish" : "english");
 
 /** One colour per subject, shared by the subject cards and the charts. */
 export const SUBJECT_COLOR: Record<string, string> = {
@@ -65,7 +67,7 @@ export function weekSentence(c: Pick<Charts, "week" | "week_minutes_total" | "la
   const l = n(c.last_week_minutes);
   const T = {
     tanglish: {
-      none: "Innum padikkala, first lesson start pannalaama?",
+      none: "Innum padikkala, first topic start pannalaama?",
       noneLast: `Indha vaaram innum padikkala. Pona vaaram ${l} nimisham, inniki start pannalaama?`,
       first: `Indha vaaram ${t} nimisham padicha, super start!`,
       more: `Indha vaaram ${t} nimisham padicha, pona vaaratha vida ${t - l} adhigam!`,
@@ -73,7 +75,7 @@ export function weekSentence(c: Pick<Charts, "week" | "week_minutes_total" | "la
       less: `Indha vaaram ${t} nimisham padicha. Pona vaaram ${l}, konjam konjama yethalaam!`,
     },
     tamil: {
-      none: "இன்னும் படிக்கலை, முதல் பாடம் தொடங்கலாமா?",
+      none: "இன்னும் படிக்கலை, முதல் தலைப்பைத் தொடங்கலாமா?",
       noneLast: `இந்த வாரம் இன்னும் படிக்கலை. போன வாரம் ${l} நிமிடம், இன்னைக்கு தொடங்கலாமா?`,
       first: `இந்த வாரம் ${t} நிமிடம் படிச்சே, சூப்பர் தொடக்கம்!`,
       more: `இந்த வாரம் ${t} நிமிடம் படிச்சே, போன வாரத்தை விட ${t - l} அதிகம்!`,
@@ -81,7 +83,7 @@ export function weekSentence(c: Pick<Charts, "week" | "week_minutes_total" | "la
       less: `இந்த வாரம் ${t} நிமிடம் படிச்சே. போன வாரம் ${l}, கொஞ்சம் கொஞ்சமா ஏத்தலாம்!`,
     },
     english: {
-      none: "No study yet. Shall we start the first lesson?",
+      none: "No study yet. Shall we start with a topic?",
       noneLast: `No study yet this week. Last week you did ${plural(l, "minute")}. Start today?`,
       first: `You studied ${plural(t, "minute")} this week. Great start!`,
       more: `You studied ${plural(t, "minute")} this week, ${t - l} more than last week!`,
@@ -103,9 +105,9 @@ export function ideasSentence(subjects: SubjectIdeas[] | undefined, lang: Lang):
   const rows = ideaRows(subjects).filter((s) => n(s.explained) > 0);
   if (!rows.length)
     return {
-      tanglish: "Innum ideas explain pannala. Oru lesson-la teach back pannu, inga varum!",
-      tamil: "இன்னும் எந்த கருத்தும் விளக்கலை. ஒரு பாடத்துல திருப்பிச் சொல்லு, இங்கே வரும்!",
-      english: "No ideas explained yet. Teach one back in a lesson and it shows here!",
+      tanglish: "Innum ideas explain pannala. Talk-la enakku solli kudu, inga varum!",
+      tamil: "இன்னும் எந்த கருத்தும் விளக்கலை. பேசும்போது எனக்குச் சொல்லிக் கொடு, இங்கே வரும்!",
+      english: "No ideas explained yet. Teach me a topic in Talk and it shows here!",
     }[lang];
   const parts = rows.map((s) => {
     const e = Math.min(n(s.explained), n(s.total));
@@ -134,9 +136,9 @@ export function masteryParts(m: Mastery | undefined, lang: Lang): { text: string
   if (!masteryTotal(m))
     return {
       text: {
-        tanglish: "Innum edhuvum try pannala. Oru lesson pannina inga theriyum!",
-        tamil: "இன்னும் எதுவும் முயற்சி செய்யலை. ஒரு பாடம் படிச்சா இங்கே தெரியும்!",
-        english: "Nothing tried yet. Do a lesson and it shows here!",
+        tanglish: "Innum edhuvum try pannala. Oru topic solli kudutha inga theriyum!",
+        tamil: "இன்னும் எதுவும் முயற்சி செய்யலை. ஒரு தலைப்பைச் சொல்லிக் கொடுத்தா இங்கே தெரியும்!",
+        english: "Nothing tried yet. Teach me a topic and it shows here!",
       }[lang],
       ask: "",
     };

@@ -99,79 +99,17 @@ Drive a `VoiceSession` (app/voice/session.py): `session.profile` (cleaned dict),
 `frontend/src/voice/` (`VoiceClient`, `useVoice()`), typed against this document in `protocol.ts`.
 See docs/voice-client-deps.md.
 
-## Lesson
+## Opening on a topic, and teaching (inside the talk)
 
-The teach-back lesson (app/brain/) runs on the same socket. During a lesson the **server** opens
-and closes the STT stream (keyterms = the topic's idea terms) and speaks every line; the browser
-keeps streaming mic audio, sends its VAD edges (`vad`), `barge_in` and `playback` as usual, and
-shows what the lesson events say. The browser does not send `start`/`stop` while a lesson runs.
-Nothing a student says is written to a log; distress transcripts are kept nowhere.
-
-### Browser to server
-
-| type | fields | effect |
+| direction | message | what |
 | --- | --- | --- |
-| `lesson.start` | `topic_id` (a tapped card), `request` (topic words the router already heard), `revisit_id`, `mode`, `profile` (all optional) | starts a lesson. No topic: the greeting asks for one. `revisit_id`: starts at the flip (step 3). A second start while one runs: `error` `lesson_running` |
-| `lesson.pick` | `topic_id` | the student tapped a topic card |
-| `lesson.confirm` | `yes`: bool | the student tapped yes or no instead of speaking |
-| `lesson.resume` | | ends the distress pause |
-| `lesson.retry` | | STT was down: try again |
-| `lesson.turn_end` | | **the big "Mudinjidhu / I'm done" control** shown during `lesson.listen kind=teach`. A pause never ends the teach turn, so this tap (or the student clearly saying they are done) is how it ends. Other turns end on their own timers; the tap ends them too |
-| `lesson.simpler` | | the "Simpler please" button: one ladder level down for the current idea |
-| `lesson.show_answer` | | book exercise: show the full answer now |
-| `lesson.goto` | `step`: `"teach"` or `"check"` | jump: `teach` stops what is playing and opens the teach-back turn at once (no flip line); `check` scores what was explained so far and starts the probes (with nothing explained, every idea is probed). During the teach turn, `check` ends the turn and scores it. Ignored while the topic is being chosen. The same works by voice ("naan solli kudukkuren", "test pannu") through the typed `goto` intent. The server answers `lesson.goto {step, from_step}` |
-| `lesson.repeat` | | the "say it again" tap: repeats the current question; after the story, tells the story again |
-| `lesson.skip` | | the "I don't know / skip" tap on a question: counts as no answer (a probe miss), never during the teach turn |
-| `lesson.stop` | | ends the lesson |
+| browser to server | `start` with `topic`: a topic id (`c9-mat-1.4`) or `{"subject": "...", "unit_no": 3}` | the talk opens on that topic (a tapped topic in Books, Home or Progress) |
+| server to browser | `talk.teach` `state: "listening"`, `topic` | the student said they will explain it; the voice listens |
+| server to browser | `talk.teach` `state: "done"`, `topic`, `points`: [{`point`, `status`: `covered`, `partly` or `missing`}] | what came through in their own words; shown as a note in the chat |
 
-A control with no lesson running gets `error` `no_lesson`.
-
-### Server to browser
-
-| type | fields | meaning |
-| --- | --- | --- |
-| `lesson.state` | `step`: `topic`, `story`, `flip`, `teach`, `score`, `unsure`, `praise`, `gap`, `prerequisite`, `finish`; extra fields per step | where the lesson is |
-| `lesson.listen` | `kind` (`topic`, `confirm`, `pick`, `story_tail`, `interrupt`, `teach`, `probe`), `end_silence_s`, `no_answer_s`, `max_s` | the mic turn that is open now (an `orb` hint follows: `teaching` for teach, else `listening`) |
-| `lesson.topic_confirm` | `card` | the top topic card, asked by voice ("Page N, topic. Sari-ya?") |
-| `lesson.topic_cards` | `cards` (up to 3) | misheard or unknown topic: show the closest cards (tap = `lesson.pick`) |
-| `lesson.story_start` | `covers` (idea ids the story tells), `total`, `story` | a story begins. It covers 3-4 ideas, not all |
-| `lesson.story` | `index`, `total`, `idea_ids`, `text`, `prerequisite` (section id, early-class story only) | one story sentence is spoken |
-| `lesson.nudge` | | 8 s silence before the first word ("Paravaala, onnu mattum sollu") |
-| `lesson.live_scores` | `ideas` [{`idea_id`, `status`, `evidence`}], `covered` (ids) | while the student teaches, about every 5 s of new speech: turn those ideas green on the map as they go |
-| `lesson.backchannel` | | a soft "mm" after a pause over 6 s (at most once per 15 s, never over a line being heard) |
-| `lesson.wrap_up` | | the 4-minute teach cap was reached; a gentle wrap-up line plays and scoring starts |
-| `lesson.noise` | | 4+ s of voice with under 3 words: the noise line plays, the words are ignored |
-| `lesson.thinking` | | scoring started (`orb: thinking`); the filler already plays |
-| `lesson.scores` | `ideas` [{`idea_id`, `status`, `evidence`}], `source` (`llm` or `fallback`), `transcript`, `accepted_terms` [{`heard`, `term`}] | scored teach-back. Evidence always quotes the transcript |
-| `lesson.caption_fix` | `before`, `after`, `transcript` | a correction ("illa, X-nu sonnen") replaced misheard words; a rescore follows |
-| `lesson.unsure_resolved` | `term`, `covered` | "<term>-nu sonniya?" answered yes |
-| `lesson.gap_kind` | `idea_id`, `told` | the next gap idea, and whether the story told it (if not, "indha vishayam naan sollala, unga book-la irukku") |
-| `lesson.gap_idea` | `idea_id`, `attempt` | a probe for that idea is asked (attempt 1-3) |
-| `lesson.probe_score` | `idea_id`, `status`, `evidence` | the probe answer, rescored |
-| `lesson.mini_story` | `idea_id`, `text` | the 40-60 word mini-story after two misses |
-| `lesson.idea_update` | `idea_id`, `status` | the idea's status changed during the gap loop (the map turns greener) |
-| `lesson.gap_found` | `idea_id`, `prerequisite` (card), `label` ("Class 7 > section"), `mastery`, `reason`, `gap_id`, `fixed` | early-class gap: the idea traces to an earlier section the student is weak in or never saw |
-| `lesson.prerequisite` | `card`, `label` | the 1-minute prerequisite story starts |
-| `lesson.gap_fixed` | `idea_id`, `section_id`, `gap_id` | the prerequisite was explained |
-| `lesson.idea_map` | `topic`, `page`, `ideas` [{`idea_id`, `en`, `ta`, `status`, `first_status`, `evidence`, `page`}], `gaps` | step 7: green covered, amber partly, grey missing |
-| `lesson.distress` | `helpline` ("14416"), `service` ("Tele-MANAS") | show Tele-MANAS; the lesson is paused |
-| `lesson.paused` / `lesson.resumed` | | pause until `lesson.resume` |
-| `lesson.stt_down` | `cards`, `retry: true` | STT down: show topic cards and a retry button |
-| `lesson.stt_up` | | STT is back |
-| `lesson.command` | `action`, `args`, `needs_confirmation` | a global command was heard (stop, repeat, slower, help, or one that leaves the lesson; the UI performs leaving actions) |
-| `lesson.done` | `stopped` (null, `client`, `student`, `left:<action>`, `no_topic`), `saved`, `topic_id` | the lesson ended; `saved` means the progress store has it |
-| `lesson.error` | `detail` | the lesson crashed (the socket stays open) |
-
-### Lesson timing rules
-
-Teach turn (B3): the mic stays open with live captions and pauses never end it. It ends on
-`lesson.turn_end` (the done tap), when the student clearly says they have finished (LLM-typed
-`finished`, no phrase list), or at the 4-minute cap counted from the first word (a gentle
-wrap-up line). While they teach the app is silent except one soft "mm" after a pause over 6 s,
-at most once per 15 s, never over a line being heard; the engine's 2 s pause fillers are off.
-`lesson.live_scores` goes out about every 5 s of new speech. Before the first word: nudge at
-8 s, story offer at 20 s. Probes end after 5 s of silence; 12 s with no answer is a miss. Short
-answers end after 2 s of silence. The scoring filler plays at the turn end and again every 4 s.
+Starting and finishing are typed actions the voice model calls (`start_teaching`, `finish_teaching`,
+`app/voice/tools.py`), so there is no list of trigger phrases. The book's key points are judged from
+the words the student actually said (`app/voice/teaching.py`) and saved to their progress.
 
 ## Sign-in and limits (app/security/wsguard.py)
 
@@ -180,8 +118,8 @@ answers end after 2 s of silence. The scoring filler plays at the turn end and a
   `{"type":"error","code":"replaced"}` and closes with 4409), 20 minutes per connection (4000),
   closed after 5 idle minutes (4408), 30 minutes of speech a day (`daily_limit`). The browser
   sends `ping` every 5 seconds; 15 silent seconds close the session (4411, `heartbeat_lost`) and
-  cancel speech, transcription and the lesson. Logging out
-  ends it at the next `start`, `say` or `lesson.*` message (4401).
+  cancel speech and transcription. Logging out
+  ends it at the next `start` or `say` message (4401).
 - Without a session (spoken sign-up only): `ping`, `profile`, `start` and `mode` (answer only),
   `stop`, `vad`, `playback`, `barge_in`. Anything else answers `sign_in_required`. 150 seconds,
   12 sockets per address per 10 minutes, 10 minutes of speech a day shared by everyone.
@@ -189,11 +127,11 @@ answers end after 2 s of silence. The scoring filler plays at the turn end and a
   12 second burst, 20 text messages a second after a burst of 120 (4429).
 - `KT_WS_ALLOW_ANON=1` lifts the sign-in rules for tests and local scripts. Never set it on a server.
 
-## Gemini test voice (app/voice/gemini_live.py)
+## Gemini voice (app/voice/gemini_live.py)
 
-Off unless `KT_GEMINI_ADULT_TEST=1` and a Gemini key, and then only for a signed-in browser on the
-same computer (loopback, `localhost` host, no proxy headers). Google's terms do not allow it for an
-under-18 audience, so it is for the owner's own testing and never for students or a public link.
+Used only through the provider gate (`app/provider.py`): adult evaluators behind the 18+ confirmation
+in the evaluation build (`KT_EVALUATION=1`), or the owner's own test on the same computer
+(`KT_GEMINI_ADULT_TEST=1`). Google's terms do not allow it for an under-18 audience.
 `start` (answer mode) opens it and answers `{"type":"notice","code":"gemini_test_voice"}`; the audio
 and caption messages are unchanged. If it cannot connect or drops, the server sends
 `{"type":"notice","code":"backup_voice"}` and continues on the Sarvam path.

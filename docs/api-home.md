@@ -6,7 +6,7 @@
       "recent":[{"unit_no":2,"title":"...","page":14,"topic_id":"c8-2.1","progress":0.0,"last_opened":1764400000}],
       "start_here":[]}, {"subject":"maths","available":false,"units_total":0,"recent":[],"start_here":[]}]}
 
-`recent` holds up to 3 units, newest first, from lessons and chats. With nothing opened yet,
+`recent` holds up to 3 units, newest first, from teach-backs and chats. With nothing opened yet,
 `start_here` holds the first two units. `topic_id` is where "continue" opens (may be null).
 
 `GET /api/progress/charts`

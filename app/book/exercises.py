@@ -43,7 +43,7 @@ _STOP = re.compile(r"REFERENCE\s+BOOKS?|INTERNET\s+RESOURCES|ICT\s+CORNER|CONCEP
 _UNIT = re.compile(r"Unit[\s_\-]*(\d{1,2})", re.I)
 # Maths books number their exercise sets inside a unit: "Exercise 2.3" (unit 2, set 3).
 _MATH_EX = re.compile(r"^(?:EXERCISE|Exercise|பயிற்சி)\s*(\d{1,2})\s*\.\s*(\d{1,2})\b\.?\s*(.*)$")
-_SECTION_HEAD = re.compile(r"^(\d{1,2})\.(\d{1,2})\s+[A-Z஀-௿]")
+_SECTION_HEAD = re.compile(r"^(\d{1,2})\.(\d{1,2})(?:\.\d{1,2})?\s+[A-Z஀-௿]")
 _FOOTER = re.compile(r"\.indd|\d{1,2}/\d{1,2}/\d{4}|\d{1,2}:\d{2}:\d{2}\s*(AM|PM)?", re.I)
 _PAGE_NO = re.compile(r"^\s*(\d{1,3})\s*$")
 OPTION_INDEX = {"a": 0, "b": 1, "c": 2, "d": 3, "அ": 0, "ஆ": 1, "இ": 2, "ஈ": 3}
@@ -255,6 +255,44 @@ def parse_pdf(path: Path, book_id: str) -> dict:
     return {"units": parser.units, "problems": parser.problems}
 
 
+_ANSWERS = re.compile(r"^(answers?|விடை(\s?\S{0,6})?)$", re.I)  # "விடை டைகள்": an overprinted heading
+_SUB_PART = re.compile(r"\((i{1,3}|iv|vi{0,3}|ix|x|xi{1,2})\)\s*")
+
+
+def sub_parts(text: str) -> list[dict]:
+    """'Find ... (i) 3 (ii) 4/7' -> [{"part": "i", "text": "3"}, {"part": "ii", "text": "4/7"}]."""
+    bits = _SUB_PART.split(text)
+    out = []
+    for i in range(1, len(bits) - 1, 2):
+        part, body = bits[i], bits[i + 1].strip()
+        if body:
+            out.append({"part": part, "text": body})
+    numerals = [p["part"] for p in out]
+    want = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"][:len(numerals)]
+    return out if numerals == want and len(out) >= 2 else []
+
+
+def parse_extracted(pages: list[dict], book_id: str) -> dict:
+    """Maths exercises from the extracted pages (rows joined, so x^2, 6/7 read right), stopping
+    at the answers at the end of the book. Each sum keeps its (i), (ii) parts."""
+    from .subjects import reading_lines
+
+    parser = _Parser(book_id)
+    for page in pages:
+        parser.page = page.get("printed")
+        lines = reading_lines(page)
+        if any(_ANSWERS.match(ln["text"].strip()) and ln["size"] >= 18 for ln in lines):
+            break  # the answers pages repeat every "Exercise 2.3" heading
+        for ln in lines:
+            parser.line(ln["text"])
+    parser.finish()
+    for u in parser.units:
+        for p in u["parts"]:
+            for q in p["questions"]:
+                q["parts"] = sub_parts(q["text"])
+    return {"units": parser.units, "problems": parser.problems}
+
+
 _FILE = re.compile(r"class(\d{2})_([a-z_]+?)_(EM|TM)(?:_term(\d))?\.pdf$", re.I)
 _SUBJECT_CODES = {"science": "sci", "maths": "mat", "social": "soc", "english": "eng", "tamil": "tam"}
 _FILE_SUBJECT = {"science": "science", "maths": "maths", "math": "maths", "mathematics": "maths",
@@ -288,9 +326,15 @@ def books_in(source: Path) -> list[dict]:
     return out
 
 
-def write_book(pdf: Path, book: dict, out: Path = EXERCISES_DIR) -> dict:
-    """Parse one book's exercises into out/<book_id>.json; returns a one-line summary."""
-    parsed = parse_pdf(pdf, book["id"])
+def write_book(pdf: Path, book: dict, out: Path = EXERCISES_DIR, pages: Optional[list[dict]] = None) -> dict:
+    """Parse one book's exercises into out/<book_id>.json; returns a one-line summary. A maths
+    book is read from its extracted pages (pages, or data/book/<id>/extract.json) when given."""
+    if pages is None and book.get("subject") == "maths":
+        path = ROOT / "data" / "book" / book["id"] / "extract.json"
+        if path.exists():
+            pages = json.loads(path.read_text(encoding="utf-8"))["pages"]
+    parsed = parse_extracted(pages, book["id"]) if pages is not None and book.get("subject") == "maths" \
+        else parse_pdf(pdf, book["id"])
     doc = {"book_id": book["id"], "class": book["class"], "medium": book["medium"],
            "term": book.get("term"), "subject": book.get("subject", "science"), "source": Path(pdf).name,
            "note": "Exercise questions as printed in the textbook (parsed from the PDF, not edited). "
@@ -329,8 +373,8 @@ def load_books(klass: int, medium: str, folder: Path = EXERCISES_DIR,
             doc = json.loads(f.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             continue
-        if doc.get("class") == klass and doc.get("medium") == code and \
-                doc.get("subject", "science") == subject:
+        if doc.get("class") == klass and doc.get("medium") in (code, "both") and \
+                doc.get("subject", "science") == subject:  # language books serve both media
             books.append(doc)
     return books
 
@@ -347,16 +391,34 @@ def _part_matches(part: dict, want: Union[int, str, None]) -> bool:
 
 
 def _entry(book: dict, unit: dict, part: dict, q: dict) -> dict:
-    return {"book_id": book["book_id"], "class": book["class"], "term": book.get("term"),
-            "unit_no": unit["unit_no"], "part_no": part["part_no"], "part_title": part["title"],
-            "kind": part["kind"], "q_no": q["q_no"], "question": q["text"],
-            "options": q["options"] or part.get("options", []), "page": q["page"]}
+    out = {"book_id": book["book_id"], "class": book["class"], "term": book.get("term"),
+           "unit_no": unit["unit_no"], "part_no": part["part_no"], "part_title": part["title"],
+           "kind": part["kind"], "q_no": q["q_no"], "question": q["text"],
+           "options": q["options"] or part.get("options", []), "page": q["page"]}
+    if part.get("exercise"):
+        out["exercise"] = part["exercise"]  # maths: "Exercise 2.3"
+    if q.get("parts"):
+        out["parts"] = q["parts"]  # the sum's (i), (ii), ... parts
+    return out
+
+
+_LABEL = re.compile(r"^\D*?(\d{1,2})\s*[.\-]\s*(\d{1,2})\s*$")
+
+
+def exercise_label(label: Union[str, int, float, None]) -> Optional[tuple[int, int]]:
+    """'2.3', 'Exercise 2.3', 'ex 2-3' -> (2, 3); anything else -> None."""
+    if label is None:
+        return None
+    m = _LABEL.match(str(label).strip())
+    return (int(m.group(1)), int(m.group(2))) if m else None
 
 
 def find_exercise(settings: Any, klass: int, medium: str, unit_no: Optional[int] = None,
                   part: Union[int, str, None] = None, q_no: Optional[int] = None,
-                  page: Optional[int] = None, subject: str = "science") -> dict:
-    """Look up a book exercise by the numbers a student says. JSON-friendly result:
+                  page: Optional[int] = None, subject: str = "science",
+                  exercise: Union[str, None] = None) -> dict:
+    """Look up a book exercise by the numbers a student says. exercise = a maths set label
+    ("2.3": unit 2, Exercise 2.3), used with q_no for "exercise 2.3, 5th sum". JSON-friendly result:
 
         {"found": True, "match": {unit_no, part_no, part_title, kind, q_no, question, options, page}}
         {"found": False, "ambiguous": True, "clarify": "...", "candidates": [...]}   several fit
@@ -371,6 +433,18 @@ def find_exercise(settings: Any, klass: int, medium: str, unit_no: Optional[int]
     if not books:
         return {"found": False, "reason": f"no exercises for class {klass}", "nearest": []}
     every = [(b, u, p, q) for b in books for u in b["units"] for p in u["parts"] for q in p["questions"]]
+    label = exercise_label(exercise)
+    if label is not None:
+        unit_no, part = label[0], None
+        chosen = [x for x in every if x[2].get("exercise") == f"{label[0]}.{label[1]}"]
+        if not chosen:
+            near = [x for x in every if x[1]["unit_no"] == label[0] and x[2].get("exercise")] or \
+                [x for x in every if x[2].get("exercise")]
+            return {"found": False, "reason": f"no Exercise {label[0]}.{label[1]} in this book",
+                    "exercises": sorted({x[2]["exercise"] for x in near},
+                                        key=lambda e: [int(n) for n in e.split(".")])[:12],
+                    "nearest": [_entry(*x) for x in near[:3]]}
+        every = chosen
 
     def fits(b, u, p, q, *, use_q=True, use_part=True, use_unit=True, use_page=True) -> bool:
         return ((not use_unit or unit_no is None or u["unit_no"] == int(unit_no)) and

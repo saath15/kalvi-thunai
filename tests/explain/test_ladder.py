@@ -47,7 +47,7 @@ def test_level1_speaks_only_verified_sentences_with_page(profile):
     llm = FakeLLM(jl(OK, GOOD, INVENTED, GOOD2, CHECK))
     exp = ladder(profile, llm).start("zorb eppadi?")
     assert exp.level == 1 and exp.level_name == "book"
-    assert exp.sentences == [GOOD["text"], GOOD2["text"], LINES["page"]["tamil"].replace("{p}", "42")]
+    assert exp.sentences == [GOOD["text"], GOOD2["text"]]  # the page is on the card's source chips, not spoken
     assert INVENTED["text"] not in exp.sentences
     assert [c.chunk_id for c in exp.citations] == ["chunk-a", "chunk-b"]
     assert exp.citations[0].page == 42
@@ -70,7 +70,7 @@ def test_still_unsupported_after_regeneration_says_the_book_sentence(profile):
     llm = FakeLLM(jl(OK, INVENTED), jl(OK, INVENTED))
     exp = ladder(profile, llm).start("q")
     # never "I don't know": the book's own sentence (the source itself), with its page
-    assert exp.sentences == ["Placeholder alpha statement: the zorb unit holds seven blips.", LINES["page"]["tamil"].replace("{p}", "42")]
+    assert exp.sentences == ["Placeholder alpha statement: the zorb unit holds seven blips.", LINES["page"]["tamil"].replace("{p}", "42")]  # the fallback still names the page
     assert exp.citations[0].chunk_id == "chunk-a"
 
 
@@ -309,7 +309,7 @@ CARD = {"t": "card", "title": "ஜோர்ப் அலகு", "key_terms": [{
 def test_card_built_from_verified_content(profile):
     exp = ladder(profile, FakeLLM(jl(OK, GOOD, INVENTED, GOOD2, CHECK, CARD))).start("q")
     card = exp.card
-    assert card.title == "தலைப்பு ஒன்று"  # the real topic title wins over the model's
+    assert card.title == "ஜோர்ப் அலகு"  # the concept the model names beats a generic section title
     assert card.short_answer == GOOD["text"] + " " + GOOD2["text"]
     assert INVENTED["text"] not in card.model_dump_json()
     assert [k.en for k in card.key_terms] == ["zorb unit"]  # not in the sources: dropped
@@ -390,3 +390,75 @@ def test_two_objects_on_one_line_are_both_read(profile):
     raw = jl(OK, GOOD).rstrip("\n") + "\n" + json.dumps(CHECK, ensure_ascii=False) + "," + json.dumps(CARD, ensure_ascii=False) + "\n"
     exp = ladder(profile, FakeLLM(raw)).start("q")
     assert exp.check_question == CHECK["text"] and exp.card.from_model
+
+
+# ---- a failing model is never a crash ------------------------------------------------------------
+
+class TimingOutLLM:
+    """A provider whose stream and whole-reply calls both time out."""
+
+    def __init__(self):
+        self.calls = 0
+
+    def complete(self, messages, *, max_tokens=600, json_mode=False):
+        self.calls += 1
+        import httpx
+        raise httpx.ReadTimeout("read timed out")
+
+    def stream(self, messages, *, max_tokens=600):
+        self.calls += 1
+        import httpx
+        raise httpx.ReadTimeout("read timed out")
+        yield ""  # pragma: no cover
+
+
+def test_a_model_that_times_out_gives_a_calm_card_not_an_error(profile):
+    llm = TimingOutLLM()
+    exp = ladder(profile, llm).start("zorb eppadi?")
+    assert llm.calls >= 2  # the stream, then one whole-reply retry
+    assert exp.unavailable is True
+    assert exp.sentences == [LINES["try_again"]["tamil"]]
+    assert exp.card is not None and exp.card.short_answer == LINES["try_again"]["tamil"]
+    assert "ReadTimeout" not in " ".join(exp.sentences) and "timed out" not in exp.card.short_answer
+
+
+def test_a_stream_that_drops_midway_keeps_what_was_verified(profile):
+    class Dropping:
+        def complete(self, messages, *, max_tokens=600, json_mode=False):
+            raise AssertionError("no retry once a verified sentence was spoken")
+
+        def stream(self, messages, *, max_tokens=600):
+            import httpx
+            yield jl(OK, GOOD) + chr(10)
+            raise httpx.ReadTimeout("dropped")
+
+    exp = ladder(profile, Dropping()).start("zorb eppadi?")
+    assert GOOD["text"] in exp.sentences and exp.unavailable is False
+
+
+# ---- the seven talk languages ---------------------------------------------------------------------
+
+def test_a_hindi_student_gets_hindi_lines_and_only_hindi_and_latin_script():
+    from types import SimpleNamespace as NS
+
+    lad = Ladder(NS(id=1, klass=9, medium="english", talk_language="hindi"), retriever=FakeRetriever(),
+                 llm=FakeLLM(jl(OK, GOOD, CHECK)))
+    assert lad.talk == "hindi"
+    from app.explain.ladder import line
+    for talk in ("hindi", "telugu", "malayalam", "kannada"):
+        text = line("try_again", talk)
+        assert text and text != LINES["try_again"]["english"] and text != LINES["try_again"]["tamil"], talk
+    assert lad._own_script("यह पानी है water தண்ணீர்") == "यह पानी है water"
+    tam = Ladder(NS(id=1, klass=9, medium="english", talk_language="tamil"), retriever=FakeRetriever(),
+                 llm=FakeLLM(jl(OK, GOOD, CHECK)))
+    assert tam._own_script("தண்ணீர் water यह") == "தண்ணீர் water"
+    tgl = Ladder(NS(id=1, klass=9, medium="english", talk_language="tanglish"), retriever=FakeRetriever(),
+                 llm=FakeLLM(jl(OK, GOOD, CHECK)))
+    assert tgl._own_script("Neer ok தண்ணீர்") == "Neer ok"
+
+
+def test_every_fixed_line_exists_in_all_seven_languages():
+    from app.explain.ladder import line
+    for key in LINES:
+        for talk in ("tamil", "tanglish", "english", "hindi", "telugu", "malayalam", "kannada"):
+            assert line(key, talk, k=9, n=8, t="t", p=1, s="s")

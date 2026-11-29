@@ -1,6 +1,7 @@
 // Who is logged in (from GET /api/me) and the server status (from GET /health).
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { api, ApiError, type Health, type Me } from "@/lib/api";
+import { isTheme, setTheme } from "@/lib/theme";
 
 interface SessionValue {
   me: Me | null;
@@ -20,6 +21,11 @@ interface SessionValue {
 }
 
 const SessionContext = createContext<SessionValue | null>(null);
+
+/** The session when inside SessionProvider, else null (screens that also render standalone). */
+export function useOptionalSession(): SessionValue | null {
+  return useContext(SessionContext);
+}
 
 export function useSession(): SessionValue {
   const v = useContext(SessionContext);
@@ -78,6 +84,11 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const setDemoMode = useCallback(async (on: boolean) => {
     setHealth(await api.setDemoMode(on));
   }, []);
+
+  // The signed-in student's own theme wins over whatever this browser showed before.
+  useEffect(() => {
+    if (me?.theme && isTheme(me.theme)) setTheme(me.theme);
+  }, [me?.id, me?.theme]);
 
   const missingKeys = useMemo(
     () => (health ? Object.entries(health.keys).filter(([, v]) => !v).map(([k]) => KEY_NAMES[k] ?? k) : []),

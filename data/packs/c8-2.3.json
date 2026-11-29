@@ -54,7 +54,7 @@
     "barometer",
     "pascal"
    ],
-   "evidence": "SI unit of atmospheric pressure is Nm-2 or pascal.",
+   "evidence": "SI unit of atmospheric pressure is Nm^-2 or pascal.",
    "chunk_id": "en-c8-2.3-03",
    "page": 14,
    "evidence_score": 69.2

@@ -7,12 +7,14 @@ import { AvatarTile } from "@/components/bits";
 import { AuditCard } from "@/components/AuditCard";
 import { BottomSheet } from "@/components/BottomSheet";
 import { ParentGate } from "@/components/ParentGate";
+import { ThemeSwitch } from "@/components/ThemeSwitch";
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
 import { Switch } from "@/components/ui/switch";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { cn } from "@/components/ui/utils";
-import { api, ApiError, describeError, type CredentialType, type Me, type Medium, type TalkLanguage } from "@/lib/api";
+import { api, ApiError, describeError, type CredentialType, type Me, type Medium } from "@/lib/api";
+import { TALK_LANGUAGES } from "@/lib/languages";
 import { AVATARS } from "@/lib/avatars";
 import { cleanPinInput, pinAllowed } from "@/lib/signup";
 import { useSession } from "@/state/session";
@@ -20,6 +22,7 @@ import { useVoiceState } from "@/state/voice";
 import { Link } from "react-router-dom";
 import { pagesApi } from "@/lib/pages";
 import { store } from "@/lib/hooks";
+import { friendlyError } from "@/lib/errors";
 
 function Card({ title, children }: { title?: string; children: ReactNode }) {
   return (
@@ -93,11 +96,21 @@ function ProfileTab({ me }: { me: Me }) {
         <Row label="School" stack>
           <Input value={v.school ?? ""} maxLength={80} onChange={(e) => setForm({ ...form, school: e.target.value })} aria-label="School" />
         </Row>
-        <Row label="Medium" stack>
-          <Seg<Medium> label="Medium" value={v.medium} options={[["tamil", "Tamil medium"], ["english", "English medium"]]} onChange={(m) => setForm({ ...form, medium: m })} />
+        <Row label="Book medium" sub="Tamil Nadu state board books come in English medium and Tamil medium." stack>
+          <Seg<Medium> label="Book medium" value={v.medium} options={[["english", "English medium"], ["tamil", "Tamil medium"]]} onChange={(m) => setForm({ ...form, medium: m })} />
         </Row>
-        <Row label="Talk language" sub="How Kalvi Thunai speaks to you" stack>
-          <Seg<TalkLanguage> label="Talk language" value={v.talk_language} options={[["tamil", "Tamil"], ["tanglish", "Tanglish"], ["english", "English"]]} onChange={(t) => setForm({ ...form, talk_language: t })} />
+        <Row label="Talk and display language" sub="How Kalvi Thunai talks to you and the language of the screens." stack>
+          <div role="radiogroup" aria-label="Talk and display language" className="grid w-full grid-cols-1 gap-1.5 sm:grid-cols-2">
+            {TALK_LANGUAGES.map((l) => (
+              <button key={l.id} type="button" role="radio" aria-checked={(v.talk_language ?? "tanglish") === l.id} onClick={() => setForm({ ...form, talk_language: l.id })} className={cn("flex min-h-12 flex-col items-start rounded-2xl border-[1.5px] px-3.5 py-2 text-left", (v.talk_language ?? "tanglish") === l.id ? "border-primary bg-primary-container" : "border-outline-variant bg-white")}>
+                <span className="text-[14px] font-semibold">
+                  {l.name}
+                  {l.native && <span className={cn("ml-2 font-normal", l.nativeTamil && "ta")} lang={l.nativeTamil ? "ta" : undefined} data-bilingual-term="">{l.native}</span>}
+                </span>
+                <span className="text-[12px] text-ink-2">{l.sub}</span>
+              </button>
+            ))}
+          </div>
         </Row>
         <Row label="Avatar" stack>
           <div className="grid grid-cols-6 gap-2">
@@ -129,14 +142,13 @@ function VoiceTab({ me }: { me: Me }) {
     }
   };
   const voice = useVoiceState();
-  // Proposed fields (docs/api-pages.md): saved when the server knows them, else said honestly.
   const savePref = async (patch: Partial<Me>, label: string) => {
     try {
       const next = await api.updateMe(patch);
       setMe(next);
       const key = Object.keys(patch)[0] as keyof Me;
-      if (next[key] === undefined) toast(`Saving ${label} is coming soon`);
-      else toast.success(` saved`);
+      if (next[key] === undefined) toast(friendlyError("generic"));
+      else toast.success(`${label} saved`);
     } catch (err) {
       toast.error(describeError(err).en);
     }
@@ -260,8 +272,7 @@ function ParentTab({ me }: { me: Me }) {
           </Button>
         </Row>
       </Card>
-      <Card title="Daily time and reports">
-        <Row label="Daily time limit" sub="Coming soon: set how long Thunai can be used each day." />
+      <Card title="Reports">
         <Row label="Reports" sub="See what was practised, and print it.">
           <Button asChild variant="tonal"><Link to="/app/reports">Open</Link></Button>
         </Row>
@@ -311,7 +322,9 @@ function LookTab() {
       <Row label="Text size" sub="Bigger letters for reading" stack>
         <Seg<string> label="Text size" value={size} options={[["normal", "Normal"], ["large", "Large"], ["larger", "Larger"]]} onChange={(v) => { setSize(v); store.set("kt.textSize", v); applyLook(); }} />
       </Row>
-      <Row label="Theme" sub="Light green. A dark theme is not planned for now." />
+      <Row label="Appearance" sub="Light, dark, or follow this device" stack>
+        <ThemeSwitch labels />
+      </Row>
     </Card>
   );
 }
@@ -332,7 +345,7 @@ function PrivacyTab() {
       </Card>
       <Card title="What can Thunai do">
         <div className="flex flex-col gap-2 px-4 pb-4 text-[15px] text-ink-2">
-          <p className="m-0">Tell a lesson as a story, listen while you teach it back, answer doubts from your book with the page, and plan revisions.</p>
+          <p className="m-0">Talk about any topic in your books, listen while you teach it back, answer doubts with the page, and plan revisions.</p>
           <Button asChild variant="ghost" className="self-start"><Link to="/app/help">Things you can say</Link></Button>
         </div>
       </Card>

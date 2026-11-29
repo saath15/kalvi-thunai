@@ -1,4 +1,4 @@
-"""Evaluation prototype (KT_EVALUATION=1): 18+ gate, fictional demo family, banner text, noindex."""
+"""Evaluation prototype (KT_EVALUATION=1): the 18+ gate, real accounts only, noindex."""
 
 import json
 
@@ -60,7 +60,7 @@ def test_off_by_default_changes_nothing(tmp_path, monkeypatch):
     c = TestClient(app)
     assert c.get("/api/evaluation").json() == {"enabled": False}
     assert c.post("/api/evaluation/adult", json={"confirm": True}, headers=ORIGIN).status_code == 404
-    assert c.post("/api/evaluation/demo-family", headers=ORIGIN).status_code == 404
+    assert c.post("/api/evaluation/adult", json={"confirm": True}, headers=ORIGIN).status_code == 404
     assert c.get("/robots.txt").status_code == 404
     res = c.post("/api/profiles", json=SIGNUP, headers=ORIGIN)
     assert res.status_code == 201 and "x-robots-tag" not in res.headers
@@ -98,35 +98,27 @@ def test_only_the_confirmation_is_stored(on):
         conn.close()
 
 
-def test_demo_family_is_fictional_labelled_and_per_browser(on):
-    a = adult(TestClient(on))
-    assert TestClient(on).post("/api/evaluation/demo-family", headers=ORIGIN).status_code == 403  # no 18+
-    res = a.post("/api/evaluation/demo-family", headers=ORIGIN)
+def test_there_is_no_demo_family_and_each_browser_keeps_its_own_real_accounts(on):
+    a, b = adult(TestClient(on)), adult(TestClient(on))
+    assert a.post("/api/evaluation/demo-family", headers=ORIGIN).status_code in (404, 405)
+    short = {"display_name": "Meena", "class": 7, "username": "meena7", "credential_type": "pin",
+             "secret": "4821", "parent_consent": True}
+    res = a.post("/api/profiles", json=short, headers=ORIGIN)  # name, class, username, PIN, consent
     assert res.status_code == 201, res.text
-    body = res.json()
-    assert [(p["display_name"], p["class"], p["sample"]) for p in body["profiles"]] == \
-        [("Kavya", 9, True), ("Arun", 6, True)]
-    assert len(body["parent_pin"]) == 4 and body["sample_data"] is True
-    picker = a.get("/api/profiles").json()["profiles"]
-    assert [p["display_name"] for p in picker] == ["Kavya", "Arun"] and all(p["sample"] for p in picker)
-    kavya = picker[0]["id"]
-    me = a.post("/api/evaluation/demo-login", json={"profile_id": kavya}, headers=ORIGIN).json()
-    assert me["display_name"] == "Kavya" and me["sample"] is True
-    rep = a.get("/api/reports/me?period=week").json()
-    assert rep["profile"]["sample"] is True and rep["sessions"] >= 3 and rep["minutes"] > 0
-    assert rep["topics_taught"][0]["title_en"].startswith("Title c9-")
-    hist = a.get("/api/history").json()["sessions"]
-    assert hist and all(s["summary"].startswith("Sample data") for s in hist)
-    # another browser gets its own copy and cannot sign into this one's students
-    b = adult(TestClient(on))
-    assert b.post("/api/evaluation/demo-login", json={"profile_id": kavya}, headers=ORIGIN).status_code == 404
-    other = b.post("/api/evaluation/demo-family", headers=ORIGIN).json()["profiles"]
-    assert {p["id"] for p in other}.isdisjoint({p["id"] for p in picker})
-    # a real (non-sample) student is never one-tap
-    a.post("/api/logout", headers=ORIGIN)
-    sign = dict(SIGNUP, parent_pin=body["parent_pin"], username="realtest")
-    real = a.post("/api/profiles", json=sign, headers=ORIGIN).json()
-    assert a.post("/api/evaluation/demo-login", json={"profile_id": real["id"]}, headers=ORIGIN).status_code == 404
+    me = res.json()
+    assert (me["medium"], me["talk_language"], me["sample"]) == ("english", "english", False) and me["avatar"]
+    assert [p["display_name"] for p in a.get("/api/profiles").json()["profiles"]] == ["Meena"]
+    assert b.get("/api/profiles").json()["profiles"] == []  # another browser sees nothing of it
+    assert a.get("/api/profiles").json()["family_has_parent_pin"] is False
+    set_ = a.post("/api/family/parent-pin", json={"pin": "7301"}, headers=ORIGIN)  # the first time
+    assert set_.status_code == 200, set_.text
+    assert b.post("/api/family/parent-pin", json={"pin": "1111"}, headers=ORIGIN).status_code == 403
+    reset = {"username": "meena7", "pin": "7301", "credential_type": "pin", "secret": "9154"}
+    wrong = b.post("/api/family/reset-password", json={**reset, "pin": "0000"}, headers=ORIGIN)
+    assert wrong.status_code in (401, 403) and wrong.json()["error"] == "wrong_parent_pin"
+    assert b.post("/api/family/reset-password", json=reset, headers=ORIGIN).status_code == 200
+    assert b.post("/api/login", json={"username": "meena7", "secret": "9154"}, headers=ORIGIN).status_code == 200
+    assert b.post("/api/login", json={"username": "meena7", "secret": "4821"}, headers=ORIGIN).status_code != 200
 
 
 def test_noindex_everywhere(tmp_path, monkeypatch):

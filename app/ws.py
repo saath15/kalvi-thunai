@@ -20,7 +20,6 @@ from .config import Settings
 from .security.limits import reading_charge, take_daily
 from .telemetry import log_turn
 from .voice.session import VoiceSession
-from .brain.host import LessonHost
 from .security import wsguard
 from . import provider
 from .voice import screen as screen_mod
@@ -147,8 +146,6 @@ async def handle_audio_socket(
         live, gemini_ok = None, False
         await send_json({"type": "notice", "code": "backup_voice"})
         await start_talk(start_request.get("keyterms", []))
-    # Lessons (app/brain): the signed-in student, if any, comes from the session cookie.
-    lessons = LessonHost(session, settings, student=guard.student)
     await guard.register(lambda: close_with(wsguard.REPLACED, "replaced"))
     frames = 0
     received = 0
@@ -193,7 +190,7 @@ async def handle_audio_socket(
             if not guard.allows(kind, payload):
                 await send_json({"type": "error", "code": "sign_in_required"})
                 continue
-            if kind in ("start", "say") or (isinstance(kind, str) and kind.startswith("lesson.")):
+            if kind in ("start", "say"):
                 if not guard.still_signed_in():  # logged out since the socket opened
                     await close_with(wsguard.NOT_SIGNED_IN, "sign_in_required")
                     return
@@ -210,12 +207,15 @@ async def handle_audio_socket(
                 start_request.update(keyterms=terms, mode=mode, heard_hello=payload.get("heard_hello") is True)
                 if live is not None and live.closed:
                     live = None  # the last conversation ended (goodbye): this is a fresh start
+                about = gemini_live.clean_about(payload.get("topic"))
                 if live is not None:
                     await send_json({"type": "stt.ready", "reconnected": False})
+                    await live.open_about(about)
                     continue
                 if gemini_ok and mode == "talk":
                     voice = gemini_live.GeminiVoice(send_json, send_bytes, settings, guard.student, live_lost)
                     voice.heard_hello = start_request.get("heard_hello", False)
+                    voice.about = about
                     voice.tools.screen = start_request.get("screen") or {}
                     if await voice.start():
                         live = voice
@@ -224,7 +224,7 @@ async def handle_audio_socket(
                         continue
                     gemini_ok = False
                     await send_json({"type": "notice", "code": "backup_voice"})
-                if mode == "talk" and guard.student is not None and not lessons.running:
+                if mode == "talk" and guard.student is not None :
                     await start_talk(terms)
                     continue
                 await end_talk()
@@ -254,10 +254,6 @@ async def handle_audio_socket(
                 await session.barge_in(stop_ms if isinstance(stop_ms, (int, float)) else None)
             elif kind == "playback":
                 session.playback(str(payload.get("event") or ""), payload.get("id"))
-            elif isinstance(kind, str) and kind.startswith("lesson."):
-                await end_talk()
-                await end_live()  # lessons use the session's voice (Gemini reading voice when gated)
-                await lessons.handle(kind[len("lesson."):], payload)
             else:
                 await send_json(
                     {"type": "error", "code": "unknown_type", "detail": f"unknown message type: {kind!r}"}
@@ -269,7 +265,6 @@ async def handle_audio_socket(
         guard.release()
         await end_talk()
         await end_live()
-        await lessons.close()  # cancels the lesson task
         await session.close()  # cancels speech, transcription and fillers: nothing more is spent
         try:
             log_turn(settings.log_dir, event="session_closed", reason=closed_because)

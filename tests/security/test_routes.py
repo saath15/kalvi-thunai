@@ -27,8 +27,8 @@ PUBLIC = {
     "POST /api/admin/login", "POST /api/admin/logout",
     # evaluation prototype (404 unless KT_EVALUATION=1; no spend): the 18+ gate, the fictional
     # demo family (needs the 18+ cookie) and robots.txt
-    "GET /api/evaluation", "POST /api/evaluation/adult", "POST /api/evaluation/demo-family",
-    "POST /api/evaluation/demo-login", "GET /robots.txt",
+    "GET /api/evaluation", "POST /api/evaluation/adult",
+    "GET /robots.txt",
 }
 # Need a student, parent or admin session; an anonymous caller gets 401 or 403.
 SIGNED_IN = {
@@ -56,7 +56,7 @@ SIGNED_IN = {
     "GET /api/figures", "GET /api/figures/{book_id}/{file}", "GET /api/book/units",
 }
 # No session needed, but nothing happens without the parent PIN (rate-limited with lockouts).
-PIN_GATED = {"POST /api/family/parent-pin", "POST /api/family/verify-pin", "POST /api/family/parent-login"}
+PIN_GATED = {"POST /api/family/parent-pin", "POST /api/family/verify-pin", "POST /api/family/parent-login", "POST /api/family/reset-password"}
 SOCKETS = {"/ws"}  # has its own handshake checks
 
 

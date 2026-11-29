@@ -16,7 +16,7 @@ import importlib
 from pathlib import Path
 from typing import Callable, Optional
 
-NOT_AVAILABLE = "book admin helpers are not available yet (app.book.admin)"
+NOT_AVAILABLE = "book admin helpers are not available on this server (app.book.admin)"
 
 
 def _helper(name: str) -> Optional[Callable]:

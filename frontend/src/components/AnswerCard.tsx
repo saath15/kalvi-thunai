@@ -41,7 +41,8 @@ export function AnswerCardView({ card, revealed, className }: { card: Card; reve
   return (
     <article className={cn("flex min-w-0 flex-col gap-3 rounded-[24px] border border-outline-variant bg-white p-4", className)} aria-label={card.title}>
       <div className="flex flex-wrap items-start gap-2">
-        <h3 className="min-w-0 flex-1 text-[18px] font-bold">{card.title}</h3>
+        {/* The title is the book topic's own title (a bilingual term when it is in Tamil script). */}
+        <h3 className="min-w-0 flex-1 text-[18px] font-bold" data-bilingual-term={/[\u0B80-\u0BFF]/.test(card.title) ? "" : undefined}>{card.title}</h3>
         <span className="shrink-0 rounded-full bg-secondary px-2.5 py-1 text-xs font-semibold text-on-secondary-container">{LEVEL_LABEL[card.level]}</span>
       </div>
       {show(idxShort) && (
@@ -89,7 +90,7 @@ export function AnswerCardView({ card, revealed, className }: { card: Card; reve
           {card.key_terms.map((t, i) => (
             <li key={i} className="flex min-w-0 max-w-full flex-wrap items-center gap-1.5 rounded-2xl border border-outline-variant px-2 py-1.5">
               <span className="rounded-full bg-primary px-2.5 py-0.5 text-[13px] font-semibold text-white">{t.en}</span>
-              {t.ta && <span className="ta min-w-0 text-[16px]" lang="ta">{t.ta}</span>}
+              {t.ta && <span className="ta min-w-0 text-[16px]" lang="ta" data-bilingual-term="">{t.ta}</span>}
             </li>
           ))}
         </ul>

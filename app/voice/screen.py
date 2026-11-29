@@ -13,10 +13,10 @@ from typing import Any, Optional
 
 from ..security.sanitize import clean_text
 
-ROUTES = {"/app": "Home", "/app/chat": "Talk", "/app/lessons": "Lessons", "/app/exercises": "Exercises",
+ROUTES = {"/app": "Home", "/app/chat": "Talk", "/app/lessons": "Books", "/app/exercises": "Exercises",
           "/app/revise": "Revise", "/app/todos": "To-dos", "/app/coach": "Study Coach",
           "/app/sessions": "Sessions", "/app/notes": "Notes", "/app/reports": "Reports",
-          "/app/settings": "Settings", "/app/progress": "Progress", "/app/lesson": "a lesson"}
+          "/app/settings": "Settings", "/app/progress": "Progress"}
 
 
 def _int(value: Any, low: int = 0, high: int = 9999) -> Optional[int]:

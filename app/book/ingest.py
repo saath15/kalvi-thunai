@@ -34,7 +34,8 @@ DATA = ROOT / "data"
 SOURCE = DATA / "source"
 BOOKS = DATA / "book"
 MANIFEST = SOURCE / "MANIFEST.json"
-PIPELINE_VERSION = 5  # 4: subjects, superscripts as ^, exercises, figures; 5: the space after a superscript
+PIPELINE_VERSION = 8  # 4: subjects, superscripts as ^, exercises, figures; 5: the space after a superscript; 6: maths, social, english and tamil units (subjects.py); 7: their openers re-tuned on every book; 8: exercise headings kept in the text
+EXTRACT_VERSION = 5  # the extraction itself: a cached extract.json of this version is re-used
 
 SUBJECTS = {"science": "sci", "maths": "mat", "social": "soc", "english": "eng", "tamil": "tam"}
 SUBJECT_NAMES = {"science": "Science", "maths": "Maths", "social": "Social Science",
@@ -107,22 +108,29 @@ def verify_title_pages(pdf: Path, klass: int, term: Optional[int], medium: str,
     doc = fitz.open(pdf)
     text = "\n".join(doc[i].get_text() for i in range(min(4, doc.page_count)))
     flat = fix_tamil(re.sub(r"\s+", " ", text))
+    # Some Tamil-medium covers use a broken font map ("தமிழ்Fோடு", "ஆ்றோம்" for தமிழ்நாடு, ஆறாம்)
+    # or spaced letters ("ம ா நி ல க்"); the checks also look at a normalised copy.
+    alt = re.sub(r"(?<=[அ-ஔா-ௌ])்", "", flat.replace("Fோ", "நா").replace("ோ", "ா"))
+    flat = f"{flat} | {alt} | {re.sub(r'(?<=[஀-௿]) (?=[஀-௿])', '', flat)}"
     # language of the body must match the medium label (an EM file must be English)
     sample = [tamil_ratio(doc[i].get_text()) for i in range(min(10, doc.page_count), min(40, doc.page_count))]
     body_ta = sorted(sample)[len(sample) // 2] if sample else 0.0
     checks = {
         "government_of_tamil_nadu": bool(re.search(r"government\s+of\s+tamil\s*nadu", flat, re.I)
                                          or "தமிழ்நாடு அரசு" in flat),
-        "scert": bool(re.search(r"SCERT|State Council of Educational Research", flat, re.I)),
+        "scert": bool(re.search(r"SCERT|State Council of Educational Research", flat, re.I)
+                      or re.search(r"கல்வியியல்\s*ஆராய்ச்சி|ஆராய்ச்சி\s*மற்றும்\s*பயிற்சி", flat)),
         "class": bool(re.search(rf"STANDARD\s+{CLASS_WORDS.get(klass, '')}\b", flat, re.I)
                       or re.search(rf"\b(class|std\.?)\s*{klass}\b", flat, re.I)
                       or re.search(rf"{klass}(st|nd|rd|th)[_\s-]*(std|class)", flat, re.I)  # "6th_Std_..."
                       or CLASS_WORDS_TA.get(klass, "@@") in flat
                       or CLASS_WORDS_TA.get(klass, "@@") in flat.replace("நா", "ா")),  # legacy overprint: ஆறநாம்
         "term": True if not term else bool(
-            re.search(rf"TERM\s*[-–]?\s*{TERM_WORDS[term]}\b", flat)
+            re.search(rf"TERM\s*[-–_]?\s*({TERM_WORDS[term]}|{term})\b", flat, re.I)
             or re.search(rf"பருவம்\s*[-–]?\s*({TERM_WORDS_TA[term][1]}|{term})\b", flat)
-            or f"{TERM_WORDS_TA[term][0]} பருவம்" in flat),
+            or f"{TERM_WORDS_TA[term][0]} பருவம்" in flat
+            # legacy overprint on the cover: "இரண்ாம் பருவம்", "மூன்றாம் ்பருவம்"
+            or re.search(rf"{TERM_WORDS_TA[term][0][:3]}\S*\s+்?\S?ருவம்", flat)),
         # language books are written in their own language whatever the medium
         "language_matches_medium": True if subject in ("english", "tamil") else
         ((body_ta < 0.2) if medium == "en" else (body_ta > 0.6)),
@@ -143,8 +151,12 @@ def verify_title_pages(pdf: Path, klass: int, term: Optional[int], medium: str,
     edition["latest_year"] = max([int(y) for y in [edition["first_edition"] or 0,
                                                    *edition["revised_editions"], *edition["reprints"]]
                                   if y] or [0]) or None
-    ok = all(checks.values()) and edition["first_edition"] is not None
-    return {"verified": ok, "checks": checks, "edition": edition, "page_count": doc.page_count,
+    # A term volume's cover lists every subject in it, so the subject comes from the file name or
+    # MANIFEST.json; the cover's subject word is recorded, not required.
+    core = all(v for k, v in checks.items() if k not in ("subject", "scert"))
+    partial = not checks["scert"] or (edition["first_edition"] or edition["scert_copyright"]) is None
+    ok = core  # a file without its copyright page (seen in one term volume) is ingested, marked partial
+    return {"verified": ok, "partial": partial, "checks": checks, "edition": edition, "page_count": doc.page_count,
             "body_tamil_ratio": round(body_ta, 3)}
 
 
@@ -183,7 +195,8 @@ def ingest(pdf: Path, *, klass: int, medium: str, term: Optional[int], source: s
         "id": bid, "filename": pdf.name, "class": klass, "medium": medium, "term": term,
         "subject": subject, "source": source, "source_url": source_url,
         "sha256": digest, "bytes": pdf.stat().st_size, "page_count": ver["page_count"],
-        "edition": ver["edition"], "verification": {"result": "verified" if ver["verified"] else "failed",
+        "edition": ver["edition"], "verification": {"result": ("verified (no copyright page)" if ver.get("partial") else "verified")
+                                                    if ver["verified"] else "failed",
                                                     "checks": ver["checks"],
                                                     "body_tamil_ratio": ver["body_tamil_ratio"]},
         "ingest_date": now()[:10],
@@ -198,10 +211,10 @@ def ingest(pdf: Path, *, klass: int, medium: str, term: Optional[int], source: s
         return status
     log(f"{bid}: verified ({ver['edition']}) - extracting {ver['page_count']} pages")
     extracted = read_json(bdir / "extract.json")
-    if not extracted or extracted.get("sha256") != digest or extracted.get("pipeline") != PIPELINE_VERSION:
+    if not extracted or extracted.get("sha256") != digest or extracted.get("pipeline") != EXTRACT_VERSION:
         extracted = extract_pdf(pdf)
         extracted["sha256"] = digest
-        extracted["pipeline"] = PIPELINE_VERSION
+        extracted["pipeline"] = EXTRACT_VERSION
         write_json(bdir / "extract.json", extracted)
     from .extract import fix_tamil, tamil_overprint
 
@@ -228,7 +241,23 @@ def ingest(pdf: Path, *, klass: int, medium: str, term: Optional[int], source: s
     elif garbled:
         log(f"{bid}: {len(garbled)} pages still look garbled after repair; Doc AI not allowed "
             f"(pass --docai-pages N to spend on them)")
-    structure = build_structure(extracted, klass=klass, term=term, medium=medium, book_id=bid)
+    from .subjects import build_subject_structure
+
+    if subject == "science":
+        structure = build_structure(extracted, klass=klass, term=term, medium=medium, book_id=bid)
+        # Some science books open their units with a big number and no "Unit" line (Class 10,
+        # Class 9 Tamil medium): read by opener pages when that finds clearly more units.
+        other = build_subject_structure(extracted, klass=klass, term=term, medium=medium, book_id=bid,
+                                        subject="science")
+        if len(other["units"]) >= max(3, 1.5 * len(structure["units"])):
+            log(f"{bid}: {len(structure['units'])} units by the Unit lines, {len(other['units'])} by opener "
+                f"pages; using the opener pages")
+            other["glossary"], other["exercises"] = structure["glossary"], structure["exercises"]
+            other["glossary_en"] = structure.get("glossary_en", [])
+            structure = other
+    else:  # maths, social, english, tamil open their units differently (app/book/subjects.py)
+        structure = build_subject_structure(extracted, klass=klass, term=term, medium=medium, book_id=bid,
+                                            subject=subject)
     structure["docai_pages"] = sorted(docai_pages)
     structure["subject"] = subject
     write_json(bdir / "structure.json", structure)

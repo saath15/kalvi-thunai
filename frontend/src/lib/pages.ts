@@ -1,6 +1,6 @@
 // Clients for the student pages: history (docs/api-history.md) and the proposed to-dos, study
 // coach and notes routes (docs/api-pages.md). A route that does not exist yet answers 404/405,
-// which the pages show as "coming soon" (never sample data).
+// which the pages show as one calm retry line (never sample data).
 import { ApiError, request, type Medium } from "./api";
 import { titleIn } from "./text";
 import type { AnswerCard } from "./card";
@@ -34,9 +34,9 @@ export interface Todo {
 }
 
 /** A to-do's title in the profile's medium (revision items carry both languages). */
-export function todoTitle(t: Pick<Todo, "kind" | "title" | "title_en">, medium?: Medium | null): { text: string; tamil: boolean } {
+export function todoTitle(t: Pick<Todo, "kind" | "title" | "title_en">, medium?: Medium | null, english = false): { text: string; tamil: boolean } {
   if (t.kind !== "revision" || !t.title_en) return { text: t.title, tamil: /[஀-௿]/.test(t.title) };
-  const tt = titleIn({ title_en: t.title_en, title_ta: t.title }, medium);
+  const tt = titleIn({ title_en: t.title_en, title_ta: t.title }, medium, english);
   return { text: tt.main, tamil: tt.mainTamil };
 }
 export interface TodosResponse { today: string; items: Todo[]; checkins: { date: string; minutes: number; sessions: number; ideas_covered: number }[] }
@@ -71,7 +71,7 @@ export const pagesApi = {
   deleteNote: (id: number) => request<{ deleted: number }>(`/api/notes/${id}`, { method: "DELETE", body: {} }),
 };
 
-/** "coming soon": the route is not on this server yet. */
+/** The route did not answer on this server. */
 export const isMissing = (err: unknown) => err instanceof ApiError && (err.kind === "not_ready" || (err.kind === "not_found" && !err.code));
 
 export type Load<T> = { state: "loading" } | { state: "ok"; data: T } | { state: "missing" } | { state: "error"; message: string };

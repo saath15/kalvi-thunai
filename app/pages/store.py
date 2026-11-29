@@ -359,7 +359,7 @@ def coach(conn: sqlite3.Connection, profile: Any, cat: Catalog, now: Optional[fl
     note = None
     if planned == 0:
         note = ("No plan yet: there are no revisions due, no ideas that need practice and no new "
-                "topics for this class in the books yet. Study a lesson and the plan will fill in.")
+                "topics for this class in the books yet. Ask about a topic and the plan will fill in.")
     return {"next_test": next_test,
             "week": [{"date": d.isoformat(), "items": plan[d]} for d in days],
             "this_week": {"minutes": round(s["minutes"]), "sessions": s["sessions"],

@@ -66,18 +66,19 @@ class BookRetriever:
                 self._index = None
         return self._index
 
-    def search(self, query, *, klass, medium, k=4):
+    def search(self, query, *, klass, medium, k=6):
         """Top chunks plus the book's own in-book gate (app.book.doubt.in_book)."""
         idx = self._idx()
         if idx is None or not query.strip():
             return [], False
         from ..book.doubt import in_book
-        med = {"tamil": "ta", "english": "en"}.get(norm_medium(medium) or "", None)
+        one = {"tamil": "ta", "english": "en"}.get(norm_medium(medium) or "", None)
+        med = [one, "both"] if one else None  # the English and Tamil language books are medium "both"
         classes = [klass] if klass is not None else None
         try:
-            gate = in_book(idx, query, classes=classes, medium=med)
+            gate = in_book(idx, query, classes=classes, medium=med, k=k)
             if not gate["hits"] and med:  # e.g. Tamil medium but only English packs indexed
-                gate = in_book(idx, query, classes=classes, medium=None)
+                gate = in_book(idx, query, classes=classes, medium=None, k=k)
         except Exception:  # noqa: BLE001 - a broken index means honest "not in the book"
             return [], False
         out = []

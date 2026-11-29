@@ -100,8 +100,10 @@ class TalkMemory:
         try:
             conn = self._conn()
             try:
-                text = HistoryStore(conn).memory_brief(
-                    pid, weak=weak_titles(conn, pid, self.settings.data_dir))
+                store = HistoryStore(conn)
+                text = store.memory_brief(pid, weak=weak_titles(conn, pid, self.settings.data_dir))
+                said = store.last_talk(pid)  # the latest conversation itself, not only its summary
+                text = f"{text}{chr(10)}{said}".strip() if said else text
             finally:
                 conn.close()
         except Exception:  # noqa: BLE001 - talking works without memory

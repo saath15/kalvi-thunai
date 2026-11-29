@@ -247,3 +247,16 @@ class HistoryStore:
             lines.append("Ideas that need a little more practice: " + "; ".join(weak[:5]))
         text = "\n".join(lines)
         return text[:BRIEF_CHARS]
+
+    def last_talk(self, profile_id: int, *, turns: int = 14, now: Optional[float] = None) -> str:
+        """The latest conversation itself (not just its summary), so "what did I ask you?" has an answer."""
+        rows = self.conn.execute(
+            "SELECT role, text, ts FROM history_turns WHERE profile_id = ? AND session_id = ("
+            " SELECT session_id FROM history_turns WHERE profile_id = ? ORDER BY ts DESC, id DESC LIMIT 1)"
+            " ORDER BY ts DESC, id DESC LIMIT ?", (profile_id, profile_id, turns)).fetchall()
+        if not rows:
+            return ""
+        day = day_label(rows[0]["ts"], _now(now))
+        said = [f"  {'they' if r['role'] == 'student' else 'you'}: {' '.join(str(r['text']).split())[:200]}"
+                for r in reversed(rows)]
+        return f"The last conversation ({day}), word for word:\n" + "\n".join(said)

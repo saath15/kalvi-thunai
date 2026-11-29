@@ -2,9 +2,13 @@
 // credentials: "same-origin" and nothing secret is ever kept in JS storage.
 // Contract: docs/api-auth.md (auth-profiles branch), app/book/api.py, app/main.py.
 
+import { friendlyError, KNOWN_CODES, looksLikeCode } from "./errors";
+import { getCurrentDisplay, translate } from "@/i18n";
+
 export type CredentialType = "password" | "pin";
 export type Medium = "tamil" | "english";
-export type TalkLanguage = "tamil" | "tanglish" | "english";
+/** Talk language. tamil, tanglish and english also set the screen language; the other four are talk only. */
+export type TalkLanguage = "tamil" | "tanglish" | "english" | "hindi" | "telugu" | "malayalam" | "kannada";
 export const TN_BOARD = "TN_STATE_BOARD";
 
 export interface ProfileCard {
@@ -28,6 +32,7 @@ export interface Me extends ProfileCard {
   /** docs/api-pages.md: proposed; ignored by servers that do not have them yet. */
   talk_style?: "friend" | "teacher";
   start_language?: "auto" | "tamil" | "english";
+  theme?: "light" | "dark" | "system";
   parent_consent?: boolean;
 }
 
@@ -39,15 +44,15 @@ export interface ProfilesResponse {
 export interface SignupBody {
   display_name: string;
   class: number;
-  school: string;
-  board: string;
-  medium: Medium;
+  school?: string;
+  board?: string;
+  medium?: Medium;
   talk_language: TalkLanguage;
-  avatar: string;
+  avatar?: string;
   username: string;
   credential_type: CredentialType;
   secret: string;
-  parent_pin: string;
+  parent_pin?: string;
   parent_consent: true;
 }
 
@@ -270,6 +275,9 @@ export const api = {
     request<Me>("/api/me/credential", { method: "POST", body: { current_secret, credential_type, secret } }),
   setParentPin: (pin: string, current_pin?: string) =>
     request<{ ok: boolean }>("/api/family/parent-pin", { method: "POST", body: current_pin ? { pin, current_pin } : { pin } }),
+  /** A forgotten password: the parent PIN sets a new one for that student. */
+  resetPassword: (username: string, pin: string, credential_type: CredentialType, secret: string) =>
+    request<{ ok: boolean }>("/api/family/reset-password", { method: "POST", body: { username, pin, credential_type, secret } }),
   verifyParentPin: (pin: string) => request<{ ok: boolean; expires_in?: number }>("/api/family/verify-pin", { method: "POST", body: { pin } }),
   /** Parent-only (needs the kt_parent cookie from verifyParentPin). Newest first. */
   familyAudit: async (limit = 50) => {
@@ -337,25 +345,31 @@ export const adminApi = {
   reindex: (book_id?: string) =>
     request<{ ok: boolean; status?: IngestStatus }>("/api/admin/reindex", { method: "POST", body: book_id ? { book_id } : {} }),
 };
-/** Friendly English + Tamil line for an error, for snackbars and inline messages. */
+/**
+ * The friendly line for an error, for snackbars and inline messages. `en` is the line in the
+ * current display language (English, Tamil or Tanglish) and `ta` the Tamil one. Never a code,
+ * a protocol name or the server's detail: known codes are worded by lib/errors.ts, and a server
+ * message is used only when it is a sentence.
+ */
 export function describeError(err: unknown): { en: string; ta?: string } {
-  if (!(err instanceof ApiError)) return { en: "Something went wrong. Please try again.", ta: "ஏதோ தவறு. மறுபடி முயற்சி செய்." };
-  switch (err.kind) {
-    case "network":
-      return { en: "Cannot reach the server. Check the connection.", ta: "சர்வர் கிடைக்கவில்லை." };
-    case "not_ready":
-      return { en: "This part of the server is not ready yet.", ta: "இந்த பகுதி இன்னும் தயாராகவில்லை." };
-    case "key_not_set":
-      return { en: "Key not set: this needs a provider key on the server.", ta: "Key அமைக்கப்படவில்லை." };
-    case "locked": {
-      const wait = err.retryAfter;
-      const mins = wait ? Math.max(1, Math.ceil(wait / 60)) : null;
-      return {
-        en: mins ? `Too many tries. Try again in ${mins} minute${mins > 1 ? "s" : ""}.` : "Too many tries. Please wait a little.",
-        ta: mins ? `நிறைய முறை தவறு. ${mins} நிமிடம் கழித்து முயற்சி செய்.` : "கொஞ்சம் காத்திரு.",
-      };
-    }
-    default:
-      return { en: err.message, ta: err.messageTa || undefined };
+  const d = getCurrentDisplay();
+  const line = (code: string) => ({ en: friendlyError(code, d), ta: friendlyError(code, "ta") });
+  if (!(err instanceof ApiError)) return line("generic");
+  if (err.kind === "network") return { en: translate(d, "err.network"), ta: translate("ta", "err.network") };
+  if (err.kind === "locked" && err.retryAfter) {
+    const mins = Math.max(1, Math.ceil(err.retryAfter / 60));
+    return {
+      en: d === "ta" ? `நிறைய முறை தவறு. ${mins} நிமிடம் கழித்து முயற்சி செய்.` : `Too many tries. Try again in ${mins} minute${mins > 1 ? "s" : ""}.`,
+      ta: `நிறைய முறை தவறு. ${mins} நிமிடம் கழித்து முயற்சி செய்.`,
+    };
   }
+  if (err.code && KNOWN_CODES.includes(err.code)) return line(err.code);
+  if (err.kind === "key_not_set") return line("key_not_set");
+  if (err.kind === "not_ready") return line("not_ready");
+  // A sentence the server wrote for people (e.g. a validation message) is fine; a code is not.
+  const msg = (err.message || "").trim();
+  if (msg && !looksLikeCode(msg) && !/^HTTP \d+$/.test(msg) && msg.includes(" ")) {
+    return { en: d === "ta" && err.messageTa ? err.messageTa : msg, ta: err.messageTa || undefined };
+  }
+  return line(err.kind);
 }

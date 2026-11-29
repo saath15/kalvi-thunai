@@ -1,20 +1,17 @@
 // The conversation thread: a pure reducer over the voice socket's messages (captions, tts, orb,
-// lesson events) plus local actions for typed questions and their answer cards.
+// teaching) plus local actions for typed questions and their answer cards.
 import { parseCard, type AnswerCard } from "@/lib/card";
 
-export interface Leaf {
-  id: string;
-  en: string;
-  ta?: string;
+export interface TaughtPoint {
+  point: string;
   status: "covered" | "partly" | "missing";
-  page?: number;
 }
 
 export type ChatMsg =
   | { id: string; role: "student"; text: string; via: "voice" | "typed" }
   | { id: string; role: "thunai"; kind: "speech"; sentences: string[]; open: boolean; stopped?: boolean }
   | { id: string; role: "thunai"; kind: "card"; question: string; card: AnswerCard | null; pending: boolean; error?: string | null; refusal?: string | null; fromVoice?: boolean }
-  | { id: string; role: "thunai"; kind: "ideas"; title: string; page?: number | null; leaves: Leaf[] }
+  | { id: string; role: "thunai"; kind: "teach"; topic: string; state: "listening" | "done"; points: TaughtPoint[] }
   | { id: string; role: "thunai"; kind: "notice"; code: string; text: string }
   | { id: string; role: "thunai"; kind: "ended" };
 
@@ -56,7 +53,7 @@ export function showPartialAsDots(s: ChatState): boolean {
 }
 
 const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
-const statusOf = (v: unknown): Leaf["status"] => (v === "covered" || v === "partly" ? v : "missing");
+const statusOf = (v: unknown): TaughtPoint["status"] => (v === "covered" || v === "partly" ? v : "missing");
 
 function appendThunai(s: ChatState, text: string): ChatState {
   if (!text) return s;
@@ -140,32 +137,21 @@ export function chatReducer(s: ChatState, a: ChatAction): ChatState {
       const n = s.seq + 1;
       return trim({ ...s, seq: n, messages: [...s.messages, { id: `v${n}`, role: "thunai", kind: "card", question: p.card.title, card: p.card, pending: false, fromVoice: true }] });
     }
-    case "lesson.idea_map": {
-      const leaves: Leaf[] = (Array.isArray(a.ideas) ? a.ideas : []).map((x: Record<string, unknown>) => ({
-        id: str(x.idea_id),
-        en: str(x.en) || str(x.idea_id),
-        ta: str(x.ta) || undefined,
-        status: statusOf(x.status),
-        page: typeof x.page === "number" ? x.page : undefined,
-      }));
-      const topic = (a.topic ?? {}) as Record<string, unknown>;
-      const n = s.seq + 1;
-      return trim({ ...s, seq: n, messages: [...s.messages, { id: `i${n}`, role: "thunai", kind: "ideas", title: str(topic.title_en) || "Idea map", page: typeof a.page === "number" ? a.page : null, leaves }] });
-    }
-    case "lesson.idea_update": {
-      // Keep the latest idea map in the thread in step with the gap loop.
-      for (let i = s.messages.length - 1; i >= 0; i--) {
-        const m = s.messages[i];
-        if (m.role === "thunai" && m.kind === "ideas" && m.leaves.some((l) => l.id === a.idea_id)) {
-          const next = { ...m, leaves: m.leaves.map((l) => (l.id === a.idea_id ? { ...l, status: statusOf(a.status) } : l)) };
-          return { ...s, messages: [...s.messages.slice(0, i), next, ...s.messages.slice(i + 1)] };
-        }
+    case "talk.teach": {
+      // The student is teaching: say so once; when they finish, the same note lists what came through.
+      const state = a.state === "done" ? "done" : "listening";
+      const topic = str(a.topic);
+      const points: TaughtPoint[] = (Array.isArray(a.points) ? a.points : [])
+        .map((x: Record<string, unknown>) => ({ point: str(x.point), status: statusOf(x.status) }))
+        .filter((x: TaughtPoint) => x.point);
+      const at = s.messages.map((m) => m.role === "thunai" && m.kind === "teach" && m.state === "listening").lastIndexOf(true);
+      if (at >= 0) {
+        const next = { ...(s.messages[at] as Extract<ChatMsg, { kind: "teach" }>), state, points } as ChatMsg;
+        return { ...s, messages: [...s.messages.slice(0, at), next, ...s.messages.slice(at + 1)] };
       }
-      return s;
-    }
-    case "lesson.distress": {
-      const n = s.seq + 1;
-      return { ...s, seq: n, messages: [...s.messages, { id: `n${n}`, role: "thunai", kind: "notice", code: "distress", text: `${str(a.service) || "Tele-MANAS"} ${str(a.helpline) || "14416"}` }] };
+      const s1 = closeSpeech(s);
+      const n = s1.seq + 1;
+      return trim({ ...s1, seq: n, messages: [...s1.messages, { id: `h${n}`, role: "thunai", kind: "teach", topic, state, points }] });
     }
     case "session.ended": {
       const s1 = closeSpeech(s);

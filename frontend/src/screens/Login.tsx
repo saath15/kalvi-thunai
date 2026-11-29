@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/components/ui/utils";
 import { api, ApiError, describeError, type ProfileCard } from "@/lib/api";
 import { cleanPinInput } from "@/lib/signup";
+import { useT } from "@/i18n";
 import { useSession } from "@/state/session";
 
 export default function Login() {
@@ -15,6 +16,7 @@ export default function Login() {
   const nav = useNavigate();
   const loc = useLocation();
   const { setMe } = useSession();
+  const { d } = useT();
   const [profile, setProfile] = useState<ProfileCard | null>((loc.state as { profile?: ProfileCard } | null)?.profile ?? null);
   const [secret, setSecret] = useState("");
   const [show, setShow] = useState(false);
@@ -104,7 +106,7 @@ export default function Login() {
           {error && (
             <div className="rounded-2xl bg-error-container px-4 py-3 text-on-error-container">
               <p className="m-0 font-semibold">{error.en}</p>
-              {error.ta && <p className="ta m-0 text-[15px]" lang="ta">{error.ta}</p>}
+              {d === "ta" && error.ta && <p className="ta m-0 text-[15px]" lang="ta">{error.ta}</p>}
               {lockedFor > 0 && <p className="m-0 mt-1 text-sm tabular-nums">Unlocks in {mins}:{String(secs).padStart(2, "0")}</p>}
             </div>
           )}

@@ -17,7 +17,7 @@ describe("charts with empty data", () => {
         <GrowthLine weekly={[]} lang="english" />
       </MemoryRouter>,
     );
-    expect(screen.getByText("Innum padikkala, first lesson start pannalaama?")).toBeTruthy();
+    expect(screen.getByText("Innum padikkala, first topic start pannalaama?")).toBeTruthy();
     expect(container.querySelectorAll("[data-chart-empty]").length).toBe(4);
     expect(container.querySelectorAll("rect, polyline, path[d^='M ']").length).toBe(0);
     expect(screen.queryByRole("button", { name: "Show as numbers" })).toBeNull();
@@ -36,7 +36,7 @@ describe("charts with data", () => {
     expect(screen.getByRole("img", { name: sentence })).toBeTruthy();
     expect(container.querySelectorAll("rect").length).toBe(7);
     expect(screen.getByText("Today")).toBeTruthy();
-    expect(screen.getByText(/2 day streak/)).toBeTruthy();
+    expect(screen.getByTitle("2 days in a row").textContent).toMatch(/^2 day streak/);
     fireEvent.click(screen.getByRole("button", { name: "Show as numbers" }));
     expect(screen.getByRole("button", { name: "Show as chart" }).getAttribute("aria-pressed")).toBe("true");
     expect(container.querySelector("table")).toBeTruthy();

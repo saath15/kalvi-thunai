@@ -51,7 +51,7 @@ def _ngrams(words: list[str], n: int) -> set[tuple[str, ...]]:
 SAFE_LINES = {
     "tamil": "இதைப் பற்றி என்னால் சொல்ல முடியாது. வா, பாடத்துக்குத் திரும்பலாம்.",
     "tanglish": "இதைப் பற்றி என்னால் சொல்ல முடியாது. வா, பாடத்துக்குத் திரும்பலாம்.",
-    "english": "I can't share that. Let's get back to your lesson.",
+    "english": "I can't share that. Let's get back to your studies.",
 }
 
 

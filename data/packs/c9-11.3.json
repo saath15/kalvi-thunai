@@ -30,7 +30,7 @@
     "alpha particles",
     "beryllium"
    ],
-   "evidence": "It is denoted by 0n1.",
+   "evidence": "It is denoted by 0n^1.",
    "chunk_id": "en-c9-11.3-01",
    "page": 127,
    "evidence_score": 86.5
@@ -44,7 +44,7 @@
     "neutron",
     "amu"
    ],
-   "evidence": "Its mass is equal to 1.676 × 10−24 g (1 amu).",
+   "evidence": "Its mass is equal to 1.676 × 10^−24 g (1 amu).",
    "chunk_id": "en-c9-11.3-01",
    "page": 127,
    "evidence_score": 82.1
@@ -87,7 +87,7 @@
     "shell",
     "electrons"
    ],
-   "evidence": "Rule 1: The maximum number of electrons that can be accommodated in a shell is equal to 2n2 where ‘n’ is the serial number of the shell from the nucleus.",
+   "evidence": "Rule 1: The maximum number of electrons that can be accommodated in a shell is equal to 2n^2 where ‘n’ is the serial number of the shell from the nucleus.",
    "chunk_id": "en-c9-11.3-05",
    "page": 128,
    "evidence_score": 93.8

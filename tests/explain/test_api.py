@@ -67,3 +67,50 @@ def test_stream_returns_server_sent_events(setup):
     assert types[0] == "sentence" and types[-2:] == ["card", "final"]
     data = [json.loads(ln[6:]) for ln in r.text.splitlines() if ln.startswith("data: ")]
     assert data[-1]["explanation"]["level"] == 1
+
+
+def test_a_failure_inside_the_ladder_is_a_calm_card_not_a_500(tmp_path, monkeypatch):
+    import httpx
+
+    monkeypatch.setenv("KT_NO_DOTENV", "1")
+    reset_ladders()
+    app = create_app(load_settings({"DATA_DIR": str(tmp_path / "data"), "LOG_DIR": str(tmp_path / "logs"),
+                                    "DB_PATH": str(tmp_path / "state" / "app.db")}))
+
+    class Boom(FakeRetriever):
+        def search(self, *a, **kw):
+            raise httpx.ReadTimeout("read timed out")
+
+    app.dependency_overrides[get_ladder_factory] = lambda: (
+        lambda profile: Ladder(profile, retriever=Boom(), llm=FakeLLM(jl(OK, GOOD, CHECK))))
+    c = TestClient(app)
+    assert c.post("/api/profiles", json=class9(), headers=ORIGIN).status_code == 201
+    r = c.post("/api/explain", json={"question": "why?"}, headers=ORIGIN)
+    assert r.status_code == 200, r.text
+    body = r.json()
+    assert body["unavailable"] is True and body["card"]["short_answer"] and "timed out" not in r.text
+    r = c.post("/api/explain", json={"question": "why?", "stream": True}, headers=ORIGIN)
+    assert r.status_code == 200 and "event: final" in r.text and "timed out" not in r.text
+
+
+def test_a_typed_exercise_number_is_looked_up_not_searched(setup, monkeypatch):
+    from types import SimpleNamespace
+
+    from app.book import exercises, llm
+    from app.explain import api as explain_api
+
+    monkeypatch.setattr(llm, "complete", lambda *a, **k: SimpleNamespace(
+        text='{"lookup": true, "subject": "maths", "exercise": "1.2", "q": 3}'))
+    seen = {}
+
+    def fake_find(settings, klass, medium, **kw):
+        seen.update(kw)
+        return {"found": True, "match": {"exercise": "1.2", "q_no": 3, "page": 12, "question": "Which sets are equal?",
+                                         "options": []}}
+
+    monkeypatch.setattr(exercises, "find_exercise", fake_find)
+    req = SimpleNamespace(app=SimpleNamespace(state=SimpleNamespace(settings=None)))
+    out = explain_api._typed_exercise(req, SimpleNamespace(klass=9, medium="english"), "exercise 1.2, 3rd sum?")
+    assert "Which sets are equal?" in out and "Exercise 1.2" in out and "question 3" in out
+    assert seen["exercise"] == "1.2" and seen["q_no"] == 3 and seen["subject"] == "maths"
+    assert explain_api._typed_exercise(req, SimpleNamespace(klass=9, medium="english"), "why does ice float") is None

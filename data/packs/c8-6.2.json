@@ -53,7 +53,7 @@
     "temperature",
     "humidity"
    ],
-   "evidence": "Given, n = 5 Hz, v = 25 ms-1 v = nλ λ = v/n = 25/5 = 5 m The speed of sound depends on the properties of the medium through which it travels, like temperature, pressure and humidity.",
+   "evidence": "Given, n = 5 Hz, v = 25 ms^-1 v = n\u03bb \u03bb = v/n = 25/5 = 5 m The speed of sound depends on the properties of the medium through which it travels, like temperature, pressure and humidity.",
    "chunk_id": "en-c8-6.2-06",
    "page": 62,
    "evidence_score": 74.8

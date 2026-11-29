@@ -6,6 +6,7 @@ The contract is documented in docs/api-auth.md. Every error is {"error", "messag
 from __future__ import annotations
 
 import logging
+import secrets
 import sqlite3
 from typing import Optional
 
@@ -22,9 +23,10 @@ from .context import (get_current_admin, get_current_profile, get_db, optional_p
 from .errors import ApiError, field_error, invalid, json_body
 from .hashing import burn_time, verify_secret
 from .schemas import (AdminLogin, CredentialChange, DeleteProfile, Login, ParentLogin, ParentPinSet,
-                      ParentPinVerify, ParseIn, ProfilePatch, Reindex, SignUp)
+                      ParentPinVerify, PasswordReset, ParseIn, ProfilePatch, Reindex, SignUp, talk_for_medium)
 from .store import Admin, Profile
 
+AVATAR_IDS = ("leaf", "parrot", "cat", "dog", "fish", "rabbit", "squirrel", "turtle", "flower")
 log = logging.getLogger("kalvi.auth")
 
 router = APIRouter(prefix="/api", dependencies=[Depends(security.check_origin)])
@@ -120,9 +122,9 @@ def sign_up(request: Request, response: Response, body: SignUp = Depends(json_bo
             db: sqlite3.Connection = DB) -> dict:
     board = body.board.strip().upper().replace(" ", "_")
     if board == "CBSE":
-        raise ApiError(422, "board_coming_soon", "CBSE is coming soon. Right now Kalvi Thunai "
+        raise ApiError(422, "board_coming_soon", "Right now Kalvi Thunai "
                        "follows the Tamil Nadu State Board books.",
-                       "CBSE விரைவில் வரும். இப்போது தமிழ்நாடு மாநில பாடத்திட்டம் மட்டும்.")
+                       "இப்போது தமிழ்நாடு மாநில பாடத்திட்டப் புத்தகங்கள் மட்டும்.")
     if board != "TN_STATE_BOARD":
         raise field_error("board", "Board must be TN_STATE_BOARD.")
     if body.parent_consent is not True:
@@ -141,11 +143,12 @@ def sign_up(request: Request, response: Response, body: SignUp = Depends(json_bo
     demo_family = families.ensure_demo_family(request, response, db) if families.demo_enabled() else None
     family = demo_family if demo_family is not None else store.get_family(db)
     if not families.has_pin(family):
-        if not parent_pin:
-            raise field_error("parent_pin", "Set a 4-digit parent PIN for the family first.")
-        problem = store.parent_pin_problem(parent_pin)
+        # the parent PIN is optional at sign-up: a parent sets it the first time they open their area
+        problem = store.parent_pin_problem(parent_pin) if parent_pin else None
         if problem:
             raise field_error("parent_pin", problem)
+        if not parent_pin:
+            parent_pin = None
     elif parent_pin:
         _check_parent_pin(db, request, family, parent_pin)
     elif not families.parent_family_ok(request, db, family["id"]):
@@ -160,14 +163,15 @@ def sign_up(request: Request, response: Response, body: SignUp = Depends(json_bo
         family_id = store.create_family(db, parent_pin)
     else:
         family_id = family["id"]
-        if not families.has_pin(family):  # a demo family's first sign-up sets its PIN
+        if parent_pin and not families.has_pin(family):
             store.set_parent_pin(db, family_id, parent_pin)
     try:
         profile_id = store.create_profile(
             db, family_id=family_id, display_name=body.display_name, username=username,
             credential_type=body.credential_type, secret=secret, klass=body.class_,
             school=body.school, board=board, medium=body.medium,
-            talk_language=body.talk_language, avatar=body.avatar, voice_speed=body.voice_speed)
+            talk_language=body.talk_language or talk_for_medium(body.medium), avatar=body.avatar or secrets.choice(AVATAR_IDS),
+            voice_speed=body.voice_speed)
     except sqlite3.IntegrityError:
         raise ApiError(409, "username_taken", "That username is taken.",
                        "இந்தப் பயனர்பெயர் ஏற்கனவே உள்ளது.",
@@ -246,6 +250,10 @@ def patch_me(request: Request, body: ProfilePatch = Depends(json_body(ProfilePat
     nulls = [k for k, v in changes.items() if v is None]
     if nulls:
         raise invalid([{"loc": [k], "msg": "Cannot be empty.", "type": "missing"} for k in nulls])
+    new_medium = changes.get("medium")
+    if new_medium and new_medium != profile.medium and "talk_language" not in changes             and profile.talk_language == talk_for_medium(profile.medium):
+        # still on the old medium's own language (nothing else was chosen): follow the new medium
+        changes["talk_language"] = talk_for_medium(new_medium)
     store.update_profile(db, profile.id, changes)
     if "talk_language" in changes:
         language_audit.changed(request.app.state.settings.log_dir, profile.id, profile.talk_language,
@@ -287,10 +295,15 @@ def set_parent_pin(request: Request, body: ParentPinSet = Depends(json_body(Pare
         raise field_error("pin", problem)
     family = families.current_family(request, db)
     if not families.has_pin(family):
-        # Anyone who can reach the server could otherwise claim the parent PIN first. The family
-        # and its PIN are created together by the first sign-up (POST /api/profiles).
-        raise ApiError(403, "sign_up_first", "Create the first student to set the parent PIN.",
-                       "பெற்றோர் PIN அமைக்க முதலில் ஒரு மாணவரைச் சேர்க்கவும்.")
+        # Only someone signed in as a student of this family may set it the first time: a passer-by
+        # who can merely reach the server must not claim the parent PIN.
+        if family is None or families.session_family_id(request, db) != family["id"]:
+            raise ApiError(403, "sign_up_first", "Sign in as a student first to set the parent PIN.",
+                           "பெற்றோர் PIN அமைக்க முதலில் உள்நுழையுங்கள்.")
+        store.set_parent_pin(db, family["id"], pin)
+        db.commit()
+        log.info("parent pin set family=%s", family["id"])
+        return {"ok": True, "has_parent_pin": True}
     if body.current_pin is None:
         raise ApiError(409, "parent_pin_exists", "The parent PIN is already set. Send current_pin "
                        "to change it.", "பெற்றோர் PIN ஏற்கனவே அமைக்கப்பட்டுள்ளது.")
@@ -343,6 +356,36 @@ def parent_login(request: Request, response: Response,
     families.set_cookie(response, request, db, family["id"])
     return {"ok": True, "expires_in": security.PARENT_SECONDS,
             "profile_count": len(store.list_family_profiles(db, family["id"]))}
+
+
+@router.post("/family/reset-password")
+def reset_password(request: Request, body: PasswordReset = Depends(json_body(PasswordReset)),
+                   db: sqlite3.Connection = DB) -> dict:
+    """Forgot password: the parent PIN sets a new password (or PIN for Class 6 and 7) for one child.
+    An unknown username and a wrong PIN get the same answer and count toward the same lockouts."""
+    child = store.find_by_username(db, body.username)
+    pin = body.pin.get_secret_value()
+    family = families._family(db, child.family_id) if child else None
+    if child is None or not families.has_pin(family):
+        keys = [("parent", "u:" + usernames.normalise(body.username)), ("ip", security.client_ip(request))]
+        security.check_not_locked(db, keys)
+        burn_time(pin)
+        left, lock = security.record_failure(db, keys)
+        audit.record(db, "parent_pin_failed", ip=security.client_ip(request),
+                     profile_id=_attached_profile_id(request, db))
+        raise _wrong(left, lock, "wrong_parent_pin", "The parent PIN is not right.",
+                     "பெற்றோர் PIN தவறு.")
+    _check_parent_pin(db, request, family, pin)
+    secret = body.secret.get_secret_value()
+    problem = store.secret_problem(body.credential_type, secret, child.klass)
+    if problem:
+        raise field_error("secret", problem)
+    store.set_credential(db, child.id, body.credential_type, secret)
+    store.delete_other_sessions(db, child.id, "")  # signed out everywhere: the new one signs in
+    security.clear_failures(db, [("user", f"p:{child.id}")])
+    db.commit()
+    log.info("password reset with the parent pin profile=%s", child.id)  # the PIN check is in the audit log
+    return {"ok": True}
 
 
 @router.get("/family/audit")

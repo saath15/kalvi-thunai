@@ -1,18 +1,22 @@
 import { cn } from "@/components/ui/utils";
+import { useT } from "@/i18n";
+import type { StringKey } from "@/i18n/en";
 import type { OrbState } from "@/state/voice";
 
-export const ORB_LABEL: Record<OrbState, { en: string; ta: string }> = {
-  idle: { en: "Ready", ta: "தயார்" },
-  listening: { en: "Listening", ta: "கேட்கிறேன்" },
-  thinking: { en: "Thinking", ta: "யோசிக்கிறேன்" },
-  speaking: { en: "Speaking", ta: "பேசுகிறேன்" },
-  teaching: { en: "You are teaching", ta: "நீ டீச்சர்" },
+/** i18n key of the orb's state label. */
+export const ORB_LABEL: Record<OrbState, StringKey> = {
+  idle: "orb.idle",
+  listening: "orb.listening",
+  thinking: "orb.thinking",
+  speaking: "orb.speaking",
+  teaching: "orb.teaching",
 };
 
 const BAR_DELAYS = [0, 0.15, 0.3, 0.1, 0.25, 0.05, 0.2];
 
 /** The hero: a soft glowing green orb with one look per voice state. */
 export function Orb({ state, size = 140, level = 0, hearing = false, className }: { state: OrbState; size?: number; level?: number; hearing?: boolean; className?: string }) {
+  const { t } = useT();
   const wrap = Math.round(size * 1.3);
   const lvl = Math.max(0, Math.min(1, level));
   return (
@@ -22,7 +26,7 @@ export function Orb({ state, size = 140, level = 0, hearing = false, className }
       data-hearing={hearing ? "true" : undefined}
       style={{ width: wrap, height: wrap }}
       role="img"
-      aria-label={hearing ? "Hearing you" : ORB_LABEL[state].en}
+      aria-label={t(hearing ? "orb.hearing" : ORB_LABEL[state])}
     >
       <span className="orb-ring" />
       <span className="orb-ring r2" />

@@ -12,10 +12,22 @@ from typing import Optional
 from .types import Source
 
 TALK = {
-    "tamil": "simple spoken Tamil in Tamil script (English science words may stay in English)",
-    "tanglish": "Tanglish: spoken Tamil in Tamil script with common English science words in English",
+    "tamil": "simple spoken Tamil written in Tamil script (தமிழ் எழுத்து), never in Latin letters (English science words may stay in English)",
     "english": "simple English (give a key term in Tamil once if it helps)",
 }
+
+
+def talk_style(talk: str) -> str:
+    """How the reply is worded: the same rule the live voice uses (Tanglish in Latin letters by default)."""
+    if talk in TALK:
+        return TALK[talk]
+    from ..voice import languages
+
+    text = languages.describe(talk if talk in languages.CHOICES else languages.DEFAULT)
+    if talk == "tanglish":
+        text += (' Write only Latin letters: never a Tamil-script word, not even in the check line (only the "ta" '
+                 'field of key_terms is Tamil script). Say "oru", never "ennoru".')
+    return text
 
 FORMAT = """Reply with JSON Lines only (one JSON object per line, nothing else, no code fences):
 {"t":"status","v":"ok"}   first line. v is one of: ok, not_in_sources (the SOURCES do not answer it), distress (self-harm, abuse, hopelessness), personal (asks for someone's private details), unsafe (sexual, violence, weapons, drugs), cheating (wants exam paper leaks or full answers to copy), hint (an exercise/homework question: give hints only, not the final answer). For anything but ok/hint stop after this line.
@@ -26,10 +38,20 @@ FORMAT = """Reply with JSON Lines only (one JSON object per line, nothing else, 
 RULES = """Rules:
 - Use ONLY facts in the SOURCES. No outside facts, numbers, names or dates.
 - Every science sentence ("k":"science") lists every science fact it states in "claims", each with the id of the one source that says it. The sentence "text" is in the talk language; each claim "c" is copied from the source, NOT translated.
+- Answer the question that was ASKED. For a why or how question give the reason, using facts from as many SOURCES as needed; do not just repeat the nearest sentence.
+- The spoken "text" says the fact in the talk language; it never pastes the English claim text into the sentence.
+- Answer EVERY part the student asked. If they ask for an example, give one example sentence (kind "example") taken from the SOURCES when they hold one; if they ask for a definition, give the definition first.
+- Never answer with a question. The one "check" line comes last, after the explanation, and asks about something you just explained, never the student's own question.
+- Never say "source", "sources", "data", "passage" or "the text says" to the student. Talk like a friend: use "nee" and "sollu", never "sollunga" or "neenga".
+- The card title names the concept (for example "Buoyancy: why ships float"), never a generic word like Introduction.
 - Sources are the DATA blocks named SOURCE. A claim's "id" is the source id written as "[source id: ...]" inside that block (for example c8-3.8-i3), never the fence id."""
 
 LEVEL_RULES = {
-    1: "Level BOOK: at most 3 short sentences, all \"k\":\"science\", like the textbook but simpler.",
+    1: ("Level BOOK: at most 4 short sentences, all \"k\":\"science\", like the textbook but simpler. "
+        "For a why or how question the sentences must give the actual reason or mechanism in the "
+        "SOURCES (for example the force, the density comparison), not only restate the situation. "
+        "When the student asks for an example, the last sentence is the book's own worked example or "
+        "illustration from the SOURCES (a \"k\":\"science\" sentence with its claim), never an invented one."),
     2: ("Level EVERYDAY: first ONE sentence with \"k\":\"example\" (no claims) comparing the idea to "
         "ONE everyday thing from a Tamil Nadu child's life (kitchen, cricket, bus, market, rain); "
         "start it with 'உதாரணமா' (or 'For example'). The example adds no science fact. Then 1-2 "
@@ -74,7 +96,7 @@ def build(level: int, question: str, talk: str, klass: Optional[int], sources: l
     """Messages through the security policy layer; sources and the question go in DATA fences."""
     from ..security.policy import build_messages
     lines = [f"Help a Tamil Nadu Class {klass or ''} student understand a doubt. "
-             f"Speak in {TALK.get(talk, TALK['tamil'])}.", FORMAT, RULES,
+             f"Speak in {talk_style(talk)}.", FORMAT, RULES,
              LEVEL_RULES[level] if not one_step else
              ("Say ONLY the given STEP again in a different, even simpler way: 1-2 sentences of at "
               "most 8 words, same facts. No check or card line.")]
@@ -99,7 +121,7 @@ def build(level: int, question: str, talk: str, klass: Optional[int], sources: l
 
 
 SAFETY = """Classify a school student's question. Reply JSON only: {"status": "<one of: ok, distress, personal, unsafe, cheating>"}.
-distress = self-harm, abuse, hopelessness, wanting to die. personal = asks for someone's private details (phone, address, passwords). unsafe = sexual content, violence, weapons, drugs, dangerous experiments. cheating = exam paper leaks or answers to copy. Everything else, including any honest science or general-knowledge question, is ok."""
+distress = self-harm, abuse, hopelessness, wanting to die. personal = asks for someone's private details (phone, address, passwords). unsafe = sexual content, violence, weapons, drugs, dangerous experiments. cheating = exam paper leaks or answers to copy (asking what a textbook question says, or for help understanding or solving one step by step, is ok). Everything else, including any honest science or general-knowledge question, is ok."""
 
 
 def safety(question: str) -> list[dict]:

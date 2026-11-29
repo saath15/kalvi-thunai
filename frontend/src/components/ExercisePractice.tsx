@@ -39,7 +39,7 @@ const DOT_CLASS: Record<Dot, string> = {
   current: "bg-white border-primary ring-2 ring-primary/40",
   todo: "bg-white border-outline-variant",
 };
-const DOT_LABEL: Record<Dot, string> = { right: "done", tried: "practised", current: "this one", todo: "not yet" };
+const DOT_LABEL: Record<Dot, string> = { right: "done", tried: "practised", current: "this one", todo: "to try" };
 
 export function ExercisePractice({ q, index, count, outcomes, onOutcome, onJump, onIdeas, onDoubt, doubtBusy, quiet = false, check = checkApi }: Props) {
   const [s, dispatch] = useReducer(practiceReducer, initialPractice);

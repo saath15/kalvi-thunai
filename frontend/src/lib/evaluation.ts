@@ -1,7 +1,7 @@
 // Evaluation prototype state (KT_EVALUATION=1 on the server): the 18+ gate, the banner text and
 // the demo family. Fetched once and shared; the server enforces every rule on its side too.
 import { useEffect, useState } from "react";
-import { request, type Me, type ProfileCard } from "@/lib/api";
+import { request } from "@/lib/api";
 
 export interface EvaluationStatus {
   enabled: boolean;
@@ -38,11 +38,4 @@ export const evaluationApi = {
     await request<{ ok: boolean }>("/api/evaluation/adult", { method: "POST", body: { confirm: true } });
     return loadEvaluation(true);
   },
-  demoFamily: () =>
-    request<{ profiles: ProfileCard[]; parent_pin: string; sample_data: boolean }>("/api/evaluation/demo-family", {
-      method: "POST",
-      body: {},
-    }),
-  demoLogin: (profile_id: string | number) =>
-    request<Me>("/api/evaluation/demo-login", { method: "POST", body: { profile_id } }),
 };

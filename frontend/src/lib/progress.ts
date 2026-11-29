@@ -98,7 +98,7 @@ export interface Badge { id: string; label: string; labelTa: string; earned: boo
 export function badges(report: Report | null, progress: Progress | null): Badge[] {
   const { xp } = xpOf(progress);
   return [
-    { id: "first", label: "First lesson", labelTa: "முதல் பாடம்", earned: (report?.sessions ?? 0) > 0 || (report?.topics_taught.length ?? 0) > 0 },
+    { id: "first", label: "First talk", labelTa: "முதல் பேச்சு", earned: (report?.sessions ?? 0) > 0 || (report?.topics_taught.length ?? 0) > 0 },
     { id: "green", label: "First green leaf", labelTa: "முதல் பச்சை இலை", earned: xp >= 1 },
     { id: "streak3", label: "3-day streak", labelTa: "3 நாள் தொடர்", earned: (report?.streak_days ?? 0) >= 3 },
     { id: "gap", label: "Fixed a basic", labelTa: "அடிப்படை சரி", earned: (report?.gaps.fixed ?? 0) > 0 },

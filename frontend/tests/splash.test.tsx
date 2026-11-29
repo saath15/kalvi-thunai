@@ -1,11 +1,13 @@
 import { act, cleanup, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { LaunchGate, resetLaunch, SPLASH_MIN_MS } from "../src/screens/Splash";
+import { setStoredDisplay } from "../src/i18n";
 
 describe("launch splash", () => {
   beforeEach(() => {
     vi.useFakeTimers();
     resetLaunch();
+    setStoredDisplay("en"); // the EN | Tamil | Tanglish switch on the splash
   });
   afterEach(() => {
     cleanup();
@@ -17,6 +19,7 @@ describe("launch splash", () => {
     expect(screen.getByRole("status", { name: /starting/i })).toBeTruthy();
     expect(screen.getByText("Kalvi Thunai")).toBeTruthy();
     expect(screen.getByText("Your study friend that listens")).toBeTruthy();
+    expect(screen.getByRole("radio", { name: "EN" }).getAttribute("aria-checked")).toBe("true");
     act(() => { vi.advanceTimersByTime(SPLASH_MIN_MS - 50); });
     expect(screen.queryByText("the app")).toBeNull();
     act(() => { vi.advanceTimersByTime(100); });

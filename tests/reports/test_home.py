@@ -36,7 +36,7 @@ def test_a_new_student_sees_start_here_and_zeroes(student):
     science = subjects["science"]
     assert science["available"] and science["units_total"] == 23 and science["recent"] == []
     assert [u["unit_no"] for u in science["start_here"]] == [1, 2] and science["start_here"][0]["topic_id"]
-    assert subjects["maths"]["available"] is False and subjects["maths"]["start_here"] == []
+    assert subjects["maths"]["available"] is True  # every subject has its book now
     got = client.get("/api/progress/charts").json()
     assert len(got["week"]) == 7 and got["week"][-1]["is_today"] and got["week_minutes_total"] == 0
     assert got["mastery"] == {"strong": 0, "getting_there": 0, "needs_practice": 0}

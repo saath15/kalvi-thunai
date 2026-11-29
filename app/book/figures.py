@@ -10,6 +10,7 @@ printed page. Local only and git-ignored, like every other full-book artefact.
 from __future__ import annotations
 
 import io
+import functools
 import json
 from collections import Counter
 from pathlib import Path
@@ -149,7 +150,28 @@ def figures_for(book_id: str, page: int, root: Path = FIGURES_DIR) -> list[dict]
     except (OSError, ValueError):
         return []
     return [{"page": f["page"], "n": f["n"], "file": f["file"]} for f in doc.get("figures", [])
-            if f["page"] == int(page)]
+            if f["page"] == int(page) and not is_code_square(Path(root) / book_id / str(f["file"]))]
+
+
+@functools.lru_cache(maxsize=20000)
+def is_code_square(path: Path) -> bool:
+    """A QR code (the books print one on many pages): square, black and white only, a lot of both.
+    It is not a figure a student can learn from, so it is never shown as one."""
+    try:
+        from PIL import Image
+
+        with Image.open(path) as image:
+            width, height = image.size
+            if not 0.8 <= width / max(1, height) <= 1.25:
+                return False
+            small = image.convert("RGB").resize((96, 96), Image.NEAREST)
+            pixels = list(small.getdata())  # 9,216 pixels
+    except Exception:  # noqa: BLE001 - an unreadable file is left to the file route to refuse
+        return False
+    grey = sum(1 for r, g, b in pixels if max(r, g, b) - min(r, g, b) < 40) / len(pixels)
+    dark = sum(1 for r, g, b in pixels if r + g + b < 240) / len(pixels)
+    light = sum(1 for r, g, b in pixels if r + g + b > 600) / len(pixels)
+    return grey > 0.97 and dark + light > 0.7 and 0.28 <= dark <= 0.7 and light >= 0.2
 
 
 def figure_url(book_id: str, file: str) -> str:

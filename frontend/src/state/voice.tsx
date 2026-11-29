@@ -18,7 +18,7 @@ export interface VoiceState {
   level: number;
   /** The student is speaking right now (client VAD speech start, 0 ms; before any caption). */
   hearing?: boolean;
-  /** Talk was tapped and the speech service is not ready yet (until stt.ready). */
+  /** Talk was tapped and the speech service is still starting (until stt.ready). */
   connecting?: boolean;
   /** Server has no provider key, so voice features are off. */
   keyNotSet: boolean;
@@ -42,7 +42,9 @@ export interface VoiceState {
   /** Sound, mic and socket off at once (the student is leaving). */
   stopAll?(): void;
   /** Play a prefetched opening clip (hello, lesson, practice) at once; false when there is none. */
-  playClip?(name: "hello" | "lesson" | "practice"): boolean;
+  playClip?(name: "hello" | "practice"): boolean;
+  /** Open the live talk on a book topic the student tapped. */
+  talkAbout?(about: Record<string, unknown>): void;
   /** Play a recorded reply (WAV or Ogg) through the app's one audio player. */
   playRecorded?(data: ArrayBuffer): Promise<void>;
 }
@@ -62,7 +64,7 @@ export function VoiceStateProvider({ value, children }: { value: VoiceState; chi
 /**
  * PLACEHOLDER, UI work only. No audio, no network. The mic button cycles the orb through its
  * states so the screens can be built and screenshotted before the voice client merges.
- * `ready` is false, so screens show their "voice coming soon" state where it matters.
+ * `ready` is false, so screens offer typing where it matters.
  */
 export function PlaceholderVoiceProvider({ children, keyNotSet = false }: { children: ReactNode; keyNotSet?: boolean }) {
   // ?orb=speaking starts the placeholder in that state (for screenshots of each state).

@@ -9,7 +9,7 @@ import { motion } from "motion/react";
 import { BarChart3, Flame, Play, Table2 } from "lucide-react";
 import { cn } from "@/components/ui/utils";
 import { EmptyPicture } from "@/components/visuals";
-import { ideasN } from "@/lib/text";
+import { ideasN, plural } from "@/lib/text";
 import {
   BUCKETS, bucketLabel, growthIsEmpty, growthSentence, ideaRows, ideasIsEmpty, ideasSentence, masteryParts, masterySentence, masteryTotal, reviseBucket,
   subjectColor, subjectName, weekIsEmpty, weekLabel, weekSentence, type Bucket, type Charts, type Lang, type Mastery, type SubjectIdeas, type WeekGrowth,
@@ -23,7 +23,7 @@ function Frame({ title, sentence, empty, emptyAction, extra, table, children, la
   return (
     <figure data-chart={title} className="@container m-0 flex min-w-0 flex-col gap-1.5">
       <header className="flex items-center gap-1.5">
-        <h3 className="min-w-0 flex-1 text-[14px] font-bold leading-tight">{title}</h3>
+        <h3 className="min-w-0 flex-1 break-normal text-[14px] font-bold leading-tight">{title}</h3>
         {extra}
         {!empty && (
           <button type="button" onClick={() => setNumbers((x) => !x)} aria-pressed={numbers} aria-label={numbers ? "Show as chart" : "Show as numbers"} title={numbers ? "Show as chart" : "Show as numbers"} className="grid size-8 shrink-0 place-items-center rounded-full text-primary hover:bg-surface-mid">
@@ -73,7 +73,7 @@ function NumTable({ head, rows }: { head: [string, string]; rows: [string, strin
 const startLink = (
   <Link to="/app/lessons" className="inline-flex min-h-8 items-center gap-1 rounded-full bg-primary px-3 text-[12px] font-semibold text-white">
     <Play className="size-3.5" aria-hidden />
-    Start a lesson
+    Ask about a topic
   </Link>
 );
 
@@ -90,7 +90,7 @@ export function WeekChart({ c, lang }: { c: Pick<Charts, "week" | "week_minutes_
       sentence={sentence}
       empty={weekIsEmpty(c)}
       emptyAction={startLink}
-      extra={<span className="inline-flex items-center gap-1 rounded-full bg-amber-container px-2 py-0.5 text-[12px] font-bold text-on-amber-container" title="Days in a row"><Flame className="size-3.5" aria-hidden />{c.streak || 0} day streak</span>}
+      extra={<span className="inline-flex items-center gap-1 rounded-full bg-amber-container px-2 py-0.5 text-[12px] font-bold text-on-amber-container" title={`${plural(c.streak || 0, "day")} in a row`}><Flame className="size-3.5" aria-hidden />{c.streak || 0}<span className="hidden @[13rem]:inline"> day streak</span><span className="sr-only @[13rem]:hidden"> day streak</span></span>}
       table={
         <table className="w-full table-fixed border-collapse text-center text-[13px]">
           <caption className="sr-only">Minutes studied each day</caption>
@@ -193,7 +193,7 @@ export function MasteryDonut({ m, lang }: { m: Mastery; lang: Lang }) {
       table={<NumTable head={["How well", "Ideas"]} rows={BUCKETS.map((b) => [bucketLabel(b.id, "english"), m?.[b.id] || 0])} />}
     >
       <div className="flex items-center gap-2">
-        <svg viewBox="0 0 112 112" className="block size-[92px] shrink-0">
+        <svg viewBox="0 0 112 112" className="mx-auto block size-[84px] shrink-0 @[14rem]:mx-0 @[14rem]:size-[92px]">
           <motion.g {...grow}>
             {slices.map((s) => {
               const a0 = a, a1 = a + (2 * Math.PI * s.v) / total;
@@ -211,10 +211,11 @@ export function MasteryDonut({ m, lang }: { m: Mastery; lang: Lang }) {
           <text x={C} y={C + 4} textAnchor="middle" fontSize="20" fontWeight="800" fill="#1b2a1c" aria-hidden>{total}</text>
           <text x={C} y={C + 20} textAnchor="middle" fontSize="11" fontWeight="600" fill="#5b6657" aria-hidden>{total === 1 ? "idea" : "ideas"}</text>
         </svg>
-        <ul className="m-0 flex min-w-0 flex-1 list-none flex-col gap-0.5 p-0">
+        {/* Narrow (1024 laptops): no legend; the slices carry their numbers and open Revise, the sentence names them. */}
+        <ul className="m-0 hidden min-w-0 flex-1 list-none flex-col gap-0.5 p-0 @[14rem]:flex">
           {BUCKETS.map((b) => (
             <li key={b.id}>
-              <Link to={reviseHref(b.id)} className="flex min-h-8 w-full items-center gap-1.5 rounded-xl px-1.5 text-left text-[13px] hover:bg-surface-mid" aria-label={`${bucketLabel(b.id, "english")}: ${ideasN(m?.[b.id] || 0)}. Revise them`}>
+              <Link to={reviseHref(b.id)} className="flex min-h-8 w-full items-center gap-1 rounded-xl px-1 text-left text-[12px] hover:bg-surface-mid @[14rem]:gap-1.5 @[14rem]:px-1.5 @[14rem]:text-[13px]" aria-label={`${bucketLabel(b.id, "english")}: ${ideasN(m?.[b.id] || 0)}. Revise them`}>
                 <svg viewBox="0 0 10 10" className="size-3 shrink-0" aria-hidden><circle cx={5} cy={5} r={5} fill={b.color} /></svg>
                 <span className={cn("min-w-0 flex-1 font-semibold leading-tight", lang === "tamil" && "ta")}>{bucketLabel(b.id, lang)}</span>
                 <b className="tabular-nums">{m?.[b.id] || 0}</b>

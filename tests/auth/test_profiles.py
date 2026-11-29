@@ -77,7 +77,7 @@ def test_duplicate_username_is_case_insensitive(client, family):
     assert body["suggestions"] and "meena" not in body["suggestions"]
 
 
-def test_cbse_is_coming_soon(client):
+def test_cbse_sign_up_is_declined(client):
     res = client.post("/api/profiles", json=class6(board="CBSE"), headers=ORIGIN)
     assert res.status_code == 422
     assert res.json()["error"] == "board_coming_soon"
@@ -125,3 +125,20 @@ def test_username_suggestions(client, family):
 
 def test_family_status(client):
     assert client.get("/api/family").json() == {"has_parent_pin": False, "profile_count": 0}
+
+
+def test_the_book_medium_decides_the_talk_language_until_one_is_chosen(client):
+    short = {"display_name": "Selvi", "class": 8, "medium": "tamil", "username": "selvi8",
+             "credential_type": "password", "secret": "selvi-pass-8", "parent_consent": True}
+    me = client.post("/api/profiles", json=short, headers=ORIGIN).json()
+    assert (me["medium"], me["talk_language"]) == ("tamil", "tamil")
+    me = client.patch("/api/me", json={"medium": "english"}, headers=ORIGIN).json()
+    assert me["talk_language"] == "english"  # nothing else was chosen: it follows the medium
+    me = client.patch("/api/me", json={"talk_language": "tanglish"}, headers=ORIGIN).json()
+    me = client.patch("/api/me", json={"medium": "tamil"}, headers=ORIGIN).json()
+    assert me["talk_language"] == "tanglish"  # a chosen language stays
+    other = client.post("/api/profiles", json={**short, "username": "ravi8", "display_name": "Ravi",
+                                               "medium": "english"}, headers=ORIGIN)
+    assert other.status_code in (201, 403)
+    if other.status_code == 201:
+        assert other.json()["talk_language"] == "english"

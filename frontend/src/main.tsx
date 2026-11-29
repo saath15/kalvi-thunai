@@ -9,6 +9,8 @@ import App from "./App";
 import { SessionProvider } from "./state/session";
 import { VoiceRoot } from "./state/VoiceRoot";
 import "./index.css";
+import "./theme-dark.css";
+import { startTheme } from "./lib/theme";
 import { applyLook } from "./screens/Settings";
 
 applyLook();
@@ -18,6 +20,8 @@ applyLook();
 const meta = document.querySelector<HTMLMetaElement>('meta[name="csp-nonce"]')?.content;
 const nonce = meta && !meta.startsWith("__") ? meta : undefined;
 if (nonce) setNonce(nonce);
+
+startTheme(); // the stored choice before the first paint
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

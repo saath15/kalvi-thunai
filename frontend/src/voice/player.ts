@@ -33,8 +33,9 @@ export class PcmPlayer {
 
   begin(id: string, sampleRate: number): void {
     this.unlock();
-    if (this.id !== id) {
+    if (this.id !== id && !(this.id?.startsWith("rec-") && !id.startsWith("rec-"))) {
       // The newest line wins: the previous one may still be sounding after its stream ended.
+      // A recorded opening line is different: the first real line plays right after it.
       this.silence();
       this.playing = false; // so onStart fires again for this line
     }

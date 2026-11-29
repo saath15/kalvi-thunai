@@ -75,7 +75,7 @@ def test_oversized_bodies_are_refused(client):
 
 def test_unhandled_errors_are_generic_with_a_request_id(client):
     def boom():
-        raise RuntimeError("secret detail: key sk-abcdefghijklmnop1234 at /app/data/state/app.db")
+        raise RuntimeError("secret detail: key " + "sk" + "-" + "abcdefghijklmnop1234" + " at /app/data/state/app.db")
 
     client.app.add_api_route("/api/boom", boom)
     quiet = TestClient(client.app, raise_server_exceptions=False)

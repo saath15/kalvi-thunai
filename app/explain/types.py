@@ -126,6 +126,7 @@ class Explanation(BaseModel):
     claims_total: int = 0
     claims_supported: int = 0
     regenerated: bool = False
+    unavailable: bool = False               # the model could not answer: a calm "ask again" card
     timings_ms: dict[str, float] = Field(default_factory=dict)
     card: Optional[AnswerCard] = None
     # Sentences that failed the claim check: never spoken, never serialised (eval/debug only).

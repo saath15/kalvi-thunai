@@ -103,7 +103,7 @@ def render(report: dict) -> str:
         ("Topic", lambda t: _two(t["title_en"], t["title_ta"])), ("Page", lambda t: _page(t["page"])),
         ("Why", lambda t: {"revisit_due": "Revisit due / திருப்பிப் பார்க்கும் நேரம்",
                            "practice": "A little more practice / இன்னும் கொஞ்சம் பயிற்சி",
-                           "new": "Next new lesson / அடுத்த புதிய பாடம்"}[t["reason"]])])
+                           "new": "Next new topic / அடுத்த புதிய தலைப்பு"}[t["reason"]])])
     tips = ("<ul>" + "".join(f"<li>{_two(t['en'], t['ta'])}</li>" for t in report["tips"]) + "</ul>"
             if report["tips"] else '<p class="empty">Keep going! / தொடருங்கள்!</p>')
     return f"""<!doctype html>
@@ -120,7 +120,7 @@ def render(report: dict) -> str:
 <div class="stats">{stat_html}</div>
 <h2>Topics studied / படித்த பாடங்கள்</h2>{topics}
 <h2>Ideas to practise / பயிற்சி செய்ய வேண்டிய கருத்துகள்</h2>{weakest}
-<h2>Earlier lessons it builds on / அடிப்படைப் பாடங்கள்</h2>{gaps}
+<h2>Earlier topics it builds on / அடிப்படைத் தலைப்புகள்</h2>{gaps}
 <h2>How to improve / மேம்படுத்த வழிகள்</h2>{tips}
 <h2>Next to study / அடுத்து படிக்க</h2>{nxt}
 <p class="foot">Kalvi Thunai · pages are the printed page numbers of the textbook.</p>

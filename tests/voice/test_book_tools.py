@@ -84,9 +84,10 @@ def test_only_their_own_class_and_below(settings):
     assert "higher" in nine.open_unit(1, klass=10)["note"]
     six = tools_for(settings, klass=6, books=False)
     assert "higher" in six.list_units(klass=9)["note"]
-    assert six.list_units()["count"] == 7
-    ten = tools_for(settings, klass=10, books=False)  # no class 10 book: the nearest below, said plainly
-    assert ten.list_units()["class"] == 9 and "no class 10 book" in ten.book_map()
+    terms = six.list_units()  # the three term books of class 6, in order
+    assert terms["class"] == 6 and terms["count"] == len(six.tree.units(6, "en", "science")) > 7
+    ten = tools_for(settings, klass=10, books=False)  # class 10 has its own book now
+    assert ten.list_units()["class"] == 10 and "no class 10 book" not in ten.book_map()
 
 
 def test_a_missing_unit_returns_the_real_list(settings):

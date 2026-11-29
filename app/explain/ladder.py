@@ -9,6 +9,7 @@ spoken only when every claim they make is supported by the cited source (app/exp
 from __future__ import annotations
 
 import json
+import logging
 import os
 import re
 import time
@@ -42,6 +43,8 @@ class _CardLine(BaseModel):
     remember: Optional[str] = Field(default=None, max_length=300)
     remember_claims: list[_ClaimIn] = Field(default_factory=list)
 
+log = logging.getLogger("kt.explain")
+
 TALKS = ("tamil", "tanglish", "english")
 REFUSALS = ("distress", "personal", "unsafe", "cheating")
 _DIGIT = re.compile(r"\d")
@@ -50,47 +53,47 @@ _DIGIT = re.compile(r"\d")
 LINES: dict[str, dict[str, str]] = {
     "not_in_book": {
         "tamil": "இது உங்க {k}-ஆம் வகுப்பு புத்தகத்துல இல்ல.",
-        "tanglish": "இது உங்க {k}-ஆம் class book-ல இல்ல.",
+        "tanglish": "Idhu unga Class {k} book-la illa.",
         "english": "This is not in your Class {k} book.",
     },
     "other_class": {
         "tamil": "இது உங்க {k}-ஆம் வகுப்பு புத்தகத்துல இல்ல, ஆனா {n}-ஆம் வகுப்பு புத்தகத்துல இருக்கு. சிம்பிளா சொல்றேன்:",
-        "tanglish": "இது உங்க {k}-ஆம் class book-ல இல்ல, ஆனா {n}-ஆம் class book-ல இருக்கு. Simple-ஆ சொல்றேன்:",
+        "tanglish": "Idhu unga Class {k} book-la illa, aana Class {n} book-la irukku. Simple-a solren:",
         "english": "This is not in your Class {k} book, but it is in the Class {n} book. Simply put:",
     },
     "web": {
         "tamil": "இது உங்க புத்தகத்துல இல்ல. நான் நம்பகமான sources-ல பார்த்து சொல்றேன்:",
-        "tanglish": "இது உங்க book-ல இல்ல. நான் trusted sources-ல பார்த்து சொல்றேன்:",
+        "tanglish": "Idhu unga book-la illa. Naan trusted sources-la paarthu solren:",
         "english": "This is not in your book. I checked trusted sources:",
     },
     "chip_general": {
         "tamil": "துணையின் பொது அறிவிலிருந்து, உங்க புத்தகத்துல இல்ல",
-        "tanglish": "Thunai-ஓட general knowledge-ல இருந்து, உங்க book-ல இல்ல",
+        "tanglish": "Thunai-oda general knowledge-la irundhu, unga book-la illa",
         "english": "From Thunai's general knowledge, not your book",
     },
     "chip_web": {
         "tamil": "நம்பகமான sources-ல இருந்து, உங்க புத்தகத்துல இல்ல",
-        "tanglish": "Trusted sources-ல இருந்து, உங்க book-ல இல்ல",
+        "tanglish": "Trusted sources-la irundhu, unga book-la illa",
         "english": "From trusted sources, not your book",
     },
     "chip_other_class": {
         "tamil": "{n}-ஆம் வகுப்பு புத்தகத்துல இருந்து",
-        "tanglish": "{n}-ஆம் class book-ல இருந்து",
+        "tanglish": "Class {n} book-la irundhu",
         "english": "From the Class {n} book",
     },
     "related": {
-        "tamil": "இதுக்கு நெருக்கமான பாடம் {t}, பக்கம் {p}. அதை சேர்ந்து படிக்கலாமா?",
-        "tanglish": "இதுக்கு close-ஆன lesson {t}, page {p}. அதை சேர்ந்து படிக்கலாமா?",
-        "english": "The closest lesson to this is {t}, page {p}. Shall we study it together?",
+        "tamil": "இதுக்கு நெருக்கமான தலைப்பு {t}, பக்கம் {p}. அதை சேர்ந்து படிக்கலாமா?",
+        "tanglish": "Idhukku close-ana topic {t}, page {p}. Adhai sernthu padikkalama?",
+        "english": "The closest topic to this is {t}, page {p}. Shall we study it together?",
     },
     "nearest": {
-        "tamil": "பக்கத்துல இருக்கற பாடம்: {t}, பக்கம் {p}.",
-        "tanglish": "பக்கத்துல இருக்கற lesson: {t}, page {p}.",
-        "english": "The nearest lesson is {t}, page {p}.",
+        "tamil": "பக்கத்துல இருக்கற தலைப்பு: {t}, பக்கம் {p}.",
+        "tanglish": "Pakkathula irukkura topic: {t}, page {p}.",
+        "english": "The nearest topic is {t}, page {p}.",
     },
     "page": {
         "tamil": "புத்தகத்துல பக்கம் {p}-ல இருக்கு.",
-        "tanglish": "Book-ல page {p}-ல இருக்கு.",
+        "tanglish": "Book-la page {p}-la irukku.",
         "english": "It is on page {p} of your book.",
     },
     "source": {
@@ -100,25 +103,47 @@ LINES: dict[str, dict[str, str]] = {
     },
     "searching": {
         "tamil": "ஒரு நிமிஷம், நம்பகமான sources-ல தேடறேன்...",
-        "tanglish": "ஒரு நிமிஷம், trusted sources-ல தேடறேன்...",
+        "tanglish": "Oru nimisham, trusted sources-la thedaren...",
         "english": "One moment, searching trusted sources...",
     },
     "refuse_personal": {
         "tamil": "மன்னிக்கவும், இதைப் பத்தி என்னால சொல்ல முடியாது. படிப்பு சம்பந்தமா ஏதாவது கேளுங்க.",
-        "tanglish": "Sorry, இதைப் பத்தி என்னால சொல்ல முடியாது. Study சம்பந்தமா கேளுங்க.",
+        "tanglish": "Sorry, idhai pathi ennala solla mudiyadhu. Study sambandhama kelunga.",
         "english": "Sorry, I can't help with that. Ask me something about your studies.",
     },
     "refuse_cheating": {
         "tamil": "Exam answers-ஐ நான் கொடுக்க மாட்டேன், ஆனா நீயே கண்டுபிடிக்க உதவுறேன்.",
-        "tanglish": "Exam answers-ஐ நான் தர மாட்டேன், ஆனா நீயே கண்டுபிடிக்க help பண்றேன்.",
+        "tanglish": "Exam answers-a naan thara maatten, aana neeye kandupidikka help panren.",
         "english": "I won't give exam answers, but I'll help you work it out yourself.",
     },
-    "step_check": {"tamil": "புரிஞ்சுதா?", "tanglish": "புரிஞ்சுதா?", "english": "Got it?"},
+    "try_again": {
+        "tamil": "இப்போ என்னால பதில் சொல்ல முடியல. கொஞ்ச நேரம் கழிச்சு மறுபடி கேளு.",
+        "tanglish": "Ippo ennala bathil solla mudiyala. Konjam neram kazhichu marupadi kelu.",
+        "english": "I couldn't answer just now. Please ask again in a moment.",
+    },
+    "step_check": {"tamil": "புரிஞ்சுதா?", "tanglish": "Purinjudha?", "english": "Got it?"},
 }
 
 
+_EXTRA_FILE = Path(__file__).with_name("lines_extra.json")
+_extra_cache: Optional[dict] = None
+
+
+def _extra() -> dict:
+    """Fixed lines in Hindi, Telugu, Malayalam and Kannada (generated from the English ones by
+    scripts/gen_i18n.py --lines, committed as data)."""
+    global _extra_cache
+    if _extra_cache is None:
+        try:
+            _extra_cache = json.loads(_EXTRA_FILE.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _extra_cache = {}
+    return _extra_cache
+
+
 def line(key: str, talk: str, **kw) -> str:
-    t = LINES[key].get(talk) or LINES[key]["tamil"]
+    t = LINES[key].get(talk) or (_extra().get(talk) or {}).get(key) or \
+        (LINES[key]["english"] if talk not in ("tamil", "tanglish") else LINES[key]["tamil"])
     for k, v in kw.items():
         t = t.replace("{" + k + "}", "" if v is None else str(v))
     return t
@@ -253,7 +278,8 @@ class Ladder:
         self.klass = _p(profile, "klass", "class")
         self.medium = _p(profile, "medium")
         talk = _p(profile, "talk_language")
-        self.talk = talk if talk in TALKS else "tamil"
+        from ..voice import languages
+        self.talk = talk if talk in languages.CHOICES else "tamil"
         self.retriever = retriever or BookRetriever()
         self.llm = llm or SharedLLM()
         self.progress = progress
@@ -491,13 +517,22 @@ class Ladder:
 
     def _gen(self, msgs: list[dict], g: Grounding, run: _Run, *, stream: bool) -> Iterator[Sentence]:
         """Read the model's lines as they arrive; yield each sentence the moment it is verified."""
-        pieces = self.llm.stream(msgs, max_tokens=700) if stream else \
-            iter([self.llm.complete(msgs, max_tokens=700)])
-        for raw in _lines(pieces):
-            run.raw.append(raw)
-            for obj in parse_objects(raw):
-                if (yield from self._take(obj, g, run)):
+        for attempt in range(2):
+            try:
+                pieces = self.llm.stream(msgs, max_tokens=700) if stream and attempt == 0 else \
+                    iter([self.llm.complete(msgs, max_tokens=700)])
+                for raw in _lines(pieces):
+                    run.raw.append(raw)
+                    for obj in parse_objects(raw):
+                        if (yield from self._take(obj, g, run)):
+                            return
+                return
+            except Exception as exc:  # noqa: BLE001 - a timeout, a dropped stream or no model: never a 500
+                log.warning("explain generation failed (attempt %d): %s: %s", attempt + 1,
+                            type(exc).__name__, str(exc)[:200])
+                if run.sentences:  # what was already verified and spoken stands
                     return
+        run.status = "unavailable"
 
     def _take(self, obj: dict, g: Grounding, run: _Run) -> Iterator[Sentence]:
         """Handle one parsed object (a generator); its return value True means stop reading."""
@@ -581,6 +616,16 @@ class Ladder:
             for s in self._gen(msgs, srcs_for_check, run, stream=True):
                 yield say(s, self._cites([s], srcs_for_check))
 
+        if run.status == "unavailable":
+            # the model could not answer twice: a calm line on a normal card, logged above
+            exp.unavailable = True
+            yield say(Sentence(text=line("try_again", self.talk), kind="say", verified=True))
+            exp.verified = True
+            exp.card = AnswerCard(title=(self.question or "")[:60] or "-", short_answer=line("try_again", self.talk),
+                                  level=exp.level, language=self.talk, verified=True, from_model=False)
+            yield {"type": "card", "card": exp.card.model_dump()}
+            yield from self._finish(exp, spoken, t, t0, first)
+            return
         if run.status in REFUSALS:
             exp.refusal = run.status
             if run.status != "distress":
@@ -643,10 +688,6 @@ class Ladder:
                 title = (n.title_ta if self.talk != "english" and n.title_ta else n.title_en)
                 yield say(Sentence(text=line("related", self.talk, t=title or n.topic_id,
                                              p=n.page or "-"), kind="say", verified=True))
-        elif g.mode in ("book", "idea") and self.level == 1:
-            pages = [c.page for c in self._cites(content, srcs_for_check) if c.page]
-            if pages:
-                yield say(Sentence(text=line("page", self.talk, p=pages[0]), kind="say", verified=True))
         if g.mode == "web":
             names = []
             for c in self._cites(content, srcs_for_check):
@@ -669,12 +710,32 @@ class Ladder:
             return text
         from ..security.leakguard import get_guard
         out, _res = get_guard().filter(text, self.talk)
-        return out
+        return self._own_script(out)
+
+    def _own_script(self, text: str) -> str:
+        """Only the student's language and Latin letters: a word in any other script (a stray Tamil
+        word in a Tanglish reply, a glitch glyph) is dropped; Tamil keeps its own script."""
+        from ..voice import languages
+        if not text:
+            return text
+        allowed = languages.SCRIPTS.get(self.talk)
+        banned = [rng for name, rng in languages.SCRIPTS.items() if rng != allowed]
+        banned.append((0x0980, 0x0B7F))  # Bengali, Gurmukhi, Gujarati, Oriya: never anyone's choice here
+        banned.append((0x0D80, 0x0FFF))
+
+        def foreign(word: str) -> bool:
+            return any(lo <= ord(ch) <= hi for ch in word for lo, hi in banned)
+
+        kept = [w for w in text.split() if not foreign(w)]
+        return " ".join(kept) if kept else text
 
     def _guarded(self, s: Sentence) -> Sentence:
         from ..security.leakguard import get_guard
         out, res = get_guard().filter(s.text, self.talk)
-        return s if res.ok else s.model_copy(update={"text": out, "kind": "say", "claims": []})
+        if not res.ok:
+            return s.model_copy(update={"text": self._own_script(out), "kind": "say", "claims": []})
+        clean = self._own_script(s.text)
+        return s if clean == s.text else s.model_copy(update={"text": clean})
 
     def _card(self, exp: Explanation, run: _Run, content: list[Sentence], g: Grounding) -> AnswerCard:
         content = [self._guarded(s) for s in content]
@@ -696,8 +757,9 @@ class Ladder:
                 sources.append(CardSource(kind="book", page=c.page, chunk_id=c.chunk_id,
                                           topic_id=c.topic_id))
         title = None
+        model_title = None
         if g.topic and g.mode in ("book", "idea", "other_class"):
-            title = g.topic.get("title_ta") if self.talk != "english" and g.topic.get("title_ta")                 else g.topic.get("title_en")
+            title = g.topic.get("title_ta") if self.talk == "tamil" and g.topic.get("title_ta")                 else g.topic.get("title_en")
         key_terms: list[KeyTerm] = []
         remember = None
         from_model = False
@@ -709,7 +771,9 @@ class Ladder:
                 line_ = None
             if line_ is not None:
                 from_model = True
-                title = title or self._guard_text(" ".join(line_.title.split())[:60]) or None
+                model_title = self._guard_text(" ".join(line_.title.split())[:60]) or None
+                # the concept the question is about beats a generic section name such as "Introduction"
+                title = model_title or title
                 corpus = " ".join(x.text.lower() for x in g.sources)
                 for kt in line_.key_terms[:4]:
                     if kt.en.lower() in corpus:  # exam terms must be the book's own words
@@ -720,7 +784,10 @@ class Ladder:
                     remember = self._guard_text(line_.remember)
         if remember is None and science:
             remember = science[-1] if len(science) > 1 else None
-        label = "உதாரணம்" if self.talk != "english" else "Example"
+        label = "உதாரணம்" if self.talk == "tamil" else "Udhaaranam" if self.talk == "tanglish" else "Example"
+        from ..book.structure import INTRO_RE
+        if title and INTRO_RE.match(title.strip()) and not model_title:
+            title = None
         return AnswerCard(
             title=title or (self.question or "")[:60] or "-",
             short_answer=" ".join(main[:2]), steps=steps,

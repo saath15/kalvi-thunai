@@ -25,7 +25,7 @@
     "heat capacity",
     "thermal capacity"
    ],
-   "evidence": "But, heat capacity is the heat required to raise the temperature of the entire mass of the body by 1°C.",
+   "evidence": "But, heat capacity is the heat required to raise the temperature of the entire mass of the body by 1^°C.",
    "chunk_id": "en-c9-7.5-01",
    "page": 85,
    "evidence_score": 80.4
@@ -38,7 +38,7 @@
    "terms": [
     "heat capacity"
    ],
-   "evidence": "Thus, heat capacity or thermal capacity is defined as the amount of heat energy required to raise the temperature of a body by 1°C.",
+   "evidence": "Thus, heat capacity or thermal capacity is defined as the amount of heat energy required to raise the temperature of a body by 1^°C.",
    "chunk_id": "en-c9-7.5-01",
    "page": 85,
    "evidence_score": 65.3

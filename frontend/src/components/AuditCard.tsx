@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { KeyRound, Lock, RefreshCw, ShieldCheck } from "lucide-react";
 import { api, describeError, type AuditEvent } from "@/lib/api";
+import { useT } from "@/i18n";
 
 const LABELS: Record<string, { en: string; ta: string; tone: "calm" | "ok" | "note" }> = {
   parent_pin_failed: { en: "Parent PIN typed wrong", ta: "பெற்றோர் PIN தவறாக உள்ளிடப்பட்டது", tone: "note" },
@@ -30,6 +31,7 @@ export function relativeTime(iso: string, now = Date.now()): string {
 }
 
 export function AuditCard() {
+  const { d } = useT();
   const [events, setEvents] = useState<AuditEvent[] | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const load = async () => {
@@ -53,7 +55,7 @@ export function AuditCard() {
         </button>
       </div>
       <p className="m-0 px-4 pb-2 text-[13px] text-ink-2">Wrong parent PIN and admin sign-in tries on this device. Small slips are normal.</p>
-      {err && <p className="m-0 px-4 pb-4 text-sm text-ink-2">Could not load: {err}</p>}
+      {err && <p className="m-0 px-4 pb-4 text-sm text-ink-2">{err}</p>}
       {events === null && !err && <div className="mx-4 mb-4 h-12 animate-pulse rounded-2xl bg-surface-mid" />}
       {events && shown.length === 0 && (
         <div className="flex items-center gap-3 px-4 pb-4">
@@ -62,7 +64,7 @@ export function AuditCard() {
           </span>
           <span>
             <b className="block">No failed attempts</b>
-            <span className="ta block text-[15px] text-ink-2" lang="ta">தவறான முயற்சிகள் எதுவும் இல்லை</span>
+            {d === "ta" && <span className="ta block text-[15px] text-ink-2" lang="ta">தவறான முயற்சிகள் எதுவும் இல்லை</span>}
           </span>
         </div>
       )}
@@ -81,7 +83,7 @@ export function AuditCard() {
                     {l.en}
                     {e.count && e.count > 1 ? ` · ${e.count} times` : ""}
                   </b>
-                  {l.ta && <span className="ta block text-[14px] text-ink-2" lang="ta">{l.ta}</span>}
+                  {d === "ta" && l.ta && <span className="ta block text-[14px] text-ink-2" lang="ta">{l.ta}</span>}
                   <span className="block text-[13px] text-ink-2">
                     {relativeTime(e.ts)}
                     {e.subject ? ` · ${e.subject}` : ""}

@@ -36,6 +36,26 @@ const PAIRS = [
   ["white icon on lightest avatar gradient stop (sun)", "#ffffff", "#9a6200", 3.0],
 ];
 
+// the dark theme (src/theme-dark.css)
+PAIRS.push(
+  ["dark: body text on surface", "#e2e7dc", "#0f140e", 4.5],
+  ["dark: body text on card", "#e2e7dc", "#19201a", 4.5],
+  ["dark: secondary text on surface", "#c2cabd", "#0f140e", 4.5],
+  ["dark: secondary text on card", "#c2cabd", "#19201a", 4.5],
+  ["dark: secondary text on surface-mid", "#c2cabd", "#222a20", 4.5],
+  ["dark: green text on card", "#93db8d", "#19201a", 4.5],
+  ["dark: white on primary button", "#ffffff", "#2e7d32", 4.5],
+  ["dark: on-primary-container", "#c3f5bd", "#1d5122", 4.5],
+  ["dark: on-secondary-container", "#d8ebd2", "#354a33", 4.5],
+  ["dark: on-tertiary-container", "#c6f1f5", "#1d4a4e", 4.5],
+  ["dark: amber banner", "#ffdfbb", "#573800", 4.5],
+  ["dark: error text on card", "#ffb4ab", "#19201a", 4.5],
+  ["dark: on-error-container", "#ffdad6", "#7a1210", 4.5],
+  ["dark: white on destructive button", "#ffffff", "#b3261e", 4.5],
+  ["dark: field borders on card, UI graphic", "#8d9589", "#19201a", 3.0],
+  ["dark: chart labels on card", "#b3bcae", "#19201a", 4.5],
+);
+
 let fail = 0;
 for (const [what, fg, bg, min] of PAIRS) {
   const r = ratio(fg, bg);

@@ -77,14 +77,14 @@ def create_app(settings: Optional[Settings] = None, frontend_dist: Optional[Path
     install_security(app, settings)  # headers, request ids, body limit, safe 500s
 
     def demo_mode() -> bool:
-        return settings.effective_demo(app.state.demo_override)
+        return settings.effective_demo(app.state.demo_override, provider.deployment_provider(settings))
 
     def features() -> dict:
         """What the public screen needs to know, with no provider names or key values."""
-        keys = settings.keys
+        ready = settings.keys[provider.deployment_provider(settings)]
         return {
             "demo_mode": demo_mode(),
-            "keys": {"voice": keys["sarvam"], "ai": keys["sarvam"]},
+            "keys": {"voice": ready, "ai": ready},
             "budget_exhausted": usage.get_meter().over_budget,  # the UI shows a small notice
         }
 

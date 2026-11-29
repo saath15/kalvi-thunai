@@ -8,6 +8,8 @@ import { Hand, LogOut, Menu, Mic, MicOff, Square, Users } from "lucide-react";
 import { toast } from "sonner";
 import { AvatarTile, HintChip, KeyBanner } from "@/components/bits";
 import { CaptionDots, LevelWave, Orb, ORB_LABEL } from "@/components/Orb";
+import { useT } from "@/i18n";
+import { friendlyError, SILENT_CODES } from "@/lib/errors";
 import { ThunaiFace } from "@/components/visuals";
 import { cn } from "@/components/ui/utils";
 import { useIsLaptop } from "@/lib/hooks";
@@ -27,7 +29,7 @@ function useMicAction() {
   const laptop = useIsLaptop();
   return () => {
     // The conversation lives in the thread: phone and tablet open it, the laptop always shows it.
-    if (!laptop && !pathname.startsWith("/app/talk") && !pathname.startsWith("/app/lesson")) nav("/app/talk");
+    if (!laptop && !pathname.startsWith("/app/talk")) nav("/app/talk");
     if (v.keyNotSet && v.ready) {
       toast("Key not set", { description: "Voice needs a provider key on the server. Demo mode can replay recorded audio." });
     }
@@ -61,6 +63,7 @@ function MicFab({ className }: { className?: string }) {
 }
 
 function BottomBar() {
+  const { t } = useT();
   const { pathname } = useLocation();
   const reduce = useReducedMotion();
   const left = MAIN_DESTS.slice(0, 2);
@@ -74,7 +77,7 @@ function BottomBar() {
           <d.icon className="relative size-[22px]" strokeWidth={on ? 2.5 : 2} />
           {on && <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }} className="absolute -top-0.5 right-2 size-1.5 rounded-full bg-primary" />}
         </span>
-        <span className="max-w-full truncate">{d.label}</span>
+        <span className="max-w-full truncate">{t(d.labelKey)}</span>
       </NavLink>
     );
   };
@@ -92,6 +95,7 @@ function BottomBar() {
 }
 
 function NavRail() {
+  const { t, lang } = useT();
   const { pathname } = useLocation();
   const reduce = useReducedMotion();
   return (
@@ -105,7 +109,8 @@ function NavRail() {
               {on && <motion.span layoutId="rail-pill" className="absolute inset-0 rounded-2xl bg-primary-container" transition={reduce ? { duration: 0 } : { type: "spring", duration: 0.5, bounce: 0.25 }} />}
               <d.icon className="relative size-[22px]" strokeWidth={on ? 2.5 : 2} />
             </span>
-            {d.label}
+            {/* long words (Malayalam, Telugu) wrap inside the rail instead of being cut off */}
+            <span className="w-full break-words px-0.5 [&:lang(ml)]:text-[10px]" lang={lang}>{t(d.labelKey)}</span>
           </NavLink>
         );
       })}
@@ -115,6 +120,7 @@ function NavRail() {
 
 function ProfileHeader() {
   const { me } = useSession();
+  const { t } = useT();
   if (!me) return null;
   return (
     <div className="mb-2 flex items-center gap-3 border-b border-outline-variant px-3 pb-4 pt-2">
@@ -122,7 +128,7 @@ function ProfileHeader() {
       <div className="min-w-0">
         <b className="block truncate text-[17px]">{me.display_name}</b>
         <span className="block truncate text-[13px] text-ink-2">
-          Class {me.class}
+          {t("common.class", { n: me.class })}
           {me.school ? ` · ${me.school}` : ""}
         </span>
       </div>
@@ -131,6 +137,7 @@ function ProfileHeader() {
 }
 
 function NavList({ onPick }: { onPick?: () => void }) {
+  const { t } = useT();
   const { pathname } = useLocation();
   const nav = useNavigate();
   const { logout } = useSession();
@@ -145,21 +152,21 @@ function NavList({ onPick }: { onPick?: () => void }) {
         return (
           <NavLink key={d.id} to={d.path} onClick={onPick} className={cn(row, on && "bg-secondary font-bold")} aria-current={on ? "page" : undefined}>
             <d.icon className="size-[22px] shrink-0" />
-            {d.label}
+            {t(d.labelKey)}
           </NavLink>
         );
       })}
       <div className="mx-3 my-2 h-px bg-outline-variant" />
       <button type="button" className={row} onClick={() => { voice.stop(); onPick?.(); nav("/profiles"); }}>
         <Users className="size-[22px] shrink-0" />
-        Switch student
+        {t("nav.switch")}
       </button>
       {ALL_DESTS.slice(reportsIdx + 1).map((d) => {
         const on = pathname.startsWith(d.path);
         return (
           <NavLink key={d.id} to={d.path} onClick={onPick} className={cn(row, on && "bg-secondary font-bold")} aria-current={on ? "page" : undefined}>
             <d.icon className="size-[22px] shrink-0" />
-            {d.label}
+            {t(d.labelKey)}
           </NavLink>
         );
       })}
@@ -174,7 +181,7 @@ function NavList({ onPick }: { onPick?: () => void }) {
         }}
       >
         <LogOut className="size-[22px] shrink-0" />
-        Log out
+        {t("nav.logout")}
       </button>
     </div>
   );
@@ -210,6 +217,7 @@ function Drawer({ open, onOpenChange }: { open: boolean; onOpenChange: (o: boole
 }
 
 function TopBar({ onMenu }: { onMenu: () => void }) {
+  const { t, lang, taClass } = useT();
   const { me } = useSession();
   const nav = useNavigate();
   return (
@@ -220,7 +228,7 @@ function TopBar({ onMenu }: { onMenu: () => void }) {
         </button>
         <div className="flex min-w-0 flex-1 flex-col">
           <b className="truncate text-lg leading-tight">Kalvi Thunai</b>
-          <span className="ta truncate text-xs text-ink-2" lang="ta">கல்வித் துணை</span>
+          <span className={cn("truncate text-xs text-ink-2", taClass)} lang={lang}>{t("brand.sub")}</span>
         </div>
         {me && (
           <button type="button" onClick={() => nav("/profiles")} aria-label="Switch student" className="shrink-0 rounded-[14px]">
@@ -234,12 +242,13 @@ function TopBar({ onMenu }: { onMenu: () => void }) {
 
 /** The orb, live caption, interrupt button and the hint chip of what can be said. */
 export function OrbPanel({ compact = false, fill = false }: { compact?: boolean; fill?: boolean }) {
+  const { t } = useT();
   const v = useVoiceState();
   const { me } = useSession();
   const { pathname } = useLocation();
   const dest = destForPath(pathname);
   const hearing = !!v.hearing;
-  const label = hearing ? { en: "Hearing you", ta: "கேட்கிறேன்" } : ORB_LABEL[v.state];
+  const label = t(hearing ? "orb.hearing" : ORB_LABEL[v.state]);
   const micOpen = v.state === "listening" || v.state === "teaching";
   // While the student speaks: "…" until the first partial, then the live partial, then the final.
   const studentWords = hearing ? v.partial : v.partial || v.final;
@@ -252,36 +261,32 @@ export function OrbPanel({ compact = false, fill = false }: { compact?: boolean;
       {/* Laptop: the bottom bar and the rail (which hold the mic elsewhere) are hidden. */}
       {fill && <MicFab className="size-20 shrink-0" />}
       <div className="flex flex-col items-center gap-0.5" aria-live="polite">
-        <span className="text-xs font-bold uppercase tracking-[.5px] text-primary">{label.en}</span>
-        <span className="ta text-[13px] text-ink-2" lang="ta">{label.ta}</span>
+        <span className="text-xs font-bold uppercase tracking-[.5px] text-primary">{label}</span>
       </div>
       {micOpen && <LevelWave level={v.level} active={hearing || v.level > 0.02} />}
       {v.state === "thinking" && <div className="linear-progress w-40" role="progressbar" aria-label="Thinking" />}
       <div className="w-full shrink-0 rounded-[20px] border border-outline-variant bg-white px-4 py-3">
-        <small className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-ink-2">{caption || (hearing && !appSpeaking) ? who : "Captions"}</small>
+        <small className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-ink-2">{caption || (hearing && !appSpeaking) ? who : t("voice.captions")}</small>
         {v.state === "thinking" ? (
           <CaptionDots />
         ) : caption ? (
-          <p className="ta m-0 text-[22px] leading-snug" lang="ta">
+          <p className="ta m-0 text-[22px] leading-snug">
             {caption}
           </p>
         ) : hearing && !appSpeaking ? (
           <CaptionDots />
         ) : (
           <p className="m-0 text-[17px] leading-snug text-ink-2">
-            {v.keyNotSet ? "Live voice is off: the server has no speech key yet." : v.ready ? "Tap the mic and talk. Your words show here." : "Connecting to the voice server…"}
-            <span className="ta mt-0.5 block text-[16px]" lang="ta">
-              {v.keyNotSet ? "குரல் இப்போது இயங்கவில்லை." : "மைக்கை தொட்டு பேசு."}
-            </span>
+            {t(v.keyNotSet ? "voice.off" : v.ready ? "voice.tapMicWords" : "voice.connecting")}
           </p>
         )}
       </div>      {v.state !== "idle" && (
         <button type="button" onClick={v.state === "speaking" ? v.interrupt : v.stop} className="inline-flex min-h-12 items-center gap-2 rounded-full border-[1.5px] border-outline-variant bg-white px-5 font-semibold text-ink hover:bg-surface-mid">
           {v.state === "speaking" ? <Hand className="size-5" /> : <Square className="size-4" fill="currentColor" />}
-          {v.state === "speaking" ? "Interrupt" : "Stop"}
+          {t(v.state === "speaking" ? "voice.interrupt" : "voice.stop")}
         </button>
       )}
-      <HintChip>{dest.hint}</HintChip>
+      <HintChip>{t(dest.hintKey)}</HintChip>
       {!HAS_REAL_VOICE && <span className="text-center text-xs text-ink-2">Voice preview: the mic steps through the orb states. No audio yet.</span>}
     </section>
   );
@@ -333,31 +338,30 @@ export function useSuggestions(): Suggestion[] {
 }
 
 /** Laptop and tablet: a small talk dock at the bottom centre (orb state, live caption, mic). */
-function TalkDock({ lesson = false }: { lesson?: boolean }) {
+function TalkDock() {
+  const { t } = useT();
   const v = useVoiceState();
   const nav = useNavigate();
   const onMic = useMicAction();
   const hearing = !!v.hearing;
-  const label = v.connecting ? { en: "Connecting…", ta: "" } : hearing ? { en: "Hearing you", ta: "" } : ORB_LABEL[v.state];
+  const label = t(v.connecting ? "orb.connecting" : hearing ? "orb.hearing" : ORB_LABEL[v.state]);
   const line = v.state === "speaking" || v.state === "thinking" ? v.appCaption : v.partial || "";
   return (
     // In the page flow at the end of the content and sticky to the bottom: it never covers a card.
     <div data-dock className="sticky bottom-4 z-30 mx-auto mt-4 hidden w-full max-w-[560px] items-center gap-3 rounded-full border border-white/70 bg-white/90 py-2 pl-3 pr-2 shadow-lift backdrop-blur-xl md:flex">
       <ThunaiFace state={v.state} level={v.level} hearing={hearing} size={40} />
-      <button type="button" onClick={() => !lesson && nav("/app/talk")} className="min-w-0 flex-1 text-left" aria-label={lesson ? "Lesson voice" : "Open Talk"}>
-        <span className="block text-[11px] font-bold uppercase tracking-[.5px] text-primary">{label.en}</span>
-        <span className="ta block truncate text-[14px] text-ink-2" lang="ta">{v.state === "thinking" ? "…" : line || (v.keyNotSet ? "Voice is off on this server. You can type in Talk." : "Tap the mic and talk to Thunai")}</span>
+      <button type="button" onClick={() => nav("/app/talk")} className="min-w-0 flex-1 text-left" aria-label="Open Talk">
+        <span className="block text-[11px] font-bold uppercase tracking-[.5px] text-primary">{label}</span>
+        <span className="ta block truncate text-[14px] text-ink-2">{v.state === "thinking" ? "…" : line || t(v.keyNotSet ? "voice.offType" : "voice.tapMic")}</span>
       </button>
       {v.state === "speaking" && (
         <button type="button" onClick={v.interrupt} className="grid size-11 shrink-0 place-items-center rounded-full border border-outline-variant bg-white" aria-label="Interrupt">
           <Hand className="size-5" />
         </button>
       )}
-      {!lesson && (
         <button type="button" onClick={onMic} aria-label={v.state === "idle" ? "Talk" : "Stop"} aria-pressed={v.state !== "idle"} className="grid size-12 shrink-0 place-items-center rounded-full bg-primary text-white shadow-[0_6px_14px_rgba(46,125,50,.35)]">
           {v.state === "idle" ? <Mic className="size-6" /> : <Square className="size-5" fill="currentColor" />}
         </button>
-      )}
     </div>
   );
 }
@@ -367,10 +371,11 @@ function ShellLayout() {
   const { pathname } = useLocation();
   const { health, missingKeys } = useSession();
   const voice = useVoiceState();
-  const onTalk = pathname.startsWith("/app/talk");
-  const onLesson = pathname.startsWith("/app/lesson") && !pathname.startsWith("/app/lessons");
+  // Talk and Ask a doubt have their own input and mic in the panel: no second voice bar there.
+  const onTalk = pathname.startsWith("/app/talk") || pathname.startsWith("/app/doubt");
   useEffect(() => {
-    if (voice.error) toast(voice.error);
+    // A code from the voice socket: one friendly line in the display language, never the code.
+    if (voice.error && !SILENT_CODES.has(voice.error)) toast(friendlyError(voice.error));
   }, [voice.error]);
   // The server says the voice credit is used up: say so kindly; typing, saved clips and pages still work.
   const [creditOut, setCreditOut] = useState(false);
@@ -385,13 +390,13 @@ function ShellLayout() {
           {(creditOut || health?.budget_exhausted) && (
             <div role="status" className="flex shrink-0 items-start gap-3 rounded-[20px] bg-tertiary-container px-4 py-3 text-[14px] text-on-tertiary-container">
               <MicOff className="mt-0.5 size-5 shrink-0" aria-hidden />
-              <p className="m-0"><b>Thunai's voice credit is used up for now.</b> You can still type your doubts, read your lessons and hear the saved story lines.</p>
+              <p className="m-0"><b>Thunai's voice credit is used up for now.</b> You can still type your doubts and read your notes.</p>
             </div>
           )}
           <div className="grid min-w-0 grid-cols-1">
             <PageTransition />
           </div>
-          {!onTalk && <TalkDock lesson={onLesson} />}
+          {!onTalk && <TalkDock />}
         </main>
       </div>
       <BottomBar />

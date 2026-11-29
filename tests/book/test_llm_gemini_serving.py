@@ -9,7 +9,6 @@ import pytest
 
 from app import provider
 from app.book import llm
-from app.brain.understand import Understand
 
 
 class Res:
@@ -91,13 +90,6 @@ def test_only_gemini_behind_the_gate_and_never_gemini_outside_it(gated):
     run, _, _ = gated
     assert {p for p, _m, _k in run(llm.providers)} == {"gemini"}
     assert {p for p, _m, _k in llm.providers()} == {"sarvam"}
-
-
-def test_the_lesson_scorer_reaches_gemini(gated):
-    run, calls, post = gated
-    post.reply = lambda model: ok('{"reply": "yes", "finished": true}')
-    reply = run(lambda: Understand().interpret("mudinjiduchu", "Teach me"))
-    assert reply.ok and reply.finished and calls[0][0] == "gemini-3.5-flash-lite"
 
 
 def test_streams_mark_a_spent_model_too(gated, monkeypatch):

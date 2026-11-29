@@ -116,11 +116,11 @@ class Settings:
             "gemini": self.gemini_api_key is not None,
         }
 
-    def effective_demo(self, override: Optional[bool] = None) -> bool:
+    def effective_demo(self, override: Optional[bool] = None, provider: str = "sarvam") -> bool:
         """Demo mode replays recorded audio and fixtures instead of calling a provider.
 
         A runtime override (the switch on the main screen) wins. Otherwise DEMO_MODE=on or off
-        decides, and 'auto' means demo whenever there is no Sarvam key.
+        decides, and 'auto' means demo whenever the provider in use (app/provider.py) has no key.
         """
         if override is not None:
             return override
@@ -128,7 +128,7 @@ class Settings:
             return True
         if self.demo_mode == "off":
             return False
-        return self.sarvam_api_key is None
+        return not self.keys[provider]
 
 
 def load_settings(

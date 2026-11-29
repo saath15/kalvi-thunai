@@ -76,6 +76,15 @@ def gemini_allowed(headers: Mapping[str, str], client_host: str, cookies: Mappin
     return owner_testing(headers, client_host) or adult_evaluator(cookies, settings)
 
 
+def deployment_provider(settings: Any) -> str:
+    """The provider this build speaks and thinks with, for what the screen says about keys and demo
+    mode: Gemini on the evaluation prototype (or in a request already allowed to use it) when it is
+    chosen and has its key; otherwise Sarvam. It opens nothing: the gate above decides each request."""
+    if chosen() == "gemini" and settings.gemini_api_key and (evaluation.enabled() or gemini_active()):
+        return "gemini"
+    return "sarvam"
+
+
 def use_gemini(allowed: bool) -> None:
     """Set for the current request or socket (and everything it starts)."""
     _gemini.set(bool(allowed))

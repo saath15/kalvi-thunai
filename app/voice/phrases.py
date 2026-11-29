@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 import re
 import string
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 TAMIL = re.compile(r"[஀-௿]")
@@ -29,14 +29,22 @@ class Phrase:
     use: str
     template: bool
     en: str = ""  # the English variant, spoken when the reply language is English
+    extra: tuple = ()  # ((talk language, line), ...) from data/phrases_extra.json
 
     @property
     def fields(self) -> list[str]:
         return [name for _, name, _, _ in string.Formatter().parse(self.ta) if name]
 
     def text_for(self, language: str | None = None) -> str:
-        """The line in the reply language: English when asked and present, else Tamil."""
-        return self.en if language == "english" and self.en else self.ta
+        """The line in the reply language: its own variant when there is one, English for any other
+        non-Tamil language, else the Tamil line."""
+        if language and language != "tamil":
+            other = dict(self.extra).get(language)
+            if other:
+                return other
+            if self.en:
+                return self.en
+        return self.ta
 
     def fill(self, language: str | None = None, **values: str) -> str:
         text = self.text_for(language)
@@ -89,4 +97,24 @@ def load_phrases(path: Path) -> dict[str, Phrase]:
     ids = [p.id for p in phrases]
     if len(ids) != len(set(ids)):
         raise PhrasesError("duplicate phrase ids")
-    return {p.id: p for p in phrases}
+    extra = _extra(path.with_name("phrases_extra.json"), {p.id: p for p in phrases})
+    return {p.id: replace(p, extra=tuple(sorted(extra.get(p.id, {}).items()))) for p in phrases}
+
+
+def _extra(path: Path, phrases: dict[str, "Phrase"]) -> dict[str, dict[str, str]]:
+    """{phrase id: {talk language: line}} from the generated file; a line whose {fields} differ from
+    the original is ignored."""
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    out: dict[str, dict[str, str]] = {}
+    for talk, lines in raw.items() if isinstance(raw, dict) else []:
+        for pid, line in (lines or {}).items():
+            phrase = phrases.get(pid)
+            if phrase is None or not str(line).strip():
+                continue
+            fields = sorted(n for _, n, _, _ in string.Formatter().parse(str(line)) if n)
+            if fields == sorted(phrase.fields):
+                out.setdefault(pid, {})[talk] = str(line).strip()
+    return out

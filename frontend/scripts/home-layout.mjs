@@ -1,7 +1,8 @@
 // Home layout check at 375, 1024 (about an 880 px column), 1366 and 1920: no card overlaps another,
 // nothing sticks out of its card (quick actions inside the hero), no card is more than 25% empty
-// inside, no clipped text, and on laptops the page fits the screen (no scroll at 1366x768 and up).
-// Also: the subjects grid renders (coming-soon subjects muted, no Continue in them) and the three
+// inside, no clipped text, and on laptops (1024x768, 1366x768, 1920x1080) no page scroll at all.
+// Also: the subjects grid renders (subjects without a book are muted tiles that ask Thunai),
+// Continue matches the subject cards, no placeholder words, and the three
 // Home charts render: the friendly empty state for a brand-new student, real marks with history.
 //   KT_URL=http://127.0.0.1:<port> SHOTS=dir node scripts/home-layout.mjs   (FRESH data dir, seeds nothing)
 //   KT_SEEDED=1 KT_URL=... node scripts/home-layout.mjs   (server with KT_EVALUATION=1 KT_DEMO_FAMILIES=1:
@@ -12,15 +13,16 @@ import { chromium } from "playwright-core";
 
 const BASE = process.env.KT_URL;
 const SEEDED = process.env.KT_SEEDED === "1";
+const CLASS = Number(process.env.KT_CLASS || 9); // the new student's class (6 to 10)
 const SHOTS = process.env.SHOTS || "home-layout";
-const TAG = SEEDED ? "sample" : "new";
+const TAG = SEEDED ? "sample" : `new${CLASS}`;
 mkdirSync(SHOTS, { recursive: true });
 const failures = [];
 const note = (ok, text) => { console.log((ok ? "ok   " : "FAIL ") + text); if (!ok) failures.push(text); };
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 let first = true;
 let saved; // signed-in cookies, reused by the next contexts (one demo family per run)
-const sizes = SEEDED ? [[375, 812], [1366, 768], [1920, 1080]] : [[375, 812], [1024, 768], [1366, 768], [1920, 1080]];
+const sizes = [[375, 812], [1024, 768], [1366, 768], [1920, 1080]];
 for (const [w, h] of sizes) {
   const ctx = await browser.newContext({ viewport: { width: w, height: h }, ...(saved ? { storageState: saved } : {}) });
   const page = await ctx.newPage();
@@ -28,7 +30,7 @@ for (const [w, h] of sizes) {
   page.on("console", (m) => { if (m.text().includes("Content Security Policy")) csp.push(m.text().slice(0, 160)); });
   await page.goto(`${BASE}/profiles`);
   if (first) {
-    const ok = await page.evaluate(async (seeded) => {
+    const ok = await page.evaluate(async ([seeded, cls]) => {
       const H = { "Content-Type": "application/json" };
       await fetch("/api/evaluation/adult", { method: "POST", headers: H, body: JSON.stringify({ confirm: true }) }).catch(() => null);
       if (seeded) {
@@ -38,10 +40,10 @@ for (const [w, h] of sizes) {
         const r = await fetch("/api/evaluation/demo-login", { method: "POST", headers: H, body: JSON.stringify({ profile_id: kid.id }) });
         return r.ok ? "" : `demo login: ${r.status}`;
       }
-      if ((await fetch("/api/profiles", { method: "POST", headers: H, body: JSON.stringify({ display_name: "Kavya", class: 9, school: "Test School", board: "TN_STATE_BOARD", medium: "english", talk_language: "tanglish", avatar: "leaf", username: "kavyalayout", credential_type: "password", secret: "kavya-layout-9", parent_pin: "2580", parent_consent: true }) })).status === 201) return "";
-      const r = await fetch("/api/login", { method: "POST", headers: H, body: JSON.stringify({ username: "kavyalayout", secret: "kavya-layout-9" }) });
+      if ((await fetch("/api/profiles", { method: "POST", headers: H, body: JSON.stringify({ display_name: "Kavya", class: cls, school: "Test School", board: "TN_STATE_BOARD", medium: "english", talk_language: "tanglish", avatar: "leaf", username: `kavyalayout${cls}`, credential_type: "password", secret: "kavya-layout-9", parent_pin: "2580", parent_consent: true }) })).status === 201) return "";
+      const r = await fetch("/api/login", { method: "POST", headers: H, body: JSON.stringify({ username: `kavyalayout${cls}`, secret: "kavya-layout-9" }) });
       return r.ok ? "" : `login: ${r.status}`;
-    }, SEEDED);
+    }, [SEEDED, CLASS]);
     if (ok) throw new Error(`sign in failed (${ok})`);
     saved = await ctx.storageState();
   }
@@ -65,7 +67,7 @@ for (const [w, h] of sizes) {
     }));
     const subjects = [...document.querySelectorAll("[data-subject]")].map((s) => {
       const st = getComputedStyle(s);
-      return { id: s.getAttribute("data-subject"), available: s.getAttribute("data-available") === "true", dashed: st.borderTopStyle === "dashed", hasContinue: /Continue|Start here/.test(s.textContent || ""), ask: !!s.querySelector('a[href="/app/talk"]') };
+      return { id: s.getAttribute("data-subject"), available: s.getAttribute("data-available") === "true", dashed: st.borderTopStyle === "dashed", hasContinue: /Talk again|Last asked|Explore/.test(s.textContent || ""), ask: s.tagName === "A" && (s.getAttribute("href") || "").startsWith("/app/doubt") };
     });
     return { charts, subjects };
   });
@@ -79,7 +81,7 @@ for (const [w, h] of sizes) {
   const hc = await page.evaluate(async () => {
     const [charts, me] = await Promise.all([fetch("/api/progress/charts").then((r) => r.json()), fetch("/api/me").then((r) => r.json())]);
     const explained = charts.subjects.reduce((s, x) => s + (x.explained || 0), 0);
-    const hero = (document.querySelector("main [data-card] h1")?.closest("section")?.textContent || "").match(/(\d+) (ideas?) explained/);
+    const hero = (document.querySelector("main [data-card] h1")?.closest("section")?.textContent || "").match(/(\d+) (ideas?) explain/);
     const cont = [...document.querySelectorAll("main [data-card]")].find((c) => c.querySelector("h2")?.textContent === "Continue");
     const title = cont?.querySelector("button span.line-clamp-2")?.textContent || "";
     const text = document.querySelector("main")?.textContent || "";
@@ -92,9 +94,22 @@ for (const [w, h] of sizes) {
   note(!hc.title || hc.medium === "tamil" || !/[஀-௿]/.test(hc.title), `${w}px: Continue and Today titles in the ${hc.medium || "english"} medium ("${hc.title.slice(0, 40)}")`);
   note(c.subjects.length >= 5, `${w}px: ${c.subjects.length} subjects shown`);
   const ready = c.subjects.filter((s) => s.available);
-  note(ready.length > 0 && ready.every((s) => s.hasContinue && !s.dashed), `${w}px: subjects with a book show units to continue or start (${ready.map((s) => s.id).join(", ")})`);
+  note(ready.length > 0 && ready.every((s) => s.hasContinue && !s.dashed), `${w}px: subjects with a book show topics to talk about (${ready.map((s) => s.id).join(", ")})`);
   const soon = c.subjects.filter((s) => !s.available);
-  note(soon.length > 0 && soon.every((s) => s.dashed && !s.hasContinue && s.ask), `${w}px: coming-soon subjects are muted with Ask Thunai anyway (${soon.map((s) => s.id).join(", ")})`);
+  note(soon.every((s) => s.dashed && !s.hasContinue && s.ask), `${w}px: subjects without a book are muted tiles that ask Thunai (${soon.map((s) => s.id).join(", ") || "none"})`);
+  // Continue and the subject cards agree (one source), and Home has no placeholder words.
+  const agree = await page.evaluate(() => {
+    const c = document.querySelector("[data-continue]");
+    const key = c?.getAttribute("data-continue") || "";
+    const text = document.querySelector("main")?.textContent || "";
+    const stub = text.match(/\bsoon\b|coming soon|not yet|not available yet|to be added/i)?.[0] || "";
+    if (key === "start") return { ok: ![...document.querySelectorAll("[data-subject] button")].some((b) => /Talk again|Last asked/.test(b.textContent || "")), key, stub };
+    const [subject, unitNo] = key.split(":");
+    const row = document.querySelector(`[data-subject="${subject}"] [data-unit]`);
+    return { ok: !!row && row.getAttribute("data-unit") === unitNo && /Talk again|Last asked/.test(row.getAttribute("aria-label") || row.textContent || ""), key, stub };
+  });
+  note(agree.ok, `${w}px: Continue (${agree.key || "none"}) matches the subject card`);
+  note(!agree.stub, `${w}px: no placeholder words on Home ${agree.stub}`);
   if (SEEDED && w === 1366) {
     const donut = page.locator('[data-chart="Strong and needs practice"] svg a').first();
     if (await donut.count()) {
@@ -142,22 +157,26 @@ for (const [w, h] of sizes) {
         if (st.overflow === "hidden" && el.scrollHeight > el.clientHeight + 2 && !/line-clamp|truncate/.test(el.className)) out.clipped.push(`${name}: "${el.textContent.trim().slice(0, 20)}"`);
       }
     }
-    return { cards: cards.length, ...out, ratio: +(document.documentElement.scrollHeight / innerHeight).toFixed(2), overflowX: document.documentElement.scrollWidth > innerWidth };
+    return { cards: cards.length, ...out, ratio: +(document.documentElement.scrollHeight / innerHeight).toFixed(2), scrollH: document.scrollingElement.scrollHeight, innerH: innerHeight, overflowX: document.documentElement.scrollWidth > innerWidth };
   });
   note(r.overlaps.length === 0, `${w}px: ${r.cards} cards, no overlaps ${r.overlaps.join(" ")}`);
   note(r.outside.length === 0, `${w}px: nothing sticks out of its card ${[...new Set(r.outside)].slice(0, 3).join(" | ")}`);
   note(r.empty.length === 0, `${w}px: no card over 25% empty ${r.empty.join(" | ")}`);
   note(r.clipped.length === 0, `${w}px: no clipped text ${r.clipped.slice(0, 3).join(" | ")}`);
   note(!r.overflowX, `${w}px: no sideways scroll`);
-  if (w >= 1366) note(r.ratio <= 1.0, `${w}x${h}: page fits the screen (${r.ratio}x)`);
+  if (w >= 1024) note(r.scrollH <= r.innerH + 2, `${w}x${h}: no page scroll (scrollHeight ${r.scrollH} <= ${r.innerH} + 2)`);
   const chapters = await page.evaluate(() => document.querySelectorAll('main [data-card] a[href^="/app/lessons?subject="]').length);
   console.log(`     ${w}px: ${chapters} subject cards shown`);
   if (w === 1366 || w === 375) {
     for (const to of ["/app/home", "/app/lessons", "/app/exercises", "/app/history"]) {
       await page.goto(`${BASE}${to}`);
-      await page.waitForTimeout(1200);
-      await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+      await page.locator("main").waitFor({ timeout: 15000 }).catch(() => undefined); // past the launch splash
+      await page.waitForLoadState("networkidle").catch(() => undefined); // every card loaded, so the page is at its full height
+      await page.waitForTimeout(800);
+      await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "instant" }));
       await page.waitForTimeout(500);
+      await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "instant" }));
+      await page.waitForTimeout(300);
       const hit = await page.evaluate(() => {
         const docks = [...document.querySelectorAll("[data-dock]")].filter((d) => d.getBoundingClientRect().height > 0);
         const blocks = [...document.querySelectorAll("main > div.grid *")].filter((el) => {
@@ -175,6 +194,68 @@ for (const [w, h] of sizes) {
       });
       note(!hit, `${w}px ${to}: the last card clears the dock at the bottom ${hit ?? ""}`);
     }
+  }
+  if (w === 1366) {
+    // Display language: a Tanglish profile's Home and an English profile's pages show no Tamil
+    // script outside elements marked data-bilingual-term (science terms, topic subtitles).
+    const tamilCount = () => page.evaluate(() => {
+      const TA = /[஀-௿]/g;
+      let n = 0;
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let t = walker.nextNode(); t; t = walker.nextNode()) if (!t.parentElement?.closest("[data-bilingual-term]")) n += (t.textContent?.match(TA) || []).length;
+      return n;
+    });
+    const talk = await page.evaluate(async () => (await (await fetch("/api/me")).json()).talk_language);
+    if (talk === "tanglish") {
+      await page.goto(`${BASE}/app/home`);
+      await page.locator("main").waitFor({ timeout: 15000 }).catch(() => undefined); // past the launch splash
+      await page.waitForLoadState("networkidle").catch(() => undefined);
+      await page.waitForTimeout(800);
+      const n = await tamilCount();
+      note(n === 0, `${w}px Tanglish profile: Home shows no Tamil script outside bilingual terms (${n} characters)`);
+    }
+    await page.evaluate(async () => fetch("/api/me", { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ talk_language: "english" }) }));
+    for (const to of ["/app/home", "/app/lessons", "/app/doubt", "/app/revise", "/app/progress", "/app/reports", "/app/todos", "/app/settings", "/app/history"]) {
+      await page.goto(`${BASE}${to}`);
+      await page.locator("main").waitFor({ timeout: 15000 }).catch(() => undefined); // past the launch splash
+      await page.waitForLoadState("networkidle").catch(() => undefined);
+      await page.waitForTimeout(700);
+      const n = await tamilCount();
+      note(n === 0, `${w}px English display ${to}: no Tamil script outside bilingual terms (${n} characters)`);
+      if (to === "/app/home") await page.screenshot({ path: path.join(SHOTS, `home-${TAG}-english-${w}.png`) });
+    }
+    await page.evaluate(async (t) => fetch("/api/me", { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ talk_language: t }) }), talk || "tanglish");
+  }
+  if (w === 1366) {
+    // Ask a doubt (Home's quick action): a working page, type a doubt, get an answer card.
+    await page.goto(`${BASE}/app/home`);
+    await page.getByRole("link", { name: "Ask a doubt" }).click();
+    await page.waitForURL(/\/app\/doubt$/);
+    await page.getByRole("heading", { name: "Ask a doubt" }).waitFor();
+    await page.waitForTimeout(600); // the Home page's exit transition has finished
+    const soon = await page.evaluate(() => /coming soon/i.test(document.querySelector("main")?.textContent || ""));
+    note(!soon, `${w}px /app/doubt: opens from Home and says nothing is coming soon`);
+    await page.getByRole("textbox", { name: "Type your doubt" }).fill("Why do we need units of measurement?");
+    await page.getByRole("button", { name: "Send" }).click();
+    const answered = await page.getByRole("button", { name: "Save to notes" }).first().waitFor({ timeout: 30000 }).then(() => true, () => false);
+    await page.screenshot({ path: path.join(SHOTS, `doubt-${TAG}-${w}.png`) });
+    note(answered, `${w}px /app/doubt: a typed doubt gets an answer card with Save to notes`);
+    // A second doubt, so the panel has to scroll: the newest card must show from its title row.
+    await page.getByRole("textbox", { name: "Type your doubt" }).fill("What is a derived quantity?");
+    await page.getByRole("button", { name: "Send" }).click();
+    // (a locator wait: the page's Content-Security-Policy refuses waitForFunction's evaluator)
+    await page.locator("li[data-msg]").nth(1).locator("article h3").first().waitFor({ timeout: 60000 }).catch(() => undefined);
+    await page.waitForTimeout(600);
+    const dv = await page.evaluate(() => {
+      const box = document.querySelector('[aria-label="Conversation with Thunai"] > div');
+      const li = [...document.querySelectorAll("li[data-msg]")].pop();
+      const title = li?.querySelector("article h3") ?? li?.querySelector("h2, h3, b, strong, p");
+      const b = box?.getBoundingClientRect(), t = title?.getBoundingClientRect();
+      const docks = [...document.querySelectorAll("[data-dock]")].filter((d) => d.getBoundingClientRect().height > 0 && getComputedStyle(d).display !== "none").length;
+      return { visible: !!b && !!t && t.top >= b.top - 1 && t.bottom <= b.bottom + 1, title: (title?.textContent || "").slice(0, 30), docks, seen: [...document.querySelectorAll("li[data-msg]")].map((x) => `${x.getAttribute("data-msg")}:${(x.textContent || "").slice(0, 40)}`).join(" || ") };
+    });
+    note(dv.visible, `${w}px /app/doubt: the new card's title is fully visible ("${dv.title}")${dv.visible ? "" : " " + dv.seen}`);
+    note(dv.docks === 0, `${w}px /app/doubt: one voice bar (the panel's), no second dock (${dv.docks})`);
   }
   if (w === 1366 || w === 375) {
     // Progress: the growth line and the real mastery (sample students have some), or the empty state.

@@ -21,7 +21,7 @@ describe("talk language", () => {
     expect(langOf(undefined)).toBe("tanglish");
     expect(langOf("tamil")).toBe("tamil");
     expect(langOf("english")).toBe("english");
-    expect(langOf("hindi")).toBe("tanglish");
+    expect(langOf("hindi")).toBe("english"); // talk-only languages show English sentences
   });
 });
 
@@ -31,7 +31,7 @@ describe("empty data", () => {
     expect(ideasIsEmpty(EMPTY.subjects)).toBe(true);
     expect(masteryTotal(EMPTY.mastery)).toBe(0);
     expect(growthIsEmpty(EMPTY.weekly)).toBe(true);
-    expect(weekSentence(EMPTY, "tanglish")).toBe("Innum padikkala, first lesson start pannalaama?");
+    expect(weekSentence(EMPTY, "tanglish")).toBe("Innum padikkala, first topic start pannalaama?");
     expect(ideasSentence(EMPTY.subjects, "english")).toMatch(/No ideas explained yet/);
     expect(masterySentence(EMPTY.mastery, "english")).toMatch(/Nothing tried yet/);
     expect(growthSentence(EMPTY.weekly, "tanglish")).toMatch(/^Innum/);

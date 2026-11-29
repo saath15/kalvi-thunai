@@ -1,7 +1,6 @@
 // Progress: ideas explained per week over six weeks (GET /api/progress/charts `weekly`), the
 // strong / getting there / needs practice donut, and the real mastery per topic from
 // GET /api/progress/me as a plant of leaves. The empty state shows only when nothing was tried.
-import { useNavigate } from "react-router-dom";
 import { Leaf, Sprout, TrendingUp } from "lucide-react";
 import { EmptyState, G } from "@/components/bits";
 import { GrowthLine, MasteryDonut } from "@/components/charts";
@@ -12,8 +11,10 @@ import { chartsApi, langOf } from "@/lib/charts";
 import { useLoad } from "@/lib/hooks";
 import { plural, titleIn } from "@/lib/text";
 import { reportsApi, type ProgressIdea } from "@/lib/progress";
+import { useT } from "@/i18n";
 import { useSession } from "@/state/session";
-import { useVoiceState } from "@/state/voice";
+import { friendlyError } from "@/lib/errors";
+import { useTalkAbout } from "@/lib/talkAbout";
 
 const BAND: Record<string, { en: string; cls: string; leaf: "covered" | "partly" | "missing" }> = {
   strong: { en: "Strong", cls: "bg-primary-container text-on-primary-container", leaf: "covered" },
@@ -25,16 +26,15 @@ const bandOf = (i: ProgressIdea) => BAND[i.band ?? ""] ?? BAND.not_tried;
 
 export function Progress() {
   const { me } = useSession();
-  const nav = useNavigate();
-  const voice = useVoiceState();
+  const talkAbout = useTalkAbout();
   const lang = langOf(me?.talk_language);
+  const { d } = useT();
   const tamilBook = me?.medium === "tamil";
   const charts = useLoad(() => chartsApi.get(), [me?.id]);
   const progress = useLoad(() => reportsApi.progress(), [me?.id]);
   const topics = progress.state === "ok" ? progress.data.topics.filter((t) => t.ideas.length > 0) : [];
   const open = (topicId: string) => {
-    voice.playClip?.("lesson");
-    nav(`/app/lesson?topic=${encodeURIComponent(topicId)}`);
+    talkAbout({ topic_id: topicId });
   };
 
   return (
@@ -48,23 +48,23 @@ export function Progress() {
         <GlassCard title="Growth" icon={TrendingUp}>
           {charts.state === "loading" && <div className="h-36 animate-pulse rounded-2xl bg-surface-mid" />}
           {charts.state === "ok" && <GrowthLine weekly={charts.data.weekly} lang={lang} />}
-          {charts.state === "missing" && <Soon>The growth chart is not available on this server yet.</Soon>}
+          {charts.state === "missing" && <Soon>{friendlyError("generic")}</Soon>}
           {charts.state === "error" && <Soon>{charts.message}</Soon>}
         </GlassCard>
         <GlassCard title="How well I know them" icon={Leaf}>
           {charts.state === "loading" && <div className="h-36 animate-pulse rounded-2xl bg-surface-mid" />}
           {charts.state === "ok" && <MasteryDonut m={charts.data.mastery} lang={lang} />}
-          {charts.state !== "ok" && charts.state !== "loading" && <Soon>Not available yet.</Soon>}
+          {charts.state !== "ok" && charts.state !== "loading" && <Soon>{friendlyError("generic")}</Soon>}
         </GlassCard>
       </div>
 
       {progress.state === "loading" ? (
         <div className="h-40 animate-pulse rounded-[24px] bg-surface-mid" />
       ) : progress.state !== "ok" ? (
-        <Soon>{progress.state === "error" ? progress.message : "Progress is not available on this server yet."}</Soon>
+        <Soon>{progress.state === "error" ? progress.message : friendlyError("generic")}</Soon>
       ) : topics.length === 0 ? (
         <EmptyState icon={Leaf} gradient={G.g1} title="Your leaves grow here" titleTa="உன் இலைகள் இங்கே வளரும்">
-          Finish your first lesson and teach it back. Every idea you explain turns a leaf green here.
+          Learn a topic in Talk, then teach it to me. Every idea you explain turns a leaf green here.
         </EmptyState>
       ) : (
         <ul className="m-0 grid list-none grid-cols-1 gap-3 p-0 md:grid-cols-2 2xl:grid-cols-3">
@@ -75,11 +75,11 @@ export function Progress() {
                   <IdeaPlant statuses={t.ideas.map((i) => bandOf(i).leaf)} size={84} />
                   <div className="min-w-0 flex-1">
                     {(() => {
-                      const tt = titleIn(t, me?.medium);
+                      const tt = titleIn(t, me?.medium, d === "en");
                       return (
                         <>
                           <b className={cn("block text-[16px] leading-snug", tt.mainTamil && "ta")} lang={tt.mainTamil ? "ta" : undefined}>{tt.main || t.topic_id}</b>
-                          {tt.sub && <span className={cn("block truncate text-[13px] text-ink-2", tt.subTamil && "ta")} lang={tt.subTamil ? "ta" : undefined}>{tt.sub}</span>}
+                          {tt.sub && <span className={cn("block truncate text-[13px] text-ink-2", tt.subTamil && "ta")} lang={tt.subTamil ? "ta" : undefined} data-bilingual-term={tt.subTamil ? "" : undefined}>{tt.sub}</span>}
                         </>
                       );
                     })()}
@@ -89,7 +89,7 @@ export function Progress() {
                 <ul className="m-0 flex list-none flex-col gap-1 p-0">
                   {t.ideas.map((i) => (
                     <li key={i.idea_id} className="flex items-start gap-2 text-[13px]">
-                      {tamilBook && i.idea_ta ? (
+                      {tamilBook && d !== "en" && i.idea_ta ? (
                         <span className="ta line-clamp-2 min-w-0 flex-1" lang="ta" title={i.idea_ta}>{i.idea_ta}</span>
                       ) : (
                         <span className="line-clamp-2 min-w-0 flex-1" title={i.idea_en || i.idea_id}>{i.idea_en || i.idea_id}</span>

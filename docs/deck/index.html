@@ -54,9 +54,10 @@
   <h1>Kalvi Thunai<br>கல்வி துணை</h1>
   <p class="ta" lang="ta">நீ சொல்லிக் கொடு, நான் கேட்கிறேன்</p>
   <p class="big">A Tamil voice study companion for Tamil Nadu State Board students, Classes 6 to 10.
-    Listen to the lesson as a story, then teach it back in your own words.</p>
-  <p class="note">Prototype on Gemini Live for adult evaluation (18+ gate). A version for children would use a
-    child-safe provider (for example Sarvam) with verified parent consent.</p>
+    Ask your textbook out loud, then teach it back in your own words.</p>
+  <p class="note">Live demo: <a href="https://kalvithunai.duckdns.org">kalvithunai.duckdns.org</a>. Prototype on Gemini Live for
+    adult evaluation (18+ gate). A version for children would use a child-safe provider (for example Sarvam) with
+    verified parent consent.</p>
   <div class="foot"><span>Kalvi Thunai</span><span>1 / 10</span></div>
 </section>
 
@@ -72,14 +73,14 @@
   <div class="foot"><span>Kalvi Thunai</span><span>2 / 10</span></div>
 </section>
 
-<section class="slide">
+<section class="slide dense">
   <p class="kicker">The solution</p>
   <h2>Learn by teaching it back, by voice</h2>
   <div class="cols">
-    <div class="card"><b>1. A story from the book</b><span>A short everyday story in Tamil covers every key idea of the section, with the printed page.</span></div>
-    <div class="card"><b>2. The student teaches</b><span>The roles flip: the student explains it back in Tamil, Tanglish or English.</span></div>
-    <div class="card"><b>3. Gaps found with evidence</b><span>Each key idea is marked covered, partly or missing, quoting the student's own words. Thunai then asks about what was missed.</span></div>
-    <div class="card"><b>4. Simpler, step by step</b><span>"Puriyala" moves one level down: book, everyday example, as to a child, then break it down to earlier-class basics.</span></div>
+    <div class="card"><b>1. Ask anything</b><span>By voice or typing, in the language you chose. Thunai opens your class book and answers from the page.</span></div>
+    <div class="card"><b>2. "Now I will teach you"</b><span>Say it any way you like. Thunai becomes the student and listens while you explain.</span></div>
+    <div class="card"><b>3. Gaps found with evidence</b><span>The book's key points are compared with your own words: covered, almost, or still to cover. Then it asks about the one thing missed.</span></div>
+    <div class="card"><b>4. Simpler when needed</b><span>"Puriyala" gets a smaller step: an everyday example, then the basic from an earlier class.</span></div>
   </div>
   <p style="margin-top:22px">Plus doubts with page citations, revision on day 3, 7 and 21, history like chats, and reports for parents.</p>
   <div class="foot"><span>Kalvi Thunai</span><span>3 / 10</span></div>
@@ -90,15 +91,15 @@
   <h2>What the evaluator sees</h2>
   <div class="flow">
     <div class="card"><b>18+ gate</b><span>Adults only, one tick</span></div>
-    <div class="card"><b>Demo family</b><span>Fictional Kavya and Arun, sample data</span></div>
-    <div class="card"><b>Talk</b><span>Voice or typing, Tamil or Tanglish</span></div>
+    <div class="card"><b>Join in a minute</b><span>Name, class, medium, username, password</span></div>
+    <div class="card"><b>Talk and teach</b><span>Ask, learn, then explain it back</span></div>
     <div class="card"><b>Doubt</b><span>Answer card with "See page" chip</span></div>
     <div class="card"><b>Progress</b><span>Coach plan, history, reports</span></div>
   </div>
   <div class="shots">
-    <img src="../screenshots/phone-profiles.png" alt="Profile picker with the demo family">
-    <img src="../screenshots/phone-home.png" alt="Home screen of a fictional demo student">
-    <img class="wide" src="../screenshots/laptop-coach.png" alt="Study Coach week plan from sample data">
+    <img src="../media/phone-login.png" alt="Login page on a phone">
+    <img src="../media/phone-signup.png" alt="One-screen sign-up on a phone">
+    <img class="wide" src="../media/home-light.png" alt="Home with the five subjects">
   </div>
   <div class="foot"><span>Kalvi Thunai</span><span>4 / 10</span></div>
 </section>
@@ -109,7 +110,7 @@
 <pre>
  browser (React)                         server (FastAPI, SQLite)
  mic -> local VAD -> 16 kHz audio --ws->  speech to text  (provider chosen per request)
- captions, orb, answer cards  <--------   lesson brain: story -> teach back -> score ideas
+ captions, orb, answer cards  <--------   teach back: listen -> judge own words -> gaps
                                           explanation ladder + claim check against the book
  REST /api (session cookie)   <------->   retrieval: BM25 + multilingual vectors over packs
                                           progress, reports, history (search), to-dos, notes
@@ -178,7 +179,7 @@
   <div class="cols">
     <div class="card"><b>1. Pilot (about 6 weeks)</b><span>A few families and one classroom with a teacher. Teacher proofreading of the Tamil, a child-safe voice provider and verified parent consent in place, and a before-and-after check of understanding.</span></div>
     <div class="card"><b>2. Schools (next term)</b><span>A handful of schools through teachers and headmasters, one subject at a time, with parent-teacher meetings and a weekly report for families.</span></div>
-    <div class="card"><b>3. State (next academic year)</b><span>Government and aided schools first, via the education department, with low-bandwidth lessons for shared phones and an offline pack of cached lines.</span></div>
+    <div class="card"><b>3. State (next academic year)</b><span>Government and aided schools first, via the education department, with low-bandwidth talks for shared phones and an offline pack of cached lines.</span></div>
     <div class="card"><b>Channels and measures</b><span>Teachers and school groups, not ads. We would measure ideas explained, return days and teacher-rated understanding, not time spent.</span></div>
   </div>
   <p class="ta" lang="ta" style="margin-top:22px">ஒவ்வொரு மாணவருக்கும் ஒரு கல்வித் துணை.</p>

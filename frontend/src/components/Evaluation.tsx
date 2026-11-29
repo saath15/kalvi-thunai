@@ -1,5 +1,5 @@
 // Evaluation prototype UI (only when the server runs with KT_EVALUATION=1): the first-visit 18+
-// gate, the footer banner, and the /about page. The server refuses sign-up, spoken sign-up and
+// gate and the /about page (no strip across the pages). The server refuses sign-up, spoken sign-up and
 // the voice socket without the 18+ confirmation, so this screen is a courtesy, not the guard.
 import { useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
@@ -59,26 +59,7 @@ export function EvaluationGate({ children }: { children: ReactNode }) {
       </div>
     );
   }
-  return (
-    // eval-on: on laptops the one-line banner's 2rem comes off every full-height screen below it,
-    // so a page that fits the screen still fits with the banner (index.css).
-    <div className="eval-on">
-      <EvaluationBanner text={status.banner ?? BANNER} />
-      {children}
-    </div>
-  );
-}
-
-function EvaluationBanner({ text }: { text: string }) {
-  return (
-    // In the page flow at the top (not fixed), so it never covers a button or the bottom bar.
-    <div role="note" className="border-b border-outline-variant bg-[#f1f8ec] px-4 py-1.5 text-center text-[12px] text-ink-2 lg:box-border lg:h-8 lg:overflow-hidden lg:whitespace-nowrap lg:py-0 lg:leading-8">
-      {text}{" "}
-      <Link to="/about" className="text-primary underline">
-        About
-      </Link>
-    </div>
-  );
+  return <>{children}</>;
 }
 
 export function About() {
@@ -89,10 +70,6 @@ export function About() {
         <h1 className="text-[28px] font-bold">About this prototype</h1>
         <p className="m-0 text-lg">{GATE}</p>
         <p className="m-0 text-lg">{BANNER}</p>
-        <p className="m-0 text-ink-2">
-          The demo family (Kavya, Class 9, and Arun, Class 6) is fictional. Their progress is sample data, made up to show the screens; the
-          topic titles and pages come from the Tamil Nadu state board books. Profiles you create here are test profiles for evaluation.
-        </p>
         <p className="m-0 text-ink-2">The only thing stored about the 18+ check is that it was confirmed, and when. No birth date is asked for or kept.</p>
         <Link to="/profiles" className="text-primary underline">
           Back

@@ -1,5 +1,5 @@
 """With the Gemini gate open, nothing Sarvam is built or called: speech out, listening, text and
-a lesson over the real socket. Every Sarvam constructor and call is made to fail loudly."""
+a talk on a book topic over the real socket. Every Sarvam constructor and call is made to fail loudly."""
 
 from types import SimpleNamespace as NS
 
@@ -38,7 +38,7 @@ def forbidden(monkeypatch):
     return used
 
 
-def test_a_gated_lesson_over_the_socket_never_touches_sarvam(forbidden, monkeypatch, tmp_path):
+def test_a_gated_topic_talk_over_the_socket_never_touches_sarvam(forbidden, monkeypatch, tmp_path):
     fake = FakeLive()
 
     class Client:
@@ -61,7 +61,7 @@ def test_a_gated_lesson_over_the_socket_never_touches_sarvam(forbidden, monkeypa
     with client.websocket_connect("/ws") as ws:
         ws.receive_json()
         ws.send_json({"type": "say", "phrase": "greeting"})
-        ws.send_json({"type": "lesson.start", "topic_id": "c8-1.2"})
+        ws.send_json({"type": "start", "mode": "talk", "topic": {"topic_id": "c8-1.2"}})
         for _ in range(60):
             message = ws.receive()
             if message.get("bytes"):

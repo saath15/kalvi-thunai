@@ -1,6 +1,7 @@
 """Practice routes (signed-in student, own class and lower). Shapes: docs/api-practice.md.
 
-GET  /api/exercises?class=&medium=&unit=&part=&q=&page=   book exercises as printed
+GET  /api/exercises?class=&medium=&subject=&unit=&part=&exercise=&q=&page=   book exercises as printed
+     (exercise=2.3 with q=5 is the maths "Exercise 2.3, sum 5"; subject defaults to science)
 POST /api/exercises/check {unit_no, part_no, q_no, answer, try_no, asked_help}  a friend checks it
 GET  /api/quiz?count=5                                    "Quiz me" from pack content, no LLM
 POST /api/quiz/answer {question_id, choice}               score it and record progress
@@ -55,6 +56,8 @@ def exercises(request: Request, klass: Optional[int] = Query(None, alias="class"
               part: Optional[str] = Query(None, max_length=40),
               q: Optional[int] = Query(None, ge=1, le=99),
               page: Optional[int] = Query(None, ge=1, le=999),
+              subject: str = Query("science", pattern="^(science|maths|social|english|tamil)$"),
+              exercise: Optional[str] = Query(None, max_length=20, pattern=r"^[A-Za-z ]{0,10}\d{1,2}\s*[.\-]\s*\d{1,2}$"),
               profile: Profile = Depends(profile_limit("exercises", 60)),
               db: sqlite3.Connection = Depends(get_db)) -> dict:
     wanted = allowed_class(profile, klass)
@@ -62,14 +65,16 @@ def exercises(request: Request, klass: Optional[int] = Query(None, alias="class"
     folder = _exercise_dir(request)
     if not folder.exists():
         return {"available": False, "reason": "the book exercises are not built on this server"}
-    books = ex.load_books(wanted, med, folder)
+    books = ex.load_books(wanted, med, folder, subject)
     if not books:
         return {"available": False, "reason": f"no exercises for class {wanted} ({med})"}
-    base = {"available": True, "class": wanted, "medium": med}
+    base = {"available": True, "class": wanted, "medium": med, "subject": subject}
     part_key = int(part) if part is not None and part.strip().isdigit() else part
-    if q is not None or page is not None:
+    if exercise is not None or q is not None or page is not None:
         settings = type("S", (), {"data_dir": folder.parent})()
-        return {"available": True, **ex.find_exercise(settings, wanted, med, unit, part_key, q, page)}
+        return {"available": True, "subject": subject,
+                **ex.find_exercise(settings, wanted, med, unit, part_key, q, page, subject=subject,
+                                   exercise=exercise)}
     if unit is None:
         return {**base, "units": ex.list_units(books),
                 "practised_today": exercise_check.practised_today(db, _data_dir(request), profile.id)}

@@ -1,6 +1,6 @@
 """Short opening lines over plain HTTP, so the page can play one the moment a button is tapped.
 
-GET /api/clips/{name}   name: hello (Talk), lesson (before a story), practice (exercises, quiz).
+GET /api/clips/{name}   name: hello (Talk), practice (exercises, quiz).
                         A WAV in the student's language and in the voice the socket will use: the
                         Gemini reading voice behind the gate (rendered once, then cached; the hello
                         says the first name), otherwise the committed hello only. Never a paid
@@ -9,7 +9,9 @@ GET /api/clips/{name}   name: hello (Talk), lesson (before a story), practice (e
 
 from __future__ import annotations
 
+import json
 import logging
+from pathlib import Path
 
 from fastapi import APIRouter, Depends, Request, Response
 
@@ -21,16 +23,20 @@ from ..security.limits import profile_limit
 from .audio import pcm_to_wav
 from .phrases import load_phrases
 from .session import phrases_path
-from .tts import SarvamTTS, speech_language
+from .tts import SarvamTTS, speech_language, split_sentences
 
 log = logging.getLogger("kt.clips")
 # Said by the Gemini voice. Tanglish is the default; {name} is the student's first name.
 LINES = {
     "hello": {"tanglish": "Vanakkam {name}!", "english": "Hi {name}!", "tamil": "வணக்கம் {name}!"},
-    "lesson": {"tanglish": "Seri, oru kadhai solren!", "english": "Okay, here comes a story!",
-               "tamil": "சரி, ஒரு கதை சொல்றேன்!"},
     "practice": {"tanglish": "Seri, paakkalaam!", "english": "Okay, let us see!", "tamil": "சரி, பாக்கலாம்!"},
 }
+try:  # Hindi, Telugu, Malayalam, Kannada: generated once by scripts/gen_i18n.py --clips
+    for _lang, _lines in json.loads(Path(__file__).with_name("clips_extra.json").read_text(encoding="utf-8")).items():
+        for _name, _text in _lines.items():
+            LINES.get(_name, {})[_lang] = _text
+except (OSError, ValueError):
+    pass
 router = APIRouter(dependencies=[Depends(auth_security.check_origin)])
 
 
@@ -49,6 +55,7 @@ async def clip(name: str, request: Request,
     gemini = provider.gemini_active() and bool(settings.gemini_api_key)
     language = profile.talk_language if profile.talk_language in LINES[name] \
         else ("english" if profile.talk_language in ("hindi", "telugu", "malayalam", "kannada") else "tanglish")
+    language = language if language in LINES[name] else "english"
     pcm = bytearray()
     try:
         if gemini:
@@ -58,8 +65,9 @@ async def clip(name: str, request: Request,
             voice = GeminiTTS(settings.gemini_api_key, cache_dir=settings.data_dir / "cache" / "tts",
                               static_dir=settings.data_dir / "clips", log_dir=settings.log_dir)
             try:
-                async for chunk in voice.stream(text, allow_latin=True):
-                    pcm.extend(chunk)
+                for sentence in split_sentences(text):  # the reading voice takes one sentence a call
+                    async for chunk in voice.stream(sentence, allow_latin=True):
+                        pcm.extend(chunk)
             finally:
                 await voice.aclose()
             rate = voice.sample_rate

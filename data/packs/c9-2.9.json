@@ -54,7 +54,7 @@
     "centripetal acceleration",
     "mass"
    ],
-   "evidence": "Its centripetal acceleration is given by a = v2 /r The magnitude of centripetal force is given by, F = Mass × Centripetal acceleration F = mv 2 /r A",
+   "evidence": "Its centripetal acceleration is given by a = v^2 /r The magnitude of centripetal force is given by, F = Mass × Centripetal acceleration F = mv^2 /r A 900 kg car moving at 10 ms^–1 takes a turn around a circle with a radius of 25 m.",
    "chunk_id": "en-c9-2.9-01",
    "page": 21,
    "evidence_score": 90.0

@@ -47,12 +47,13 @@ describe("chat thread reducer", () => {
     expect(s.messages[1]).toMatchObject({ pending: false, card: { title: "NASA" } });
   });
 
-  it("idea maps go inline and get greener with idea updates", () => {
+  it("teaching shows one listening note that becomes what came through", () => {
     const s = run([
-      { type: "lesson.idea_map", topic: { title_en: "NASA" }, page: 90, ideas: [{ idea_id: "i1", en: "one", status: "missing" }] },
-      { type: "lesson.idea_update", idea_id: "i1", status: "covered" },
+      { type: "talk.teach", state: "listening", topic: "density" },
+      { type: "talk.teach", state: "done", topic: "density", points: [{ point: "mass by volume", status: "covered" }, { point: "ships float", status: "odd" }] },
     ]);
-    expect(s.messages[0]).toMatchObject({ kind: "ideas", page: 90, leaves: [{ id: "i1", status: "covered" }] });
+    expect(s.messages).toHaveLength(1);
+    expect(s.messages[0]).toMatchObject({ kind: "teach", state: "done", topic: "density", points: [{ status: "covered" }, { status: "missing" }] });
   });
 
   it("English speakers get typing dots instead of Tamil-letter partials", () => {
@@ -73,11 +74,6 @@ describe("chat thread reducer", () => {
     expect(s.messages[0]).toMatchObject({ kind: "card", fromVoice: true, question: "Unit 1: Measurement", card: { sources: [{ kind: "book", page: 1 }] } });
     const after = run([{ type: "local.card", id: s.messages[0].id, card: null }], s);
     expect(after.messages[0]).toMatchObject({ fromVoice: false });
-  });
-
-  it("distress becomes a Tele-MANAS notice", () => {
-    const s = run([{ type: "lesson.distress", helpline: "14416", service: "Tele-MANAS" }]);
-    expect(s.messages[0]).toMatchObject({ kind: "notice", code: "distress" });
   });
 });
 

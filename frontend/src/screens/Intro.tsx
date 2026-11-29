@@ -1,5 +1,6 @@
 // Intro slideshow: 4 slides, scroll-snap, dots, Skip, auto-advance every 5 s, Start on the last.
-// Each slide is narrated in Tamil when the voice client is present; captions always show.
+// Each slide is narrated in Tamil when the voice client is present; captions always show, in the
+// display language picked on the EN | Tamil | Tanglish switch (strings in src/i18n).
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowRight, BookOpen, Presentation, Puzzle, Users, type LucideIcon } from "lucide-react";
@@ -7,16 +8,15 @@ import { Brand, G } from "@/components/bits";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/components/ui/utils";
 import { store } from "@/lib/hooks";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
+import { useT } from "@/i18n";
+import type { StringKey } from "@/i18n/en";
 import { useVoiceState } from "@/state/voice";
 import { INTRO_SEEN_KEY } from "./Splash";
 
 export interface Slide {
-  id: string;
-  tanglish: string;
-  ta: string;
-  en: string;
-  captionTa: string;
-  captionEn: string;
+  /** Strings: intro.<id>.title and intro.<id>.caption in src/i18n. */
+  id: "story" | "teach" | "gap" | "family";
   icon: LucideIcon;
   gradient: string;
   /** Phrase id in data/phrases.json for the Tamil narration. Unset until the clip exists. */
@@ -24,53 +24,17 @@ export interface Slide {
 }
 
 export const SLIDES: Slide[] = [
-  {
-    id: "story",
-    tanglish: "Story-la puriyum",
-    ta: "கதையா புரியும்",
-    en: "Lessons become stories",
-    captionTa: "இன்னைக்கு கிளாஸ் புரியலையா? உன் புத்தகப் பக்கத்தையே ஒரு சின்ன தமிழ் கதையா கேளு.",
-    captionEn: "Didn't get today's class? Hear your own textbook page as a short Tamil story.",
-    icon: BookOpen,
-    gradient: G.g1,
-  },
-  {
-    id: "teach",
-    tanglish: "Ippo nee teacher",
-    ta: "இப்போ நீ டீச்சர்",
-    en: "Now you are the teacher",
-    captionTa: "கேட்ட பாடத்தை உன் வார்த்தையில் திருப்பி சொல்லு. தமிழ், ஆங்கிலம், ரெண்டும் கலந்தும் சொல்லலாம்.",
-    captionEn: "Explain it back in your own words: Tamil, English or a mix.",
-    icon: Presentation,
-    gradient: G.g2,
-  },
-  {
-    id: "gap",
-    tanglish: "Gap-a kandupidikkum",
-    ta: "விட்டதைக் கண்டுபிடிக்கும்",
-    en: "Finds the missed basic",
-    captionTa: "முந்தைய வகுப்பில் விட்டுப்போன அடிப்படையைக் கண்டுபிடித்து, ஒரு நிமிடத்தில் சரி செய்யும்.",
-    captionEn: "Spots the basic from an earlier class that you missed, and fixes it in a minute.",
-    icon: Puzzle,
-    gradient: G.g3,
-  },
-  {
-    id: "family",
-    tanglish: "Unga family-ku",
-    ta: "உங்க குடும்பத்துக்கு",
-    en: "One app for the family",
-    captionTa: "ஒரே ஆப். ஒவ்வொரு பிள்ளைக்கும் தனி ப்ரொஃபைல், தனி வகுப்பு.",
-    captionEn: "One app. Each child gets their own profile and class.",
-    icon: Users,
-    gradient: G.g4,
-  },
+  { id: "story", icon: BookOpen, gradient: G.g1 },
+  { id: "teach", icon: Presentation, gradient: G.g2 },
+  { id: "gap", icon: Puzzle, gradient: G.g3 },
+  { id: "family", icon: Users, gradient: G.g4 },
 ];
-
 export const AUTO_ADVANCE_MS = 5000;
 
 export default function Intro() {
   const nav = useNavigate();
   const voice = useVoiceState();
+  const { t, lang, taClass } = useT();
   const track = useRef<HTMLDivElement>(null);
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -112,9 +76,12 @@ export default function Intro() {
       <div className="gutter mx-auto flex min-h-dvh max-w-[560px] flex-col pb-7 pt-5">
         <div className="flex shrink-0 items-center justify-between">
           <Brand />
-          <Button variant="ghost" onClick={finish}>
-            Skip
-          </Button>
+          <div className="flex items-center gap-1">
+            <LanguageSwitch />
+            <Button variant="ghost" onClick={finish}>
+              {t("intro.skip")}
+            </Button>
+          </div>
         </div>
         <div
           ref={track}
@@ -137,16 +104,11 @@ export default function Intro() {
                 <s.icon className="size-[88px] text-white" strokeWidth={1.8} aria-hidden />
                 <span className="absolute inset-x-[-30%] bottom-[-45%] h-[70%] rounded-full bg-white/20" aria-hidden />
               </div>
-              <p className="ta m-0 text-lg font-semibold text-primary" lang="ta">
-                {s.ta}
-              </p>
-              <h2 className="text-[26px] font-bold">{s.tanglish}</h2>
-              <p className="m-0 text-[15px] font-medium text-ink-2">{s.en}</p>
+              <h2 className={cn("text-[26px] font-bold", taClass)} lang={lang}>{t(`intro.${s.id}.title` as StringKey)}</h2>
               <div className="w-full max-w-[44ch] rounded-[20px] border border-outline-variant bg-white px-4 py-3 text-left">
-                <p className="ta m-0 text-[20px] leading-relaxed" lang="ta">
-                  {s.captionTa}
+                <p className={cn("m-0 text-[19px] leading-relaxed", taClass)} lang={lang}>
+                  {t(`intro.${s.id}.caption` as StringKey)}
                 </p>
-                <p className="m-0 mt-1 text-sm text-ink-2">{s.captionEn}</p>
               </div>
             </section>
           ))}
@@ -159,7 +121,7 @@ export default function Intro() {
           ))}
         </div>
         <Button size="lg" className="w-full shrink-0" onClick={() => (last ? finish() : (setPaused(true), goTo(i + 1)))}>
-          {last ? "Start" : "Next"}
+          {t(last ? "intro.start" : "intro.next")}
           <ArrowRight />
         </Button>
       </div>

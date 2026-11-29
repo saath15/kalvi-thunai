@@ -2,16 +2,17 @@
 // by the voice workstream) is present in the build, RealVoiceProvider uses it. Otherwise the
 // clearly named PlaceholderVoiceProvider runs (UI preview only, no audio).
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import type { TalkLanguage } from "@/lib/api";
 import { useSession } from "./session";
 import { PlaceholderVoiceProvider, VoiceStateProvider, type VoiceState } from "./voice";
 
-type Profile = { display_name?: string; class?: number; medium?: "tamil" | "english"; talk_language?: "tamil" | "tanglish" | "english" };
+type Profile = { display_name?: string; class?: number; medium?: "tamil" | "english"; talk_language?: TalkLanguage };
 type UseVoice = () => Omit<VoiceState, "start" | "listenOnce"> & {
-  start(profile?: Profile, opts?: { keyterms?: string[]; mode?: "answer" | "teach" | "talk"; heardHello?: boolean }): void;
+  start(profile?: Profile, opts?: { keyterms?: string[]; mode?: "answer" | "teach" | "talk"; heardHello?: boolean; topic?: Record<string, unknown> }): void;
   setProfile?(p: Profile): void;
 };
 
-const CLIP_NAMES = ["hello", "lesson", "practice"] as const;
+const CLIP_NAMES = ["hello", "practice"] as const;
 
 // Resolved at build time: an empty object when the voice module is not merged yet.
 const voiceModules = import.meta.glob<{ useVoice?: UseVoice; default?: UseVoice }>("../voice/useVoice.ts", { eager: true });
@@ -102,9 +103,12 @@ function RealVoiceProvider({ children, useVoice }: { children: ReactNode; useVoi
     }
     return () => { live = false; };
   }, [me?.id, me?.talk_language]); // eslint-disable-line react-hooks/exhaustive-deps
+  const lastClip = useRef({ name: "", at: 0 });
   const playClip = useCallback((name: string): boolean => {
     const b = clips.current[name];
     if (!b || !v.playRecorded) return false;
+    if (lastClip.current.name === name && Date.now() - lastClip.current.at < 3000) return true; // already sounding
+    lastClip.current = { name, at: Date.now() };
     void v.playRecorded(b.slice(0)).catch(() => undefined);
     return true;
   }, [v]);  const start = useCallback(() => {
@@ -112,6 +116,11 @@ function RealVoiceProvider({ children, useVoice }: { children: ReactNode; useVoi
     const heardHello = !!profile && playClip("hello");
     v.start(profile, profile ? { mode: "talk", heardHello } : undefined);
   }, [v, profile, playClip]);
+  const talkAbout = useCallback((about: Record<string, unknown>) => {
+    if (v.keyNotSet) return;
+    setConnecting(true);
+    void v.start(profile, { mode: "talk", topic: about });
+  }, [v, profile]);
   const listenOnce = useCallback(
     (opts?: { keyterms?: string[]; timeoutMs?: number }) =>
       new Promise<string>((resolve, reject) => {
@@ -151,7 +160,7 @@ function RealVoiceProvider({ children, useVoice }: { children: ReactNode; useVoi
   const hearing = (v.state === "listening" || v.state === "teaching") && (typeof vadFlag === "boolean" ? vadFlag : held);
 
   // "ready" = a real voice client is here (it connects on first use, see useVoice).
-  const value: VoiceState = { ...v, playClip, ready: true, keyNotSet: v.keyNotSet || missingKeys.includes("Voice"), hearing, connecting, start, listenOnce };
+  const value: VoiceState = { ...v, playClip, ready: true, keyNotSet: v.keyNotSet || missingKeys.includes("Voice"), hearing, connecting, start, listenOnce, talkAbout };
   return <VoiceStateProvider value={value}>{children}</VoiceStateProvider>;
 }
 

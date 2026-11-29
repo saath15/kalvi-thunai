@@ -6,7 +6,7 @@ import { RawListener, VoiceClient, VoiceClientOptions, VoiceSnapshot } from "./c
 import type { Mode, Profile } from "./protocol";
 
 export interface UseVoice extends VoiceSnapshot {
-  start: (profile?: Profile, opts?: { keyterms?: string[]; mode?: Mode; heardHello?: boolean }) => void;
+  start: (profile?: Profile, opts?: { keyterms?: string[]; mode?: Mode; heardHello?: boolean; topic?: Record<string, unknown> }) => void;
   stop: () => void;
   interrupt: () => void;
   say: (phrase: string, values?: Record<string, string>) => void;

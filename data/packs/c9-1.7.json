@@ -26,7 +26,7 @@
     "diameter",
     "thickness"
    ],
-   "evidence": "Screw gauge is an instrument that can measure the dimensions upto 1/100th of a millimetre or 0.01 mm.",
+   "evidence": "Screw gauge is an instrument that can measure the dimensions upto 1/100^th of a millimetre or 0.01 mm.",
    "chunk_id": "en-c9-1.7-01",
    "page": 7,
    "evidence_score": 96.0

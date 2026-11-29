@@ -121,15 +121,3 @@ def test_the_backup_talk_voice_stays_on_gemini(no_sarvam_wire, gated_app, monkey
     assert no_sarvam_wire == []
     models = {m for m, _c in fake.connects}
     assert models & {"gemini-3.8-live", "gemini-3.5-transcribe-live"}  # reading and listening voices
-
-
-def test_a_lesson_never_reaches_sarvam(no_sarvam_wire, gated_app):
-    client, fake = gated_app
-    with client.websocket_connect("/ws") as ws:
-        ws.receive_json()
-        ws.send_json({"type": "say", "phrase": "greeting"})
-        ws.send_json({"type": "lesson.start", "topic_id": "c8-1.2"})
-        assert spoken(ws, no_sarvam_wire, 3) >= 3 or no_sarvam_wire
-        ws.send_bytes(PCM)
-        ws.send_json({"type": "stop"})
-    assert no_sarvam_wire == [] and fake.connects

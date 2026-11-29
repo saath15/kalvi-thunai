@@ -1,7 +1,6 @@
 // To-dos, Study Coach and Notes (docs/api-pages.md). Until a route exists the page says "coming
-// soon" and shows only what real data already gives (due revisits, this week's report, weak ideas).
+// while loading" and shows only what real data gives (due revisits, this week's report, weak ideas).
 import { useState, type FormEvent } from "react";
-import { useNavigate } from "react-router-dom";
 import { CalendarCheck2, CalendarDays, Check, NotebookPen, Plus, Target, Trash2 } from "lucide-react";
 import { toast } from "sonner";
 import { AnswerCardView } from "@/components/AnswerCard";
@@ -12,8 +11,11 @@ import { describeError } from "@/lib/api";
 import { parseCard } from "@/lib/card";
 import { useLoad } from "@/lib/hooks";
 import { pagesApi, todoTitle, type Todo } from "@/lib/pages";
+import { useT } from "@/i18n";
 import { useSession } from "@/state/session";
 import { reportsApi } from "@/lib/progress";
+import { friendlyError } from "@/lib/errors";
+import { useTalkAbout } from "@/lib/talkAbout";
 
 const fmtDate = (d: string) => new Date(`${d}T00:00:00`).toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" });
 const KIND: Record<string, string> = { homework: "Homework", revision: "Revision", exam: "Exam", own: "My item" };
@@ -29,7 +31,7 @@ function Head({ title, sub }: { title: string; sub: string }) {
 
 function TodoRow({ t, onToggle, onDelete }: { t: Todo; onToggle?: () => void; onDelete?: () => void }) {
   const { me } = useSession();
-  const tt = todoTitle(t, me?.medium);
+  const tt = todoTitle(t, me?.medium, useT().d === "en");
   return (
     <li className="flex min-h-12 items-center gap-3 rounded-[16px] border border-outline-variant bg-white px-3 py-2">
       <button type="button" onClick={onToggle} disabled={!onToggle} aria-pressed={t.done} aria-label={t.done ? "Mark not done" : "Mark done"} className={cn("grid size-7 shrink-0 place-items-center rounded-full border-2", t.done ? "border-primary bg-primary text-white" : "border-outline")}>
@@ -49,7 +51,8 @@ function TodoRow({ t, onToggle, onDelete }: { t: Todo; onToggle?: () => void; on
 }
 
 export function TodosPage() {
-  const nav = useNavigate();
+  const talkAbout = useTalkAbout();
+  const tr = useT();
   const todos = useLoad(() => pagesApi.todos(7), []);
   const report = useLoad(() => reportsApi.me("week"), []);
   const [title, setTitle] = useState("");
@@ -98,22 +101,22 @@ export function TodosPage() {
       <Head title="To-dos" sub="Homework, revision and exam dates in one list" />
       {todos.state === "missing" ? (
         <>
-          <Soon>Your own list (homework, exam dates, reminders) is coming soon.</Soon>
+          <Soon>{friendlyError("generic")}</Soon>
           <GlassCard title="Revisions due now" icon={CalendarCheck2}>
             {revisits.length ? (
               <ul className="m-0 flex list-none flex-col gap-1.5 p-0">
                 {revisits.map((r) => (
                   <li key={r.revisit_id ?? r.topic_id}>
-                    <button type="button" onClick={() => nav(`/app/lesson?topic=${encodeURIComponent(r.topic_id)}`)} className="flex min-h-12 w-full items-center gap-3 rounded-[16px] border border-outline-variant bg-white px-3 text-left">
+                    <button type="button" onClick={() => talkAbout({ topic_id: r.topic_id })} className="flex min-h-12 w-full items-center gap-3 rounded-[16px] border border-outline-variant bg-white px-3 text-left">
                       <CalendarCheck2 className="size-5 shrink-0 text-primary" />
-                      <span className="ta min-w-0 flex-1 truncate" lang="ta">{r.title_ta || r.title_en}</span>
+                      <span className={cn("min-w-0 flex-1 truncate", tr.d === "ta" && "ta")}>{tr.pick(r.title_en, r.title_ta)}</span>
                       {r.interval_days ? <span className="text-xs text-ink-2">{r.interval_days}-day revisit</span> : null}
                     </button>
                   </li>
                 ))}
               </ul>
             ) : (
-              <p className="m-0 text-sm text-ink-2">Nothing due. Finish a lesson and Thunai plans revisits on day 3, 7 and 21.</p>
+              <p className="m-0 text-sm text-ink-2">Nothing due. Teach a topic back and Thunai plans revisits on day 3, 7 and 21.</p>
             )}
           </GlassCard>
         </>
@@ -165,7 +168,8 @@ export function TodosPage() {
 }
 
 export function CoachPage() {
-  const nav = useNavigate();
+  const talkAbout = useTalkAbout();
+  const tr = useT();
   const coach = useLoad(() => pagesApi.coach(), []);
   const report = useLoad(() => reportsApi.me("week"), []);
   const r = report.state === "ok" ? report.data : null;
@@ -181,7 +185,7 @@ export function CoachPage() {
               <p className="m-0 text-sm text-ink-2">{fmtDate(coach.data.next_test.due)} · in {coach.data.next_test.days_left} days</p>
             </>
           ) : (
-            <p className="m-0 text-sm text-ink-2">{coach.state === "missing" ? "Adding test dates is coming soon (in To-dos)." : "No test date yet. Add one in To-dos."}</p>
+            <p className="m-0 text-sm text-ink-2">{"Add a test date in To-dos and it shows here."}</p>
           )}
         </GlassCard>
         <GlassCard title="This week" icon={CalendarDays}>
@@ -196,8 +200,8 @@ export function CoachPage() {
             <ul className="m-0 flex list-none flex-col gap-1.5 p-0">
               {weakest.slice(0, 4).map((w) => (
                 <li key={w.idea_id}>
-                  <button type="button" onClick={() => nav(`/app/lesson?topic=${encodeURIComponent(w.topic_id)}`)} className="w-full rounded-[14px] border border-outline-variant bg-white px-3 py-2 text-left">
-                    <span className="ta block truncate text-[15px]" lang="ta">{w.idea_ta || w.idea_en}</span>
+                  <button type="button" onClick={() => talkAbout({ topic_id: w.topic_id })} className="w-full rounded-[14px] border border-outline-variant bg-white px-3 py-2 text-left">
+                    <span className={cn("block truncate text-[15px]", tr.d === "ta" && "ta")}>{tr.pick(w.idea_en, w.idea_ta)}</span>
                     <span className="text-xs text-ink-2">{w.label?.en}{w.page ? ` · page ${w.page}` : ""}</span>
                   </button>
                 </li>
@@ -211,15 +215,15 @@ export function CoachPage() {
       <GlassCard title="Week planner" icon={CalendarDays}>
         {coach.state === "ok" ? (
           coach.data.week.every((d) => d.items.length === 0) ? (
-            <p className="m-0 text-sm text-ink-2">{coach.data.note || "Nothing to plan yet. Study a lesson first."}</p>
+            <p className="m-0 text-sm text-ink-2">{coach.data.note || "Nothing to plan yet. Talk about a topic first."}</p>
           ) : (
             <ul className="m-0 grid list-none grid-cols-1 gap-2 p-0 sm:grid-cols-2 xl:grid-cols-7">
               {coach.data.week.map((d) => (
                 <li key={d.date} className="min-w-0 rounded-[16px] bg-surface-low p-2">
                   <p className="m-0 text-xs font-bold text-ink-2">{fmtDate(d.date)}</p>
                   {d.items.map((it, i) => (
-                    <button key={i} type="button" onClick={() => nav(`/app/lesson?topic=${encodeURIComponent(it.topic_id)}`)} className="mt-1 block w-full rounded-xl bg-white px-2 py-1.5 text-left text-[13px]">
-                      <span className="ta block truncate" lang="ta">{it.title_ta || it.title_en}</span>
+                    <button key={i} type="button" onClick={() => talkAbout({ topic_id: it.topic_id })} className="mt-1 block w-full rounded-xl bg-white px-2 py-1.5 text-left text-[13px]">
+                      <span className={cn("block truncate", tr.d === "ta" && "ta")}>{tr.pick(it.title_en, it.title_ta)}</span>
                       {it.minutes ? <span className="text-[11px] text-ink-2">{it.minutes} min</span> : null}
                     </button>
                   ))}
@@ -228,7 +232,7 @@ export function CoachPage() {
             </ul>
           )
         ) : (
-          <p className="m-0 text-sm text-ink-2">{coach.state === "missing" ? "The week planner is coming soon. It will be built from your weak ideas and revisits." : coach.state === "error" ? coach.message : "Loading…"}</p>
+          <p className="m-0 text-sm text-ink-2">{coach.state === "loading" ? "Loading…" : coach.state === "error" ? coach.message : friendlyError("generic")}</p>
         )}
       </GlassCard>
     </>
@@ -242,7 +246,7 @@ export function NotesPage() {
     <>
       <Head title="Notes" sub="Answers you saved from Talk" />
       {notes.state === "missing" ? (
-        <Soon>Notes are coming soon. You will save any answer card with one tap.</Soon>
+        <Soon>{friendlyError("generic")}</Soon>
       ) : (
         <>
           <input className="ta h-11 rounded-full border-[1.5px] border-outline bg-white px-4 outline-none focus:border-primary" lang="ta" placeholder="Search notes" aria-label="Search notes" value={q} onChange={(e) => setQ(e.target.value)} />

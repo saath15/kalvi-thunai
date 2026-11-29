@@ -67,7 +67,8 @@ class Profile:
     start_language: str = "auto"
     captions: bool = True
     text_size: str = "normal"
-    sample: bool = False  # a fictional student from the evaluation demo family
+    theme: str = "system"
+    sample: bool = False  # kept for older databases; new students are never sample data
     assistant_nickname: str = ""  # what this student calls the study friend; empty means Thunai
 
     @classmethod
@@ -81,7 +82,7 @@ class Profile:
             voice_speed=float(row["voice_speed"]), parent_consent=bool(row["parent_consent"]),
             consent_at=row["consent_at"], created_at=row["created_at"], updated_at=row["updated_at"],
             **{k: (bool(row[k]) if k == "captions" else row[k])
-               for k in ("talk_style", "start_language", "captions", "text_size") if k in row.keys()},
+               for k in ("talk_style", "start_language", "captions", "text_size", "theme") if k in row.keys()},
             sample=bool(row["sample"]) if "sample" in row.keys() else False,
             assistant_nickname=row["assistant_nickname"] if "assistant_nickname" in row.keys() else "",
         )
@@ -104,14 +105,14 @@ class Profile:
             "consent_at": self.consent_at, "created_at": self.created_at,
             "updated_at": self.updated_at, "talk_style": self.talk_style,
             "start_language": self.start_language, "captions": self.captions,
-            "text_size": self.text_size, "sample": self.sample,
+            "text_size": self.text_size, "theme": self.theme, "sample": self.sample,
             "assistant_name": self.assistant_nickname or "Thunai",
         }
 
 
 _COLS = ("id, family_id, display_name, username, credential_type, class, school, board, medium, "
          "talk_language, avatar, voice_speed, parent_consent, consent_at, created_at, updated_at, "
-         "talk_style, start_language, captions, text_size, sample, assistant_nickname, talk_extra")
+         "talk_style, start_language, captions, text_size, sample, assistant_nickname, talk_extra, theme")
 
 
 def list_profiles(db: sqlite3.Connection) -> list[Profile]:
@@ -152,7 +153,7 @@ def create_profile(db: sqlite3.Connection, *, family_id: int, display_name: str,
 
 
 _PATCHABLE = {"display_name", "class", "school", "medium", "talk_language", "voice_speed", "avatar",
-              "talk_style", "start_language", "captions", "text_size"}
+              "talk_style", "start_language", "captions", "text_size", "theme"}
 
 
 EXTRA_TALK = ("hindi", "telugu", "malayalam", "kannada")
@@ -207,7 +208,7 @@ def list_family_profiles(db: sqlite3.Connection, family_id: int) -> list[Profile
 
 def create_family(db: sqlite3.Connection, pin: str) -> int:
     cur = db.execute("INSERT INTO family (parent_pin_hash, created_at) VALUES (?, ?)",
-                     (hash_secret(pin), iso_now()))
+                     (hash_secret(pin) if pin else "", iso_now()))
     return int(cur.lastrowid)
 
 

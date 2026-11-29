@@ -70,7 +70,7 @@ def _retriever(request: Request):
 def _require_retriever(request: Request):
     r = _retriever(request)
     if r is None:
-        raise ApiError(503, "no_book", "The textbook search is not ready yet.")
+        raise ApiError(503, "no_book", "The textbook search could not open just now.")
     return r
 
 

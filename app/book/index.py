@@ -32,7 +32,7 @@ from .translit import is_tamil, phonetic_key
 INDEX_DIR = ROOT / "data" / "index"
 PACKS_DIR = ROOT / "data" / "packs"
 CACHE_DIR = ROOT / "data" / "cache"
-SEARCHABLE_TYPES = {"text", "activity", "do-you-know", "figure-caption", "table", "glossary"}
+SEARCHABLE_TYPES = {"text", "activity", "do-you-know", "figure-caption", "table", "glossary", "example"}
 RRF_K = 60
 
 # Tamil function words students say in Latin letters, plus English question words.
@@ -131,9 +131,15 @@ class _Base:
 
     # subclasses provide: docs (id -> doc), _ids (searchable ids), vectors, db
     never_wait = False  # True in the running server: never block a request on loading a model
-    def _mask(self, klass: Optional[int], medium: Optional[str],
-              classes: Optional[list[int]] = None) -> Optional[np.ndarray]:
-        if klass is None and medium is None and not classes:
+    def _subjects(self) -> np.ndarray:
+        if getattr(self, "_subject", None) is None or len(self._subject) != len(self._ids):
+            self._subject = np.array([self.docs[i].get("subject", "science") for i in self._ids])
+        return self._subject
+
+    def _mask(self, klass: Optional[int], medium,
+              classes: Optional[list[int]] = None, subject: Optional[str] = None) -> Optional[np.ndarray]:
+        """medium: one medium or several (the language books are "both")."""
+        if klass is None and medium is None and not classes and subject is None:
             return None
         m = np.ones(len(self._ids), dtype=bool)
         if klass is not None:
@@ -141,11 +147,13 @@ class _Base:
         if classes:
             m &= np.isin(self._klass, list(classes))
         if medium is not None:
-            m &= self._medium == medium
+            m &= np.isin(self._medium, [medium] if isinstance(medium, str) else list(medium))
+        if subject is not None:
+            m &= self._subjects() == subject
         return m
 
     def bm25(self, query: str, k: int = 10, klass: Optional[int] = None,
-             medium: Optional[str] = None, classes: Optional[list[int]] = None) -> list[Hit]:
+             medium=None, classes: Optional[list[int]] = None, subject: Optional[str] = None) -> list[Hit]:
         q = self.fts_query(query)
         if not q:
             return []
@@ -155,29 +163,32 @@ class _Base:
             sql += " AND klass = ?"
             args.append(str(klass))
         if medium is not None:
-            sql += " AND medium = ?"
-            args.append(medium)
+            media = [medium] if isinstance(medium, str) else list(medium)
+            sql += " AND medium IN (" + ",".join("?" * len(media)) + ")"
+            args.extend(media)
         if classes:
             sql += " AND klass IN (" + ",".join("?" * len(classes)) + ")"
             args.extend(str(x) for x in classes)
         sql += " ORDER BY s LIMIT ?"
-        args.append(k)
+        args.append(k if subject is None else k * 20)  # other subjects' hits are dropped below
         with self._db_lock:
             try:
                 rows = self.db.execute(sql, args).fetchall()
             except sqlite3.OperationalError:
                 return []
+        if subject is not None:
+            rows = [r for r in rows if self.docs.get(r[0], {}).get("subject", "science") == subject][:k]
         return [Hit(cid, -s, i + 1, {"bm25": i + 1}) for i, (cid, s) in enumerate(rows)]
 
     def vector(self, query: str, k: int = 10, klass: Optional[int] = None,
-               medium: Optional[str] = None, classes: Optional[list[int]] = None) -> list[Hit]:
+               medium=None, classes: Optional[list[int]] = None, subject: Optional[str] = None) -> list[Hit]:
         if self.vectors is None or not len(self._ids):
             return []
         if self.never_wait and not embed.ready(self.model):
             embed.warm_in_background(self.model)
             return []  # keyword results now; vectors join once the model has loaded
         q = embed.embed_query(self.model, self.vector_text(query))
-        return self.vector_from(q, k, self._mask(klass, medium, classes))
+        return self.vector_from(q, k, self._mask(klass, medium, classes, subject))
 
     def vector_from(self, q: np.ndarray, k: int = 10, mask: Optional[np.ndarray] = None) -> list[Hit]:
         sims = self.vectors @ q
@@ -192,11 +203,12 @@ class _Base:
                 for r, i in enumerate(top)]
 
     def hybrid(self, query: str, k: int = 5, pool: int = 30, klass: Optional[int] = None,
-               medium: Optional[str] = None, classes: Optional[list[int]] = None) -> list[Hit]:
+               medium=None, classes: Optional[list[int]] = None, subject: Optional[str] = None) -> list[Hit]:
         """Fused BM25 + vector hits. klass = one class; classes = several (e.g. [8, 7, 6] to
-        reach lower classes for prerequisites); medium = "en" | "ta"."""
-        return fuse([self.bm25(query, pool, klass, medium, classes),
-                     self.vector(query, pool, klass, medium, classes)], k)
+        reach lower classes for prerequisites); medium = "en" | "ta" (or a list, with "both" for
+        the language books); subject = science | maths | social | english | tamil."""
+        return fuse([self.bm25(query, pool, klass, medium, classes, subject),
+                     self.vector(query, pool, klass, medium, classes, subject)], k)
 
     def search(self, query: str, k: int = 5, *, classes: Optional[list[int]] = None,
                klass: Optional[int] = None, medium: Optional[str] = None) -> list[dict]:

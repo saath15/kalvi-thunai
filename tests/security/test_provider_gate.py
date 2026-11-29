@@ -86,3 +86,19 @@ def test_the_text_client_follows_the_request(clean, tmp_path):
     stranger.get("/api/test-provider")  # the evaluator's choice does not stick to the next request
     assert seen == [{"sarvam"}, {"gemini"}, {"sarvam"}]
     assert provider.gemini_active() is False
+
+
+def test_the_screen_flags_follow_the_provider_in_use(clean, tmp_path):
+    """The hosted evaluation build has only a Gemini key: not demo mode, keys present."""
+    clean.setenv("KT_EVALUATION", "1")
+    clean.setenv("KT_VOICE_PROVIDER", "gemini")
+    got = TestClient(create_app(settings(tmp_path))).get("/api/features").json()
+    assert got["demo_mode"] is False and got["keys"] == {"voice": True, "ai": True}
+    assert provider.deployment_provider(settings(tmp_path, key=False)) == "sarvam"
+    bare = TestClient(create_app(settings(tmp_path, key=False))).get("/api/features").json()
+    assert bare["demo_mode"] is True and bare["keys"] == {"voice": False, "ai": False}
+
+
+def test_outside_the_evaluation_build_a_gemini_key_alone_opens_nothing(clean, tmp_path):
+    got = TestClient(create_app(settings(tmp_path))).get("/api/features").json()
+    assert got["demo_mode"] is True and got["keys"] == {"voice": False, "ai": False}

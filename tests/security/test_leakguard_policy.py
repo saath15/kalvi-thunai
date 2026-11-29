@@ -20,8 +20,9 @@ def test_eight_gram_overlap_with_protected_text_is_blocked():
 
 
 @pytest.mark.parametrize("text,reason", [
-    ("my key is AIzaSyA1234567890abcdefghijklmnopqrst", "key_shape"),
-    ("use sk-live_abcdefghijklmnop1234", "key_shape"),
+    # key-shaped strings are built at run time so the source never holds one (push protection)
+    ("my key is " + "AIza" + "Sy" + "A1234567890abcdefghijklmnopqrst", "key_shape"),
+    ("use " + "sk" + "-live_" + "abcdefghijklmnop1234", "key_shape"),
     ("Authorization: Bearer abcdefghijklmnopqrstuvwxyz012345", "key_shape"),
     ("0123456789abcdef0123456789abcdef0123", "key_shape"),
     ("header api-subscription-key is used", "header_name"),

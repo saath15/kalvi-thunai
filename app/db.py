@@ -361,6 +361,11 @@ MIGRATIONS: list[str] = [
     ALTER TABLE profiles ADD COLUMN talk_extra TEXT NOT NULL DEFAULT ''
         CHECK (talk_extra IN ('', 'hindi', 'telugu', 'malayalam', 'kannada'));
     """,
+    # 15: light, dark or the device's own choice, per student.
+    """
+    ALTER TABLE profiles ADD COLUMN theme TEXT NOT NULL DEFAULT 'system'
+        CHECK (theme IN ('light', 'dark', 'system'));
+    """,
 ]
 
 SCHEMA_VERSION = len(MIGRATIONS)

@@ -3,16 +3,15 @@
 // inline, and a composer that takes typing or talking. The talk dock (orb, state, mute, live
 // caption) sits at the bottom of the thread.
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { useNavigate } from "react-router-dom";
-import { Hand, Mic, MicOff, NotebookPen, Phone, SendHorizontal, Square } from "lucide-react";
+import { BookOpen, Hand, Mic, MicOff, NotebookPen, Phone, SendHorizontal, Square } from "lucide-react";
 import { toast } from "sonner";
 import { describeError } from "@/lib/api";
 import type { AnswerCard } from "@/lib/card";
 import { store } from "@/lib/hooks";
-import { isMissing, pagesApi } from "@/lib/pages";
+import { pagesApi } from "@/lib/pages";
 import { AnswerCardView } from "@/components/AnswerCard";
-import { IdeaMap } from "@/components/IdeaMap";
 import { CaptionDots, Orb, ORB_LABEL } from "@/components/Orb";
+import { useT } from "@/i18n";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/components/ui/utils";
 import { useSession } from "@/state/session";
@@ -20,6 +19,8 @@ import { useVoiceState } from "@/state/voice";
 import { useChat } from "./ChatProvider";
 import { ThunaiFace } from "@/components/visuals";
 import { showPartialAsDots, type ChatMsg } from "./reducer";
+import { TeachNote } from "@/components/TeachNote";
+import { useTalkAbout } from "@/lib/talkAbout";
 
 export interface Suggestion {
   id: string;
@@ -31,7 +32,7 @@ function EndedCard({ onAgain }: { onAgain: () => void }) {
   return (
     <li className="flex justify-center">
       <div className="flex w-full max-w-[420px] flex-col items-center gap-2 rounded-[22px] border border-outline-variant bg-white p-4 text-center">
-        <p className="m-0 font-semibold">Session ended. See you soon!</p>
+        <p className="m-0 font-semibold">Session ended. Bye for now!</p>
         <p className="m-0 text-sm text-ink-2">Your chat is saved in Sessions with a short summary.</p>
         <Button type="button" onClick={onAgain}>Start again</Button>
       </div>
@@ -68,9 +69,21 @@ function Bubble({ m, onSimpler, onAgain }: { m: ChatMsg; onSimpler: (id: string)
       </li>
     );
   }
+  if (m.kind === "card" && m.fromVoice && m.card) {
+    // what the voice opened in the book: one small line, the learning is the talk itself
+    const page = m.card.sources.map((x) => (x.kind === "book" ? x.page : null)).find(Boolean);
+    return (
+      <li data-msg={m.id} className="flex">
+        <span className="inline-flex max-w-full items-center gap-1.5 truncate rounded-full border border-outline-variant bg-surface-low px-3 py-1 text-[13px] text-ink-2">
+          <BookOpen className="size-3.5 shrink-0 text-primary" aria-hidden />
+          <span className="truncate">{m.card.title}{page ? ` · page ${page}` : ""}</span>
+        </span>
+      </li>
+    );
+  }
   if (m.kind === "card") {
     return (
-      <li className="flex flex-col items-start gap-2">
+      <li data-msg={m.id} className="flex flex-col items-start gap-2">
         {m.pending && (
           <div className="rounded-[22px] rounded-bl-md border border-outline-variant bg-white px-4 py-3">
             <CaptionDots />
@@ -78,7 +91,7 @@ function Bubble({ m, onSimpler, onAgain }: { m: ChatMsg; onSimpler: (id: string)
         )}
         {m.error && <p className="m-0 rounded-[18px] bg-error-container px-4 py-2.5 text-on-error-container">{m.error}</p>}
         {m.refusal === "distress" && <DistressCard service="Tele-MANAS" helpline="14416" />}
-        {m.refusal && m.refusal !== "distress" && <p className="m-0 rounded-[18px] border border-outline-variant bg-white px-4 py-2.5 text-ink-2">I can't help with that one. Ask me about your lessons.</p>}
+        {m.refusal && m.refusal !== "distress" && <p className="m-0 rounded-[18px] border border-outline-variant bg-white px-4 py-2.5 text-ink-2">I can't help with that one. Ask me about your books.</p>}
         {m.card && !m.pending && (
           <>
             <AnswerCardView card={m.card} className="w-full max-w-[640px]" />
@@ -98,17 +111,7 @@ function Bubble({ m, onSimpler, onAgain }: { m: ChatMsg; onSimpler: (id: string)
       </li>
     );
   }
-  if (m.kind === "ideas") {
-    return (
-      <li className="w-full max-w-[640px] rounded-[22px] border border-outline-variant bg-white p-3">
-        <p className="m-0 mb-2 text-sm font-semibold">
-          {m.title}
-          {m.page ? ` · page ${m.page}` : ""}
-        </p>
-        <IdeaMap ideas={m.leaves} />
-      </li>
-    );
-  }
+  if (m.kind === "teach") return <TeachNote topic={m.topic} state={m.state} points={m.points} />;
   if (m.code === "distress") return <li><DistressCard service="Tele-MANAS" helpline="14416" /></li>;
   return <li className="text-center text-xs text-ink-2">{m.text}</li>;
 }
@@ -118,15 +121,16 @@ async function saveNote(question: string, card: AnswerCard) {
     await pagesApi.addNote({ title: card.title || question, card, source: "doubt" });
     toast.success("Saved to notes");
   } catch (err) {
-    toast(isMissing(err) ? "Notes are coming soon" : describeError(err).en);
+    toast(describeError(err).en);
   }
 }
 
 function DistressCard({ service, helpline }: { service: string; helpline: string }) {
+  const { t, lang, taClass } = useT();
   return (
     <div role="alert" className="flex w-full max-w-[520px] flex-col gap-2 rounded-[22px] border-2 border-tertiary bg-white p-4">
-      <p className="ta m-0 text-[19px] font-semibold" lang="ta">நீ தனியா இல்லை.</p>
-      <p className="m-0 text-sm text-ink-2">You are not alone. Talk to an elder you trust, or call {service}.</p>
+      <p className={cn("m-0 text-[19px] font-semibold", taClass)} lang={lang}>{t("distress.title")}</p>
+      <p className={cn("m-0 text-sm text-ink-2", taClass)} lang={lang}>{t("distress.body", { service })}</p>
       <a href={`tel:${helpline}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-[16px] bg-tertiary px-4 font-bold text-white">
         <Phone className="size-5" />
         {service} {helpline}
@@ -136,10 +140,11 @@ function DistressCard({ service, helpline }: { service: string; helpline: string
 }
 
 export function ChatPanel({ suggestions = [], className, floatingDock = false }: { suggestions?: Suggestion[]; className?: string; floatingDock?: boolean }) {
+  const talkAbout = useTalkAbout();
   const { state, ask, simpler } = useChat();
+  const { t, d, lang, taClass, pick } = useT();
   const v = useVoiceState();
   const { me } = useSession();
-  const nav = useNavigate();
   const [text, setText] = useState("");
   const end = useRef<HTMLDivElement>(null);
   const live = v.partial || state.partial;
@@ -148,9 +153,22 @@ export function ChatPanel({ suggestions = [], className, floatingDock = false }:
   const showLive = listening && (hearing || !!live) && store.get("kt.captions") !== "off";
   const dots = showPartialAsDots(state);
 
+  // Follow the conversation. A newly arrived answer card scrolls to its START (title row visible),
+  // not to the end, so a long card is read from the top; everything else follows the end.
+  const scroller = useRef<HTMLDivElement>(null);
+  const lastMsg = state.messages[state.messages.length - 1];
+  const cardReady = !!lastMsg && lastMsg.role === "thunai" && lastMsg.kind === "card" && !lastMsg.pending && !!lastMsg.card;
   useEffect(() => {
-    end.current?.scrollIntoView({ block: "end" });
-  }, [state.messages.length, state.messages[state.messages.length - 1], live, state.thinking]); // eslint-disable-line react-hooks/exhaustive-deps
+    const box = scroller.current;
+    if (cardReady && box && lastMsg) {
+      const li = box.querySelector<HTMLElement>(`[data-msg="${lastMsg.id}"]`);
+      if (li) {
+        box.scrollTop = Math.max(0, li.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - 8);
+        return;
+      }
+    }
+    if (box) box.scrollTop = box.scrollHeight;
+  }, [state.messages.length, lastMsg, live, state.thinking]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -164,24 +182,24 @@ export function ChatPanel({ suggestions = [], className, floatingDock = false }:
     if (v.state === "idle") return v.start();
     return v.stop();
   };
-  const label = v.connecting ? { en: "Connecting…", ta: "இணைக்கிறேன்…" } : hearing ? { en: "Hearing you", ta: "கேட்கிறேன்" } : ORB_LABEL[v.state];
+  const label = t(v.connecting ? "orb.connecting" : hearing ? "orb.hearing" : ORB_LABEL[v.state]);
   const empty = state.messages.length === 0;
 
   return (
     <section aria-label="Conversation with Thunai" className={cn("flex min-h-0 flex-col overflow-hidden rounded-[28px] bg-white shadow-soft", className)}>
-      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 py-4 sm:px-4" aria-live="polite">
+      <div ref={scroller} className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 py-4 sm:px-4" aria-live="polite">
         {empty && (
           <div className="flex flex-col items-center gap-3 px-2 py-6 text-center">
             <Orb state={v.state} size={88} level={v.level} hearing={hearing} />
-            <p className="ta m-0 text-[20px] font-semibold" lang="ta">
-              வணக்கம்{me ? ` ${me.display_name.split(" ")[0]}` : ""}! என்ன படிக்கலாம்?
+            <p className={cn("m-0 text-[20px] font-semibold", taClass)} lang={lang}>
+              {t("chat.hello", { name: me ? ` ${me.display_name.split(" ")[0]}` : "" })}
             </p>
-            <p className="m-0 text-sm text-ink-2">Talk to Thunai or type your doubt. Tamil, English or a mix.</p>
+            <p className="m-0 text-sm text-ink-2">{t("chat.helloSub")}</p>
             {suggestions.length > 0 && (
               <div className="flex max-w-full flex-wrap justify-center gap-2" aria-label="Suggested topics">
                 {suggestions.slice(0, 3).map((s) => (
-                  <button key={s.id} type="button" onClick={() => nav(`/app/lesson?topic=${encodeURIComponent(s.id)}`)} className="ta min-h-10 max-w-full truncate rounded-full border border-outline-variant bg-surface-low px-3.5 text-[15px]" lang="ta" title={s.title_en}>
-                    {s.title_ta}
+                  <button key={s.id} type="button" onClick={() => talkAbout({ topic_id: s.id })} className={cn("min-h-10 max-w-full truncate rounded-full border border-outline-variant bg-surface-low px-3.5 text-[15px]", d === "ta" && "ta")} lang={lang} title={pick(s.title_en, s.title_ta)}>
+                    {pick(s.title_en, s.title_ta)}
                   </button>
                 ))}
               </div>
@@ -195,7 +213,7 @@ export function ChatPanel({ suggestions = [], className, floatingDock = false }:
           {showLive && (
             <li className="flex justify-end">
               {live && !dots ? (
-                <p className="ta m-0 max-w-[85%] rounded-[22px] rounded-br-md bg-primary/70 px-4 py-2.5 text-[18px] text-white" lang="ta">
+                <p className="ta m-0 max-w-[85%] rounded-[22px] rounded-br-md bg-primary/70 px-4 py-2.5 text-[18px] text-white">
                   {live}
                 </p>
               ) : (
@@ -220,10 +238,8 @@ export function ChatPanel({ suggestions = [], className, floatingDock = false }:
         <div className="mb-2 flex min-h-11 items-center gap-2.5">
           <ThunaiFace state={v.state} level={v.level} hearing={hearing} size={36} />
           <div className="min-w-0 flex-1">
-            <span className="block text-xs font-bold uppercase tracking-[.5px] text-primary">{label.en}</span>
-            <span className="ta block truncate text-[13px] text-ink-2" lang="ta">
-              {v.keyNotSet ? "Voice is off on this server. You can still type." : label.ta}
-            </span>
+            <span className="block text-xs font-bold uppercase tracking-[.5px] text-primary">{label}</span>
+            {v.keyNotSet && <span className="block truncate text-[13px] text-ink-2">{t("voice.offType")}</span>}
           </div>
           {v.state === "speaking" ? (
             <Button variant="outline" size="icon" onClick={v.interrupt} aria-label="Interrupt">

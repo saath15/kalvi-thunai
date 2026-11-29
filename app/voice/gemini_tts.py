@@ -32,6 +32,7 @@ from rapidfuzz import fuzz
 
 from .. import usage
 from ..telemetry import log_turn
+from . import gemini_models
 from .audio import pcm_to_wav, read_wav
 from .tts import CHUNK, TTSError, check_line, split_sentences
 
@@ -119,7 +120,8 @@ class GeminiTTS:
         return hashlib.sha256("\x1f".join(parts).encode("utf-8")).hexdigest()
 
     def find_clip(self, text: str, language: Optional[str] = None) -> Optional[Path]:
-        for model in (*self.live_models, *self.tts_models):
+        # only a clip read by the voice in use now: a clip from another model would change the voice
+        for model in (gemini_models.current(self.live_models),):
             name = f"{self.cache_key(text, model)}.wav"
             for folder in (self.cache_dir, self.static_dir):
                 if folder is not None and (folder / name).exists():
@@ -197,7 +199,7 @@ class GeminiTTS:
         instruction = READER_INSTRUCTION + (SLOW if self.pace < 1.0 else "")
         config = {"response_modalities": ["AUDIO"], "speech_config": _speech_config(),
                   "system_instruction": instruction, "output_audio_transcription": {}}
-        for model in self.live_models:
+        for model in gemini_models.order(self.live_models):
             if model in self._dead:
                 continue
             try:
@@ -214,6 +216,7 @@ class GeminiTTS:
                 await _close_quietly(ctx)
                 return True
             self._ctx, self._session, self.model = ctx, session, model
+            gemini_models.worked(model)
             self._opened_at, self._session_pace = self.clock(), self.pace
             return True
         return False

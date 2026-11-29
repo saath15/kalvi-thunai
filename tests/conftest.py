@@ -91,3 +91,13 @@ def live_meter():
     from app import usage
 
     return usage.UsageMeter(ROOT / "logs", usage.DEFAULT_BUDGET_INR, persist=True)
+
+
+@pytest.fixture(autouse=True)
+def _one_voice_starts_fresh():
+    """The voice in use is shared by the whole process (app/voice/gemini_models.py)."""
+    from app.voice import gemini_models
+
+    gemini_models.reset()
+    yield
+    gemini_models.reset()
