@@ -1,0 +1,153 @@
+{
+ "id": "c9-3.6",
+ "section_id": "c9-3.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.6",
+ "title_en": "Buoyancy",
+ "title_ta": "மிதப்பு",
+ "page": 34,
+ "pages": [
+  34
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.6-i1",
+   "en": "When a body is partially or fully immersed in a fluid, it experiences an upward force because the pressure is higher at the bottom and lower at the top, and this difference creates a push upward known as buoyant force.",
+   "ta": "ஒரு பொருள் திரவத்தில் பாதி அல்லது முழுமையாக மூழ்கியிருக்கும்போது, கீழே அழுத்தம் அதிகமாகவும் மேலே குறைவாகவும் இருப்பதால், ஒரு மேல்நோக்கிய விசை செயல்படுகிறது; இது buoyant force எனப்படுகிறது.",
+   "probe_ta": "ஒரு பொருளை திரவத்தில் வைக்கும்போது அது மேல்நோக்கி தள்ளப்படுவதற்கு காரணம் என்ன?",
+   "terms": [
+    "buoyant force",
+    "buoyancy"
+   ],
+   "evidence": "We also know that pressure is more at the bottom and less at the top of the liquid.",
+   "chunk_id": "en-c9-3.6-01",
+   "page": 34,
+   "evidence_score": 71.1
+  },
+  {
+   "id": "c9-3.6-i2",
+   "en": "Objects with relatively high volume and low density are most buoyant; if an object weighs less than the fluid it displaces, it floats, but if it weighs more, it sinks.",
+   "ta": "அதிக volume மற்றும் குறைந்த density கொண்ட பொருட்கள் மிதக்கும்; இடமாற்றம் செய்யப்பட்ட நீரின் எடையை விட பொருள் எடை குறைவாக இருந்தால் மிதக்கும், அதிகமாக இருந்தால் மூழ்கும்.",
+   "probe_ta": "ஒரு பொருள் மிதக்க அதன் density எப்படி இருக்க வேண்டும்?",
+   "terms": [
+    "density",
+    "displaced"
+   ],
+   "evidence": "Most buoyant objects are those with a relatively high volume and low density.",
+   "chunk_id": "en-c9-3.6-01",
+   "page": 34,
+   "evidence_score": 79.7
+  },
+  {
+   "id": "c9-3.6-i3",
+   "en": "Salt water provides more buoyant force than fresh water because buoyant force depends on both the density of the fluid and the volume displaced.",
+   "ta": "Fresh water-ஐ விட salt water அதிக buoyant force தருகிறது, ஏனெனில் buoyant force திரவத்தின் density மற்றும் இடமாற்றம் செய்யப்பட்ட volume இரண்டையும் சார்ந்துள்ளது.",
+   "probe_ta": "உப்பு நீர் ஏன் அதிக buoyant force தருகிறது?",
+   "terms": [
+    "buoyant force",
+    "density"
+   ],
+   "evidence": "Figure 3.11 Buoyant force Salt water provides more buoyant force than fresh water, because, buoyant force depends as much on the density of fluids as on the volume displaced.",
+   "chunk_id": "en-c9-3.6-01",
+   "page": 34,
+   "evidence_score": 90.3
+  },
+  {
+   "id": "c9-3.6-i4",
+   "en": "A Cartesian diver, made of a pen cap with clay, floats barely in a liquid bath with its remaining volume filled with air, and when the bath is pressed, extra liquid enters, increasing the average density and causing it to sink.",
+   "ta": "Cartesian diver என்பது களிமண் பூசப்பட்ட பேனா மூடி; இது திரவத்தில் மிதக்கும்போது உள்ளே காற்று இருக்கும், வெளியே அழுத்தம் கொடுக்கும்போது அதிக திரவம் உள்ளே சென்று அதன் average density அதிகரித்து அது மூழ்கும்.",
+   "probe_ta": "Cartesian diver-ஐ அழுத்தும் போது அது ஏன் மூழ்குகிறது?",
+   "terms": [
+    "Cartesian diver",
+    "average density"
+   ],
+   "evidence": "It is a pen cap with clay.",
+   "chunk_id": "en-c9-3.6-01",
+   "page": 34,
+   "evidence_score": 80.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "buoyant force",
+   "ta": "மிதப்பு விசை",
+   "source": "llm"
+  },
+  {
+   "en": "buoyancy",
+   "ta": "மிதப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "density",
+   "ta": "அடர்த்தி",
+   "source": "llm"
+  },
+  {
+   "en": "Cartesian diver",
+   "ta": "கார்ட்டீசியன் டைவர்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.6-i1",
+   "ta": "ஒரு பொருளை திரவத்தில் வைக்கும்போது அது மேல்நோக்கி தள்ளப்படுவதற்கு காரணம் என்ன?"
+  },
+  {
+   "idea_id": "c9-3.6-i2",
+   "ta": "ஒரு பொருள் மிதக்க அதன் density எப்படி இருக்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-3.6-i3",
+   "ta": "உப்பு நீர் ஏன் அதிக buoyant force தருகிறது?"
+  },
+  {
+   "idea_id": "c9-3.6-i4",
+   "ta": "Cartesian diver-ஐ அழுத்தும் போது அது ஏன் மூழ்குகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-3.2",
+   "reason": "Uses the concept that pressure is more at the bottom and less at the top of a liquid",
+   "evidence": "We also know that pressure is more at the bottom and less at the top of the liquid.",
+   "chunk_id": "en-c9-3.6-01",
+   "evidence_score": 88.8,
+   "title_en": "Pressure in Fluids",
+   "class": 9,
+   "term": null,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ad571f9a97c6ba4a4be8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-3.5",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

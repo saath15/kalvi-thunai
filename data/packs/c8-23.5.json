@@ -1,0 +1,203 @@
+{
+ "id": "c8-23.5",
+ "section_id": "c8-23.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Libre Office Calc",
+ "section_no": "23.5",
+ "title_en": "Functions",
+ "title_ta": "சார்புகள்",
+ "page": 279,
+ "pages": [
+  279,
+  280
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-23.5-i1",
+   "en": "Functions can be used to perform simple or complex calculations, and a formula in Libre Office Calc starts with an equal to (=) sign.",
+   "ta": "எளிய அல்லது சிக்கலான கணக்கீடுகளைச் செய்ய சார்புகளைப் பயன்படுத்தலாம், லிப்ரே ஆபீஸ் கால்ச்-ல் ஒரு ஃபார்முலா சமக் குறியுடன் (=) தொடங்குகிறது.",
+   "probe_ta": "ஃபார்முலா எப்படி தொடங்குகிறது?",
+   "terms": [
+    "functions",
+    "formula"
+   ],
+   "evidence": "A formula in Libre Office Calc starts with an equal to (=) sign.",
+   "chunk_id": "en-c8-23.5-01",
+   "page": 279,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-23.5-i2",
+   "en": "The ampersand (&) character is used to join text values to one another, for example = “Libre” & “Office” results in ‘Libre Office’.",
+   "ta": "ஆம்பர்சாண்ட் (&) எழுத்து உரை மதிப்புகளை ஒன்றோடு ஒன்று இணைக்கப் பயன்படுகிறது, உதாரணமாக = “Libre” & “Office” என்ற ஃபார்முலாவின் முடிவு ‘Libre Office’ ஆகும்.",
+   "probe_ta": "உரைகளை எப்படி இணைப்பது?",
+   "terms": [
+    "ampersand",
+    "text values"
+   ],
+   "evidence": "The ampersand (&) character is used to join text values to one another.",
+   "chunk_id": "en-c8-23.5-01",
+   "page": 279,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c8-23.5-i3",
+   "en": "In Libre Office Calc, there are many predefined formulae that can perform specific calculations, such as SUM which calculates the total of a given set of values.",
+   "ta": "லிப்ரே ஆபீஸ் கால்ச்-ல் குறிப்பிட்ட கணக்கீடுகளைச் செய்ய பல முன் வரையறுக்கப்பட்ட ஃபார்முலாக்கள் உள்ளன, உதாரணமாக கொடுக்கப்பட்ட மதிப்புகளின் மொத்தத்தைக் கணக்கிடும் SUM.",
+   "probe_ta": "SUM ஃபங்ஷன் என்ன செய்கிறது?",
+   "terms": [
+    "predefined formulae",
+    "SUM"
+   ],
+   "evidence": "For Example = “Libre” & “Office” The result of this formula is ‘Libre Office’ In Libre Office Calc, there are many predefined formulae that can perform specific calculations.",
+   "chunk_id": "en-c8-23.5-01",
+   "page": 279,
+   "evidence_score": 74.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "functions",
+   "ta": "சார்புகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "formula",
+   "ta": "ஃபார்முலா",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-23.5-i1",
+   "ta": "ஃபார்முலா எப்படி தொடங்குகிறது?"
+  },
+  {
+   "idea_id": "c8-23.5-i2",
+   "ta": "உரைகளை எப்படி இணைப்பது?"
+  },
+  {
+   "idea_id": "c8-23.5-i3",
+   "ta": "SUM ஃபங்ஷன் என்ன செய்கிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-23.2",
+   "reason": "This section builds on the worksheet and workbook section to explain how to perform calculations within cells.",
+   "evidence": "Some of them are given in the worksheet.",
+   "chunk_id": "en-c8-23.5-01",
+   "evidence_score": 60.5,
+   "title_en": "Worksheet and Workbook",
+   "class": 8,
+   "term": null,
+   "chapter": 23
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-23-q01",
+   "text": "All functions begins with an ______ sign",
+   "part": "Choose the best answer.",
+   "printed_page": 281,
+   "unit_no": 23,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "=",
+    "-",
+    ">",
+    "}"
+   ]
+  },
+  {
+   "id": "c8-23-q02",
+   "text": "______ function is used to calculate the total of a given set of values.",
+   "part": "Choose the best answer.",
+   "printed_page": 281,
+   "unit_no": 23,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Average",
+    "Sum",
+    "Min",
+    "Max"
+   ]
+  },
+  {
+   "id": "c8-23-q03",
+   "text": "The _____ character is used in text formula.",
+   "part": "Choose the best answer.",
+   "printed_page": 281,
+   "unit_no": 23,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "Ampersand",
+    "Comma",
+    "Exclamation",
+    "Hyperlink"
+   ]
+  },
+  {
+   "id": "c8-23-q06",
+   "text": "The ________ function returns the smallest value in a set of values.",
+   "part": "Choose the best answer.",
+   "printed_page": 281,
+   "unit_no": 23,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "Average",
+    "Sum",
+    "Min",
+    "Max"
+   ]
+  },
+  {
+   "id": "c8-23-q07",
+   "text": "\u0007Explain count function with an example.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 281,
+   "unit_no": 23,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-23-q10",
+   "text": "\u0007What is the use of MAX () and MIN () functions?",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 281,
+   "unit_no": 23,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-23.5-01",
+   "en-c8-23.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ee8d6b584f583306daf1",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

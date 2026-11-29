@@ -1,0 +1,174 @@
+{
+ "id": "c9-24.6",
+ "section_id": "c9-24.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 24,
+ "chapter_title": "Environmental Science",
+ "section_no": "24.6",
+ "title_en": "Water Recycling",
+ "title_ta": "நீர் மறுசுழற்சி",
+ "page": 297,
+ "pages": [
+  297
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-24.6-i1",
+   "en": "Water recycling is reusing treated wastewater for beneficial purposes such as agricultural and landscape irrigation, industrial processes, flushing in toilets and ground water recharge.",
+   "ta": "மறுசுழற்சி செய்யப்பட்ட கழிவுநீரை விவசாயம், நிலப்பரப்பு நீர்ப்பாசனம், தொழில்துறை செயல்முறைகள், கழிப்பறை கழுவுதல் மற்றும் நிலத்தடி நீர் மறுஊட்டம் போன்ற பயனுள்ள நோக்கங்களுக்காக மீண்டும் பயன்படுத்துவதே நீர் மறுசுழற்சி ஆகும்.",
+   "probe_ta": "இந்த மறுசுழற்சி செய்யப்பட்ட நீரை எதற்கெல்லாம் பயன்படுத்தலாம்?",
+   "terms": [
+    "water recycling",
+    "wastewater",
+    "recharge"
+   ],
+   "evidence": "Water recycling is reusing treated wastewater for beneficial purposes such as agricultural and landscape irrigation, industrial processes, flushing in toilets and ground water recharge.",
+   "chunk_id": "en-c9-24.6-01",
+   "page": 297,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-24.6-i2",
+   "en": "Conventional waste water treatment consists of a combination of physical, chemical and biological processes which remove solids, organic matter and nutrients from waste water.",
+   "ta": "வழக்கமான கழிவுநீர் சுத்திகரிப்பு என்பது கழிவுநீரிலிருந்து திண்மங்கள், கரிமப் பொருட்கள் மற்றும் ஊட்டச்சத்துக்களை அகற்றும் இயற்பியல், வேதியியல் மற்றும் உயிரியல் செயல்முறைகளின் கலவையாகும்.",
+   "probe_ta": "கழிவுநீரை சுத்திகரிக்க எந்தெந்த வகையான செயல்முறைகள் பயன்படுத்தப்படுகின்றன?",
+   "terms": [
+    "waste water treatment",
+    "physical processes",
+    "biological processes"
+   ],
+   "evidence": "Conventional waste water treatment consists of a combination of physical, chemical and biological processes which remove solids, organic matter and nutrients from waste water.",
+   "chunk_id": "en-c9-24.6-01",
+   "page": 297,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-24.6-i3",
+   "en": "Primary treatment involves temporary holding of the wastewater in a tank where heavy solids settle at the bottom and oil, grease and lighter solids float over the surface.",
+   "ta": "முதன்மை சுத்திகரிப்பு என்பது கழிவுநீரை ஒரு தொட்டியில் தற்காலிகமாக நிறுத்தி வைப்பதாகும்; இதில் கனமான திண்மங்கள் அடியில் படிந்து, எண்ணெய், கொழுப்பு மற்றும் இலகுவான திண்மங்கள் மேற்பரப்பில் மிதக்கின்றன.",
+   "probe_ta": "தொட்டியில் கழிவுநீர் நிற்கும் போது கனமான பொருட்கள் எங்கே போகும்?",
+   "terms": [
+    "primary treatment",
+    "sedimentation",
+    "floatation"
+   ],
+   "evidence": "The heavy solids get settled at the bottom while oil, grease and lighter solids float over the surface.",
+   "chunk_id": "en-c9-24.6-01",
+   "page": 297,
+   "evidence_score": 92.4
+  },
+  {
+   "id": "c9-24.6-i4",
+   "en": "Secondary treatment is used to remove the biodegradable dissolved organic matter by aerobic microorganisms in the presence of oxygen, and the microorganisms must be separated from treated water by sedimentation.",
+   "ta": "இரண்டாம் நிலை சுத்திகரிப்பு என்பது ஆக்சிஜன் முன்னிலையில் உள்ள ஏரோபிக் நுண்ணுயிரிகள் மூலம் மட்கக்கூடிய கரைந்த கரிமப் பொருட்களை அகற்றுவதாகும்; பின்னர் இந்த நுண்ணுயிரிகள் படிமமாக்கல் மூலம் சுத்திகரிக்கப்பட்ட நீரிலிருந்து பிரிக்கப்பட வேண்டும்.",
+   "probe_ta": "கரைந்த கரிமப் பொருட்களை அகற்றும் போது எந்த வகையான நுண்ணுயிரிகள் உதவுகின்றன?",
+   "terms": [
+    "secondary treatment",
+    "biological oxidation",
+    "sedimentation"
+   ],
+   "evidence": "Secondary treatment is used to remove the biodegradable dissolved organic matter.",
+   "chunk_id": "en-c9-24.6-01",
+   "page": 297,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c9-24.6-i5",
+   "en": "Tertiary or advanced treatment is the final step of sewage treatment and involves removal of inorganic constituents such as nitrogen, phosphorus and microorganisms, with fine colloidal particles precipitated by adding chemical coagulants like alum or ferric sulphate.",
+   "ta": "மூன்றாம் நிலை அல்லது மேம்பட்ட சுத்திகரிப்பு என்பது கழிவுநீர் சுத்திகரிப்பின் இறுதி படியாகும்; இது நைட்ரஜன், பாஸ்பரஸ் மற்றும் நுண்ணுயிரிகள் போன்ற கனிமக் கூறுகளை அகற்றுவதை உள்ளடக்கியது, மேலும் நுண்ணிய கூழ்மத் துகள்கள் அல் அல்லது ஃபெரிக் சல்பேட் போன்ற வேதியியல் உறைமிகளைச் சேர்ப்பதன் மூலம் வீழ்படிவாக்கப்படுகின்றன.",
+   "probe_ta": "கடைசி கட்டத்தில் கழிவுநீரிலிருந்து எந்தெந்த கனிமக் கூறுகள் அகற்றப்படுகின்றன?",
+   "terms": [
+    "tertiary treatment",
+    "coagulants",
+    "disinfection"
+   ],
+   "evidence": "Tertiary or advanced treatment is the final step of sewage treatment.",
+   "chunk_id": "en-c9-24.6-01",
+   "page": 297,
+   "evidence_score": 99.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "water recycling",
+   "ta": "நீர் மறுசுழற்சி",
+   "source": "llm"
+  },
+  {
+   "en": "waste water treatment",
+   "ta": "கழிவுநீர் சுத்திகரிப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "primary treatment",
+   "ta": "முதன்மை சுத்திகரிப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "secondary treatment",
+   "ta": "இரண்டாம் நிலை சுத்திகரிப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "tertiary treatment",
+   "ta": "மூன்றாம் நிலை சுத்திகரிப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "biological oxidation",
+   "ta": "உயிரியல் ஆகஸி்சகன்ற்றம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-24.6-i1",
+   "ta": "இந்த மறுசுழற்சி செய்யப்பட்ட நீரை எதற்கெல்லாம் பயன்படுத்தலாம்?"
+  },
+  {
+   "idea_id": "c9-24.6-i2",
+   "ta": "கழிவுநீரை சுத்திகரிக்க எந்தெந்த வகையான செயல்முறைகள் பயன்படுத்தப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-24.6-i3",
+   "ta": "தொட்டியில் கழிவுநீர் நிற்கும் போது கனமான பொருட்கள் எங்கே போகும்?"
+  },
+  {
+   "idea_id": "c9-24.6-i4",
+   "ta": "கரைந்த கரிமப் பொருட்களை அகற்றும் போது எந்த வகையான நுண்ணுயிரிகள் உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c9-24.6-i5",
+   "ta": "கடைசி கட்டத்தில் கழிவுநீரிலிருந்து எந்தெந்த கனிமக் கூறுகள் அகற்றப்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-24.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:03+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "9a6a135da7b78754f9d8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-24.4",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

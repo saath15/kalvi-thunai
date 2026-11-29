@@ -1,0 +1,171 @@
+{
+ "id": "c9-16.3",
+ "section_id": "c9-16.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Applied Chemistry",
+ "section_no": "16.3",
+ "title_en": "Electrochemistry",
+ "title_ta": "மின்வேதியியல்",
+ "page": 189,
+ "pages": [
+  189,
+  190
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-16.3-i1",
+   "en": "Electrochemistry is a branch of chemistry that deals with the relation between electrical energy and chemical change, mainly concerning processes between an electrode and an electrolyte solution.",
+   "ta": "மின்வேதியியல் என்பது மின் ஆற்றலுக்கும் வேதியியல் மாற்றத்திற்கும் இடையிலான உறவைக் கையாளும் வேதியியலின் ஒரு பிரிவாகும்; இது முக்கியமாக மின்வாய் மற்றும் மின்பகு திரவத்திற்கு இடையிலான செயல்முறைகளைக் கையாள்கிறது.",
+   "probe_ta": "மின்வேதியியல் எந்த இரண்டு முக்கிய கூறுகளுக்கு இடையிலான செயல்முறைகளைக் கையாள்கிறது?",
+   "terms": [
+    "Electrochemistry",
+    "electrolyte"
+   ],
+   "evidence": "It is Electrochemistry. is a branch of chemistry which deals with the relation between electrical energy and chemical change.",
+   "chunk_id": "en-c9-16.3-01",
+   "page": 189,
+   "evidence_score": 93.8
+  },
+  {
+   "id": "c9-16.3-i2",
+   "en": "An electrochemical cell comprises two major components: an electrode, which is a solid electrical conductor made of metal, and an electrolyte, which is made up of solutions of ions or molten salts that can conduct electricity.",
+   "ta": "ஒரு மின்வேதியியல் கலத்தில் இரண்டு முக்கிய கூறுகள் உள்ளன: மின்வாய், இது உலோகத்தால் செய்யப்பட்ட திட மின் கடத்தி, மற்றும் மின்பகு திரவம், இது அயனிகளின் கரைசல்கள் அல்லது மின்சாரத்தைக் கடத்தும் உருகிய உப்புகளால் ஆனது.",
+   "probe_ta": "ஒரு மின்வேதியியல் கலத்தில் உள்ள இரண்டு முக்கிய கூறுகள் என்னென்ன?",
+   "terms": [
+    "Electrochemical Cell",
+    "Electrode",
+    "Electrolyte"
+   ],
+   "evidence": "Electrolyte: It is made up of solutions of ions or molten salts which can conduct electricity.",
+   "chunk_id": "en-c9-16.3-01",
+   "page": 189,
+   "evidence_score": 91.5
+  },
+  {
+   "id": "c9-16.3-i3",
+   "en": "In an electrochemical cell, oxidation takes place at the anode involving loss of electrons, and reduction takes place at the cathode involving gain of electrons, and since both reactions take place simultaneously, the inter conversion of electrical and chemical energy involves a redox reaction.",
+   "ta": "ஒரு மின்வேதியியல் கலத்தில், ஆக்சிஜனேற்றம் ஆனோட்டில் எலக்ட்ரான்களை இழப்பதன் மூலம் நிகழ்கிறது, மற்றும் ஒடுக்கம் கேத்தோடில் எலக்ட்ரான்களைப் பெறுவதன் மூலம் நிகழ்கிறது; இரண்டு வினைகளும் ஒரே நேரத்தில் நடப்பதால், மின் மற்றும் வேதியியல் ஆற்றலுக்கு இடையிலான மாற்றம் ஒரு redox வினையை உள்ளடக்கியது.",
+   "probe_ta": "ஆனோடு மற்றும் கேத்தோடுக்கு இடையே எலக்ட்ரான்கள் எப்படிப் பாய்கின்றன?",
+   "terms": [
+    "oxidation",
+    "reduction",
+    "redox reaction"
+   ],
+   "evidence": "In electrochemical cells, oxidation takes place at anode.",
+   "chunk_id": "en-c9-16.3-02",
+   "page": 189,
+   "evidence_score": 93.0
+  },
+  {
+   "id": "c9-16.3-i4",
+   "en": "Galvanic cells convert chemical energy into electrical energy, while electrolytic cells convert electrical energy into chemical energy by decomposing the electrolyte into its constituent elements through electrolysis.",
+   "ta": "கால்வனிக் கலங்கள் வேதியியல் ஆற்றலை மின் ஆற்றலாக மாற்றுகின்றன, அதே சமயம் மின்பகு கலங்கள் மின்சாரத்தைப் பயன்படுத்தி மின்பகு திரவத்தை அதன் கூறு கூறுகளாகப் பிரித்து வேதியியல் ஆற்றலாக மாற்றுகின்றன; இது electrolysis எனப்படும் நிகழ்வாகும்.",
+   "probe_ta": "கால்வனிக் கலமும் மின்பகு கலமும் ஆற்றல் மாற்றத்தில் எப்படி வேறுபடுகின்றன?",
+   "terms": [
+    "Galvanic cell",
+    "electrolytic cell",
+    "Electrolysis"
+   ],
+   "evidence": "But electrolytic cells use electricity.",
+   "chunk_id": "en-c9-16.3-03",
+   "page": 190,
+   "evidence_score": 76.9
+  },
+  {
+   "id": "c9-16.3-i5",
+   "en": "Electrochemistry is used for the production and purification of non-ferrous metals, electro-synthesis of organic compounds, predicting whether a reaction will occur, detecting alcohol in drunken drivers, producing metals like aluminum and titanium from ores, and in lead acid batteries, lithium-ion batteries and fuel cells.",
+   "ta": "மின்வேதியியல் என்பது அலோக உலோகங்களின் உற்பத்தி மற்றும் சுத்திகரிப்பு, கரிம சேர்மங்களின் மின்-தொகுப்பு, ஒரு வினை நிகழுமா என்பதை கணித்தல், குடிபோதையில் உள்ள ஓட்டுநர்களில் ஆல்கஹாலைக் கண்டறிதல், அலுமினியம் மற்றும் டைட்டானியம் போன்ற உலோகங்களை அவற்றின் தாதுக்களிலிருந்து உற்பத்தி செய்தல், மற்றும் ஈய அமில மின்கலங்கள், லித்தியம்-அயனி மின்கலங்கள் மற்றும் எரிபொருள் கலங்கள் ஆகியவற்றில் பயன்படுத்தப்படுகிறது.",
+   "probe_ta": "மின்வேதியியலின் சில முக்கியமான தொழில்துறை பயன்பாடுகள் என்னென்ன?",
+   "terms": [
+    "fuel cells",
+    "batteries"
+   ],
+   "evidence": "Lead acid batteries, lithium-ion batteries and fuel cells are based on electrochemical cells.",
+   "chunk_id": "en-c9-16.3-04",
+   "page": 190,
+   "evidence_score": 76.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Electrochemistry",
+   "ta": "மின்வேதியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Electrochemical Cell",
+   "ta": "மின்வேதியியல் கலன்",
+   "source": "glossary"
+  },
+  {
+   "en": "Electrode",
+   "ta": "மின்வாய்",
+   "source": "glossary"
+  },
+  {
+   "en": "Electrolyte",
+   "ta": "மின்பகு திரவம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-16.3-i1",
+   "ta": "மின்வேதியியல் எந்த இரண்டு முக்கிய கூறுகளுக்கு இடையிலான செயல்முறைகளைக் கையாள்கிறது?"
+  },
+  {
+   "idea_id": "c9-16.3-i2",
+   "ta": "ஒரு மின்வேதியியல் கலத்தில் உள்ள இரண்டு முக்கிய கூறுகள் என்னென்ன?"
+  },
+  {
+   "idea_id": "c9-16.3-i3",
+   "ta": "ஆனோடு மற்றும் கேத்தோடுக்கு இடையே எலக்ட்ரான்கள் எப்படிப் பாய்கின்றன?"
+  },
+  {
+   "idea_id": "c9-16.3-i4",
+   "ta": "கால்வனிக் கலமும் மின்பகு கலமும் ஆற்றல் மாற்றத்தில் எப்படி வேறுபடுகின்றன?"
+  },
+  {
+   "idea_id": "c9-16.3-i5",
+   "ta": "மின்வேதியியலின் சில முக்கியமான தொழில்துறை பயன்பாடுகள் என்னென்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-16.3-01",
+   "en-c9-16.3-02",
+   "en-c9-16.3-03",
+   "en-c9-16.3-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b17a4a9827f3e9cbdbf9",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-16.0",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-13.4",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

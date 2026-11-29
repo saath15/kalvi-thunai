@@ -1,0 +1,177 @@
+{
+ "id": "c8-15.5",
+ "section_id": "c8-15.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.5",
+ "title_en": "Petroleum",
+ "title_ta": "பெட்ரோலியம்",
+ "page": 173,
+ "pages": [
+  173,
+  174,
+  175
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.5-i1",
+   "en": "Petroleum is a fossil fuel formed from the remains of ancient marine organisms through a decaying process, and it is a complex mixture of hydrocarbons occurring in liquid, gaseous, or solid form.",
+   "ta": "பெட்ரோலியம் என்பது பண்டைய கடல் உயிரினங்களின் எச்சங்கள் சிதைவடைவதால் உருவாகும் ஒரு fossil fuel ஆகும்; இது திரவ, வாயு அல்லது திட வடிவத்தில் காணப்படும் ஹைட்ரோகார்பன்களின் சிக்கலான கலவையாகும்.",
+   "probe_ta": "பெட்ரோலியம் எப்படி கடல் உயிரினங்களிலிருந்து உருவாகிறது?",
+   "terms": [
+    "petroleum",
+    "fossil fuel",
+    "hydrocarbons"
+   ],
+   "evidence": "It is a fossil fuel formed from the remains of ancient marine organisms through decaying process.",
+   "chunk_id": "en-c8-15.5-01",
+   "page": 173,
+   "evidence_score": 96.9
+  },
+  {
+   "id": "c8-15.5-i2",
+   "en": "Crude petroleum obtained from oil wells is a dark viscous liquid containing impurities like water, solid particles, and gases such as methane and ethane, and it must be refined to remove these impurities.",
+   "ta": "எண்ணெய் கிணறுகளிலிருந்து கிடைக்கும் crude petroleum என்பது இருண்ட பாகுத்தன்மை கொண்ட திரவமாகும்; இதில் நீர், திட துகள்கள் மற்றும் மீத்தேன், ethane போன்ற வாயுக்கள் அசுத்தங்களாக உள்ளன, இவற்றை அகற்றி பயனுள்ளதாக்க refining செய்ய வேண்டும்.",
+   "probe_ta": "crude petroleum-ல் உள்ள அசுத்தங்களை எப்படி அகற்றுவார்கள்?",
+   "terms": [
+    "crude petroleum",
+    "impurities",
+    "refining"
+   ],
+   "evidence": "The crude petroleum obtained from the well is a dark colored viscous liquid which contains many impurities such as water, solid particles and gases like methane and ethane.",
+   "chunk_id": "en-c8-15.5-04",
+   "page": 173,
+   "evidence_score": 82.7
+  },
+  {
+   "id": "c8-15.5-i3",
+   "en": "The process of separating petroleum into useful by-products and removing undesirable impurities is called refining, and the separation of various constituents is done by fractional distillation in fractionating columns based on different boiling points.",
+   "ta": "பெட்ரோலியத்தை பயனுள்ள by-products ஆகப் பிரித்து அசுத்தங்களை அகற்றும் செயல்முறை refining எனப்படும்; பல்வேறு கூறுகளை அவற்றின் கொதிநிலை வரம்புகளின் அடிப்படையில் fractionating columns-ல் fractional distillation மூலம் பிரிக்கிறார்கள்.",
+   "probe_ta": "fractional distillation மூலம் பெட்ரோலியத்தின் கூறுகளை எப்படிப் பிரிக்கிறார்கள்?",
+   "terms": [
+    "refining",
+    "fractional distillation",
+    "boiling point"
+   ],
+   "evidence": "The process of separating petroleum into useful by-products and removal of undesirable impurities is called refining.",
+   "chunk_id": "en-c8-15.5-04",
+   "page": 173,
+   "evidence_score": 96.1
+  },
+  {
+   "id": "c8-15.5-i4",
+   "en": "Petroleum yields many useful products such as LPG, petrol, diesel, kerosene, lubricating oil, paraffin wax, and bitumen, with hydrogen from natural gas being used in fertilizer production and petroleum being called black gold due to its commercial importance.",
+   "ta": "பெட்ரோலியம் LPG, petrol, diesel, kerosene, lubricating oil, paraffin wax மற்றும் bitumen போன்ற பல பயனுள்ள பொருட்களைத் தருகிறது; இயற்கை எரிவாயுவிலிருந்து கிடைக்கும் ஹைட்ரஜன் உரம் உற்பத்தியில் பயன்படுகிறது, மேலும் இதன் வணிக முக்கியத்துவத்தால் பெட்ரோலியம் black gold எனவும் அழைக்கப்படுகிறது.",
+   "probe_ta": "பெட்ரோலியத்திலிருந்து கிடைக்கும் முக்கிய பொருட்கள் யாவை?",
+   "terms": [
+    "petrochemicals",
+    "LPG",
+    "bitumen"
+   ],
+   "evidence": "Hydrogen gas obtained from natural gas, is used in the production of fertilizers.",
+   "chunk_id": "en-c8-15.5-05",
+   "page": 174,
+   "evidence_score": 67.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "petroleum",
+   "ta": "பெட்ரோலியம்",
+   "source": "llm"
+  },
+  {
+   "en": "refining",
+   "ta": "சுத்திகரிப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "boiling point",
+   "ta": "கொதிநிலை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.5-i1",
+   "ta": "பெட்ரோலியம் எப்படி கடல் உயிரினங்களிலிருந்து உருவாகிறது?"
+  },
+  {
+   "idea_id": "c8-15.5-i2",
+   "ta": "crude petroleum-ல் உள்ள அசுத்தங்களை எப்படி அகற்றுவார்கள்?"
+  },
+  {
+   "idea_id": "c8-15.5-i3",
+   "ta": "fractional distillation மூலம் பெட்ரோலியத்தின் கூறுகளை எப்படிப் பிரிக்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-15.5-i4",
+   "ta": "பெட்ரோலியத்திலிருந்து கிடைக்கும் முக்கிய பொருட்கள் யாவை?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-15.2",
+   "reason": "Defines natural gas and methane which are mentioned as impurities in crude petroleum.",
+   "evidence": "In this step these impurities are removed.",
+   "chunk_id": "en-c8-15.5-04",
+   "evidence_score": 60.2,
+   "title_en": "Natural Gas",
+   "class": 8,
+   "term": null,
+   "chapter": 15
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-15-q08",
+   "text": "The term petroleum means __________",
+   "part": "Fill in the blanks.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q20",
+   "text": "What is known as destructive distillation? Write about the products obtained from fractional distillation of petroleum.",
+   "part": "Answer in detail.",
+   "printed_page": 179
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-15.5-01",
+   "en-c8-15.5-02",
+   "en-c8-15.5-03",
+   "en-c8-15.5-04",
+   "en-c8-15.5-05",
+   "en-c8-15.5-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:50+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "db5b3ee763e51d8c5d34",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-15.1",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-11.3",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

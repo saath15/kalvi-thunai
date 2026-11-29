@@ -1,0 +1,195 @@
+{
+ "id": "c8-15.2",
+ "section_id": "c8-15.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.2",
+ "title_en": "Natural Gas",
+ "title_ta": "இயற்கை எரிவாயு",
+ "page": 168,
+ "pages": [
+  168,
+  169
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.2-i1",
+   "en": "Natural gas is a naturally occurring hydrocarbon gas mixture primarily consisting of methane along with other higher alkanes and small percentages of carbon dioxide, nitrogen, and hydrogen sulphide.",
+   "ta": "இயற்கை எரிவாயு என்பது இயற்கையாகக் கிடைக்கும் ஹைட்ரோகார்பன் வாயு கலவையாகும்; இது முக்கியமாக மீத்தேன் மற்றும் பிற higher alkanes-ஐக் கொண்டுள்ளது, மேலும் இதில் சிறிய அளவில் கார்பன் டை ஆக்சைடு, நைட்ரஜன் மற்றும் ஹைட்ரஜன் சல்பைடு உள்ளன.",
+   "probe_ta": "இயற்கை எரிவாயுவில் மீத்தேன் தவிர வேறு என்ன வாயுக்கள் உள்ளன?",
+   "terms": [
+    "natural gas",
+    "methane",
+    "higher alkanes"
+   ],
+   "evidence": "Natural gas is a naturally occurring hydrocarbon gas mixture consisting primarily of methane along with other higher alkanes and a small percentage of carbon dioxide, nitrogen and hydrogen sulphide (H2S).",
+   "chunk_id": "en-c8-15.2-01",
+   "page": 168,
+   "evidence_score": 93.7
+  },
+  {
+   "id": "c8-15.2-i2",
+   "en": "Natural gas is always found above oil in oil wells, trapped in underground rock reservoirs, and can be extracted through conventional drilling or as associated gas along with oil.",
+   "ta": "இயற்கை எரிவாயு எப்போதும் எண்ணெய் கிணறுகளில் எண்ணெய்க்கு மேலே காணப்படுகிறது; இது நிலத்தடி பாறைகளில் உள்ள சிறிய இடைவெளிகளில் சிக்கியுள்ளது, மேலும் வழக்கமான கிணறுகள் மூலம் அல்லது எண்ணெயுடன் சேர்த்து associated gas ஆக எடுக்கப்படுகிறது.",
+   "probe_ta": "எண்ணெய் கிணறுகளில் இயற்கை எரிவாயு எங்கே காணப்படுகிறது?",
+   "terms": [
+    "reservoirs",
+    "associated gas"
+   ],
+   "evidence": "Natural gas is always found above the oil in the oil wells.",
+   "chunk_id": "en-c8-15.2-01",
+   "page": 168,
+   "evidence_score": 91.7
+  },
+  {
+   "id": "c8-15.2-i3",
+   "en": "Natural gas is used as an industrial and domestic fuel for heating, cooking, and electricity generation, and it burns without smoke, causing no pollution and leaving no residue.",
+   "ta": "இயற்கை எரிவாயு வெப்பமாக்கல், சமையல் மற்றும் மின் உற்பத்திக்கு industrial மற்றும் domestic fuel ஆகப் பயன்படுகிறது; இது புகையின்றி எரிவதால் எந்த மாசும் ஏற்படுத்துவதில்லை மற்றும் எந்த எச்சத்தையும் விடுவதில்லை.",
+   "probe_ta": "இயற்கை எரிவாயு ஏன் புகையின்றி எரிகிறது?",
+   "terms": [
+    "industrial fuel",
+    "domestic fuel"
+   ],
+   "evidence": "Natural gas is used as an industrial and domestic fuel.",
+   "chunk_id": "en-c8-15.2-03",
+   "page": 169,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-15.2-i4",
+   "en": "When natural gas is compressed at high pressure it is called Compressed Natural Gas (CNG) and when liquefied for shipping it is called Liquefied Natural Gas (LNG); CNG is the cheapest and cleanest fuel with lower emissions.",
+   "ta": "இயற்கை எரிவாயு அதிக அழுத்தத்தில் அழுத்தப்படும்போது அது Compressed Natural Gas (CNG) எனவும், பெரிய tankers மூலம் அனுப்புவதற்காக திரவமாக்கப்படும்போது Liquefied Natural Gas (LNG) எனவும் அழைக்கப்படுகிறது; CNG மிகவும் மலிவான மற்றும் சுத்தமான எரிபொருளாகும், இது குறைந்த கார்பன் டை ஆக்சைடு மற்றும் ஹைட்ரோகார்பன் உமிழ்வை உருவாக்குகிறது.",
+   "probe_ta": "CNG மற்றும் LNG-க்கு இடையே உள்ள முக்கிய வேறுபாடு என்ன?",
+   "terms": [
+    "CNG",
+    "LNG",
+    "compressed"
+   ],
+   "evidence": "When the natural gas is compressed at high pressure, it is called Compressed Natural Gas (CNG).",
+   "chunk_id": "en-c8-15.2-03",
+   "page": 169,
+   "evidence_score": 96.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "natural gas",
+   "ta": "இயற்கை எரிவாயு",
+   "source": "glossary"
+  },
+  {
+   "en": "CNG",
+   "ta": "அழுத்தப்பட்ட ப்பட்ட இயற் கைவாயு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.2-i1",
+   "ta": "இயற்கை எரிவாயுவில் மீத்தேன் தவிர வேறு என்ன வாயுக்கள் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-15.2-i2",
+   "ta": "எண்ணெய் கிணறுகளில் இயற்கை எரிவாயு எங்கே காணப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-15.2-i3",
+   "ta": "இயற்கை எரிவாயு ஏன் புகையின்றி எரிகிறது?"
+  },
+  {
+   "idea_id": "c8-15.2-i4",
+   "ta": "CNG மற்றும் LNG-க்கு இடையே உள்ள முக்கிய வேறுபாடு என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-15.1",
+   "reason": "Defines hydrocarbons and methane which are the primary components of natural gas.",
+   "evidence": "Figure 15.4 Extraction of natural gas",
+   "chunk_id": "en-c8-15.2-01",
+   "evidence_score": 60.9,
+   "title_en": "Hydrocarbons",
+   "class": 8,
+   "term": null,
+   "chapter": 15
+  },
+  {
+   "section_id": "c8-11.3",
+   "reason": "Defines carbon dioxide which is mentioned as a small percentage constituent in natural gas.",
+   "evidence": "Figure 15.4 Extraction of natural gas",
+   "chunk_id": "en-c8-15.2-01",
+   "evidence_score": 61.0,
+   "title_en": "Carbon dioxide",
+   "class": 8,
+   "term": null,
+   "chapter": 11
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-15-q01",
+   "text": "The chemical mixed with LPG that helps in the detection of its leakage is __________",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 178,
+   "unit_no": 15,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "methanol",
+    "ethanol",
+    "camphor",
+    "mercapton"
+   ]
+  },
+  {
+   "id": "c8-15-q05",
+   "text": "The main component of natural gas is __________",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q07",
+   "text": "__________ is known as marsh gas.",
+   "part": "Fill in the blanks.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q12",
+   "text": "Mention the advantages of natural gas.",
+   "part": "Answer briefly.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q13",
+   "text": "Expand CNG. List out its uses.",
+   "part": "Answer briefly.",
+   "printed_page": 179
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-15.2-01",
+   "en-c8-15.2-02",
+   "en-c8-15.2-03",
+   "en-c8-15.2-04",
+   "en-c8-15.2-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:50+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "43d092f424f40e881115",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "c9-3.1",
+ "section_id": "c9-3.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.1",
+ "title_en": "Thrust and Pressure",
+ "title_ta": "உந்துவிசை மற்றும் அழுத்தம்",
+ "page": 26,
+ "pages": [
+  26
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.1-i1",
+   "en": "The force acting perpendicular to the surface is called thrust, and the effect of thrust depends on the area on which it acts.",
+   "ta": "பரப்பிற்கு செங்குத்தாக செயல்படும் விசை உந்துவிசை என்று அழைக்கப்படுகிறது, மேலும் உந்துவிசையின் விளைவு அது செயல்படும் பரப்பளவைப் பொறுத்தது.",
+   "probe_ta": "உந்துவிசை பரப்பளவை பொறுத்து மாறுமா?",
+   "terms": [
+    "thrust",
+    "perpendicular"
+   ],
+   "evidence": "This force acting perpendicular to the surface is called thrust.",
+   "chunk_id": "en-c9-3.1-01",
+   "page": 26,
+   "evidence_score": 96.8
+  },
+  {
+   "id": "c9-3.1-i2",
+   "en": "The force per unit area acting on an object concerned is called pressure, and thrust on a unit area is pressure.",
+   "ta": "ஒரு பொருளின் மீது செயல்படும் அலகு பரப்பிற்கான விசை அழுத்தம் என்று அழைக்கப்படுகிறது, அதாவது ஒரு அலகு பரப்பிற்கான உந்துவிசை அழுத்தம் ஆகும்.",
+   "probe_ta": "அழுத்தம் எப்படி கணக்கிடப்படும்?",
+   "terms": [
+    "pressure",
+    "unit area"
+   ],
+   "evidence": "The force per unit area acting on an object concerned is called pressure.",
+   "chunk_id": "en-c9-3.1-01",
+   "page": 26,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c9-3.1-i3",
+   "en": "For the same given force, if the area is large, pressure is low and vice versa.",
+   "ta": "கொடுக்கப்பட்ட ஒரே விசைக்கு, பரப்பளவு பெரிதாக இருந்தால் அழுத்தம் குறைவாக இருக்கும், பரப்பளவு சிறிதாக இருந்தால் அழுத்தம் அதிகமாக இருக்கும்.",
+   "probe_ta": "பரப்பளவு அதிகமானால் அழுத்தம் என்ன ஆகும்?",
+   "terms": [
+    "pressure",
+    "area"
+   ],
+   "evidence": "Thrust Pressure = Area of contact For the same given force, if the area is large pressure is low and vice versa.",
+   "chunk_id": "en-c9-3.1-02",
+   "page": 26,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c9-3.1-i4",
+   "en": "In SI units, the unit of thrust is newton (N) and the unit of pressure is newton per square metre or newton metre to the power of minus two (N/m²), and 1 newton per square metre is called 1 pascal (Pa).",
+   "ta": "SI அலகுகளில், உந்துவிசையின் அலகு நியூட்டன் (N) மற்றும் அழுத்தத்தின் அலகு நியூட்டன் பெர் சதுர மீட்டர் (N/m²) அல்லது நியூட்டன் மீட்டர் மைனஸ் இரண்டு ஆகும், மேலும் 1 நியூட்டன் பெர் சதுர மீட்டர் 1 பாஸ்கல் (Pa) என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "பாஸ்கல் அலகை யாருடைய நினைவாக வைத்தார்கள்?",
+   "terms": [
+    "SI units",
+    "pascal"
+   ],
+   "evidence": "The unit of pressure is newton –2 (denoted per square metre or newton metre –2).",
+   "chunk_id": "en-c9-3.1-02",
+   "page": 26,
+   "evidence_score": 80.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "thrust",
+   "ta": "உந்துவிசை",
+   "source": "llm"
+  },
+  {
+   "en": "pressure",
+   "ta": "அழுத்தம்",
+   "source": "llm"
+  },
+  {
+   "en": "newton",
+   "ta": "நியூட்டன்",
+   "source": "llm"
+  },
+  {
+   "en": "pascal",
+   "ta": "பாஸ்கல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.1-i1",
+   "ta": "உந்துவிசை பரப்பளவை பொறுத்து மாறுமா?"
+  },
+  {
+   "idea_id": "c9-3.1-i2",
+   "ta": "அழுத்தம் எப்படி கணக்கிடப்படும்?"
+  },
+  {
+   "idea_id": "c9-3.1-i3",
+   "ta": "பரப்பளவு அதிகமானால் அழுத்தம் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-3.1-i4",
+   "ta": "பாஸ்கல் அலகை யாருடைய நினைவாக வைத்தார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.1-01",
+   "en-c9-3.1-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2400a15a634c81ab5e34",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-3.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

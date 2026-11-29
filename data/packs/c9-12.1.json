@@ -1,0 +1,120 @@
+{
+ "id": "c9-12.1",
+ "section_id": "c9-12.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Periodic Classification of Elements",
+ "section_no": "12.1",
+ "title_en": "Early Concepts of Classification of Elements",
+ "title_ta": "தனிமங்களின் ஆரம்பகால வகைப்பாடு கருத்துகள்",
+ "page": 138,
+ "pages": [
+  138,
+  139,
+  140,
+  141
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-12.1-i1",
+   "en": "Dobereiner grouped elements into triads of three, where the atomic mass of the middle element is nearly the average of the other two.",
+   "ta": "டோபெரெய்னர் தனிமங்களை மூன்று கொண்ட மும்மங்களாக (triads) தொகுத்தார், அதில் நடுவில் உள்ள தனிமத்தின் அணு நிறை மற்ற இரண்டின் சராசரிக்குச் சமமாக இருக்கும்.",
+   "probe_ta": "ஒரு மும்மத்தில் நடுவில் உள்ள தனிமத்தின் அணு நிறை எப்படி கணக்கிடப்படுகிறது?",
+   "terms": [
+    "triads",
+    "atomic mass"
+   ],
+   "evidence": "Dobereiner showed that when the three elements in a triad are arranged in the ascending order of their atomic masses, the atomic mass of the middle element is nearly the same as average of atomic masses of other two elements.",
+   "chunk_id": "en-c9-12.1-01",
+   "page": 138,
+   "evidence_score": 69.9
+  },
+  {
+   "id": "c9-12.1-i2",
+   "en": "Newlands arranged 56 known elements by increasing atomic mass and observed that every eighth element had similar properties to the first, calling this the law of octaves.",
+   "ta": "நியூலேண்ட்ஸ் 56 தனிமங்களை அணு நிறை அதிகரிக்கும் வரிசையில் அமைத்து, ஒவ்வொரு எட்டாவது தனிமமும் முதல் தனிமத்தைப் போன்ற பண்புகளைக் கொண்டிருப்பதைக் கவனித்து, இதற்கு எண்ம விதி (law of octaves) என்று பெயரிட்டார்.",
+   "probe_ta": "நியூலேண்ட்ஸின் எண்ம விதிப்படி எந்தெந்த தனிமங்கள் ஒரே மாதிரியான பண்புகளைக் கொண்டிருக்கும்?",
+   "terms": [
+    "law of octaves",
+    "atomic mass"
+   ],
+   "evidence": "He observed that every eighth element had properties similar to those of the first element like the eighth note in an octave of music is similar to the first.",
+   "chunk_id": "en-c9-12.1-03",
+   "page": 139,
+   "evidence_score": 64.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "triads",
+   "ta": "மும்ம",
+   "source": "glossary"
+  },
+  {
+   "en": "octaves",
+   "ta": "எண்மம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-12.1-i1",
+   "ta": "ஒரு மும்மத்தில் நடுவில் உள்ள தனிமத்தின் அணு நிறை எப்படி கணக்கிடப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-12.1-i2",
+   "ta": "நியூலேண்ட்ஸின் எண்ம விதிப்படி எந்தெந்த தனிமங்கள் ஒரே மாதிரியான பண்புகளைக் கொண்டிருக்கும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-12.0",
+   "reason": "Uses the concept of elements and their properties introduced in the introduction.",
+   "evidence": "All the elements appearing in a group were found to have similar properties. � � For the first time, elements were comprehensively classified in such a way that elements of similar properties were placed in the same group.",
+   "chunk_id": "en-c9-12.1-04",
+   "evidence_score": 60.8,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 12
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-12.1-01",
+   "en-c9-12.1-02",
+   "en-c9-12.1-03",
+   "en-c9-12.1-04",
+   "en-c9-12.1-05",
+   "en-c9-12.1-06",
+   "en-c9-12.1-07",
+   "en-c9-12.1-08",
+   "en-c9-12.1-09",
+   "en-c9-12.1-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:17+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2ca0a0ce07cbd205e8f6",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Mendeleev proposed the law of periodicity, arranging 56 known elements by atomic mass, with eight vertical groups and seven horizontal periods, and predicted properties of undiscovered elements.",
+    "reason": "no book sentence matches the idea (best partial_ratio 58 < 60)",
+    "chunk_id": "en-c9-12.1-04"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

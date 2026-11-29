@@ -1,0 +1,131 @@
+{
+ "id": "c9-21.2",
+ "section_id": "c9-21.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Nutrition and Health",
+ "section_no": "21.2",
+ "title_en": "Protein Energy",
+ "title_ta": "புரதம் மற்றும் ஆற்றல்",
+ "page": 248,
+ "pages": [
+  248,
+  249,
+  250
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-21.2-i1",
+   "en": "Absence of certain nutrients in the daily diet over a long period leads to deficiency diseases, a condition referred to as Malnutrition.",
+   "ta": "தினசரி உணவில் சில ஊட்டச்சத்துக்கள் நீண்ட காலமாக இல்லாதது குறைபாடு நோய்களுக்கு வழிவகுக்கிறது; இந்த நிலை ஊட்டச்சத்து குறைபாடு என அழைக்கப்படுகிறது.",
+   "probe_ta": "ஊட்டச்சத்து குறைபாடு என்றால் என்ன?",
+   "terms": [
+    "deficiency diseases",
+    "malnutrition"
+   ],
+   "evidence": "Absence of certain nutrients in our daily diet over a long period of time leads to deficiency diseases.",
+   "chunk_id": "en-c9-21.2-01",
+   "page": 248,
+   "evidence_score": 92.4
+  },
+  {
+   "id": "c9-21.2-i2",
+   "en": "Deficiency of proteins and energy leads to severe conditions like Kwashiorkor and Marasmus.",
+   "ta": "புரதம் மற்றும் ஆற்றல் குறைபாடு குவாஷியோர்கர் மற்றும் மார்சமஸ் போன்ற கடுமையான நிலைகளுக்கு வழிவகுக்கிறது.",
+   "probe_ta": "புரதம் மற்றும் ஆற்றல் குறைபாட்டால் வரும் இரண்டு கடுமையான நோய்கள் யாவை?",
+   "terms": [
+    "Kwashiorkor",
+    "Marasmus"
+   ],
+   "evidence": "Deficiency of proteins and energy leads to severe conditions like: Kwashiorkar and Marasmus.",
+   "chunk_id": "en-c9-21.2-01",
+   "page": 248,
+   "evidence_score": 97.8
+  },
+  {
+   "id": "c9-21.2-i3",
+   "en": "Kwashiorkor is a condition of severe protein deficiency affecting children between 1-5 years of age whose diet mainly consists of carbohydrates but lacks proteins.",
+   "ta": "குவாஷியோர்கர் என்பது கடுமையான புரத குறைபாட்டால் ஏற்படும் ஒரு நிலையாகும்; இது 1-5 வயதுடைய குழந்தைகளை பாதிக்கிறது, அவர்களின் உணவு முக்கியமாக கார்போஹைட்ரேட்டுகளைக் கொண்டிருந்தாலும் புரதங்கள் இல்லாமல் இருக்கும்.",
+   "probe_ta": "குவாஷியோர்கர் நோய் எந்த வயதினரை அதிகம் பாதிக்கிறது?",
+   "terms": [
+    "Kwashiorkor",
+    "protein deficiency"
+   ],
+   "evidence": "It affects children between 1-5 years of age, whose diet mainly consists of carbohydrates but lack in proteins.",
+   "chunk_id": "en-c9-21.2-05",
+   "page": 250,
+   "evidence_score": 95.0
+  },
+  {
+   "id": "c9-21.2-i4",
+   "en": "Marasmus usually affects infants below the age of one year when the diet is poor in carbohydrates, fats and proteins.",
+   "ta": "மார்சமஸ் பொதுவாக ஒரு வயதுக்குட்பட்ட குழந்தைகளை பாதிக்கிறது, அப்போது உணவில் கார்போஹைட்ரேட்டுகள், கொழுப்புகள் மற்றும் புரதங்கள் குறைவாக இருக்கும்.",
+   "probe_ta": "மார்சமஸ் நோய் எந்த வயது குழந்தைகளை பாதிக்கிறது?",
+   "terms": [
+    "Marasmus"
+   ],
+   "evidence": "Marasmus: It usually affects infants below the age of one year when the diet is poor in carbohydrates, fats and proteins.",
+   "chunk_id": "en-c9-21.2-05",
+   "page": 250,
+   "evidence_score": 96.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Malnutrition",
+   "ta": "ஊட்டச்சத்து குறைபாடு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-21.2-i1",
+   "ta": "ஊட்டச்சத்து குறைபாடு என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c9-21.2-i2",
+   "ta": "புரதம் மற்றும் ஆற்றல் குறைபாட்டால் வரும் இரண்டு கடுமையான நோய்கள் யாவை?"
+  },
+  {
+   "idea_id": "c9-21.2-i3",
+   "ta": "குவாஷியோர்கர் நோய் எந்த வயதினரை அதிகம் பாதிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-21.2-i4",
+   "ta": "மார்சமஸ் நோய் எந்த வயது குழந்தைகளை பாதிக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-21.2-01",
+   "en-c9-21.2-02",
+   "en-c9-21.2-03",
+   "en-c9-21.2-04",
+   "en-c9-21.2-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "08b9269f003d92975e0f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-21.1",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

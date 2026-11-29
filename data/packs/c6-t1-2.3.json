@@ -1,0 +1,172 @@
+{
+ "id": "c6-t1-2.3",
+ "section_id": "c6-t1-2.3",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Motion",
+ "section_no": "2.3",
+ "title_en": "Science Today - Robot",
+ "title_ta": "இன்றைய அறிவியல் - ரோபோ",
+ "page": 29,
+ "pages": [
+  29,
+  30
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-2.3-i1",
+   "en": "Robots are automatic machines that can perform mechanical and repetitive jobs faster and more accurately than humans, and they can handle dangerous materials and explore distant planets.",
+   "ta": "ரோபோக்கள் தானியங்கி இயந்திரங்கள்; இவை மனிதர்களை விட வேகமாகவும் துல்லியமாகவும் திரும்பத் திரும்ப செய்யும் வேலைகளைச் செய்யக்கூடியவை, மேலும் ஆபத்தான பொருட்களைக் கையாளவும் தொலைதூர கோள்களை ஆராயவும் பயன்படும்.",
+   "probe_ta": "ரோபோக்கள் மனிதர்களை விட எந்த வேலைகளை வேகமாகச் செய்ய முடியும்?",
+   "terms": [
+    "robot",
+    "automatic machine"
+   ],
+   "evidence": "Robots are automatic machines.",
+   "chunk_id": "en-c6-t1-2.3-01",
+   "page": 29,
+   "evidence_score": 98.3
+  },
+  {
+   "id": "c6-t1-2.3-i2",
+   "en": "Robots can sense and respond to their surroundings using electronic sensors that function as eyes and ears, and they can apply great force or handle delicate objects.",
+   "ta": "ரோபோக்கள் தங்கள் சுற்றுப்புறத்தை உணர்ந்து செயல்படக்கூடியவை; இவற்றின் கண்கள் மற்றும் காதுகளாக மின்னணு சென்சார்கள் செயல்படுகின்றன, மேலும் இவை அதிக விசையைப் பயன்படுத்தவோ மென்மையான பொருட்களைக் கையாளவோ முடியும்.",
+   "probe_ta": "ரோபோவின் கண்கள் மற்றும் காதுகளாக எந்த சாதனங்கள் செயல்படுகின்றன?",
+   "terms": [
+    "sensors",
+    "electronic"
+   ],
+   "evidence": "Robots can sense and respond to their surroundings.",
+   "chunk_id": "en-c6-t1-2.3-03",
+   "page": 29,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c6-t1-2.3-i3",
+   "en": "Built-in computers in robots send and receive information using radio waves, and artificial intelligence allows them to recognize faces or play complex games, though it is unknown if robots can ever be conscious.",
+   "ta": "ரோபோக்களில் உள்ள கணினிகள் ரேடியோ அலைகள் மூலம் தகவல்களை அனுப்புகின்றன மற்றும் பெறுகின்றன; செயற்கை நுண்ணறிவு மூலம் முகங்களை அடையாளம் காணவோ சிக்கலான விளையாட்டுகளை விளையாடவோ முடியும், ஆனால் ரோபோக்கள் உணர்வுடன் சிந்திக்குமா என்பது தெரியவில்லை.",
+   "probe_ta": "செயற்கை நுண்ணறிவு மூலம் ரோபோக்கள் மனிதர்களைப் போல சிந்திக்க முடியுமா?",
+   "terms": [
+    "artificial intelligence",
+    "computer"
+   ],
+   "evidence": "We do not know if Robots can ever be conscious.",
+   "chunk_id": "en-c6-t1-2.3-05",
+   "page": 30,
+   "evidence_score": 88.6
+  },
+  {
+   "id": "c6-t1-2.3-i4",
+   "en": "Nanobots are microscopic robots designed to enter very small spaces and perform functions such as targeting and destroying cancer cells without touching nearby healthy cells.",
+   "ta": "நானோபோட்கள் மிகச்சிறிய அளவிலான ரோபோக்கள்; இவை மிகச்சிறிய இடங்களுக்குள் நுழைந்து அறுவை சிகிச்சை போன்ற வேலைகளைச் செய்யக்கூடியவை, உதாரணமாக ஆரோக்கியமான செல்களைத் தொடாமல் புற்றுநோய் செல்களை அழிப்பது.",
+   "probe_ta": "நானோபோட்கள் இரத்த ஓட்டத்தில் எப்படி வேலை செய்கின்றன?",
+   "terms": [
+    "nanobot",
+    "microscopic"
+   ],
+   "evidence": "Nanobots are robots scaled down to microscopic size in order to put them into very small spaces to perform a function.",
+   "chunk_id": "en-c6-t1-2.3-07",
+   "page": 30,
+   "evidence_score": 70.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "robot",
+   "ta": "ரோபோ",
+   "source": "llm"
+  },
+  {
+   "en": "sensors",
+   "ta": "சென்சார்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "artificial intelligence",
+   "ta": "நுண்ணறிவு",
+   "source": "glossary"
+  },
+  {
+   "en": "computer",
+   "ta": "கணினி",
+   "source": "glossary"
+  },
+  {
+   "en": "nanobot",
+   "ta": "நானோபோட்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-2.3-i1",
+   "ta": "ரோபோக்கள் மனிதர்களை விட எந்த வேலைகளை வேகமாகச் செய்ய முடியும்?"
+  },
+  {
+   "idea_id": "c6-t1-2.3-i2",
+   "ta": "ரோபோவின் கண்கள் மற்றும் காதுகளாக எந்த சாதனங்கள் செயல்படுகின்றன?"
+  },
+  {
+   "idea_id": "c6-t1-2.3-i3",
+   "ta": "செயற்கை நுண்ணறிவு மூலம் ரோபோக்கள் மனிதர்களைப் போல சிந்திக்க முடியுமா?"
+  },
+  {
+   "idea_id": "c6-t1-2.3-i4",
+   "ta": "நானோபோட்கள் இரத்த ஓட்டத்தில் எப்படி வேலை செய்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-2-q12",
+   "text": "Robots will replace human in future.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 31
+  },
+  {
+   "id": "c6-t1-2-q21",
+   "text": "A machine capable of carrying out a complex series of actions automatically.",
+   "part": "\u0007Answer in a word or two.",
+   "printed_page": 32
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-2.3-01",
+   "en-c6-t1-2.3-02",
+   "en-c6-t1-2.3-03",
+   "en-c6-t1-2.3-04",
+   "en-c6-t1-2.3-05",
+   "en-c6-t1-2.3-06",
+   "en-c6-t1-2.3-07",
+   "en-c6-t1-2.3-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c46cf954a3cdd3aa15ec",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-2.0",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-2.1",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

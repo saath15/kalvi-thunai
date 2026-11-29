@@ -1,0 +1,108 @@
+{
+ "id": "c9-12.3",
+ "section_id": "c9-12.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Periodic Classification of Elements",
+ "section_no": "12.3",
+ "title_en": "Metals, Non-Metals and Metalloids",
+ "title_ta": "உலோகங்கள், அலோகங்கள் மற்றும் உலோகப்போலிகள்",
+ "page": 144,
+ "pages": [
+  144
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-12.3-i1",
+   "en": "Metals are typically hard, shiny, malleable, fusible, and ductile with good electrical and thermal conductivity, and most are solids at room temperature except mercury.",
+   "ta": "உலோகங்கள் பொதுவாக கடினமானவை, பளபளப்பானவை, தகடாகக்கூடியவை, உருகுபவை மற்றும் கம்பியாக இழுக்கக்கூடியவை, நல்ல மின் மற்றும் வெப்ப கடத்துத்திறன் கொண்டவை, பாதரசம் தவிர பெரும்பாலானவை அறை வெப்பநிலையில் திடப்பொருட்களாகும்.",
+   "probe_ta": "உலோகங்களின் பொதுவான பண்புகள் யாவை?",
+   "terms": [
+    "metals",
+    "malleable",
+    "ductile"
+   ],
+   "evidence": "Metals are typically hard, shiny, malleable (can be made as sheet), fusible and ductile (can be drawn into wire) with good electrical and thermal conductivity.",
+   "chunk_id": "en-c9-12.3-01",
+   "page": 144,
+   "evidence_score": 81.5
+  },
+  {
+   "id": "c9-12.3-i2",
+   "en": "Non-metals lack hardness, shininess, malleability, and ductility, and all non-metals are arranged in the p-block of the periodic table.",
+   "ta": "அலோகங்கள் கடினத்தன்மை, பளபளப்பு, தகடாக்கும் தன்மை மற்றும் கம்பியாக இழுக்கும் தன்மை ஆகியவற்றைக் கொண்டிருக்கவில்லை, மேலும் அனைத்து அலோகங்களும் காலமுறை அட்டவணையின் p-பிளாக்கில் அமைக்கப்பட்டுள்ளன.",
+   "probe_ta": "அலோகங்கள் காலமுறை அட்டவணையில் எந்தப் பகுதியில் உள்ளன?",
+   "terms": [
+    "non-metals",
+    "p-block"
+   ],
+   "evidence": "All non metals are arranged in p-block only.",
+   "chunk_id": "en-c9-12.3-01",
+   "page": 144,
+   "evidence_score": 88.6
+  },
+  {
+   "id": "c9-12.3-i3",
+   "en": "Metalloids are elements that have properties of both metals and non-metals, such as boron and arsenic.",
+   "ta": "உலோகப்போலிகள் என்பவை உலோகங்கள் மற்றும் அலோகங்கள் ஆகிய இரண்டின் பண்புகளையும் கொண்ட தனிமங்களாகும், எடுத்துக்காட்டாக போரான் மற்றும் ஆர்சனிக்.",
+   "probe_ta": "உலோகப்போலிகளுக்கு உதாரணங்கள் என்ன?",
+   "terms": [
+    "metalloids"
+   ],
+   "evidence": "Elements which have the properties of both metals and non-metals are called as metalloids.",
+   "chunk_id": "en-c9-12.3-01",
+   "page": 144,
+   "evidence_score": 76.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "metalloids",
+   "ta": "உலோகப்போலிகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-12.3-i1",
+   "ta": "உலோகங்களின் பொதுவான பண்புகள் யாவை?"
+  },
+  {
+   "idea_id": "c9-12.3-i2",
+   "ta": "அலோகங்கள் காலமுறை அட்டவணையில் எந்தப் பகுதியில் உள்ளன?"
+  },
+  {
+   "idea_id": "c9-12.3-i3",
+   "ta": "உலோகப்போலிகளுக்கு உதாரணங்கள் என்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-12.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:17+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "94889b13b69612bc3129",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-12.2",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

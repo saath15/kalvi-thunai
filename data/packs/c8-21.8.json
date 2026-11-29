@@ -1,0 +1,153 @@
+{
+ "id": "c8-21.8",
+ "section_id": "c8-21.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Crop Production and Management",
+ "section_no": "21.8",
+ "title_en": "Bio-control Methods",
+ "title_ta": "உயிரி-கட்டுப்பாட்டு முறைகள்",
+ "page": 255,
+ "pages": [
+  255,
+  256
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-21.8-i1",
+   "en": "Bio-control or biological control is a method of controlling pests such as insects, mites, weed and plant diseases using other organisms.",
+   "ta": "உயிரி-கட்டுப்பாடு என்பது பூச்சிகள், உண்ணிகள், களைகள் மற்றும் தாவர நோய்கள் போன்றவற்றை மற்ற உயிரினங்களைப் பயன்படுத்தி கட்டுப்படுத்தும் ஒரு முறையாகும்.",
+   "probe_ta": "உயிரி-கட்டுப்பாட்டில் பயன்படுத்தப்படும் முறைகள் என்ன?",
+   "terms": [
+    "Bio-control"
+   ],
+   "evidence": "Bio-control or biological control is a method of controlling pests such as insects, mites, weed and plant diseases using other organisms.",
+   "chunk_id": "en-c8-21.8-01",
+   "page": 255,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-21.8-i2",
+   "en": "Bio-pesticides are living organism or their derived parts which are used as bio-control agents to protect crops against insect pests.",
+   "ta": "உயிரி-பூச்சிக்கொல்லிகள் என்பவை பயிர்களை பூச்சித் தாக்குதல்களிலிருந்து பாதுகாக்க உயிரி-கட்டுப்பாட்டு முகவர்களாக பயன்படுத்தப்படும் உயிருள்ள உயிரினங்கள் அல்லது அவற்றின் பெறப்பட்ட பாகங்கள் ஆகும்.",
+   "probe_ta": "Trichodermaviride எதற்கு பயன்படுகிறது?",
+   "terms": [
+    "Bio-pesticides"
+   ],
+   "evidence": "Figure 21.25 Predatory Lady bird beetle feeding on Aphid Bio-pesticides are living organism or their derived parts which are used as bio-control agents to protect crops against insect pests.",
+   "chunk_id": "en-c8-21.8-03",
+   "page": 255,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-21.8-i3",
+   "en": "Bio-fertilizers are organisms which can bring about soil nutrient enrichment.",
+   "ta": "உயிரி-உரங்கள் என்பவை மண் ஊட்டச்சத்து செறிவூட்டலை கொண்டுவரக்கூடிய உயிரினங்கள் ஆகும்.",
+   "probe_ta": "உயிரி-உரங்களின் முக்கிய ஆதாரம் என்ன?",
+   "terms": [
+    "Bio-fertilizers"
+   ],
+   "evidence": "Bio-fertilizers are organisms which can bring about soil nutrient enrichment.",
+   "chunk_id": "en-c8-21.8-04",
+   "page": 256,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-21.8-i4",
+   "en": "Nitrogen fixing microorganisms have the capability of converting free nitrogen into nitrogenous compounds and make the soil fertile.",
+   "ta": "நைட்ரஜன் நிலைநிறுத்தும் நுண்ணுயிரிகள் சுதந்திர நைட்ரஜனை நைட்ரஜன் சேர்மங்களாக மாற்றி மண்ணை வளமாக்கும் திறனைக் கொண்டுள்ளன.",
+   "probe_ta": "ரைசோபியம் பாக்டீரியா எங்கே வாழ்கிறது?",
+   "terms": [
+    "Nitrogen fixing microorganisms"
+   ],
+   "evidence": "Nitrogen fixing microorganisms have the capability of converting free nitrogen into nitrogenous compounds and make the soil fertile.",
+   "chunk_id": "en-c8-21.8-04",
+   "page": 256,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Bio-control",
+   "ta": "உயிரி-கட்டுப்பாடு",
+   "source": "llm"
+  },
+  {
+   "en": "Bio-pesticides",
+   "ta": "உயிரி-பூச்சிக்கொல்லிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Bio-fertilizers",
+   "ta": "உயிரி-உரங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Nodes",
+   "ta": "இலைக் கணு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-21.8-i1",
+   "ta": "உயிரி-கட்டுப்பாட்டில் பயன்படுத்தப்படும் முறைகள் என்ன?"
+  },
+  {
+   "idea_id": "c8-21.8-i2",
+   "ta": "Trichodermaviride எதற்கு பயன்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-21.8-i3",
+   "ta": "உயிரி-உரங்களின் முக்கிய ஆதாரம் என்ன?"
+  },
+  {
+   "idea_id": "c8-21.8-i4",
+   "ta": "ரைசோபியம் பாக்டீரியா எங்கே வாழ்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-21-q03",
+   "text": "Organism that control insects and pests of plant crops is",
+   "part": "Choose the best answer",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "bio-pesticides",
+    "bio-fertilizers",
+    "earthworms",
+    "neem leaves"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-21.8-01",
+   "en-c8-21.8-02",
+   "en-c8-21.8-03",
+   "en-c8-21.8-04",
+   "en-c8-21.8-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e8459e21dd8e2edd7916",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

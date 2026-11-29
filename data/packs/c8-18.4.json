@@ -1,0 +1,253 @@
+{
+ "id": "c8-18.4",
+ "section_id": "c8-18.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Life",
+ "section_no": "18.4",
+ "title_en": "Organ",
+ "title_ta": "உறுப்புகள்",
+ "page": 207,
+ "pages": [
+  207,
+  208
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-18.4-i1",
+   "en": "Organs are structures made up of two or more types of tissues organized to carry out a particular function, such as the brain, heart, lungs, kidneys, and liver.",
+   "ta": "உறுப்புகள் இரண்டு அல்லது அதற்கு மேற்பட்ட திசுக்களால் ஆன அமைப்புகள்; இவை ஒரு குறிப்பிட்ட செயல்பாட்டைச் செய்ய ஒழுங்கமைக்கப்பட்டுள்ளன, எடுத்துக்காட்டாக மூளை, இதயம், நுரையீரல், சிறுநீரகம், கல்லீரல் போன்றவை.",
+   "probe_ta": "இதயம் எப்படி உறுப்பா இருக்கு?",
+   "terms": [
+    "organs",
+    "tissues"
+   ],
+   "evidence": "Organs are the structures made up of two or more types of tissues, organized to carry out a particular function.",
+   "chunk_id": "en-c8-18.4-01",
+   "page": 207,
+   "evidence_score": 97.2
+  },
+  {
+   "id": "c8-18.4-i2",
+   "en": "The intestine is made of epithelial tissue for inner lining and enzyme secretion, covered by muscle tissue for peristaltic movements, supplied by blood tissue for nutrient transport, and connected to the brain by nerve tissue for instructions.",
+   "ta": "குடல் புறத்தோல் திசுவால் உள் அடுக்காகவும் நொதி சுரப்பிற்கும், தசை திசுவால் சுருங்கி விரிவதற்கும், இரத்த திசுவால் ஊட்டச்சத்து கடத்தலுக்கும், நரம்பு திசுவால் மூளைக்கு கட்டளைகள் கடத்தலுக்கும் உருவாக்கப்பட்டுள்ளது.",
+   "probe_ta": "குடல்ல தசை திசு ஏன் தேவைப்படுது?",
+   "terms": [
+    "epithelial tissue",
+    "muscle tissue",
+    "blood tissue",
+    "nerve tissue"
+   ],
+   "evidence": "For example, the intestine, is made of epithelial tissue as the inner lining, which helps in enzyme secretion and nutrient absorption.",
+   "chunk_id": "en-c8-18.4-01",
+   "page": 207,
+   "evidence_score": 71.1
+  },
+  {
+   "id": "c8-18.4-i3",
+   "en": "The human eye is a sensory organ composed of muscular, connective, and neural tissues, responsible for vision, differentiating approximately 10-12 million colors, and maintaining the biological clock.",
+   "ta": "மனித கண் தசை, இணைப்பு, மற்றும் நரம்பு திசுக்களால் ஆன முக்கிய உணர்ச்சி உறுப்பு; இது பார்வை, சுமார் 10-12 மில்லியன் நிறங்களை வேறுபடுத்துதல், மற்றும் உடலின் உயிரியல் கடிகாரத்தை பராமரித்தல் ஆகியவற்றுக்கு பொறுப்பானது.",
+   "probe_ta": "கண்ணால எப்படி இத்தனை நிறங்களை பார்க்க முடியுது?",
+   "terms": [
+    "sensory organs",
+    "connective tissue",
+    "neural tissue"
+   ],
+   "evidence": "It is composed of muscular tissue, connective tissue and neural tissue.",
+   "chunk_id": "en-c8-18.4-01",
+   "page": 207,
+   "evidence_score": 76.1
+  },
+  {
+   "id": "c8-18.4-i4",
+   "en": "The human eye functions similarly to a camera by gathering, focusing, and transmitting light through the lens to create an image of an object.",
+   "ta": "மனித கண் ஒரு கேமரா போல செயல்படுகிறது; இது ஒளியை சேகரித்து, குவியப்படுத்தி, லென்ஸ் வழியாக கடத்தி ஒரு பொருளின் பிம்பத்தை உருவாக்குகிறது.",
+   "probe_ta": "கண்ணும் கேமராவும் எப்படி ஒண்ணு?",
+   "terms": [
+    "lens",
+    "image"
+   ],
+   "evidence": "The human eye can be compared to a camera as both functions by gathering, focusing, and transmitting the light through the lens for creating an image of an object.",
+   "chunk_id": "en-c8-18.4-01",
+   "page": 207,
+   "evidence_score": 82.9
+  },
+  {
+   "id": "c8-18.4-i5",
+   "en": "The external structure of the eye includes the sclera, a tough white protective sheath, the transparent conjunctiva that keeps the eye moist, the cornea that refracts light, and the iris which controls the pupil size based on light entry.",
+   "ta": "கண்ணின் வெளிப்புற அமைப்பில் ஸ்க்லேரா (கடினமான வெள்ளை உறை), கண்ணை ஈரமாகவும் தெளிவாகவும் வைக்கும் ஒளிபுகும் கன்ஜங்டிவா, ஒளியை வளைக்கும் கார்னியா, மற்றும் ஒளியின் அளவைப் பொறுத்து கருவிழியின் அளவைக் கட்டுப்படுத்தும் ஐரிஸ் ஆகியவை உள்ளன.",
+   "probe_ta": "கார்னியா என்ன வேலை செய்யுது?",
+   "terms": [
+    "sclera",
+    "conjunctiva",
+    "cornea",
+    "iris"
+   ],
+   "evidence": "The main role of the cornea is to refract the light that enters the eyes.",
+   "chunk_id": "en-c8-18.4-02",
+   "page": 208,
+   "evidence_score": 60.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "organs",
+   "ta": "உறுப்புகள்",
+   "source": "llm"
+  },
+  {
+   "en": "tissues",
+   "ta": "திசுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "epithelial tissue",
+   "ta": "புறத்தோல் திசு",
+   "source": "llm"
+  },
+  {
+   "en": "muscle tissue",
+   "ta": "தசை திசு",
+   "source": "llm"
+  },
+  {
+   "en": "nerve tissue",
+   "ta": "நரம்பு திசு",
+   "source": "llm"
+  },
+  {
+   "en": "sensory organs",
+   "ta": "உணர்ச்சி உறுப்புகள்",
+   "source": "llm"
+  },
+  {
+   "en": "sclera",
+   "ta": "ஸ்க்லேரா",
+   "source": "llm"
+  },
+  {
+   "en": "cornea",
+   "ta": "கார்னியா",
+   "source": "llm"
+  },
+  {
+   "en": "iris",
+   "ta": "ஐரிஸ்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-18.4-i1",
+   "ta": "இதயம் எப்படி உறுப்பா இருக்கு?"
+  },
+  {
+   "idea_id": "c8-18.4-i2",
+   "ta": "குடல்ல தசை திசு ஏன் தேவைப்படுது?"
+  },
+  {
+   "idea_id": "c8-18.4-i3",
+   "ta": "கண்ணால எப்படி இத்தனை நிறங்களை பார்க்க முடியுது?"
+  },
+  {
+   "idea_id": "c8-18.4-i4",
+   "ta": "கண்ணும் கேமராவும் எப்படி ஒண்ணு?"
+  },
+  {
+   "idea_id": "c8-18.4-i5",
+   "ta": "கார்னியா என்ன வேலை செய்யுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-18-q01",
+   "text": "_____________ is tough and thick white sheath that protects the inner parts of the eye.",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 215,
+   "unit_no": 18,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "Sclera",
+    "Conjunctiva",
+    "Cornea",
+    "Iris"
+   ]
+  },
+  {
+   "id": "c8-18-q11",
+   "text": "______________ nerve is located at the end of the eyes behind the retina.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-18-q17",
+   "text": "Aqueous humour plays an important role in maintaining the shape of the eye.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 4,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-18-q28",
+   "text": "Draw the struture of human eye and label its parts.",
+   "part": "Answer in detail.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-18-q37",
+   "text": "Shylesh is a school going kid studying standard VIII. He is crazy about playing video games in mobile phones. After couple of months, his eyes turned red and he felt severe pain in his eyes. His science teacher enquired about this and advised his parents to take him to an eye doctor. i) How does excessive usage of mobile phone affect our eyes? ii) What are the values shown by the teacher?",
+   "part": "Value based questions.",
+   "printed_page": 217,
+   "unit_no": 18,
+   "part_no": 9,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-18.4-01",
+   "en-c8-18.4-02",
+   "en-c8-18.4-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:53+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "319a6af3b7e683eb2476",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-18.3",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-18.2",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "id": "c8-8.3",
+ "section_id": "c8-8.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Universe and Space Science",
+ "section_no": "8.3",
+ "title_en": "NASA (National Aeronautics and Space Administration)",
+ "title_ta": "நாசா (National Aeronautics and Space Administration)",
+ "page": 90,
+ "pages": [
+  90,
+  91
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-8.3-i1",
+   "en": "NASA is the most popular space agency whose headquarters is located at Washington, USA, and it was established on 1st October 1958.",
+   "ta": "நாசா மிகவும் பிரபலமான விண்வெளி நிறுவனம், இதன் தலைமையிடம் அமெரிக்காவின் வாஷிங்டனில் உள்ளது, இது 1958 அக்டோபர் 1-ஆம் தேதி நிறுவப்பட்டது.",
+   "probe_ta": "நாசாவின் தலைமையிடம் எந்த நாட்டில் உள்ளது?",
+   "terms": [
+    "space agency"
+   ],
+   "evidence": "It was established on 1st October 1958.",
+   "chunk_id": "en-c8-8.3-01",
+   "page": 90,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-8.3-i2",
+   "en": "NASA has 10 field centers that play a major role in executing its work, and it supports the International Space Station for collaborative space research.",
+   "ta": "நாசாவிடம் 10 கள மையங்கள் உள்ளன, அவை நாசாவின் வேலைகளைச் செய்வதில் முக்கிய பங்கு வகிக்கின்றன; மேலும் இது விண்வெளி ஆராய்ச்சிக்கான சர்வதேச கூட்டு முயற்சியான சர்வதேச விண்வெளி நிலையத்தை ஆதரிக்கிறது.",
+   "probe_ta": "நாசாவின் வேலைகளைச் செய்ய எத்தனை கள மையங்கள் உதவுகின்றன?",
+   "terms": [
+    "field centers",
+    "International Space Station"
+   ],
+   "evidence": "NASA is supporting International Space Station which is an international collaborative work on space research.",
+   "chunk_id": "en-c8-8.3-01",
+   "page": 90,
+   "evidence_score": 74.7
+  },
+  {
+   "id": "c8-8.3-i3",
+   "en": "NASA has landed rovers on Mars, analysed the atmosphere of Jupiter, explored Saturn and Mercury, and its robotic space probes have visited every planet in the solar system.",
+   "ta": "நாசா செவ்வாய் கிரகத்தில் ரோவர்களை இறக்கியுள்ளது, வியாழனின் வளிமண்டலத்தை ஆராய்ந்துள்ளது, சனி மற்றும் புதன் கிரகங்களை ஆராய்ந்துள்ளது, மேலும் அதன் robotic space probes சூரிய குடும்பத்தில் உள்ள ஒவ்வொரு கிரகத்திற்கும் சென்றுள்ளன.",
+   "probe_ta": "நாசாவின் ரோபோ விண்வெளி ஆய்வுக்கலங்கள் எந்தெந்த கிரகங்களுக்குச் சென்றுள்ளன?",
+   "terms": [
+    "space probe"
+   ],
+   "evidence": "It has landed rovers on Mars, analysed the atmosphere of Jupiter, explored Saturn and Mercury.",
+   "chunk_id": "en-c8-8.3-01",
+   "page": 90,
+   "evidence_score": 96.8
+  },
+  {
+   "id": "c8-8.3-i4",
+   "en": "Satellites launched by NASA have revealed a wealth of data about Earth, resulting in valuable information such as a better understanding of weather patterns, and NASA technology has contributed to everyday items from smoke detectors to medical tests.",
+   "ta": "நாசா ஏவிய செயற்கைக்கோள்கள் பூமியைப் பற்றிய ஏராளமான தரவுகளை வெளிப்படுத்தியுள்ளன, இதனால் வானிலை முறைகளைச் சிறப்பாகப் புரிந்துகொள்ளும் மதிப்புமிக்க தகவல் கிடைத்துள்ளது, மேலும் நாசா தொழில்நுட்பம் அன்றாட வாழ்வில் பயன்படுத்தப்படும் புகை கண்டுபிடிப்பான்கள் முதல் மருத்துவப் பரிசோதனைகள் வரையிலான பல பொருட்களை உருவாக்க உதவியுள்ளது.",
+   "probe_ta": "நாசா செயற்கைக்கோள்கள் பூமியைப் பற்றி என்ன மாதிரியான தகவல்களைத் தந்துள்ளன?",
+   "terms": [
+    "satellites"
+   ],
+   "evidence": "Satellites launched by NASA have revealed a wealth of data about Earth, resulting in valuable information such as a better understanding of weather patterns.",
+   "chunk_id": "en-c8-8.3-01",
+   "page": 90,
+   "evidence_score": 99.7
+  },
+  {
+   "id": "c8-8.3-i5",
+   "en": "Apollo missions are NASA's most popular missions, consisting of 17 missions total, where Apollo-8 was the first manned mission to go to the Moon and orbit it, and Apollo-11 was the first manned mission to land on the Moon on 20th July 1969 with Neil Armstrong as the first man to walk on the Moon.",
+   "ta": "அப்பல்லோ பயணங்கள் நாசாவின் மிகவும் பிரபலமான பயணங்களாகும், இதில் மொத்தம் 17 பயணங்கள் உள்ளன, அப்பல்லோ-8 நிலவுக்குச் சென்ற முதல் மனிதப் பயணமாக நிலவைச் சுற்றிவிட்டு பூமிக்குத் திரும்பியது, அப்பல்லோ-11 1969 ஜூலை 20 அன்று நிலவில் தரையிறங்கிய முதல் மனிதப் பயணமாகும், இதில் நிலவின் மேற்பரப்பில் நடந்த முதல் மனிதர் நீல் ஆர்ம்ஸ்ட்ராங் ஆவார்.",
+   "probe_ta": "நிலவில் முதன்முதலில் நடந்த மனிதர் யார்?",
+   "terms": [
+    "Apollo missions",
+    "manned mission"
+   ],
+   "evidence": "Apollo-8 was the first manned mission to go to the Moon.",
+   "chunk_id": "en-c8-8.3-01",
+   "page": 90,
+   "evidence_score": 98.2
+  },
+  {
+   "id": "c8-8.3-i6",
+   "en": "NASA made an agreement with ISRO to launch the NISAR Satellite and Mars Exploration Missions, and people of Indian origin working in NASA have made remarkable contributions, including Kalpana Chawla who became the first Indian woman astronaut to go to space in 1997.",
+   "ta": "நாசா நிசார் செயற்கைக்கோள் மற்றும் செவ்வாய் ஆய்வுப் பயணங்களை ஏவுவதற்காக இஸ்ரோவுடன் ஒரு ஒப்பந்தம் செய்துள்ளது, மேலும் அமெரிக்காவில் பணிபுரியும் இந்திய வம்சாவளியினர் நாசாவிற்கு குறிப்பிடத்தக்க பங்களிப்புகளைச் செய்துள்ளனர், இதில் 1997-இல் விண்வெளிக்குச் சென்ற முதல் இந்தியப் பெண் விண்வெளி வீரரான கல்பனா சாவ்லாவும் அடங்குவார்.",
+   "probe_ta": "கல்பனா சாவ்லா எந்த ஆண்டு விண்வெளிக்குச் சென்றார்?",
+   "terms": [
+    "ISRO",
+    "NISAR Satellite"
+   ],
+   "evidence": "NASA made an agreement to work with ISRO to launch the NISAR Satellite (NASA-ISRO Synthetic Aperture Radar) and Mars Exploration Missions.",
+   "chunk_id": "en-c8-8.3-02",
+   "page": 90,
+   "evidence_score": 80.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Space agency",
+   "ta": "விண்வெளி நிறுவனம்",
+   "source": "llm"
+  },
+  {
+   "en": "Space probe",
+   "ta": "விண்வெளி ஆய்வுக்கலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Astronaut",
+   "ta": "விண்வெளி வீரர்",
+   "source": "glossary"
+  },
+  {
+   "en": "Program",
+   "ta": "நிரல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-8.3-i1",
+   "ta": "நாசாவின் தலைமையிடம் எந்த நாட்டில் உள்ளது?"
+  },
+  {
+   "idea_id": "c8-8.3-i2",
+   "ta": "நாசாவின் வேலைகளைச் செய்ய எத்தனை கள மையங்கள் உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c8-8.3-i3",
+   "ta": "நாசாவின் ரோபோ விண்வெளி ஆய்வுக்கலங்கள் எந்தெந்த கிரகங்களுக்குச் சென்றுள்ளன?"
+  },
+  {
+   "idea_id": "c8-8.3-i4",
+   "ta": "நாசா செயற்கைக்கோள்கள் பூமியைப் பற்றி என்ன மாதிரியான தகவல்களைத் தந்துள்ளன?"
+  },
+  {
+   "idea_id": "c8-8.3-i5",
+   "ta": "நிலவில் முதன்முதலில் நடந்த மனிதர் யார்?"
+  },
+  {
+   "idea_id": "c8-8.3-i6",
+   "ta": "கல்பனா சாவ்லா எந்த ஆண்டு விண்வெளிக்குச் சென்றார்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-8-q07",
+   "text": "________ was the first manned mission of NASA to go to the Moon.",
+   "part": "Choose the best answer.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "Apollo-5",
+    "Apollo-8",
+    "Apollo-10",
+    "Apollo-11"
+   ]
+  },
+  {
+   "id": "c8-8-q12",
+   "text": "__________ was the first man to walk on the surface of the Moon.",
+   "part": "Fill in the blanks.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-8-q23",
+   "text": "Name the Indians worked at NASA.",
+   "part": "Answer briefly.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 5,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-8-q26",
+   "text": "Write a note on Apollo missions.",
+   "part": "Answer in detail.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [
+  {
+   "setting": "school garden",
+   "covers": [
+    "c8-8.3-i1",
+    "c8-8.3-i3",
+    "c8-8.3-i4"
+   ],
+   "sentences": [
+    {
+     "ta": "நமது school garden-ல் நின்றுகொண்டு பேசுகிறேன்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "நாசா என்பது மிகவும் பிரபலமான விண்வெளி நிறுவனம், இதன் தலைமையிடம் அமெரிக்காவின் வாஷிங்டனில் உள்ளது, இது 1958 அக்டோபர் 1-ஆம் தேதி நிறுவப்பட்டது.",
+     "idea_ids": [
+      "c8-8.3-i1"
+     ]
+    },
+    {
+     "ta": "நாசா செவ்வாய் கிரகத்தில் ரோவர்களை இறக்கியுள்ளது, வியாழனின் வளிமண்டலத்தை ஆராய்ந்துள்ளது, சனி மற்றும் புதன் கிரகங்களையும் ஆராய்ந்துள்ளது.",
+     "idea_ids": [
+      "c8-8.3-i3"
+     ]
+    },
+    {
+     "ta": "நாசா ஏவிய செயற்கைக்கோள்கள் பூமியைப் பற்றிய ஏராளமான தரவுகளை வெளிப்படுத்தியுள்ளன, இதனால் வானிலை முறைகளைச் சிறப்பாகப் புரிந்துகொள்ள முடிகிறது.",
+     "idea_ids": [
+      "c8-8.3-i4"
+     ]
+    },
+    {
+     "ta": "மேலும் நாசா தொழில்நுட்பம் அன்றாட வாழ்வில் பயன்படுத்தப்படும் புகை கண்டுபிடிப்பான்கள் முதல் மருத்துவப் பரிசோதனைகள் வரையிலான பல பொருட்களை உருவாக்க உதவியுள்ளது.",
+     "idea_ids": [
+      "c8-8.3-i4"
+     ]
+    }
+   ],
+   "word_count": 65,
+   "approved": false,
+   "approved_by": null,
+   "audio": null,
+   "id": "c8-8.3-s1",
+   "model": "sarvam-105b-conversations",
+   "provider": "sarvam",
+   "attempts": 1
+  }
+ ],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-8.3-01",
+   "en-c8-8.3-02",
+   "en-c8-8.3-03",
+   "en-c8-8.3-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:36+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d472e8e23b9284e93da4",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "story_attempts": []
+ }
+}

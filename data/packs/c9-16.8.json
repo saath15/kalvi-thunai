@@ -1,0 +1,169 @@
+{
+ "id": "c9-16.8",
+ "section_id": "c9-16.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Applied Chemistry",
+ "section_no": "16.8",
+ "title_en": "Applications of Applied Chemistry",
+ "title_ta": "பயன்பாட்டு வேதியியலின் பயன்கள்",
+ "page": 195,
+ "pages": [
+  195,
+  196
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-16.8-i1",
+   "en": "Applied chemistry provides innumerable synthetic materials for daily life and makes major contributions to a country's economic development and plays a vital role worldwide.",
+   "ta": "பயன்பாட்டு வேதியியல் நமது அன்றாட வாழ்க்கைக்கு எண்ணற்ற செயற்கை பொருட்களை வழங்குகிறது மற்றும் நாட்டின் பொருளாதார வளர்ச்சிக்கு முக்கிய பங்களிப்பைச் செய்கிறது, உலகளவில் முக்கிய பங்கு வகிக்கிறது.",
+   "probe_ta": "பயன்பாட்டு வேதியியல் நமது பொருளாதாரத்திற்கு எப்படி உதவுகிறது?",
+   "terms": [
+    "Applied chemistry"
+   ],
+   "evidence": "It makes a major contribution to the country’s economic development, and plays vital role worldwide.",
+   "chunk_id": "en-c9-16.8-01",
+   "page": 195,
+   "evidence_score": 93.9
+  },
+  {
+   "id": "c9-16.8-i2",
+   "en": "Nanochemistry deals with the chemical applications of nanomaterials in nanotechnology, where 1 nanometre equals 1/1,000,000,000 metre.",
+   "ta": "நானோ வேதியியல் என்பது நானோ தொழில்நுட்பத்தில் நானோ பொருட்களின் வேதியியல் பயன்பாடுகளைக் கையாளும் ஒரு பிரிவாகும், இதில் 1 நானோமீட்டர் என்பது 1/1,000,000,000 மீட்டர் ஆகும்.",
+   "probe_ta": "நானோமீட்டர் என்ற அளவை எப்படி கணக்கிடுவார்கள்?",
+   "terms": [
+    "Nanochemistry",
+    "Nanometre"
+   ],
+   "evidence": "The products of applied chemistry are so widespread that they are used in our daily. �Nanochemistry is a branch of nanoscience, � that deals with the chemical applications of nanomaterials in nanotechnology.",
+   "chunk_id": "en-c9-16.8-01",
+   "page": 195,
+   "evidence_score": 71.8
+  },
+  {
+   "id": "c9-16.8-i3",
+   "en": "Pharmaceutical chemistry deals with the preparation of drugs and the study of the chemical composition, nature, behavior, structure, and influence of the drug in an organism.",
+   "ta": "மருந்த வேதியியல் என்பது மருந்துகளைத் தயாரிப்பது மற்றும் ஒரு உயிரினத்தில் மருந்தின் வேதியியல் கலவை, தன்மை, நடத்தை, அமைப்பு மற்றும் தாக்கம் ஆகியவற்றை ஆய்வு செய்வதைக் கையாளுகிறது.",
+   "probe_ta": "மருந்த வேதியியல் மருந்தின் எந்தெந்த பண்புகளைப் படிக்கிறது?",
+   "terms": [
+    "Pharmaceutical chemistry"
+   ],
+   "evidence": "1 Nanometre = 1/ 1,000,000,000 metre. �Pharmaceutical chemistry deals with the � preparation of drugs and study of the chemical composition, nature, behavior, structure and influence of the drug in",
+   "chunk_id": "en-c9-16.8-01",
+   "page": 195,
+   "evidence_score": 94.0
+  },
+  {
+   "id": "c9-16.8-i4",
+   "en": "Electrochemistry is a branch of chemistry which deals with the relation between electrical energy and chemical change.",
+   "ta": "மின்வேதியியல் என்பது மின் ஆற்றலுக்கும் வேதியியல் மாற்றத்திற்கும் இடையிலான உறவைக் கையாளும் வேதியியலின் ஒரு பிரிவாகும்.",
+   "probe_ta": "மின்வேதியியலில் மின்சாரம் மற்றும் வேதியியல் மாற்றம் எப்படி தொடர்புடையவை?",
+   "terms": [
+    "Electrochemistry"
+   ],
+   "evidence": "composition, nature, behavior, structure and influence of the drug in an organism. �Electrochemistry is a branch of chemistry � which deals with the relation between electrical energy and chemical change.",
+   "chunk_id": "en-c9-16.8-01",
+   "page": 195,
+   "evidence_score": 98.3
+  },
+  {
+   "id": "c9-16.8-i5",
+   "en": "Radiochemistry is the study of chemistry of radioactive and non-radioactive isotopes, and forensic chemistry applies scientific principles, techniques, and methods to the investigation of crime.",
+   "ta": "கதிரியக்க வேதியியல் என்பது கதிரியக்க மற்றும் கதிரியக்கமற்ற ஐசோடோப்புகளின் வேதியியல் ஆய்வாகும், மேலும் தடய வேதியியல் குற்றங்களை விசாரிப்பதற்கு அறிவியல் கோட்பாடுகள், நுட்பங்கள் மற்றும் முறைகளைப் பயன்படுத்துகிறது.",
+   "probe_ta": "கதிரியக்க வேதியியல் ஐசோடோப்புகளைப் பற்றி எப்படிப் படிக்கிறது?",
+   "terms": [
+    "Radiochemistry",
+    "Forensic chemistry"
+   ],
+   "evidence": "is chemistry of foods which � involves analysis, processing, packaging, and utilization of materials including bioenergy for food safety and quality. �Forensic � chemistry applies scienctific principles, techniques, and methods",
+   "chunk_id": "en-c9-16.8-01",
+   "page": 195,
+   "evidence_score": 61.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Nanochemistry",
+   "ta": "நானோ வேதியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Pharmaceutical chemistry",
+   "ta": "மருந்த வேதியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Electrochemistry",
+   "ta": "மின்வேதியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Radiochemistry",
+   "ta": "கதிரியக்க வேதியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Forensic Chemistry",
+   "ta": "தடய வேதியியல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Mixture",
+   "ta": "கலவை",
+   "source": "glossary"
+  },
+  {
+   "en": "surface",
+   "ta": "பரப்பு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-16.8-i1",
+   "ta": "பயன்பாட்டு வேதியியல் நமது பொருளாதாரத்திற்கு எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-16.8-i2",
+   "ta": "நானோமீட்டர் என்ற அளவை எப்படி கணக்கிடுவார்கள்?"
+  },
+  {
+   "idea_id": "c9-16.8-i3",
+   "ta": "மருந்த வேதியியல் மருந்தின் எந்தெந்த பண்புகளைப் படிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-16.8-i4",
+   "ta": "மின்வேதியியலில் மின்சாரம் மற்றும் வேதியியல் மாற்றம் எப்படி தொடர்புடையவை?"
+  },
+  {
+   "idea_id": "c9-16.8-i5",
+   "ta": "கதிரியக்க வேதியியல் ஐசோடோப்புகளைப் பற்றி எப்படிப் படிக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-16.8-01",
+   "en-c9-16.8-02",
+   "en-c9-16.8-03",
+   "en-c9-16.8-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:30+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "3fff41bdfda731b4d632",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

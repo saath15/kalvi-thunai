@@ -1,0 +1,101 @@
+{
+ "id": "c9-1.0",
+ "section_id": "c9-1.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.0",
+ "title_en": "Introduction",
+ "title_ta": "அளவீடு அறிமுகம்",
+ "page": 1,
+ "pages": [
+  1
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.0-i1",
+   "en": "Measurement is the basis of all important scientific study and plays an important role in daily life, such as finding height or buying milk.",
+   "ta": "அளவீடு எல்லா முக்கியமான அறிவியல் ஆய்வுகளுக்கும் அடிப்படையாகும், மேலும் நம் அன்றாட வாழ்க்கையிலும் முக்கிய பங்கு வகிக்கிறது.",
+   "probe_ta": "அன்றாட வாழ்க்கையில் அளவீடு எங்கு எல்லாம் பயன்படுகிறது?",
+   "terms": [
+    "measurement"
+   ],
+   "evidence": "Measurement is the basis of all important scientific study.",
+   "chunk_id": "en-c9-1.0-01",
+   "page": 1,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-1.0-i2",
+   "en": "Measurement answers questions like how long, how heavy, and how fast, by assigning a number to a characteristic of an object or event for comparison.",
+   "ta": "அளவீடு எவ்வளவு நீளம், எவ்வளவு எடை, எவ்வளவு வேகம் போன்ற கேள்விகளுக்கு பதிலளிக்கிறது, ஒரு பொருளின் அல்லது நிகழ்வின் பண்புக்கு ஒரு எண்ணை ஒதுக்குவதன் மூலம் மற்றவற்றுடன் ஒப்பிட முடிகிறது.",
+   "probe_ta": "ஒரு பொருளின் பண்புக்கு எண் ஒதுக்குவது எப்படி ஒப்பிட உதவுகிறது?",
+   "terms": [
+    "numerical value",
+    "characteristic"
+   ],
+   "evidence": "Measurement answers questions like, how long, how heavy and how fast?",
+   "chunk_id": "en-c9-1.0-01",
+   "page": 1,
+   "evidence_score": 97.8
+  },
+  {
+   "id": "c9-1.0-i3",
+   "en": "It is defined as the determination of the size or magnitude of a quantity.",
+   "ta": "இது ஒரு அளவின் அளவு அல்லது அளவீட்டை தீர்மானிப்பதாக வரையறுக்கப்படுகிறது.",
+   "probe_ta": "அளவீட்டின் அளவு எப்படி தீர்மானிக்கப்படுகிறது?",
+   "terms": [
+    "magnitude",
+    "quantity"
+   ],
+   "evidence": "It is defined as the determination of the size or magnitude of a quantity.",
+   "chunk_id": "en-c9-1.0-01",
+   "page": 1,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Measurement",
+   "ta": "அளவீடு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.0-i1",
+   "ta": "அன்றாட வாழ்க்கையில் அளவீடு எங்கு எல்லாம் பயன்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-1.0-i2",
+   "ta": "ஒரு பொருளின் பண்புக்கு எண் ஒதுக்குவது எப்படி ஒப்பிட உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-1.0-i3",
+   "ta": "அளவீட்டின் அளவு எப்படி தீர்மானிக்கப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "acd340defe8ac8dcd394",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

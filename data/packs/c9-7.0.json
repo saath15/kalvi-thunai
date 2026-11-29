@@ -1,0 +1,107 @@
+{
+ "id": "c9-7.0",
+ "section_id": "c9-7.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Heat",
+ "section_no": "7.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 80,
+ "pages": [
+  80
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-7.0-i1",
+   "en": "All substances are made of molecules that are in motion and possess kinetic energy, while also exerting attractive forces on each other giving them potential energy.",
+   "ta": "சுற்றியுள்ள அனைத்து பொருட்களும் molecules-ஆல் ஆனவை, அவை இயங்கிக் கொண்டு kinetic energy-யும், மற்ற molecules-ஐ ஈர்க்கும் விசையால் potential energy-யும் கொண்டுள்ளன.",
+   "probe_ta": "ஆனா molecules நகராமல் ஒரே இடத்துல இருந்தா என்ன ஆகும்?",
+   "terms": [
+    "molecules",
+    "kinetic energy",
+    "potential energy"
+   ],
+   "evidence": "These molecules are generally at motion and posses kinetic energy.",
+   "chunk_id": "en-c9-7.0-01",
+   "page": 80,
+   "evidence_score": 77.3
+  },
+  {
+   "id": "c9-7.0-i2",
+   "en": "The sum of kinetic and potential energy of molecules is called internal energy, and when this flows out it is called heat energy.",
+   "ta": "இந்த kinetic மற்றும் potential energy-யின் கூடுதல் internal energy எனப்படும், அது வெளியேறும்போது heat energy ஆகிறது.",
+   "probe_ta": "உள்ளுழற கவப்பம் வெளியே போனா அது என்னவா மாறிடும்?",
+   "terms": [
+    "internal energy",
+    "heat energy"
+   ],
+   "evidence": "This internal energy, when flows out, is called heat energy.",
+   "chunk_id": "en-c9-7.0-01",
+   "page": 80,
+   "evidence_score": 80.0
+  },
+  {
+   "id": "c9-7.0-i3",
+   "en": "Heat energy is greater in hot substances and less in cold substances, and it flows from hot to cold substances until temperatures equalize.",
+   "ta": "சூடான பொருட்களில் heat energy அதிகம், குளிர்ச்சியானவற்றில் குறைவு; இது சூட்டிலிருந்து குளிருக்கு பாயும், இரண்டுக்கும் ஒரே வெப்பநிலை வரும் வரை.",
+   "probe_ta": "சூடான தண்ணியில ஐஸ் போட்டா ஏன் சீக்கிரம் உருகும்?",
+   "terms": [
+    "heat transfer"
+   ],
+   "evidence": "This energy is more in hot substances and less in cold substances and flows from hot substances to cold substances.",
+   "chunk_id": "en-c9-7.0-01",
+   "page": 80,
+   "evidence_score": 87.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "internal energy",
+   "ta": "அ்கஆற்றல",
+   "source": "glossary"
+  },
+  {
+   "en": "kinetic energy",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-7.0-i1",
+   "ta": "ஆனா molecules நகராமல் ஒரே இடத்துல இருந்தா என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-7.0-i2",
+   "ta": "உள்ளுழற கவப்பம் வெளியே போனா அது என்னவா மாறிடும்?"
+  },
+  {
+   "idea_id": "c9-7.0-i3",
+   "ta": "சூடான தண்ணியில ஐஸ் போட்டா ஏன் சீக்கிரம் உருகும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-7.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "80ac16281c1ae04471d9",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

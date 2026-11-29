@@ -1,0 +1,185 @@
+{
+ "id": "c8-20.3",
+ "section_id": "c8-20.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.3",
+ "title_en": "Role of Hormones in Reproduction",
+ "title_ta": "இனப்பெருக்கத்தில் ஹார்மோன்களின் பங்கு",
+ "page": 236,
+ "pages": [
+  236
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.3-i1",
+   "en": "The primary hormones that regulate reproduction are the steroids such as androgens, estrogens and progesterone which have masculinizing, feminizing and gestational effects respectively.",
+   "ta": "இனப்பெருக்கத்தை ஒழுங்குபடுத்தும் முதன்மை ஹார்மோன்கள் ஸ்டீராய்டுகளான ஆண்ட்ரோஜென்கள், ஈஸ்ட்ரோஜென்கள் மற்றும் புரோஜெஸ்ட்டிரோன் ஆகும், இவை முறையே ஆண்மை, பெண்மை மற்றும் கர்ப்பகால விளைவுகளைக் கொண்டுள்ளன.",
+   "probe_ta": "இனப்பெருக்கத்தை கட்டுப்படுத்தும் முதன்மை ஹார்மோன்கள் யாவை?",
+   "terms": [
+    "hormones",
+    "steroids"
+   ],
+   "evidence": "The primary hormones that regulate reproduction are the steroids such as androgens, estrogens and progesterone which have masculinizing, feminizing and gestational effects respectively.",
+   "chunk_id": "en-c8-20.3-01",
+   "page": 236,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.3-i2",
+   "en": "In male and female, reproductive behaviour and reproduction are mainly under the control of LH (Luteinizing Hormone) and FSH (Follicle Stimulating Hormone).",
+   "ta": "ஆண் மற்றும் பெண் இருபாலரிலும் இனப்பெருக்க நடத்தை மற்றும் இனப்பெருக்கம் முக்கியமாக LH மற்றும் FSH ஹார்மோன்களின் கட்டுப்பாட்டில் உள்ளன.",
+   "probe_ta": "LH மற்றும் FSH ஹார்மோன்கள் எதைக் கட்டுப்படுத்துகின்றன?",
+   "terms": [
+    "LH",
+    "FSH"
+   ],
+   "evidence": "In male and female, reproductive behaviour and reproduction are mainly under the control of LH (Luteinizing Hormone) and FSH (Follicle Stimulating Hormone).",
+   "chunk_id": "en-c8-20.3-01",
+   "page": 236,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.3-i3",
+   "en": "Oxytocin causes expulsion of milk from the breast and it is also involved in the contraction of smooth muscles of uterus during child birth.",
+   "ta": "ஆக்ஸிடோசின் மார்பகத்திலிருந்து பாலை வெளியேற்றுவதற்குக் காரணமாகிறது மற்றும் குழந்தை பிறப்பின் போது கருப்பையின் மென்மையான தசைகளின் சுருக்கத்திலும் ஈடுபட்டுள்ளது.",
+   "probe_ta": "ஆக்ஸிடோசின் என்ன செய்கிறது?",
+   "terms": [
+    "Oxytocin"
+   ],
+   "evidence": "Oxytocin causes expulsion of milk from the breast and it is also involved in the contraction of smooth muscles of uterus during child birth.",
+   "chunk_id": "en-c8-20.3-01",
+   "page": 236,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "androgens",
+   "ta": "ஆண்ட்ரோஜென்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "estrogens",
+   "ta": "ஈஸ்ட்ரோஜென்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "progesterone",
+   "ta": "புரோஜெஸ்ட்டிரோன்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.3-i1",
+   "ta": "இனப்பெருக்கத்தை கட்டுப்படுத்தும் முதன்மை ஹார்மோன்கள் யாவை?"
+  },
+  {
+   "idea_id": "c8-20.3-i2",
+   "ta": "LH மற்றும் FSH ஹார்மோன்கள் எதைக் கட்டுப்படுத்துகின்றன?"
+  },
+  {
+   "idea_id": "c8-20.3-i3",
+   "ta": "ஆக்ஸிடோசின் என்ன செய்கிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-20.1",
+   "reason": "Relies on the hormones testosterone and estrogen introduced in the previous section.",
+   "evidence": "LH stimulates the testes to produce androgens, the male sex hormone.",
+   "chunk_id": "en-c8-20.3-01",
+   "evidence_score": 60.3,
+   "title_en": "Adolescence and Puberty",
+   "class": 8,
+   "term": null,
+   "chapter": 20
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-20-q07",
+   "text": "___________ are the chemical substances, secreted by endocrine glands.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "Hormones",
+    "Enzymes",
+    "Proteins",
+    "Fatty acids"
+   ]
+  },
+  {
+   "id": "c8-20-q08",
+   "text": "Androgen production is regulated by ___________.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 8,
+   "options": [
+    "GH hormone",
+    "LH hormone",
+    "TSH hormone",
+    "ACTH hormone"
+   ]
+  },
+  {
+   "id": "c8-20-q12",
+   "text": "The hormones secreted by the gonads are controlled by __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-20-q13",
+   "text": "Milk secretion during lactation is controlled by ____________ hormone.",
+   "part": "Fill in the blanks.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-20-q35",
+   "text": "Explain the role of hormones in reproduction.",
+   "part": "Answer in detail.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-20.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f615ae86500258341f68",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

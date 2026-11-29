@@ -1,0 +1,226 @@
+{
+ "id": "c8-5.8",
+ "section_id": "c8-5.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.8",
+ "title_en": "Effects of Current",
+ "title_ta": "மின்னோட்டத்தின் விளைவுகள்",
+ "page": 54,
+ "pages": [
+  54,
+  55
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-5.8-i1",
+   "en": "When current flows through a conductor, it produces effects that convert electrical energy into other forms such as heat, mechanical, magnetic, and chemical energy.",
+   "ta": "கடத்தியில் மின்னோட்டம் பாயும்போது, அது வெப்பம், இயந்திர, காந்த, வேதியியல் போன்ற பிற ஆற்றல் வடிவங்களாக மின் ஆற்றலை மாற்றும் விளைவுகளை உருவாக்குகிறது.",
+   "probe_ta": "மின்னோட்டம் பாயும்போது என்னென்ன விளைவுகள் ஏற்படுகின்றன?",
+   "terms": [
+    "electric current",
+    "conductor"
+   ],
+   "evidence": "When current is flowing through a conductor it produces certain effects.",
+   "chunk_id": "en-c8-5.8-01",
+   "page": 54,
+   "evidence_score": 87.0
+  },
+  {
+   "id": "c8-5.8-i2",
+   "en": "When electric current is passed through a conducting solution, chemical reactions occur, producing electrons that conduct electricity; this is called the chemical effect of electric current, and the decomposition of molecules into ions is called electrolysis.",
+   "ta": "கடத்தும் கரைசலில் மின்சாரத்தைக் கடத்தும்போது வேதியியல் வினைகள் ஏற்பட்டு எலக்ட்ரான்கள் உருவாகின்றன; இது மின்னோட்டத்தின் வேதியியல் விளைவு எனப்படும், மேலும் மூலக்கூறுகள் அயனிகளாகப் பிரியும் செயல்முறை மினனாறபகுத்தல் எனப்படும்.",
+   "probe_ta": "கரைசலில் மின்சாரம் பாயும்போது என்ன நடக்கும்?",
+   "terms": [
+    "electrolysis",
+    "chemical reaction"
+   ],
+   "evidence": "This is called chemical effect of electric current.",
+   "chunk_id": "en-c8-5.8-03",
+   "page": 55,
+   "evidence_score": 92.2
+  },
+  {
+   "id": "c8-5.8-i3",
+   "en": "Electroplating is the process of depositing a layer of one metal over the surface of another metal by passing electric current, and it is commonly used to protect iron from rust or to give a shiny appearance using chromium.",
+   "ta": "மின்முலாம் பூசுதல் என்பது ஒரு உலோகத்தின் மீது மற்றொரு உலோகத்தின் அடுக்கைப் படிய வைக்கும் செயல்முறையாகும்; இது இரும்பை துருப்பிடிக்காமல் பாதுகாக்க அல்லது குரோமியத்தைப் பயன்படுத்தி பளபளப்பான தோற்றத்தைக் கொடுக்கப் பயன்படுகிறது.",
+   "probe_ta": "மின்முலாம் பூசுதல் எதற்குப் பயன்படுகிறது?",
+   "terms": [
+    "electroplating",
+    "metals"
+   ],
+   "evidence": "Chromium has a shiny appearance.",
+   "chunk_id": "en-c8-5.8-05",
+   "page": 55,
+   "evidence_score": 68.8
+  },
+  {
+   "id": "c8-5.8-i4",
+   "en": "When electric current passes through a conductor, friction between moving electrons and the conductor's molecules transforms electrical energy into heat energy, which depends on the resistance of the wire.",
+   "ta": "கடத்தியில் மின்சாரத்தைக் கடத்தும்போது, நகரும் எலக்ட்ரான்களுக்கும் மூலக்கூறுகளுக்கும் இடையிலான உராய்வு காரணமாக மின் ஆற்றல் வெப்ப ஆற்றலாக மாறுகிறது; இது கம்பியின் மின்தடையைப் பொறுத்தது.",
+   "probe_ta": "கம்பி ஏன் சூடாகிறது?",
+   "terms": [
+    "heating effect",
+    "resistance"
+   ],
+   "evidence": "When electric current passes through a conductor, there is a considerable ‘friction’ between the moving electrons and the molecules of the conductor.",
+   "chunk_id": "en-c8-5.8-07",
+   "page": 55,
+   "evidence_score": 80.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "electrolysis",
+   "ta": "மினனாறபகுத்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "electroplating",
+   "ta": "மின்முலாம் பூசுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "resistance",
+   "ta": "மின்தடை",
+   "source": "glossary"
+  },
+  {
+   "en": "friction",
+   "ta": "உராய்வு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-5.8-i1",
+   "ta": "மின்னோட்டம் பாயும்போது என்னென்ன விளைவுகள் ஏற்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-5.8-i2",
+   "ta": "கரைசலில் மின்சாரம் பாயும்போது என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c8-5.8-i3",
+   "ta": "மின்முலாம் பூசுதல் எதற்குப் பயன்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-5.8-i4",
+   "ta": "கம்பி ஏன் சூடாகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-4.1",
+   "reason": "Uses the concept of heat energy and conduction to explain the heating effect of current.",
+   "evidence": "This is known as heating effect of electric current.",
+   "chunk_id": "en-c8-5.8-07",
+   "evidence_score": 70.7,
+   "title_en": "Effects of Heat",
+   "class": 8,
+   "term": null,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-5-q05",
+   "text": "Fuse is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "a switch",
+    "a wire with low resistance",
+    "a wire with high resistance",
+    "\u0007a protective device for breaking an electric circuit"
+   ]
+  },
+  {
+   "id": "c8-5-q09",
+   "text": "_____ has a thin metallic filament that melts and breaks the connection when the circuit is overheated.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-5-q14",
+   "text": "Water can conduct electricity.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-5-q26",
+   "text": "What is electroplating?",
+   "part": "Answer briefly.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 7,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-5-q27",
+   "text": "Give some uses of electroplating.",
+   "part": "Answer briefly.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-5-q32",
+   "text": "What is electroplating? Explain how it is done.",
+   "part": "Answer in detail.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 8,
+   "q_no": 5,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-5.8-01",
+   "en-c8-5.8-02",
+   "en-c8-5.8-03",
+   "en-c8-5.8-04",
+   "en-c8-5.8-05",
+   "en-c8-5.8-06",
+   "en-c8-5.8-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:32+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0c42732f542bba2eb465",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-5.4",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

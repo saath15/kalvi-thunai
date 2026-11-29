@@ -1,0 +1,133 @@
+{
+ "id": "c8-7.4",
+ "section_id": "c8-7.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Magnetism",
+ "section_no": "7.4",
+ "title_en": "Magnetic Materials",
+ "title_ta": "காந்தப் பொருள்கள்",
+ "page": 76,
+ "pages": [
+  76,
+  77
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-7.4-i1",
+   "en": "Materials attracted by magnets are called magnetic materials, and those not attracted are called non-magnetic materials.",
+   "ta": "காந்தத்தால் ஈர்க்கப்படும் பொருட்கள் காந்தப் பொருள்கள் என்றும், ஈர்க்கப்படாதவை காந்தமற்றப் பொருள்கள் என்றும் அழைக்கப்படுகின்றன.",
+   "probe_ta": "எந்தெந்தப் பொருட்கள் காந்தத்தால் ஈர்க்கப்படும்?",
+   "terms": [
+    "magnetic materials",
+    "non-magnetic materials"
+   ],
+   "evidence": "Materials which are attracted by magnets are called magnetic materials and those materials which are not attracted by magnets are called non-magnetic materials.",
+   "chunk_id": "en-c8-7.4-01",
+   "page": 76,
+   "evidence_score": 77.4
+  },
+  {
+   "id": "c8-7.4-i2",
+   "en": "Based on their behaviour in a magnetic field, magnetic materials can be classified as diamagnetic, paramagnetic, and ferromagnetic materials.",
+   "ta": "காந்தப்புலத்தில் அவற்றின் நடத்தையைப் பொறுத்து, காந்தப் பொருள்கள் டையாமேக்னடிக், பாராமாக்னடிக் மற்றும் ஃபெரோமாக்னடிக் பொருட்கள் என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "காந்தப் பொருட்களை எத்தனை வகையாகப் பிரிக்கலாம்?",
+   "terms": [
+    "diamagnetic",
+    "paramagnetic",
+    "ferromagnetic"
+   ],
+   "evidence": "Based on their behaviour in a magnetic field they can be classified as below.",
+   "chunk_id": "en-c8-7.4-02",
+   "page": 76,
+   "evidence_score": 77.9
+  },
+  {
+   "id": "c8-7.4-i3",
+   "en": "Ferromagnetic materials get strongly magnetised in the direction of the field and include iron, cobalt, nickel, steel and their alloys.",
+   "ta": "ஃபெரோமாக்னடிக் பொருட்கள் காந்தப்புலத்தின் திசையிலேயே வலுவாகக் காந்தமாக்கப்படுகின்றன; இவற்றில் இரும்பு, கோபால்ட், நிக்கல், எஃகு மற்றும் அவற்றின் உலோகக் கலவைகள் அடங்கும்.",
+   "probe_ta": "ஃபெரோமாக்னடிக் பொருட்களுக்கு உதாரணங்கள் யாவை?",
+   "terms": [
+    "ferromagnetic",
+    "alloys"
+   ],
+   "evidence": "They get strongly magnetised in the direction of the field.",
+   "chunk_id": "en-c8-7.4-03",
+   "page": 76,
+   "evidence_score": 91.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "magnetic materials",
+   "ta": "காந்தப் பொருள்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "diamagnetic",
+   "ta": "டையாமேக்னடிக்",
+   "source": "llm"
+  },
+  {
+   "en": "paramagnetic",
+   "ta": "பாராமாக்னடிக்",
+   "source": "llm"
+  },
+  {
+   "en": "ferromagnetic",
+   "ta": "ஃபெரோமாக்னடிக்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-7.4-i1",
+   "ta": "எந்தெந்தப் பொருட்கள் காந்தத்தால் ஈர்க்கப்படும்?"
+  },
+  {
+   "idea_id": "c8-7.4-i2",
+   "ta": "காந்தப் பொருட்களை எத்தனை வகையாகப் பிரிக்கலாம்?"
+  },
+  {
+   "idea_id": "c8-7.4-i3",
+   "ta": "ஃபெரோமாக்னடிக் பொருட்களுக்கு உதாரணங்கள் யாவை?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-7-q18",
+   "text": "How can you identify non-magnetic materials? Give an example of a non- magnetic material.",
+   "part": "Answer briefly.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-7.4-01",
+   "en-c8-7.4-02",
+   "en-c8-7.4-03",
+   "en-c8-7.4-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "04cd3209f63dcc40dd38",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "id": "c6-t1-2.2",
+ "section_id": "c6-t1-2.2",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Motion",
+ "section_no": "2.2",
+ "title_en": "Types of motion",
+ "title_ta": "இயக்கத்தின் வகைகள்",
+ "page": 21,
+ "pages": [
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-2.2-i1",
+   "en": "Motion can be classified based on the path taken into linear, curvilinear, circular, rotatory, oscillatory, and zigzag (irregular) types.",
+   "ta": "பாதை அடிப்படையில் இயக்கத்தை நேர்கோட்டு, வளைவுப்பாதை, வட்ட, சுழற்சி, அலைவு மற்றும் ஒழுங்கற்ற இயக்கம் என வகைப்படுத்தலாம்.",
+   "probe_ta": "கம்பஸ் கொண்டு வட்டம் வரைவது எந்த வகை இயக்கம்?",
+   "terms": [
+    "linear motion",
+    "circular motion",
+    "rotatory motion",
+    "oscillatory motion"
+   ],
+   "evidence": "Such paths are called curvilinear.",
+   "chunk_id": "en-c6-t1-2.2-01",
+   "page": 21,
+   "evidence_score": 61.8
+  },
+  {
+   "id": "c6-t1-2.2-i2",
+   "en": "Periodic motion repeats in equal intervals of time, while non-periodic motion does not occur in uniform intervals.",
+   "ta": "சமமான நேர இடைவெளியில் திரும்பத் திரும்ப நிகழும் இயக்கம் கால ஒழுங்கு இயக்கம் எனப்படும்; சீரற்ற இடைவெளியில் இருந்தால் அது கால ஒழுங்கற்ற இயக்கம்.",
+   "probe_ta": "ஊஞ்சலில் விளையாடுவது கால ஒழுங்கு இயக்கமா அல்லது கால ஒழுங்கற்ற இயக்கமா?",
+   "terms": [
+    "periodic motion",
+    "non-periodic motion"
+   ],
+   "evidence": "Motion repeated in equal intervals of time is called as periodic motion.",
+   "chunk_id": "en-c6-t1-2.2-07",
+   "page": 24,
+   "evidence_score": 83.3
+  },
+  {
+   "id": "c6-t1-2.2-i3",
+   "en": "Speed is calculated by dividing the distance travelled by the time taken, and its SI unit is metre per second.",
+   "ta": "ஒரு பொருள் கடந்து சென்ற தூரத்தை எடுத்துக்கொண்ட நேரத்தால் வகுத்தால் அதன் வேகம் கிடைக்கும்; இதன் SI அலகு மீட்டர்/வினாடி ஆகும்.",
+   "probe_ta": "ஒரு கார் 100 கிலோமீட்டர் தூரத்தை 2 மணி நேரத்தில் கடத்தால் அதன் வேகம் என்ன?",
+   "terms": [
+    "speed",
+    "distance",
+    "time"
+   ],
+   "evidence": "In other words, you divide the distance travelled by the time taken to get the speed.",
+   "chunk_id": "en-c6-t1-2.2-09",
+   "page": 25,
+   "evidence_score": 72.9
+  },
+  {
+   "id": "c6-t1-2.2-i4",
+   "en": "Uniform motion occurs when an object covers equal distances in equal intervals of time, whereas non-uniform motion occurs when the speed changes.",
+   "ta": "சமமான நேரத்தில் சமமான தூரத்தை கடப்பது சீரான இயக்கம்; வேகம் மாறினால் அது சீரற்ற இயக்கம்.",
+   "probe_ta": "ரயில் நிலையத்தில் நிற்கும்போது புறப்படும்போது வேகம் மாறுவதால் அது சீரான இயக்கமா?",
+   "terms": [
+    "uniform motion",
+    "non-uniform motion"
+   ],
+   "evidence": "That is, the speed is non-uniform.",
+   "chunk_id": "en-c6-t1-2.2-16",
+   "page": 27,
+   "evidence_score": 61.8
+  },
+  {
+   "id": "c6-t1-2.2-i5",
+   "en": "The relationship between speed, distance, and time is given by the formulas speed = distance/time, distance = speed × time, and time = distance/speed.",
+   "ta": "வேகம், தூரம் மற்றும் நேரம் ஆகியவற்றுக்கு இடையேயான தொடர்பு: வேகம் = தூரம்/நேரம், தூரம் = வேகம் × நேரம், நேரம் = தூரம்/வேகம்.",
+   "probe_ta": "வேகம் 50 கிலோமீட்டர்/மணி மற்றும் நேரம் 5 மணி என்றால் தூரம் எவ்வளவு?",
+   "terms": [
+    "speed",
+    "distance",
+    "time"
+   ],
+   "evidence": "Observe the formula for speed.",
+   "chunk_id": "en-c6-t1-2.2-10",
+   "page": 25,
+   "evidence_score": 70.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "linear motion",
+   "ta": "நேர்கோட்டு இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "curvilinear motion",
+   "ta": "வளைவுப்பாதை இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "circular motion",
+   "ta": "வட்ட இயக்கம்",
+   "source": "llm"
+  },
+  {
+   "en": "rotatory motion",
+   "ta": "சுழற்சி இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "oscillatory motion",
+   "ta": "அலைவு இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "zigzag motion",
+   "ta": "ஒழுங்கற்ற இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "periodic motion",
+   "ta": "கால ஒழுங்கு இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "non-periodic motion",
+   "ta": "கால ஒழுங்கற்ற இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "uniform motion",
+   "ta": "சீரான இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "non-uniform motion",
+   "ta": "சீரற்ற இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "speed",
+   "ta": "வேகம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-2.2-i1",
+   "ta": "கம்பஸ் கொண்டு வட்டம் வரைவது எந்த வகை இயக்கம்?"
+  },
+  {
+   "idea_id": "c6-t1-2.2-i2",
+   "ta": "ஊஞ்சலில் விளையாடுவது கால ஒழுங்கு இயக்கமா அல்லது கால ஒழுங்கற்ற இயக்கமா?"
+  },
+  {
+   "idea_id": "c6-t1-2.2-i3",
+   "ta": "ஒரு கார் 100 கிலோமீட்டர் தூரத்தை 2 மணி நேரத்தில் கடத்தால் அதன் வேகம் என்ன?"
+  },
+  {
+   "idea_id": "c6-t1-2.2-i4",
+   "ta": "ரயில் நிலையத்தில் நிற்கும்போது புறப்படும்போது வேகம் மாறுவதால் அது சீரான இயக்கமா?"
+  },
+  {
+   "idea_id": "c6-t1-2.2-i5",
+   "ta": "வேகம் 50 கிலோமீட்டர்/மணி மற்றும் நேரம் 5 மணி என்றால் தூரம் எவ்வளவு?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-2-q01",
+   "text": "Unit of speed is",
+   "part": "Choose the correct answer.",
+   "printed_page": 31,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "m",
+    "s",
+    "kg",
+    "m/s"
+   ]
+  },
+  {
+   "id": "c6-t1-2-q02",
+   "text": "Which among the following is an oscillatory motion?",
+   "part": "Choose the correct answer.",
+   "printed_page": 31,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "\u0007Rotation of the earth about its axis.",
+    "\u0007Revolution of the moon about the earth.",
+    "\u0007To and fro movement of a vibrating string.",
+    "All of these."
+   ]
+  },
+  {
+   "id": "c6-t1-2-q03",
+   "text": "The correct relation among the following is",
+   "part": "Choose the correct answer.",
+   "printed_page": 31,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "Speed = Distance × Time",
+    "Speed = Distance / Time",
+    "Speed = Time / Distance",
+    "Speed = 1 / (Distance × Time)"
+   ]
+  },
+  {
+   "id": "c6-t1-2-q04",
+   "text": "Gita travels with her father in a bike to her uncle’s house which is 40 km away from her home. She takes 40 minutes to reach there. Statement 1 : She travels at a speed of 1 km / minute. Statement 2 : She travels at a speed of 1 km/hour.",
+   "part": "Choose the correct answer.",
+   "printed_page": 31,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "Statement 1 alone is correct.",
+    "Statement 2 alone is correct.",
+    "Both statements are correct.",
+    "Neither statement 1 nor statement 2 is correct. V. \u0007Given below is the distance-travelled by an elephant across a forest with uniform speed. Complete the data of the table given below with the idea of uniform speed. Distance (m) 0 4 12 20 Time (s) 0 2 4 8 10 VI. Complete the analogy. 1. Kicking a ball : Contact force :: Falling of leaf : ? 2. Distance : metre :: Speed : ? 3. Circulatory motion : A spinning top :: Oscillatory motion : ? VII. Complete the web chart. Non- periodic Movement repeated after a fixed interval of time Movement about an axis or a fixed centre VIII. \u0007Answer in a word or two. 1. The force which acts on an object without physical contact. \b 2. A change in the position of an object with time. \b 3. The motion which repeats itself after a fixed interval of time. \b 4. The motion of an object which covers equal distances in equal intervals of time. \b"
+   ]
+  },
+  {
+   "id": "c6-t1-2-q05",
+   "text": "A bike moving on a straight road is an example for motion.",
+   "part": "Fill in the blanks.",
+   "printed_page": 31
+  },
+  {
+   "id": "c6-t1-2-q07",
+   "text": "Motion of a potter’s wheel is an example for motion.",
+   "part": "Fill in the blanks.",
+   "printed_page": 31
+  },
+  {
+   "id": "c6-t1-2-q08",
+   "text": "When an object covers equal distances in equal interval of time, it is said to be in motion.",
+   "part": "Fill in the blanks.",
+   "printed_page": 31
+  },
+  {
+   "id": "c6-t1-2-q09",
+   "text": "\u0007To and fro motion is called oscillatory motion.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 31
+  },
+  {
+   "id": "c6-t1-2-q10",
+   "text": "\u0007Vibratory motion and rotatory motion are periodic motions.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 31
+  },
+  {
+   "id": "c6-t1-2-q11",
+   "text": "Vehicles moving with varying speeds are said to be in uniform motion.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 31
+  },
+  {
+   "id": "c6-t1-2-q19",
+   "text": "The motion which repeats itself after a fixed interval of time.",
+   "part": "\u0007Answer in a word or two.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q20",
+   "text": "The motion of an object which covers equal distances in equal intervals of time.",
+   "part": "\u0007Answer in a word or two.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q23",
+   "text": "Name different types of motion based on the path.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q25",
+   "text": "Rotation of the earth is a periodic motion. Justify.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q26",
+   "text": "Differentiate between rotational and curvilinear motion",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q27",
+   "text": "What is motion? Classify different types of motion with examples.",
+   "part": "Answer in detail.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q28",
+   "text": "A vehicle covers a distance of 400km in 5 hour. Calculate its speed.",
+   "part": "Problems.",
+   "printed_page": 32
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-2.2-01",
+   "en-c6-t1-2.2-02",
+   "en-c6-t1-2.2-03",
+   "en-c6-t1-2.2-04",
+   "en-c6-t1-2.2-05",
+   "en-c6-t1-2.2-06",
+   "en-c6-t1-2.2-07",
+   "en-c6-t1-2.2-08",
+   "en-c6-t1-2.2-09",
+   "en-c6-t1-2.2-10",
+   "en-c6-t1-2.2-11",
+   "en-c6-t1-2.2-12",
+   "en-c6-t1-2.2-13",
+   "en-c6-t1-2.2-14",
+   "en-c6-t1-2.2-15",
+   "en-c6-t1-2.2-16",
+   "en-c6-t1-2.2-17",
+   "en-c6-t1-2.2-18",
+   "en-c6-t1-2.2-19",
+   "en-c6-t1-2.2-20",
+   "en-c6-t1-2.2-21",
+   "en-c6-t1-2.2-22"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e5e1aa5de63ecaedeef8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-2.0",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-2.1",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

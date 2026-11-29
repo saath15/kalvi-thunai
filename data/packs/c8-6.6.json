@@ -1,0 +1,119 @@
+{
+ "id": "c8-6.6",
+ "section_id": "c8-6.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.6",
+ "title_en": "Sound produced by Humans",
+ "title_ta": "மனிதரில் ஒலி உருவாதல்",
+ "page": 66,
+ "pages": [
+  66
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.6-i1",
+   "en": "Humans produce sound in a voice box located in the throat, which is called the larynx and sits at the upper end of the windpipe.",
+   "ta": "தொண்டையில் உள்ள குரல் வளை என்ற பெட்டகத்தில் மனிதர்கள் ஒலி உருவாக்குகிறார்கள்.",
+   "probe_ta": "இந்தக் குரல் வளை எங்க இருக்கு?",
+   "terms": [
+    "larynx",
+    "vocal cords"
+   ],
+   "evidence": "It is located at the upper end of the windpipe.",
+   "chunk_id": "en-c8-6.6-01",
+   "page": 66,
+   "evidence_score": 88.1
+  },
+  {
+   "id": "c8-6.6-i2",
+   "en": "When air from the lungs passes through the narrow slit of the vocal cords, the cords begin to vibrate and produce sound.",
+   "ta": "நுரையீரலில் இருந்து காற்று குரல் நாண்களின் குறுகிய பிளவின் வழியாகச் செல்லும்போது, அவை அதிர்ந்து ஒலியை உருவாக்குகின்றன.",
+   "probe_ta": "குரல் நாண்கள் அதிர்வதற்கு காற்று எப்படி உதவுகிறது?",
+   "terms": [
+    "vocal cords",
+    "vibrations"
+   ],
+   "evidence": "When this air passes through the slit, the vocal cords begin to vibrate and produce a sound.",
+   "chunk_id": "en-c8-6.6-01",
+   "page": 66,
+   "evidence_score": 77.2
+  },
+  {
+   "id": "c8-6.6-i3",
+   "en": "Changing the thickness of the vocal cords alters the length of the air column in the slit, producing sounds of different pitches.",
+   "ta": "குரல் நாண்களின் தடிமனை மாற்றுவதன் மூலம் பிளவில் உள்ள காற்றுத் தூணின் நீளத்தை மாற்றி வெவ்வேறு சுருதி ஒலிகளை உருவாக்க முடியும்.",
+   "probe_ta": "ஆண்களுக்கும் பெண்களுக்கும் சுருதி ஏன் வேறா இருக்கு?",
+   "terms": [
+    "pitches"
+   ],
+   "evidence": "This produces sounds of different pitches.",
+   "chunk_id": "en-c8-6.6-01",
+   "page": 66,
+   "evidence_score": 89.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "larynx",
+   "ta": "குரல் வளை",
+   "source": "glossary"
+  },
+  {
+   "en": "vibrations",
+   "ta": "அதிர்வுகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.6-i1",
+   "ta": "இந்தக் குரல் வளை எங்க இருக்கு?"
+  },
+  {
+   "idea_id": "c8-6.6-i2",
+   "ta": "குரல் நாண்கள் அதிர்வதற்கு காற்று எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c8-6.6-i3",
+   "ta": "ஆண்களுக்கும் பெண்களுக்கும் சுருதி ஏன் வேறா இருக்கு?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-6.0",
+   "reason": "This section builds on the basic introduction to sound as a topic.",
+   "evidence": "In human being, the sound is produced in the voice box, called the larynx, which is present in the throat.",
+   "chunk_id": "en-c8-6.6-01",
+   "evidence_score": 100.0,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 6
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-6.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "cda42ea2a7569ea24f69",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

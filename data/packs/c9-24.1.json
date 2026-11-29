@@ -1,0 +1,161 @@
+{
+ "id": "c9-24.1",
+ "section_id": "c9-24.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 24,
+ "chapter_title": "Environmental Science",
+ "section_no": "24.1",
+ "title_en": "Biogeochemical Cycles",
+ "title_ta": "உயிர புவி கவதியியல் சுைற்சிகள்",
+ "page": 290,
+ "pages": [
+  290,
+  291,
+  292,
+  293
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-24.1-i1",
+   "en": "The biosphere is the part of the earth where life exists, and its resources are grouped into biotic factors like plants and animals, and abiotic factors like temperature, pressure, water, soil, air and sunlight.",
+   "ta": "உயிர்க்கோளம் என்பது பூமியில் உயிர் வாழும் பகுதியாகும், அதன் வளங்கள் தாவரங்கள் மற்றும் விலங்குகள் போன்ற உயிரியல் காரணிகள், வெப்பநிலை, அழுத்தம், நீர், மண், காற்று மற்றும் சூரிய ஒளி போன்ற உயிரற்ற காரணிகள் என இரு பெரும் பிரிவுகளாகப் பிரிக்கப்படுகின்றன.",
+   "probe_ta": "உயிர்க்கோளத்தில் உள்ள வளங்களை எப்படிப் பிரிக்கிறார்கள்?",
+   "terms": [
+    "biotic factors",
+    "abiotic factors"
+   ],
+   "evidence": "(bio – life; geo – earth) Biosphere is the part of the earth where life exists.",
+   "chunk_id": "en-c9-24.1-01",
+   "page": 290,
+   "evidence_score": 81.5
+  },
+  {
+   "id": "c9-24.1-i2",
+   "en": "Cyclic flow of nutrients between non-living and living factors of the environment are termed as bio-geo-chemical cycles, and some important ones include the water cycle, nitrogen cycle and carbon cycle.",
+   "ta": "சுற்றுச்சூழலில் உயிரற்ற மற்றும் உயிருள்ள காரணிகளுக்கு இடையே ஊட்டச்சத்துக்களின் சுழற்சி உயிர புவி கவதியியல் சுைற்சி எனப்படுகிறது, இதில் நீர் சுழற்சி, நைட்ரஜன் சுழற்சி மற்றும் கார்பன் சுழற்சி ஆகியவை முக்கியமானவை.",
+   "probe_ta": "சுற்றுச்சூழலில் ஊட்டச்சத்து சுழற்சிக்கு என்ன பெயர்?",
+   "terms": [
+    "bio-geo-chemical cycles"
+   ],
+   "evidence": "Cyclic flow of nutrients between non-living and living factors of the environment are termed as bio-geo-chemical cycles.",
+   "chunk_id": "en-c9-24.1-01",
+   "page": 290,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c9-24.1-i3",
+   "en": "The water cycle involves continuous movement of water on earth through processes like evaporation, sublimation, transpiration, condensation, precipitation, surface runoff and infiltration, converting water into liquid, solid and vapour forms.",
+   "ta": "நீர் சுழற்சி என்பது பூமியில் நீரின் தொடர்ச்சியான நகர்வாகும், இது ஆவியாதல், பதங்கமாதல், நீராவிப்போக்கு, ஒடுக்கம், மழைப்பொழிவு, மேற்பரப்பு ஓட்டம் மற்றும் ஊடுருவல் போன்ற செயல்முறைகள் மூலம் நீரை திரவ, திட மற்றும் ஆவி நிலைகளுக்கு மாற்றுகிறது.",
+   "probe_ta": "நீர் சுழற்சியில் நீர் எந்தெந்த வடிவங்களுக்கு மாறுகிறது?",
+   "terms": [
+    "evaporation",
+    "condensation"
+   ],
+   "evidence": "Carbon cycle Water cycle or hydrological cycle is the continuous movement of water on earth.",
+   "chunk_id": "en-c9-24.1-01",
+   "page": 290,
+   "evidence_score": 72.7
+  },
+  {
+   "id": "c9-24.1-i4",
+   "en": "In the nitrogen cycle, nitrogen fixation converts atmospheric nitrogen into reactive compounds by bacteria and blue-green algae, and leguminous plants like pea and beans have a symbiotic relationship with Rhizobium bacteria in their root nodules.",
+   "ta": "நைட்ரஜன் சுழற்சியில், நைட்ரஜன் நிலைநிறுத்தம் என்பது வளிமண்டல நைட்ரஜனை பாக்டீரியாக்கள் மற்றும் நீலப்பச்சை பாசிகளால் வினைபுரியும் சேர்மங்களாக மாற்றுகிறது, மேலும் பட்டாணி மற்றும் பீன்ஸ் போன்ற பயறு வகைத் தாவரங்கள் அவற்றின் வேர் முடிச்சுகளில் ரைசோபியம் பாக்டீரியாவுடன் கூட்டுவாழ்வு உறவைக் கொண்டுள்ளன.",
+   "probe_ta": "பாக்டீரியாக்கள் வளிமண்டல நைட்ரஜனை எப்படிப் பயன்படும் வடிவத்திற்கு மாற்றுகின்றன?",
+   "terms": [
+    "nitrogen fixation",
+    "Rhizobium"
+   ],
+   "evidence": "Nitrogen fixation : Nitrogen fixation is the conversion of atmospheric nitrogen, which is in inert form, to reactive compounds available to living organisms.",
+   "chunk_id": "en-c9-24.1-03",
+   "page": 291,
+   "evidence_score": 66.2
+  },
+  {
+   "id": "c9-24.1-i5",
+   "en": "The carbon cycle involves atmospheric carbon dioxide entering plants through photosynthesis to form carbohydrates, which are passed to herbivores and carnivores, and carbon is released back into the atmosphere as carbon dioxide during respiration and decomposition of dead organic matter.",
+   "ta": "கார்பன் சுழற்சியில், வளிமண்டல கார்பன் டை ஆக்சைடு ஒளிச்சேர்க்கை மூலம் தாவரங்களுக்குள் நுழைந்து கார்போஹைட்ரேட்டுகளை உருவாக்குகிறது, இவை தாவர உண்ணிகள் மற்றும் மாமிச உண்ணிகளுக்கு கடத்தப்படுகின்றன, மேலும் தாவரங்கள் மற்றும் விலங்குகளின் சுவாசித்தலின் போது இறந்த கரிமப் பொருட்களின் சிதைவின் மூலம் கார்பன் மீண்டும் வளிமண்டலத்திற்கு கார்பன் டை ஆக்சைடாக வெளியிடப்படுகிறது.",
+   "probe_ta": "கார்பன் சுழற்சியில் கார்பன் எப்படி வளிமண்டலத்திற்குத் திரும்புகிறது?",
+   "terms": [
+    "photosynthesis",
+    "carbon dioxide"
+   ],
+   "evidence": "The atmospheric carbon dioxide enters into the plants through the process of photosynthesis to form carbohydrates.",
+   "chunk_id": "en-c9-24.1-06",
+   "page": 293,
+   "evidence_score": 79.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Biogeochemical Cycle",
+   "ta": "உயிர புவி கவதியியல் சுைற்சி",
+   "source": "glossary"
+  },
+  {
+   "en": "Transpiration",
+   "ta": "நீராவிபக்பாககு",
+   "source": "glossary"
+  },
+  {
+   "en": "Photosynthesis",
+   "ta": "ஒளிசக்சரகழ்க",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-24.1-i1",
+   "ta": "உயிர்க்கோளத்தில் உள்ள வளங்களை எப்படிப் பிரிக்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-24.1-i2",
+   "ta": "சுற்றுச்சூழலில் ஊட்டச்சத்து சுழற்சிக்கு என்ன பெயர்?"
+  },
+  {
+   "idea_id": "c9-24.1-i3",
+   "ta": "நீர் சுழற்சியில் நீர் எந்தெந்த வடிவங்களுக்கு மாறுகிறது?"
+  },
+  {
+   "idea_id": "c9-24.1-i4",
+   "ta": "பாக்டீரியாக்கள் வளிமண்டல நைட்ரஜனை எப்படிப் பயன்படும் வடிவத்திற்கு மாற்றுகின்றன?"
+  },
+  {
+   "idea_id": "c9-24.1-i5",
+   "ta": "கார்பன் சுழற்சியில் கார்பன் எப்படி வளிமண்டலத்திற்குத் திரும்புகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-24.1-01",
+   "en-c9-24.1-02",
+   "en-c9-24.1-03",
+   "en-c9-24.1-04",
+   "en-c9-24.1-05",
+   "en-c9-24.1-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f6fc9b45cef97ab1105f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-24.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

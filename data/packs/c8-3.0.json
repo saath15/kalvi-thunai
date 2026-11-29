@@ -1,0 +1,86 @@
+{
+ "id": "c8-3.0",
+ "section_id": "c8-3.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.0",
+ "title_en": "Introduction",
+ "title_ta": "ஒளியின் அறிமுகம்",
+ "page": 22,
+ "pages": [
+  22
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.0-i1",
+   "en": "We can see things around us only when the light reflected by them reaches our eyes.",
+   "ta": "பொருட்களிலிருந்து பிரதிபலிக்கும் ஒளி நம் கண்களை வந்தடையும் போது மட்டுமே அவற்றை நம்மால் பார்க்க முடியும்.",
+   "probe_ta": "இருட்டுல நம்மால ஏன் எதையும் பார்க்க முடியல?",
+   "terms": [
+    "light",
+    "reflection",
+    "eyes"
+   ],
+   "evidence": "No, because, we can see things around us only when the light reflected by them reaches our eyes.",
+   "chunk_id": "en-c8-3.0-01",
+   "page": 22,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-3.0-i2",
+   "en": "Light is a form of energy and it travels in a straight line.",
+   "ta": "ஒளி என்பது ஒரு வகையான ஆற்றல், அது நேர்கோட்டில் பயணிக்கிறது.",
+   "probe_ta": "ஒளி எப்பவுமே நேரா தான் போகுமா?",
+   "terms": [
+    "energy",
+    "straight line"
+   ],
+   "evidence": "Light is a form of energy and it travels in a straight line.",
+   "chunk_id": "en-c8-3.0-01",
+   "page": 22,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "light",
+   "ta": "ஒளி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.0-i1",
+   "ta": "இருட்டுல நம்மால ஏன் எதையும் பார்க்க முடியல?"
+  },
+  {
+   "idea_id": "c8-3.0-i2",
+   "ta": "ஒளி எப்பவுமே நேரா தான் போகுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-3.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "137e023f235e29df0e53",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

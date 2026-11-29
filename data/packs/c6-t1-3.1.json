@@ -1,0 +1,126 @@
+{
+ "id": "c6-t1-3.1",
+ "section_id": "c6-t1-3.1",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Matter Around Us",
+ "section_no": "3.1",
+ "title_en": "Physical Nature of Matter",
+ "title_ta": "பொருளின் இயற்பியல் தன்மை",
+ "page": 35,
+ "pages": [
+  35,
+  36
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-3.1-i1",
+   "en": "Matter is made of the smallest particles called atoms, which are extremely small even under a powerful microscope.",
+   "ta": "பொருள் என்பது அணுக்கள் எனப்படும் மிகச்சிறிய துகள்களால் ஆனது, இவை சக்திவாய்ந்த மைக்ரோஸ்கோப்பிலும் பார்க்க முடியாத அளவுக்குச் சிறியவை.",
+   "probe_ta": "அணுக்கள் சக்திவாய்ந்த மைக்ரோஸ்கோப்பிலும் தெரியுமா?",
+   "terms": [
+    "atoms",
+    "particles"
+   ],
+   "evidence": "These atoms are extremely small even to see under a powerful microscope.",
+   "chunk_id": "en-c6-t1-3.1-01",
+   "page": 35,
+   "evidence_score": 86.6
+  },
+  {
+   "id": "c6-t1-3.1-i2",
+   "en": "When sugar dissolves in water, the sugar crystals break down and the sugar molecules get distributed in the water, making it sweet.",
+   "ta": "சர்க்கரை தண்ணீரில் கரையும்போது, சர்க்கரை படிகங்கள் உடைந்து அவற்றின் மூலக்கூறுகள் தண்ணீரில் பரவுகின்றன, இதனால் தண்ணீர் இனிப்பாக மாறுகிறது.",
+   "probe_ta": "தண்ணீரில் சர்க்கரை கரையும்போது என்ன நடக்கும்?",
+   "terms": [
+    "molecules",
+    "dissolves"
+   ],
+   "evidence": "When sugar dissolves in water, the sugar crystals break down and the molecules of sugar get distributed in water.",
+   "chunk_id": "en-c6-t1-3.1-02",
+   "page": 35,
+   "evidence_score": 91.2
+  },
+  {
+   "id": "c6-t1-3.1-i3",
+   "en": "Particles of matter have a lot of space between them in different forms, and it is the force of attraction that keeps the particles together.",
+   "ta": "பொருளின் துகள்களுக்கு இடையே நிறைய இடைவெளி உள்ளது, மேலும் ஈர்ப்பு விசைதான் இந்தப் துகள்களை ஒன்றாகச் சேர்த்து வைக்கிறது.",
+   "probe_ta": "துகள்களை ஒன்றாகச் சேர்த்து வைப்பது எது?",
+   "terms": [
+    "particles",
+    "force of attraction"
+   ],
+   "evidence": "Particles of matter have a lot of space in between them.",
+   "chunk_id": "en-c6-t1-3.1-03",
+   "page": 36,
+   "evidence_score": 96.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "matter",
+   "ta": "பொருள்",
+   "source": "llm"
+  },
+  {
+   "en": "atoms",
+   "ta": "அணுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "molecules",
+   "ta": "மூலக்கூறுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "force of attraction",
+   "ta": "ஈர்ப்பு விசை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-3.1-i1",
+   "ta": "அணுக்கள் சக்திவாய்ந்த மைக்ரோஸ்கோப்பிலும் தெரியுமா?"
+  },
+  {
+   "idea_id": "c6-t1-3.1-i2",
+   "ta": "தண்ணீரில் சர்க்கரை கரையும்போது என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c6-t1-3.1-i3",
+   "ta": "துகள்களை ஒன்றாகச் சேர்த்து வைப்பது எது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-3.1-01",
+   "en-c6-t1-3.1-02",
+   "en-c6-t1-3.1-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "89743ab43e8dfeef17e5",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

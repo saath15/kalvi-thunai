@@ -1,0 +1,142 @@
+{
+ "id": "c9-7.6",
+ "section_id": "c9-7.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Heat",
+ "section_no": "7.6",
+ "title_en": "Latent heat",
+ "title_ta": "உள்ளுறை வெப்பம்",
+ "page": 86,
+ "pages": [
+  86,
+  87,
+  88
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-7.6-i1",
+   "en": "Latent heat is the amount of heat energy absorbed or released by a substance during a change in its physical states without any change in its temperature.",
+   "ta": "Latent heat என்பது ஒரு பொருள் தனது இயற்பியல் நிலையை மாற்றும்போது அதன் வெப்பநிலையில் எந்த மாற்றமும் இல்லாமல் உறிஞ்சப்படும் அல்லது வெளியிடப்படும் வெப்ப ஆற்றல் ஆகும்.",
+   "probe_ta": "பொருள் நிலை மாறும்போது வெப்பநிலை ஏன் மாறாமல் இருக்கிறது?",
+   "terms": [
+    "latent heat"
+   ],
+   "evidence": "Thus, latent heat is the amount of heat energy absorbed or released by a substance during a change in its physical states without any change in its temperature.",
+   "chunk_id": "en-c9-7.6-01",
+   "page": 86,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-7.6-i2",
+   "en": "Latent heat of fusion is the heat energy absorbed by a solid during melting and liberated by a liquid during freezing without any temperature change.",
+   "ta": "Latent heat of fusion என்பது திடப்பொருள் உருகும்போது உறிஞ்சப்படும் வெப்ப ஆற்றல் மற்றும் திரவம் உறைந்துபோது வெளியிடப்படும் வெப்ப ஆற்றல் ஆகும், இதில் வெப்பநிலை மாற்றம் இருக்காது.",
+   "probe_ta": "உறைந்த நீர் உருகும்போது வெப்பம் எங்கே போகிறது?",
+   "terms": [
+    "latent heat of fusion"
+   ],
+   "evidence": "It is called latent heat of fusion.",
+   "chunk_id": "en-c9-7.6-02",
+   "page": 87,
+   "evidence_score": 75.0
+  },
+  {
+   "id": "c9-7.6-i3",
+   "en": "Latent heat of vaporization is the heat energy absorbed by a liquid during vaporization and liberated by a vapor during condensation without any temperature changes.",
+   "ta": "Latent heat of vaporization என்பது திரவம் ஆவியாகும்போது உறிஞ்சப்படும் வெப்ப ஆற்றல் மற்றும் வாயு ஒடுங்கும்போது வெளியிடப்படும் வெப்ப ஆற்றல் ஆகும், இதில் வெப்பநிலை மாற்றங்கள் இருக்காது.",
+   "probe_ta": "கொதிக்கும் நீர் ஆவியாகும்போது வெப்பநிலை ஏன் மாறவில்லை?",
+   "terms": [
+    "latent heat of vaporization"
+   ],
+   "evidence": "This is called latent heat of vaporization.",
+   "chunk_id": "en-c9-7.6-02",
+   "page": 87,
+   "evidence_score": 77.1
+  },
+  {
+   "id": "c9-7.6-i4",
+   "en": "Specific latent heat is the latent heat expressed per unit mass of a substance, denoted by L, and calculated as L = Q/m, with SI unit J/kg.",
+   "ta": "Specific latent heat என்பது ஒரு பொருளின் அலகு நிறைக்கான latent heat ஆகும், இது L = Q/m என கணக்கிடப்படுகிறது, இதன் SI அலகு J/kg ஆகும்.",
+   "probe_ta": "அதிக நிறை கொண்ட பனிக்கட்டியை உருக வைக்க எவ்வளவு வெப்பம் தேவை?",
+   "terms": [
+    "specific latent heat"
+   ],
+   "evidence": "Latent heat, when expressed per unit mass of a substance, is called specific latent heat.",
+   "chunk_id": "en-c9-7.6-02",
+   "page": 87,
+   "evidence_score": 71.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "latent heat",
+   "ta": "உள்ளுறை வெப்பம்",
+   "source": "glossary"
+  },
+  {
+   "en": "specific latent heat",
+   "ta": "தன் உள்ளுறை கவப்பம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-7.6-i1",
+   "ta": "பொருள் நிலை மாறும்போது வெப்பநிலை ஏன் மாறாமல் இருக்கிறது?"
+  },
+  {
+   "idea_id": "c9-7.6-i2",
+   "ta": "உறைந்த நீர் உருகும்போது வெப்பம் எங்கே போகிறது?"
+  },
+  {
+   "idea_id": "c9-7.6-i3",
+   "ta": "கொதிக்கும் நீர் ஆவியாகும்போது வெப்பநிலை ஏன் மாறவில்லை?"
+  },
+  {
+   "idea_id": "c9-7.6-i4",
+   "ta": "அதிக நிறை கொண்ட பனிக்கட்டியை உருக வைக்க எவ்வளவு வெப்பம் தேவை?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-7.5b",
+   "reason": "Uses the concept of change of state (melting, freezing, boiling) defined in the previous section to explain latent heat.",
+   "evidence": "This energy is called latent heat.",
+   "chunk_id": "en-c9-7.6-01",
+   "evidence_score": 61.3,
+   "title_en": "Change of state",
+   "class": 9,
+   "term": null,
+   "chapter": 7
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-7.6-01",
+   "en-c9-7.6-02",
+   "en-c9-7.6-03",
+   "en-c9-7.6-04",
+   "en-c9-7.6-05",
+   "en-c9-7.6-06",
+   "en-c9-7.6-07",
+   "en-c9-7.6-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:57+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4cfb0151ba46b4323e00",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

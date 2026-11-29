@@ -1,0 +1,115 @@
+{
+ "id": "c9-23.0",
+ "section_id": "c9-23.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 273,
+ "pages": [
+  273
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.0-i1",
+   "en": "Nature provides an almost unlimited variety of useful products from plants, and the scope for their improvement and cultivation is immense.",
+   "ta": "இயற்கை தாவரங்களிலிருந்து பலவிதமான பயனுள்ள பொருட்களைத் தருகிறது, எனவே அவற்றின் மேம்பாடு மற்றும் சாகுபடிக்கு பெரிய வாய்ப்பு உள்ளது.",
+   "probe_ta": "தாவரங்களிலிருந்து கிடைக்கும் பொருட்கள் எவ்வளவு அதிகமாக இருக்கும்?",
+   "terms": [
+    "plants",
+    "useful products"
+   ],
+   "evidence": "The gift of nature is almost unlimited and thus a variety of useful products are obtained from plants.",
+   "chunk_id": "en-c9-23.0-01",
+   "page": 273,
+   "evidence_score": 73.9
+  },
+  {
+   "id": "c9-23.0-i2",
+   "en": "Recent emphasis is given to economic aspects of zoology like aquaculture, vermiculture, apiculture, and dairy farming as animal-based farming.",
+   "ta": "மீன் வளர்ப்பு, மண்புழு வளர்ப்பு, தேனீ வளர்ப்பு மற்றும் பால் பண்ணை போன்ற விலங்கு வளர்ப்பு முறைகளுக்கு இப்போது அதிக முக்கியத்துவம் கொடுக்கப்படுகிறது.",
+   "probe_ta": "விலங்கு வளர்ப்பு முறைகள் கிராமப்புற விவசாயிகளுக்கு எப்படி உதவுகின்றன?",
+   "terms": [
+    "aquaculture",
+    "vermiculture",
+    "apiculture",
+    "dairy farming"
+   ],
+   "evidence": "In recent scenario more emphasis is given to the progress of economic aspects of zoology like aquaculture (culture of fish, prawn, crabs, pearl and edible oysters), vermiculture, apiculture and dairy",
+   "chunk_id": "en-c9-23.0-01",
+   "page": 273,
+   "evidence_score": 66.9
+  },
+  {
+   "id": "c9-23.0-i3",
+   "en": "Animal farming has become an agrobased entrepreneurship that is beneficial to rural farmers.",
+   "ta": "விலங்கு வளர்ப்பு இப்போது விவசாயத்தை அடிப்படையாகக் கொண்ட ஒரு தொழில்முனைவாக மாறி, கிராமப்புற விவசாயிகளுக்கு நன்மை பயக்கிறது.",
+   "probe_ta": "விலங்கு வளர்ப்பு ஒரு தொழில்முனைவு என்று ஏன் சொல்கிறார்கள்?",
+   "terms": [
+    "animal farming",
+    "agrobased entrepreneurship"
+   ],
+   "evidence": "Animal farming has now become an agrobased entrepreneurship and is beneficial to rural farmers.",
+   "chunk_id": "en-c9-23.0-01",
+   "page": 273,
+   "evidence_score": 93.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Plants",
+   "ta": "தாவரங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Animals",
+   "ta": "விலங்குகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.0-i1",
+   "ta": "தாவரங்களிலிருந்து கிடைக்கும் பொருட்கள் எவ்வளவு அதிகமாக இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-23.0-i2",
+   "ta": "விலங்கு வளர்ப்பு முறைகள் கிராமப்புற விவசாயிகளுக்கு எப்படி உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c9-23.0-i3",
+   "ta": "விலங்கு வளர்ப்பு ஒரு தொழில்முனைவு என்று ஏன் சொல்கிறார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4f9fe3846d477f4d741c",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-17.0",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

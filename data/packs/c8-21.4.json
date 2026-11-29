@@ -1,0 +1,272 @@
+{
+ "id": "c8-21.4",
+ "section_id": "c8-21.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Crop Production and Management",
+ "section_no": "21.4",
+ "title_en": "Seed Bank",
+ "title_ta": "விதை வங்கி",
+ "page": 252,
+ "pages": [
+  252,
+  253
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-21.4-i1",
+   "en": "A seed bank is a place where seeds are stored to preserve genetic diversity, and seeds stored there can remain viable for hundreds or even thousands of years.",
+   "ta": "விதை வங்கி என்பது மரபணு பன்முகத்தன்மையைப் பாதுகாக்க விதைகள் சேமிக்கப்படும் ஒரு இடமாகும், மேலும் அங்கு சேமிக்கப்பட்ட விதைகள் நூற்றுக்கணக்கான அல்லது ஆயிரக்கணக்கான ஆண்டுகள் வரை உயிருடன் இருக்கும்.",
+   "probe_ta": "விதை வங்கியில் சேமிக்கப்படும் விதைகள் எவ்வளவு காலம் உயிருடன் இருக்கும்?",
+   "terms": [
+    "seed bank",
+    "genetic diversity",
+    "viable"
+   ],
+   "evidence": "Seed bank is a place where seeds are stored in order to preserve genetic diversity.",
+   "chunk_id": "en-c8-21.4-01",
+   "page": 252,
+   "evidence_score": 92.4
+  },
+  {
+   "id": "c8-21.4-i2",
+   "en": "Seed banks function like seed libraries that contain valuable information about plant evolution strategies, and the Royal Botanical Gardens in Kolkata first started collecting seeds formally as a seed bank.",
+   "ta": "விதை வங்கிகள் தாவரங்களின் பரிணாம உத்திகள் பற்றிய மதிப்புமிக்க தகவல்களைக் கொண்ட விதை நூலகங்களைப் போன்றவை, மேலும் கொல்கத்தாவில் உள்ள ராயல் தாவரவியல் பூங்கா முதலில் விதைகளை விதை வங்கியாக முறையாக சேகரிக்கத் தொடங்கியது.",
+   "probe_ta": "கொல்கத்தாவில் உள்ள ராயல் தாவரவியல் பூங்கா எப்போது விதைகளை முறையாக சேகரிக்கத் தொடங்கியது?",
+   "terms": [
+    "seed bank",
+    "botanical garden",
+    "evolution strategies"
+   ],
+   "evidence": "The Royal Botanical Gardens located in Kolkatta first started collecting seeds formally as seed bank.",
+   "chunk_id": "en-c8-21.4-01",
+   "page": 252,
+   "evidence_score": 94.4
+  },
+  {
+   "id": "c8-21.4-i3",
+   "en": "Seed banks were created to store native varieties of seeds, helping farmers preserve indigenous seeds and reduce dependence on hybrid seeds from companies.",
+   "ta": "விதை வங்கிகள் உள்ளூர் விதைகளின் வகைகளை சேமிக்க உருவாக்கப்பட்டன, இதனால் விவசாயிகள் பாரம்பரிய விதைகளைப் பாதுகாத்து, விதை நிறுவனங்களிடமிருந்து வரும் கலப்பின விதைகளின் சார்பைக் குறைக்கத் தொடங்கினர்.",
+   "probe_ta": "விதை வங்கிகள் மூலம் விவசாயிகள் கலப்பின விதைகளைச் சார்ந்திருப்பதைக் குறைக்க முடியுமா?",
+   "terms": [
+    "seed bank",
+    "native varieties",
+    "hybrid seeds"
+   ],
+   "evidence": "Seed banks were created to store native varieties of seeds.",
+   "chunk_id": "en-c8-21.4-01",
+   "page": 252,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-21.4-i4",
+   "en": "The simplest and healthiest method of seed storage is in airtight earthen pots, and the Navadanya Seed Bank in New Delhi conserves around 50,000 crop varieties with a primary focus on grain species preservation.",
+   "ta": "விதைகளைச் சேமிப்பதற்கான எளிய மற்றும் ஆரோக்கியமான முறை காற்றுப்புகாத மண் பானைகளில் சேமிப்பதாகும், மேலும் புது தில்லியில் உள்ள நவ்தாண்யா விதை வங்கி சுமார் 50,000 பயிர் வகைகளைப் பாதுகாக்கிறது, இதன் முதன்மை நோக்கம் தானிய இனங்களைப் பாதுகாப்பதாகும்.",
+   "probe_ta": "விதைகளைச் சேமிக்க எந்த வகையான பாத்திரங்கள் சிறந்தவை?",
+   "terms": [
+    "seed storage",
+    "crop varieties",
+    "grain species"
+   ],
+   "evidence": "The simple and healthiest method of seed storage is in the air tight earthen pots.",
+   "chunk_id": "en-c8-21.4-01",
+   "page": 252,
+   "evidence_score": 95.0
+  },
+  {
+   "id": "c8-21.4-i5",
+   "en": "Seed balls are a mixture of soil, compost, and plant seeds that are thrown into land areas, and with the onset of the monsoon, these balls germinate into seedlings to conserve natural ecosystems.",
+   "ta": "விதை உருண்டைகள் என்பது மண், மட்கிய உரம் மற்றும் தாவர விதைகளின் கலவையாகும், இவற்றை நிலப்பரப்புகளில் வீசுகின்றனர், பருவமழை தொடங்கியவுடன் இவை முளைத்து நாற்றுகளாக மாறி இயற்கைச் சூழலியலைப் பாதுகாக்கின்றன.",
+   "probe_ta": "விதை உருண்டைகளை நிலத்தில் வீசும்போது என்ன நடக்கும்?",
+   "terms": [
+    "seed balls",
+    "compost",
+    "germinate"
+   ],
+   "evidence": "Seed balls are a mixture of soil, compost and plant seeds.",
+   "chunk_id": "en-c8-21.4-01",
+   "page": 252,
+   "evidence_score": 98.3
+  },
+  {
+   "id": "c8-21.4-i6",
+   "en": "Heirloom seeds are seeds carefully cultivated and passed down through many generations, generally produced from open-pollinated plants, and they transfer their unique characteristics to descendants.",
+   "ta": "பாரம்பரிய விதைகள் பல தலைமுறைகளாக கவனமாக வளர்க்கப்பட்டு கடத்தப்படும் விதைகளாகும், இவை பொதுவாக திறந்த மகரந்தச் சேர்க்கை தாவரங்களிலிருந்து உற்பத்தி செய்யப்படுகின்றன, மேலும் இவை அவற்றின் தனித்துவமான பண்புகளை சந்ததியினருக்கு மாற்றுகின்றன.",
+   "probe_ta": "பாரம்பரிய விதைகள் எப்படி அடுத்த தலைமுறைக்குச் செல்கின்றன?",
+   "terms": [
+    "heirloom seed",
+    "open-pollinated plants",
+    "cross pollinating"
+   ],
+   "evidence": "These seeds are generally produced from open-pollinated plants and they transfer their unique characteristics to the descendants.",
+   "chunk_id": "en-c8-21.4-03",
+   "page": 253,
+   "evidence_score": 91.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "seed bank",
+   "ta": "விதை வங்கி",
+   "source": "llm"
+  },
+  {
+   "en": "botanical garden",
+   "ta": "தாவரவியல் பூங்கா",
+   "source": "glossary"
+  },
+  {
+   "en": "fertilizer",
+   "ta": "உரம்",
+   "source": "glossary"
+  },
+  {
+   "en": "heirloom seed",
+   "ta": "பாரம்பரியவிதை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-21.4-i1",
+   "ta": "விதை வங்கியில் சேமிக்கப்படும் விதைகள் எவ்வளவு காலம் உயிருடன் இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-21.4-i2",
+   "ta": "கொல்கத்தாவில் உள்ள ராயல் தாவரவியல் பூங்கா எப்போது விதைகளை முறையாக சேகரிக்கத் தொடங்கியது?"
+  },
+  {
+   "idea_id": "c8-21.4-i3",
+   "ta": "விதை வங்கிகள் மூலம் விவசாயிகள் கலப்பின விதைகளைச் சார்ந்திருப்பதைக் குறைக்க முடியுமா?"
+  },
+  {
+   "idea_id": "c8-21.4-i4",
+   "ta": "விதைகளைச் சேமிக்க எந்த வகையான பாத்திரங்கள் சிறந்தவை?"
+  },
+  {
+   "idea_id": "c8-21.4-i5",
+   "ta": "விதை உருண்டைகளை நிலத்தில் வீசும்போது என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c8-21.4-i6",
+   "ta": "பாரம்பரிய விதைகள் எப்படி அடுத்த தலைமுறைக்குச் செல்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-21-q09",
+   "text": "\u0007 seeds transfer their unique characteristics to the descents.",
+   "part": "Fill in the blanks",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [
+  {
+   "setting": "school garden",
+   "covers": [
+    "c8-21.4-i1",
+    "c8-21.4-i3",
+    "c8-21.4-i4"
+   ],
+   "sentences": [
+    {
+     "ta": "நமது school garden அருகே ஒரு சிறிய விதை வங்கி செயல்படுகிறது என்று கேள்விப்பட்டேன்.",
+     "idea_ids": [
+      "c8-21.4-i1"
+     ]
+    },
+    {
+     "ta": "அங்கு விதைகள் பல நூறு ஆண்டுகள் வரை உயிருடன் இருக்கும் என்று கூறுகிறார்கள்.",
+     "idea_ids": [
+      "c8-21.4-i1"
+     ]
+    },
+    {
+     "ta": "இந்த விதை வங்கிகள் உள்ளூர் விதைகளை சேமிக்க உருவாக்கப்பட்டவை ஆகும்.",
+     "idea_ids": [
+      "c8-21.4-i3"
+     ]
+    },
+    {
+     "ta": "இதனால் விவசாயிகள் பாரம்பரிய விதைகளை பாதுகாத்து கலப்பின விதைகளை தவிர்க்கிறார்கள்.",
+     "idea_ids": [
+      "c8-21.4-i3"
+     ]
+    },
+    {
+     "ta": "விதைகளை சேமிக்க காற்றுப்புகாத மண் பானைகள் மிகவும் சிறந்த முறையாகும்.",
+     "idea_ids": [
+      "c8-21.4-i4"
+     ]
+    },
+    {
+     "ta": "புது தில்லியில் உள்ள விதை வங்கி சுமார் ஐம்பதாயிரம் பயிர் வகைகளை பாதுகாக்கிறது.",
+     "idea_ids": [
+      "c8-21.4-i4"
+     ]
+    },
+    {
+     "ta": "அங்கு தானிய இனங்களை பாதுகாப்பது முதன்மை நோக்கமாக உள்ளது என்பதை அறிந்தேன்.",
+     "idea_ids": [
+      "c8-21.4-i4"
+     ]
+    },
+    {
+     "ta": "இந்த தகவல்கள் நமது விவசாயிகளுக்கு மிகவும் பயனுள்ளதாக இருக்கும் என்று நினைக்கிறேன்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "நாம் அனைவரும் சேர்ந்து நமது தோட்டத்தில் புதிய விதைகளை நட வேண்டும்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "அப்போது தான் நமது இயற்கை சூழல் மேலும் அழகாக மாறும்.",
+     "idea_ids": []
+    }
+   ],
+   "word_count": 90,
+   "approved": false,
+   "approved_by": null,
+   "audio": null,
+   "id": "c8-21.4-s1",
+   "model": "sarvam-105b-conversations",
+   "provider": "sarvam",
+   "attempts": 2
+  }
+ ],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-21.4-01",
+   "en-c8-21.4-02",
+   "en-c8-21.4-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:56+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "dc163d36431fcc2f2a38",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "story_attempts": [
+   {
+    "what": "story",
+    "setting": "school garden",
+    "reason": "115 words, outside (60, 110)",
+    "words": 115
+   }
+  ]
+ }
+}

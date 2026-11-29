@@ -1,0 +1,128 @@
+{
+ "id": "c9-19.2",
+ "section_id": "c9-19.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Plant Physiology",
+ "section_no": "19.2",
+ "title_en": "Nastic Movements",
+ "title_ta": "நாஸ்டிக் அசைவுகள்",
+ "page": 227,
+ "pages": [
+  227
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-19.2-i1",
+   "en": "Nastic movements are non-directional responses of a plant or part of a plant to stimulus.",
+   "ta": "நாஸ்டிக் அசைவுகள் என்பது தாவரத்தின் அல்லது அதன் பகுதியின் ஒரு திசையற்ற பதிலளிப்பாகும், இது stimulus-க்கு ஏற்ப நிகழ்கிறது.",
+   "probe_ta": "மிமோசா செடியின் இலைகள் தொட்டால் ஏன் மடிகின்றன?",
+   "terms": [
+    "Nastic movements",
+    "non-directional"
+   ],
+   "evidence": "Nastic movements are non-directional response of a plant or part of a plant to stimulus.",
+   "chunk_id": "en-c9-19.2-01",
+   "page": 227,
+   "evidence_score": 98.9
+  },
+  {
+   "id": "c9-19.2-i2",
+   "en": "Photonasty is the movement of a part of a plant in response to light, for example Taraxacum officinale blooms in the morning and closes in the evening.",
+   "ta": "ஒளிநாஸ்டி என்பது ஒளியின் பதிலளிப்பாக தாவரத்தின் ஒரு பகுதி நகர்வதாகும், உதாரணமாக Taraxacum officinale காலையில் பூத்து மாலையில் மூடுகிறது.",
+   "probe_ta": "இரவில் மட்டும் பூக்கும் செடி எது?",
+   "terms": [
+    "Photonasty"
+   ],
+   "evidence": "Photonasty: Movement of a part of a plant in response to light. e.g.Taraxacum officinale, blooms in morning and closes in the evening.",
+   "chunk_id": "en-c9-19.2-01",
+   "page": 227,
+   "evidence_score": 88.1
+  },
+  {
+   "id": "c9-19.2-i3",
+   "en": "Thigmonasty is the movement of a part of a plant in response to touch, for example Mimosa pudica folds leaves and droops when touched.",
+   "ta": "தொடுநாஸ்டி என்பது தொடுதலுக்கு பதிலளிக்கும் விதமாக தாவரத்தின் ஒரு பகுதி நகர்வதாகும், உதாரணமாக தொட்டவுடன் Mimosa pudica இலைகளை மடித்துச் சுருக்கிக் கொள்கிறது.",
+   "probe_ta": "வெனஸ் ஃபிளைட்ராப் செடி எப்படி வேகமாக இலைகளை மூடுகிறது?",
+   "terms": [
+    "Thigmonasty"
+   ],
+   "evidence": "Mimosa pudica, folds leaves and droops when touched.",
+   "chunk_id": "en-c9-19.2-01",
+   "page": 227,
+   "evidence_score": 99.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Nastic movements",
+   "ta": "நாஸ்டிக் அசைவுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Photonasty",
+   "ta": "ஒளிநாஸ்டி",
+   "source": "llm"
+  },
+  {
+   "en": "Thigmonasty",
+   "ta": "தொடுநாஸ்டி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-19.2-i1",
+   "ta": "மிமோசா செடியின் இலைகள் தொட்டால் ஏன் மடிகின்றன?"
+  },
+  {
+   "idea_id": "c9-19.2-i2",
+   "ta": "இரவில் மட்டும் பூக்கும் செடி எது?"
+  },
+  {
+   "idea_id": "c9-19.2-i3",
+   "ta": "வெனஸ் ஃபிளைட்ராப் செடி எப்படி வேகமாக இலைகளை மூடுகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-19.1",
+   "reason": "Contrasts unidirectional tropism with non-directional nastic movements.",
+   "evidence": "It exhibits one of the fastest known nastic movement.",
+   "chunk_id": "en-c9-19.2-01",
+   "evidence_score": 60.0,
+   "title_en": "Tropism in Plants",
+   "class": 9,
+   "term": null,
+   "chapter": 19
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-19.2-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1eac7576843d84b1a044",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-19.0",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

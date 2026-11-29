@@ -1,0 +1,109 @@
+{
+ "id": "c9-7.4",
+ "section_id": "c9-7.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Heat",
+ "section_no": "7.4",
+ "title_en": "Specific Heat Capacity",
+ "title_ta": "குறிப்பிட்ட வெப்ப ஏற்புத் திறன்",
+ "page": 84,
+ "pages": [
+  84,
+  85
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-7.4-i1",
+   "en": "The heat energy absorbed or lost by a body depends on its mass, the change in its temperature, and the nature of the material.",
+   "ta": "ஒரு பொருள் absorb செய்யும் அல்லது இழக்கும் heat energy அதன் mass, temperature-ல் ஏற்படும் மாற்றம், மற்றும் பொருளின் தன்மையைப் பொறுத்தது.",
+   "probe_ta": "ஒரே அளவு சூட்டுக்கு தண்ணியும் நிலமும் ஏன் வேற வேறா சூடாகுது?",
+   "terms": [
+    "mass",
+    "heat energy"
+   ],
+   "evidence": "Change in temperature of the body 3.",
+   "chunk_id": "en-c9-7.4-01",
+   "page": 84,
+   "evidence_score": 75.0
+  },
+  {
+   "id": "c9-7.4-i2",
+   "en": "Specific heat capacity is the proportionality constant C in Q = mCΔT, defined as the heat required to raise 1 kg of a substance by 1°C or 1 K, with water having the highest value of 4200 J/kg·K.",
+   "ta": "Specific heat capacity (C) என்பது Q = mCΔT என்ற சமன்பாட்டில் உள்ள மாறிலி, 1 kg பொருளின் வெப்பநிலையை 1°C அல்லது 1 K உயர்த்தத் தேவையான heat ஆகும்; தண்ணீருக்கு இது 4200 J/kg·K என்ற மிக உயர்ந்த மதிப்பு உள்ளது.",
+   "probe_ta": "கார்கள்ல தண்ணியை ஏன் coolant-ஆ பயன்படுத்துறாங்க?",
+   "terms": [
+    "specific heat capacity"
+   ],
+   "evidence": "Specific heat capacity of water is 4200 JKg–1 K–1.",
+   "chunk_id": "en-c9-7.4-02",
+   "page": 85,
+   "evidence_score": 68.4
+  },
+  {
+   "id": "c9-7.4-i3",
+   "en": "Water has different specific heat capacities in its liquid, solid (ice), and gaseous (steam) states, namely 4200, 2100, and 460 J/kg·K respectively.",
+   "ta": "தண்ணீர் liquid, solid (ice), மற்றும் gas (steam) நிலைகளில் முறையே 4200, 2100, மற்றும் 460 J/kg·K என்ற வெவ்வேறு specific heat capacities-ஐ கொண்டுள்ளது.",
+   "probe_ta": "பனிக்கட்டிக்கும் நீராவிக்கும் heat capacity ஏன் வேற வேறா இருக்கு?",
+   "terms": [
+    "specific heat capacity"
+   ],
+   "evidence": "The SI unit of specific heat capacity is Jkg-1 K-1.",
+   "chunk_id": "en-c9-7.4-02",
+   "page": 85,
+   "evidence_score": 66.7
+  }
+ ],
+ "terms": [],
+ "probes": [
+  {
+   "idea_id": "c9-7.4-i1",
+   "ta": "ஒரே அளவு சூட்டுக்கு தண்ணியும் நிலமும் ஏன் வேற வேறா சூடாகுது?"
+  },
+  {
+   "idea_id": "c9-7.4-i2",
+   "ta": "கார்கள்ல தண்ணியை ஏன் coolant-ஆ பயன்படுத்துறாங்க?"
+  },
+  {
+   "idea_id": "c9-7.4-i3",
+   "ta": "பனிக்கட்டிக்கும் நீராவிக்கும் heat capacity ஏன் வேற வேறா இருக்கு?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-7.3",
+   "reason": "Uses the concept of temperature change (ΔT) defined in the temperature section",
+   "evidence": "Change in temperature of the body 3.",
+   "chunk_id": "en-c9-7.4-01",
+   "evidence_score": 60.6,
+   "title_en": "Concept of Temperature",
+   "class": 9,
+   "term": null,
+   "chapter": 7
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-7.4-01",
+   "en-c9-7.4-02",
+   "en-c9-7.4-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a27cede1cba2bd926dc2",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

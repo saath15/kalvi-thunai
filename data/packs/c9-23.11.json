@@ -1,0 +1,124 @@
+{
+ "id": "c9-23.11",
+ "section_id": "c9-23.11",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.11",
+ "title_en": "Pisciculture",
+ "title_ta": "23.11 மீன் வளர்ப்பு",
+ "page": 281,
+ "pages": [
+  281,
+  282
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.11-i1",
+   "en": "Pisciculture is the process of breeding and rearing fishes in ponds, reservoirs, lakes, rivers and paddy fields under controlled conditions.",
+   "ta": "மீன் வளர்ப்பு என்பது குளங்கள், அணைகள், ஏரிகள், ஆறுகள் மற்றும் வயல்வெளிகளில் மீன்களைக் கட்டுப்படுத்தப்பட்ட சூழலில் இனப்பெருக்கம் செய்து வளர்க்கும் செயல்முறையாகும்.",
+   "probe_ta": "மீன் வளர்ப்பு எங்கு செய்யப்படுகிறது?",
+   "terms": [
+    "Pisciculture",
+    "fish culture"
+   ],
+   "evidence": "Pisciculture or Fish culture is the process of breeding and rearing of fishes in ponds, reservoirs (dams), lakes, rivers and paddy fields.",
+   "chunk_id": "en-c9-23.11-01",
+   "page": 281,
+   "evidence_score": 89.2
+  },
+  {
+   "id": "c9-23.11-i2",
+   "en": "Intensive fish culture involves small areas with high stocking density and artificial feed, while extensive culture uses large areas with low stocking density and natural feeding.",
+   "ta": "தீவிர மீன் வளர்ப்பு என்பது அதிக அடர்த்தியில் செயற்கை தீவனத்துடன் சிறிய பகுதிகளில் செய்யப்படுகிறது, விரிவான வளர்ப்பு என்பது குறைந்த அடர்த்தியில் இயற்கை உணவோடு பெரிய பகுதிகளில் செய்யப்படுகிறது.",
+   "probe_ta": "தீவிர மற்றும் விரிவான மீன் வளர்ப்பில் என்ன வித்தியாசம்?",
+   "terms": [
+    "Intensive fish culture",
+    "Extensive fish culture"
+   ],
+   "evidence": "Intensive fish culture: Culture of fishes in small areas with high stocking density and providing artificial feed to increase production.",
+   "chunk_id": "en-c9-23.11-01",
+   "page": 281,
+   "evidence_score": 75.8
+  },
+  {
+   "id": "c9-23.11-i3",
+   "en": "Monoculture is the culture of a single type of fish in a water body, while polyculture is the culture of more than one type of fish in a water body.",
+   "ta": "மோனோகல்ச்சர் என்பது ஒரு நீர்நிலையில் ஒரே வகையான மீனை வளர்ப்பது, பாலி கல்ச்சர் என்பது ஒரு நீர்நிலையில் ஒன்றுக்கு மேற்பட்ட வகையான மீன்களை வளர்ப்பது.",
+   "probe_ta": "மோனோகல்ச்சர் மற்றும் பாலி கல்ச்சர் என்றால் என்ன?",
+   "terms": [
+    "Monoculture",
+    "Polyculture"
+   ],
+   "evidence": "Polyculture: It is the culture of more than one type of fish in a water body.",
+   "chunk_id": "en-c9-23.11-01",
+   "page": 281,
+   "evidence_score": 97.3
+  },
+  {
+   "id": "c9-23.11-i4",
+   "en": "A fish farm requires different types of ponds for various developmental stages: breeding pond, hatching pits, nursery ponds, rearing ponds, and stocking pond.",
+   "ta": "மீன் பண்ணைக்கு மீன் வளர்ச்சியின் பல்வேறு நிலைகளுக்காக வெவ்வேறு வகையான குளங்கள் தேவைப்படுகின்றன: இனப்பெருக்கக் குளம், முட்டையிடும் குழிகள், நர்சரி குளங்கள், வளர்ப்பு குளங்கள் மற்றும் ஸ்டாக்கிங் குளம்.",
+   "probe_ta": "மீன் பண்ணையில் என்னென்ன வகையான குளங்கள் தேவை?",
+   "terms": [
+    "breeding pond",
+    "nursery ponds",
+    "rearing ponds"
+   ],
+   "evidence": "Fish farm requires different types of pond for the various developmental stages of fish growth.",
+   "chunk_id": "en-c9-23.11-02",
+   "page": 281,
+   "evidence_score": 87.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Pisciculture",
+   "ta": "மீன் வளர்ப்பு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.11-i1",
+   "ta": "மீன் வளர்ப்பு எங்கு செய்யப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-23.11-i2",
+   "ta": "தீவிர மற்றும் விரிவான மீன் வளர்ப்பில் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c9-23.11-i3",
+   "ta": "மோனோகல்ச்சர் மற்றும் பாலி கல்ச்சர் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c9-23.11-i4",
+   "ta": "மீன் பண்ணையில் என்னென்ன வகையான குளங்கள் தேவை?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.11-01",
+   "en-c9-23.11-02",
+   "en-c9-23.11-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "577031d571fe9e1dd442",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

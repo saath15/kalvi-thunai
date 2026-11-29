@@ -1,0 +1,117 @@
+{
+ "id": "c9-5.3",
+ "section_id": "c9-5.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.3",
+ "title_en": "Magnetic effect of current",
+ "title_ta": "மின்னோட்டத்தின் காந்த விளைவு",
+ "page": 54,
+ "pages": [
+  54
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.3-i1",
+   "en": "On 21st April 1820, Hans Christian Oersted noticed that the needle of a magnetic compass deflected whenever current was flowing through a wire, showing that a current carrying conductor produces a magnetic field around it.",
+   "ta": "21 ஏப்ரல் 1820 அன்று, ஹான்ஸ் கிறிஸ்டியன் ஓர்ஸ்டெட் ஒரு காந்தத் திசைகாட்டியின் ஊசி, கம்பியில் மின்னோட்டம் பாயும்போதெல்லாம் விலகுவதைக் கவனித்தார், இது மின்னோட்டம் பாயும் கடத்தி அதைச் சுற்றி காந்தப்புலத்தை உருவாக்குகிறது என்பதைக் காட்டுகிறது.",
+   "probe_ta": "ஓர்ஸ்டெட் எப்படி மின்னோட்டத்தோட காந்த விளைவைக் கண்டுபிடிச்சாரு?",
+   "terms": [
+    "Magnetic effect of current"
+   ],
+   "evidence": "This showed that current carrying conductor produces magnetic field around it.",
+   "chunk_id": "en-c9-5.3-01",
+   "page": 54,
+   "evidence_score": 91.0
+  },
+  {
+   "id": "c9-5.3-i2",
+   "en": "The direction of the magnetic lines around a current carrying conductor can be understood using the right hand thumb rule, where the magnetic field is always perpendicular to the direction of current.",
+   "ta": "மின்னோட்டம் பாயும் கடத்தியைச் சுற்றியுள்ள காந்தக்கோடுகளின் திசையை வலது கை கட்டைவிரல் விதியைப் பயன்படுத்திப் புரிந்து கொள்ளலாம், இதில் காந்தப்புலம் எப்போதும் மின்னோட்டத்தின் திசைக்குச் செங்குத்தாக இருக்கும்.",
+   "probe_ta": "வலது கை கட்டைவிரல் விதி எப்படி வேலை செய்யுது?",
+   "terms": [
+    "Right hand thumb rule"
+   ],
+   "evidence": "The direction of the magnetic lines around a current carrying conductor can be easily understood using the right hand thumb rule.",
+   "chunk_id": "en-c9-5.3-02",
+   "page": 54,
+   "evidence_score": 96.8
+  },
+  {
+   "id": "c9-5.3-i3",
+   "en": "The strength of the magnetic field at a point due to a current carrying wire depends on the current in the wire, distance of the point from the wire, orientation of the point from the wire, and the magnetic nature of the medium.",
+   "ta": "மின்னோட்டம் பாயும் கம்பியால் ஒரு புள்ளியில் ஏற்படும் காந்தப்புலத்தின் வலிமை, கம்பியில் உள்ள மின்னோட்டம், புள்ளியிலிருந்து கம்பிக்கான தூரம், புள்ளியின் திசை அமைப்பு மற்றும் ஊடகத்தின் காந்தத் தன்மை ஆகியவற்றைப் பொறுத்தது.",
+   "probe_ta": "காந்தப்புலத்தோட வலிமை எதெல்லாம் பொறுத்து மாறுபடும்?",
+   "terms": [
+    "Magnetic field"
+   ],
+   "evidence": "The strength of the magnetic field at a point due to current carrying wire depends on: (i) the current in the wire, (ii) distance of the point from the wire,",
+   "chunk_id": "en-c9-5.3-02",
+   "page": 54,
+   "evidence_score": 96.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Magnetic effect of current",
+   "ta": "மின்னோட்டத்தின் காந்த விளைவு",
+   "source": "llm"
+  },
+  {
+   "en": "Right hand thumb rule",
+   "ta": "வலது கை கட்டைவிரல் விதி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.3-i1",
+   "ta": "ஓர்ஸ்டெட் எப்படி மின்னோட்டத்தோட காந்த விளைவைக் கண்டுபிடிச்சாரு?"
+  },
+  {
+   "idea_id": "c9-5.3-i2",
+   "ta": "வலது கை கட்டைவிரல் விதி எப்படி வேலை செய்யுது?"
+  },
+  {
+   "idea_id": "c9-5.3-i3",
+   "ta": "காந்தப்புலத்தோட வலிமை எதெல்லாம் பொறுத்து மாறுபடும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-5.1",
+   "reason": "Builds on the definition of magnetic field and its direction.",
+   "evidence": "The direction of the magnetic lines around a current carrying conductor can be easily understood using the right hand thumb rule.",
+   "chunk_id": "en-c9-5.3-01",
+   "evidence_score": 60.7,
+   "title_en": "Magnetic field (B)",
+   "class": 9,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.3-01",
+   "en-c9-5.3-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:48+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "9cbf005cc59e1fb8af18",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

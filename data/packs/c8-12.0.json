@@ -1,0 +1,114 @@
+{
+ "id": "c8-12.0",
+ "section_id": "c8-12.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.0",
+ "title_en": "Introduction",
+ "title_ta": "அணு அமைப்பு - அறிமுகம்",
+ "page": 124,
+ "pages": [
+  124
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.0-i1",
+   "en": "Every substance in our surrounding is made up of unique elements, with 118 identified worldwide, 92 occurring in nature and the rest synthesized in laboratories.",
+   "ta": "நம்மைச் சுற்றியுள்ள எல்லாப் பொருட்களும் தனித்துவமான தனிமங்களால் ஆனவை; உலகளவில் 118 தனிமங்கள் அடையாளம் காணப்பட்டுள்ளன, அவற்றில் 92 இயற்கையில் உள்ளன, மீதமுள்ளவை ஆய்வகங்களில் உருவாக்கப்படுகின்றன.",
+   "probe_ta": "இயற்கையில் கிடைக்கும் தனிமங்களுக்கும் ஆய்வகத்தில் உருவாக்கப்பட்ட தனிமங்களுக்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "elements",
+    "synthesised"
+   ],
+   "evidence": "Every substance in our surrounding is made up of unique elements.",
+   "chunk_id": "en-c8-12.0-01",
+   "page": 124,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c8-12.0-i2",
+   "en": "Each element is made up of similar, minute particles called atoms, and the word atom is derived from the Greek word atomos meaning smallest indivisible particle.",
+   "ta": "ஒவ்வொரு தனிமமும் அணுக்கள் எனப்படும் சிறிய துகள்களால் ஆனது, மேலும் அணு என்ற சொல் atomos என்ற கிரேக்க சொல்லிலிருந்து வந்தது, அதற்குப் பிரிக்க முடியாத சிறிய துகள் என்று பொருள்.",
+   "probe_ta": "அணு என்ற சொல்லுக்கு எப்படிப் பொருள் வந்தது?",
+   "terms": [
+    "atoms",
+    "atomos"
+   ],
+   "evidence": "Each element is made up of similar, minute particles called atoms.",
+   "chunk_id": "en-c8-12.0-01",
+   "page": 124,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c8-12.0-i3",
+   "en": "The first scientific theory about atom was given by John Dalton, followed by J.J.Thomson and Rutherford, and in this lesson we study atomic theories, valency, molecular formula, naming rules and balancing equations.",
+   "ta": "அணு பற்றிய முதல் அறிவியல் கோட்பாட்டை ஜான் டால்டன் வழங்கினார், அவரைத் தொடர்ந்து ஜே.ஜே. தாம்சன் மற்றும் ரதர்ஃபோர்டு வழங்கினர், மேலும் இந்த பாடத்தில் அணு கோட்பாடுகளின் வளர்ச்சி, இணைதிறன், மூலக்கூறு வாய்ப்பாடு, வேதிச் சேர்மங்களின் பெயரிடல் விதிகள் மற்றும் வேதிச்சமன்பாடுகளைச் சமன் செய்தல் ஆகியவற்றை படிப்போம்.",
+   "probe_ta": "அணு பற்றிய முதல் அறிவியல் கோட்பாட்டை யார் கொடுத்தது?",
+   "terms": [
+    "atomic theories",
+    "valency",
+    "molecular formula"
+   ],
+   "evidence": "The first scientific theory about atom was given by John Dalton.",
+   "chunk_id": "en-c8-12.0-01",
+   "page": 124,
+   "evidence_score": 99.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "elements",
+   "ta": "தனிமங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "atoms",
+   "ta": "அணுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "synthesised",
+   "ta": "ஆய்வகங்களில் உருவாக்கப்பட்டவை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.0-i1",
+   "ta": "இயற்கையில் கிடைக்கும் தனிமங்களுக்கும் ஆய்வகத்தில் உருவாக்கப்பட்ட தனிமங்களுக்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c8-12.0-i2",
+   "ta": "அணு என்ற சொல்லுக்கு எப்படிப் பொருள் வந்தது?"
+  },
+  {
+   "idea_id": "c8-12.0-i3",
+   "ta": "அணு பற்றிய முதல் அறிவியல் கோட்பாட்டை யார் கொடுத்தது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-12.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "bfe4d25bc7f2ca418708",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

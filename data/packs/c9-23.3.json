@@ -1,0 +1,142 @@
+{
+ "id": "c9-23.3",
+ "section_id": "c9-23.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.3",
+ "title_en": "Biofertilizers",
+ "title_ta": "உயிரி உரங்கள்",
+ "page": 275,
+ "pages": [
+  275
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.3-i1",
+   "en": "Biofertilizers are substances containing living microorganisms that promote plant growth by increasing the supply of primary nutrients.",
+   "ta": "உயிரி உரங்கள் என்பவை உயிருள்ள நுண்ணுயிரிகளைக் கொண்ட பொருட்கள், இவை தாவரங்களுக்கு முதன்மை ஊட்டச்சத்தை அதிகரித்து வளர்ச்சியை ஊக்குவிக்கின்றன.",
+   "probe_ta": "உயிரி உரங்களை எப்படி தாவரங்களுக்குப் பயன்படுத்துகிறார்கள்?",
+   "terms": [
+    "biofertilizers",
+    "microorganisms"
+   ],
+   "evidence": "Biofertilizers are substances that contain living microorganisms which, when applied to seeds, plant surfaces, or soil, colonize the rhizosphere or the interior of the plant and promote growth by increasing",
+   "chunk_id": "en-c9-23.3-01",
+   "page": 275,
+   "evidence_score": 67.0
+  },
+  {
+   "id": "c9-23.3-i2",
+   "en": "Rhizobium is a soil bacterium that colonizes the roots of leguminous plants to form root nodules and fixes atmospheric nitrogen into ammonia.",
+   "ta": "ரைசோபியம் என்பது மண்ணில் உள்ள ஒரு பாக்டீரியாவாகும், இது பருப்பு வகை தாவரங்களின் வேர்களில் முடிச்சுகளை உருவாக்கி, காற்றில் உள்ள நைட்ரஜனை அம்மோனியாவாக மாற்றுகிறது.",
+   "probe_ta": "பருப்பு வகை தாவரங்களுக்கு ரைசோபியம் ஏன் முக்கியம்?",
+   "terms": [
+    "Rhizobium",
+    "nitrogen fixation"
+   ],
+   "evidence": "Rhizobium: Rhizobium is a soil bacterium that colonize the roots of leguminous plants to form root nodules.",
+   "chunk_id": "en-c9-23.3-01",
+   "page": 275,
+   "evidence_score": 93.6
+  },
+  {
+   "id": "c9-23.3-i3",
+   "en": "Azospirillum bacteria can use atmospheric nitrogen and transport it to crop plants like maize and barley, increasing their productivity.",
+   "ta": "அசோஸ்பைரில்லம் பாக்டீரியா காற்றில் உள்ள நைட்ரஜனைப் பயன்படுத்தி மக்காச்சோளம் போன்ற பயிர்களுக்குக் கொண்டு சென்று, அவற்றின் உற்பத்தியை 5-20% வரை அதிகரிக்கிறது.",
+   "probe_ta": "மக்காச்சோளத்திற்கு அசோஸ்பைரில்லம் எப்படி உதவுகிறது?",
+   "terms": [
+    "Azospirillum"
+   ],
+   "evidence": "The bacteria fix atmospheric nitrogen and convert them to ammonia.",
+   "chunk_id": "en-c9-23.3-01",
+   "page": 275,
+   "evidence_score": 69.7
+  },
+  {
+   "id": "c9-23.3-i4",
+   "en": "Mycorrhizae are fungi with a symbiotic association with vascular plant roots that increase the uptake of phosphorus.",
+   "ta": "மைக்கோரைசா என்பது வாஸ்குலர் தாவரங்களின் வேர்களுடன் கூட்டுவாழ்வு உறவைக் கொண்ட பூஞ்சைகள் ஆகும், இவை பாஸ்பரஸ் உறிஞ்சுதலை அதிகரிக்கின்றன.",
+   "probe_ta": "மைக்கோரைசா பூஞ்சைகள் எந்த ஊட்டச்சத்தை அதிகம் உறிஞ்ச உதவுகின்றன?",
+   "terms": [
+    "Mycorrhizae",
+    "phosphorus"
+   ],
+   "evidence": "They increase the uptake of phosphorus. e.g.",
+   "chunk_id": "en-c9-23.3-01",
+   "page": 275,
+   "evidence_score": 90.0
+  },
+  {
+   "id": "c9-23.3-i5",
+   "en": "Azolla is a free-floating aquatic fern with a cyanobacterial symbiotic association that fixes atmospheric nitrogen using photosynthesis energy.",
+   "ta": "அசோலா என்பது நீரின் மேற்பரப்பில் மிதக்கும் ஒரு நீர்வாழ் பெரணியாகும், இது ஒளிச்சேர்க்கை ஆற்றலைப் பயன்படுத்தி காற்றில் உள்ள நைட்ரஜனை நிலைநிறுத்தும் ஒரு உயிருள்ள மிதக்கும் நைட்ரஜன் தொழிற்சாலையாகும்.",
+   "probe_ta": "அசோலா எப்படி நைட்ரஜனை நிலைநிறுத்துகிறது?",
+   "terms": [
+    "Azolla",
+    "photosynthesis"
+   ],
+   "evidence": "Azolla:Azolla is a free floating, aquatic fern found on water surfaces having a cyanobacterial symbiotic association with Anabaena.",
+   "chunk_id": "en-c9-23.3-01",
+   "page": 275,
+   "evidence_score": 77.4
+  }
+ ],
+ "terms": [],
+ "probes": [
+  {
+   "idea_id": "c9-23.3-i1",
+   "ta": "உயிரி உரங்களை எப்படி தாவரங்களுக்குப் பயன்படுத்துகிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-23.3-i2",
+   "ta": "பருப்பு வகை தாவரங்களுக்கு ரைசோபியம் ஏன் முக்கியம்?"
+  },
+  {
+   "idea_id": "c9-23.3-i3",
+   "ta": "மக்காச்சோளத்திற்கு அசோஸ்பைரில்லம் எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-23.3-i4",
+   "ta": "மைக்கோரைசா பூஞ்சைகள் எந்த ஊட்டச்சத்தை அதிகம் உறிஞ்ச உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c9-23.3-i5",
+   "ta": "அசோலா எப்படி நைட்ரஜனை நிலைநிறுத்துகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "93251e5ac8fe06936c74",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-23.0",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.2",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

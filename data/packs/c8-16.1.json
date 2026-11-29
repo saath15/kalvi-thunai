@@ -1,0 +1,112 @@
+{
+ "id": "c8-16.1",
+ "section_id": "c8-16.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.1",
+ "title_en": "Virus",
+ "title_ta": "வைரஸ்",
+ "page": 180,
+ "pages": [
+  180
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.1-i1",
+   "en": "A virus is a tiny particle made of genetic material and protein, and it is intermediate between living and non-living things.",
+   "ta": "வைரஸ் என்பது மரபணு பொருள் மற்றும் புரதத்தால் ஆன ஒரு சிறிய துகள், இது உயிருள்ள மற்றும் உயிரற்ற பொருட்களுக்கு இடைப்பட்டதாகும்.",
+   "probe_ta": "ஆனா இது உயிருள்ள பொருளா இல்ல உயிரற்ற பொருளா?",
+   "terms": [
+    "virus",
+    "genetic material"
+   ],
+   "evidence": "A virus is a tiny particle made up of genetic material and protein.",
+   "chunk_id": "en-c8-16.1-01",
+   "page": 180,
+   "evidence_score": 96.9
+  },
+  {
+   "id": "c8-16.1-i2",
+   "en": "Viruses are intracellular obligatory parasites that reproduce inside host cells and can be crystallized like non-living things.",
+   "ta": "வைரஸ்கள் உள்ளக கட்டாய ஒட்டுண்ணிகள், இவை ஓம்புயிரி செல்களுக்குள் இனப்பெருக்கம் செய்கின்றன, மேலும் இவை உயிரற்ற பொருட்களைப் போல படிகமாக்கப்பட்டு நீண்ட காலம் சேமிக்கப்படலாம்.",
+   "probe_ta": "வெளியில சுதந்திரமா இருக்கும்போது ஏன் இது செயலில் இருக்காது?",
+   "terms": [
+    "obligatory parasites",
+    "host cells"
+   ],
+   "evidence": "Viruses are intracellular obligatory parasites.",
+   "chunk_id": "en-c8-16.1-01",
+   "page": 180,
+   "evidence_score": 98.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "virus",
+   "ta": "வைரஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "virology",
+   "ta": "வைராலஜி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.1-i1",
+   "ta": "ஆனா இது உயிருள்ள பொருளா இல்ல உயிரற்ற பொருளா?"
+  },
+  {
+   "idea_id": "c8-16.1-i2",
+   "ta": "வெளியில சுதந்திரமா இருக்கும்போது ஏன் இது செயலில் இருக்காது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-16-q02",
+   "text": "_______ shows both living and nonliving characteristics.",
+   "part": "Choose the best answer.",
+   "printed_page": 189,
+   "unit_no": 16,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Protozoa",
+    "Virus",
+    "Bacteria",
+    "Fungi"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-16.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "df9dcd9025976143c37a",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-16.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

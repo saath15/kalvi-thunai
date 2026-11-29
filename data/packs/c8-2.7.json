@@ -1,0 +1,291 @@
+{
+ "id": "c8-2.7",
+ "section_id": "c8-2.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Pressure",
+ "section_no": "2.7",
+ "title_en": "Friction",
+ "title_ta": "உராய்வு",
+ "page": 17,
+ "pages": [
+  17,
+  18
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-2.7-i1",
+   "en": "Friction arises when two or more bodies in contact move or tend to move relative to each other, and it acts in the opposite direction of the moving body.",
+   "ta": "தொடர்பில் உள்ள இரண்டு அல்லது அதற்கு மேற்பட்ட பொருட்கள் ஒன்றுக்கொன்று சார்பாக நகரும்போது உராய்வு உருவாகிறது, இது நகரும் பொருளின் எதிர் திசையில் செயல்படுகிறது.",
+   "probe_ta": "ஈரமான தரையில் நடக்கும்போது ஏன் சறுக்குகிறோம்?",
+   "terms": [
+    "frictional force",
+    "relative motion"
+   ],
+   "evidence": "It acts always in the opposite direction of the moving body.",
+   "chunk_id": "en-c8-2.7-01",
+   "page": 17,
+   "evidence_score": 93.8
+  },
+  {
+   "id": "c8-2.7-i2",
+   "en": "Friction can be classified into two basic types: static friction experienced by bodies at rest, and kinetic friction existing during the motion of bodies.",
+   "ta": "உராய்வை ஓய்வில் உள்ள பொருட்களின் நிலையான உராய்வு மற்றும் நகரும் பொருட்களின் இயக்க உராய்வு என இரண்டு வகைகளாகப் பிரிக்கலாம்.",
+   "probe_ta": "சக்கரங்கள் ஏன் உருளும் உராய்வைப் பயன்படுத்துகின்றன?",
+   "terms": [
+    "static friction",
+    "kinetic friction"
+   ],
+   "evidence": "Friction can be classified into two basic types: static friction and kinetic friction.",
+   "chunk_id": "en-c8-2.7-01",
+   "page": 17,
+   "evidence_score": 86.8
+  },
+  {
+   "id": "c8-2.7-i3",
+   "en": "Kinetic friction can be further classified into sliding friction and rolling friction, where rolling friction is less than sliding friction.",
+   "ta": "இயக்க உராய்வை சறுக்கும் உராய்வு மற்றும் உருளும் உராய்வு என மேலும் பிரிக்கலாம், இதில் உருளும் உராய்வு சறுக்கும் உராய்வை விடக் குறைவு.",
+   "probe_ta": "சறுக்கும் உராய்வை விட உருளும் உராய்வு ஏன் குறைவு?",
+   "terms": [
+    "sliding friction",
+    "rolling friction"
+   ],
+   "evidence": "Rolling friction is less than sliding friction.",
+   "chunk_id": "en-c8-2.7-01",
+   "page": 17,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-2.7-i4",
+   "en": "The weight of the body and the area of contact between two surfaces affect friction, with greater area of contact leading to greater friction.",
+   "ta": "பொருளின் எடை மற்றும் தொடர்புப் பரப்பு ஆகியவை உராய்வை பாதிக்கின்றன, அதிக தொடர்புப் பரப்பு இருந்தால் உராய்வும் அதிகமாகும்.",
+   "probe_ta": "சைக்கிள் டயர் ஏன் குறைந்த உராய்வைக் கொண்டுள்ளது?",
+   "terms": [
+    "weight",
+    "area of contact"
+   ],
+   "evidence": "If the area of contact is greater, then, the friction will be greater too.",
+   "chunk_id": "en-c8-2.7-02",
+   "page": 17,
+   "evidence_score": 67.6
+  },
+  {
+   "id": "c8-2.7-i5",
+   "en": "Friction is necessary for daily activities such as walking, writing, braking, and lighting a matchstick, but it also causes wear and tear and energy wastage, making it a necessary evil.",
+   "ta": "நடைபெறுதல், எழுதுதல், பிரேக் போடுதல் போன்ற அன்றாட செயல்களுக்கு உராய்வு அவசியம், ஆனால் இது தேய்மானம் மற்றும் ஆற்றல் விரயத்தையும் ஏற்படுத்துகிறது, எனவே இது தேவையான தீமை எனப்படுகிறது.",
+   "probe_ta": "உராய்வு இல்லாமல் நம்மால் பொருட்களைப் பிடிக்க முடியுமா?",
+   "terms": [
+    "necessary evil",
+    "wear and tear"
+   ],
+   "evidence": "Friction is necessary for our day to day activities.",
+   "chunk_id": "en-c8-2.7-03",
+   "page": 17,
+   "evidence_score": 85.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "friction",
+   "ta": "உராய்வு",
+   "source": "glossary"
+  },
+  {
+   "en": "static friction",
+   "ta": "நிலையான உராய்வு",
+   "source": "llm"
+  },
+  {
+   "en": "kinetic friction",
+   "ta": "இயக்க உராய்வு",
+   "source": "llm"
+  },
+  {
+   "en": "sliding friction",
+   "ta": "சறுக்கும் உராய்வு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-2.7-i1",
+   "ta": "ஈரமான தரையில் நடக்கும்போது ஏன் சறுக்குகிறோம்?"
+  },
+  {
+   "idea_id": "c8-2.7-i2",
+   "ta": "சக்கரங்கள் ஏன் உருளும் உராய்வைப் பயன்படுத்துகின்றன?"
+  },
+  {
+   "idea_id": "c8-2.7-i3",
+   "ta": "சறுக்கும் உராய்வை விட உருளும் உராய்வு ஏன் குறைவு?"
+  },
+  {
+   "idea_id": "c8-2.7-i4",
+   "ta": "சைக்கிள் டயர் ஏன் குறைந்த உராய்வைக் கொண்டுள்ளது?"
+  },
+  {
+   "idea_id": "c8-2.7-i5",
+   "ta": "உராய்வு இல்லாமல் நம்மால் பொருட்களைப் பிடிக்க முடியுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-2.1",
+   "reason": "This section defines friction as a force, building on the earlier definition of force.",
+   "evidence": "Frictional force or friction arises when two or more bodies in contact move or tend to move, relative to each other.",
+   "chunk_id": "en-c8-2.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Force",
+   "class": 8,
+   "term": null,
+   "chapter": 2
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-2-q13",
+   "text": "A moving body comes to rest due to friction alone.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-2-q16",
+   "text": "Rolling friction is slightly greater than the sliding friction.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-2-q17",
+   "text": "Friction is the only reason for the loss of energy.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 3,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-2-q28",
+   "text": "How do you feel when you touch a nail immediately after it is hammered into a wooden plank? Why?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-2-q29",
+   "text": "How does the friction arise between the surfaces of two bodies in relative motion?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-2-q35",
+   "text": "Define friction. Give two examples of the utility of friction in day to day life.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 9,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-2-q36",
+   "text": "Mention any three ways of minimising friction.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 9,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-2-q38",
+   "text": "Why is a ball bearing used in a cycle hub?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 9,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-2-q39",
+   "text": "Friction is a necessary evil - Explain.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 10,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-2-q40",
+   "text": "Give the different types of friction and explain each with an example.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 10,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-2-q41",
+   "text": "Describe an experiment to prove that friction depends on the nature of a surface.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 10,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-2-q42",
+   "text": "Explain how friction can be minimised.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 10,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-2.7-01",
+   "en-c8-2.7-02",
+   "en-c8-2.7-03",
+   "en-c8-2.7-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "096670f7bb11f1b98ef0",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "id": "c8-13.2",
+ "section_id": "c8-13.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Water",
+ "section_no": "13.2",
+ "title_en": "Properties of Water",
+ "title_ta": "நீரின் பண்புகள்",
+ "page": 141,
+ "pages": [
+  141,
+  142,
+  143,
+  144,
+  145
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-13.2-i1",
+   "en": "Pure water is a clear, transparent, colourless, odourless, and tasteless liquid with a boiling point of 100°C at one atmospheric pressure.",
+   "ta": "தூய்மையான தண்ணீர் தெளிவான திரவம், இது 100°C-ல கொதிச்சு நீராவியா மாறுது.",
+   "probe_ta": "தண்ணீர் ஏன் 100°C-ல கொதிக்குது?",
+   "terms": [
+    "boiling point",
+    "atmospheric pressure"
+   ],
+   "evidence": "It is colourless, odourless and tasteless. b.",
+   "chunk_id": "en-c8-13.2-01",
+   "page": 141,
+   "evidence_score": 84.4
+  },
+  {
+   "id": "c8-13.2-i2",
+   "en": "Water freezes at 0°C to form ice, and its freezing point decreases with an increase in pressure, which allows ice to melt under skates and lets skaters glide easily.",
+   "ta": "தண்ணீர் 0°C-ல உறைஞ்சு பனிக்கட்டியா மாறுது, அழுத்தம் அதிகமானா உறைநிலை குறையும்.",
+   "probe_ta": "பனிச்சறுக்கு விளையாடுறப்போ பனி ஏன் உருகி வழியுது?",
+   "terms": [
+    "freezing point",
+    "pressure"
+   ],
+   "evidence": "The freezing point of water decreases with increase in pressure.",
+   "chunk_id": "en-c8-13.2-01",
+   "page": 141,
+   "evidence_score": 81.2
+  },
+  {
+   "id": "c8-13.2-i3",
+   "en": "Ice is lighter than water, so it floats on the surface and acts as a bad conductor of heat, preventing the lake water below from freezing and allowing aquatic life to survive in extreme cold.",
+   "ta": "பனிக்கட்டி தண்ணீரை விட லேசானது, அதனால மிதக்குது, கீழ இருக்குற தண்ணிய உறைக்க விடாம உயிர்களை காப்பாத்துது.",
+   "probe_ta": "பனி ஏன் தண்ணிக்கு மேல மிதக்குது?",
+   "terms": [
+    "density",
+    "bad conductor"
+   ],
+   "evidence": "This is because ice is lighter than water.",
+   "chunk_id": "en-c8-13.2-02",
+   "page": 141,
+   "evidence_score": 74.6
+  },
+  {
+   "id": "c8-13.2-i4",
+   "en": "The heat energy required by ice to change from solid to liquid is called latent heat of fusion, and ice has the highest latent heat of fusion at 80 calories/g or 336 J/g.",
+   "ta": "பனிக்கட்டி உருக தேவையான வெப்பத்துக்கு latent heat of fusion-னு பேரு, இது 80 calories/g இருக்கு.",
+   "probe_ta": "பனிக்கட்டி உருகும்போது வெப்பநிலை ஏன் ஏறுறது இல்லை?",
+   "terms": [
+    "latent heat of fusion",
+    "heat energy"
+   ],
+   "evidence": "Ice has the highest latent heat of fusion, i.e., 80 calories/g. or 336 J/g.",
+   "chunk_id": "en-c8-13.2-04",
+   "page": 142,
+   "evidence_score": 93.8
+  },
+  {
+   "id": "c8-13.2-i5",
+   "en": "Water has a very high specific heat capacity, meaning one gram of water requires 1 calorie of heat to raise its temperature by 1°C, which allows it to absorb and retain heat for a longer time and cool engines.",
+   "ta": "தண்ணீரோட தன் வப்ப ஏற்புத்திறன் ரொம்ப அதிகம், இது இன்ஜினை குளிர வைக்க பயன்படுது.",
+   "probe_ta": "தண்ணீர் ஏன் சீக்கிரம் சூடாகவோ குளிரவோ மாட்டேங்குது?",
+   "terms": [
+    "specific heat capacity",
+    "heat"
+   ],
+   "evidence": "One gram of water requires 1 calorie of heat to raise its temperature by 1°C.",
+   "chunk_id": "en-c8-13.2-05",
+   "page": 142,
+   "evidence_score": 98.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "boiling point",
+   "ta": "கொதிநிலை",
+   "source": "glossary"
+  },
+  {
+   "en": "freezing point",
+   "ta": "உறைநிலை",
+   "source": "glossary"
+  },
+  {
+   "en": "density",
+   "ta": "அடர்த்தி",
+   "source": "glossary"
+  },
+  {
+   "en": "latent heat of fusion",
+   "ta": "உள்ளுறை வெப்பம்",
+   "source": "glossary"
+  },
+  {
+   "en": "specific heat capacity",
+   "ta": "தன் வப்ப ஏற்புத்திறன்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-13.2-i1",
+   "ta": "தண்ணீர் ஏன் 100°C-ல கொதிக்குது?"
+  },
+  {
+   "idea_id": "c8-13.2-i2",
+   "ta": "பனிச்சறுக்கு விளையாடுறப்போ பனி ஏன் உருகி வழியுது?"
+  },
+  {
+   "idea_id": "c8-13.2-i3",
+   "ta": "பனி ஏன் தண்ணிக்கு மேல மிதக்குது?"
+  },
+  {
+   "idea_id": "c8-13.2-i4",
+   "ta": "பனிக்கட்டி உருகும்போது வெப்பநிலை ஏன் ஏறுறது இல்லை?"
+  },
+  {
+   "idea_id": "c8-13.2-i5",
+   "ta": "தண்ணீர் ஏன் சீக்கிரம் சூடாகவோ குளிரவோ மாட்டேங்குது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-13.1",
+   "reason": "This section builds on the chemical composition of water (H2O) to discuss its physical and chemical properties.",
+   "evidence": "Stability Water is a very stable compound.",
+   "chunk_id": "en-c8-13.2-06",
+   "evidence_score": 85.7,
+   "title_en": "Composition",
+   "class": 8,
+   "term": null,
+   "chapter": 13
+  },
+  {
+   "section_id": "c8-4.1",
+   "reason": "This section uses concepts of heat effects to explain boiling point and latent heat.",
+   "evidence": "The boiling point of water increases with increase in pressure.",
+   "chunk_id": "en-c8-13.2-01",
+   "evidence_score": 100.0,
+   "title_en": "Effects of Heat",
+   "class": 8,
+   "term": null,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-13-q01",
+   "text": "\u0007Water changes to ice at",
+   "part": "Choose the correct answer.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "00C",
+    "1000C",
+    "1020C",
+    "980C"
+   ]
+  },
+  {
+   "id": "c8-13-q02",
+   "text": "Solubility of carbon dioxide in water is high when the",
+   "part": "Choose the correct answer.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "pressure is low",
+    "pressure is high",
+    "temperature is high",
+    "None of the above"
+   ]
+  },
+  {
+   "id": "c8-13-q06",
+   "text": "Water is colourless, odourless and __________",
+   "part": "Fill in the blanks.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-13-q07",
+   "text": "The boiling point of water is __________",
+   "part": "Fill in the blanks.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-13-q09",
+   "text": "The density of water is maximum at __________",
+   "part": "Fill in the blanks.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-13-q14",
+   "text": "The density of water will not change at all temperature?",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-13-q17",
+   "text": "Water is a universal solvent.",
+   "part": "\u0007Give reasons for the following.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-13-q18",
+   "text": "Ice floats on water.",
+   "part": "\u0007Give reasons for the following.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-13-q19",
+   "text": "Aquatic animals can breathe in water.",
+   "part": "\u0007Give reasons for the following.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-13-q28",
+   "text": "State the importance of dissolved oxygen and carbon dioxide in water.",
+   "part": "\u0007Answer in brief.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-13-q30",
+   "text": "Explain specific latent heat of vaporization of water.",
+   "part": "\u0007Answer in brief.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 7,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-13.2-01",
+   "en-c8-13.2-02",
+   "en-c8-13.2-03",
+   "en-c8-13.2-04",
+   "en-c8-13.2-05",
+   "en-c8-13.2-06",
+   "en-c8-13.2-07",
+   "en-c8-13.2-08",
+   "en-c8-13.2-09",
+   "en-c8-13.2-10",
+   "en-c8-13.2-11",
+   "en-c8-13.2-12"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d8361d40907b780eff11",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "id": "c8-14.2",
+ "section_id": "c8-14.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids and Bases",
+ "section_no": "14.2",
+ "title_en": "Bases",
+ "title_ta": "காரங்கள்",
+ "page": 158,
+ "pages": [
+  158,
+  159
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-14.2-i1",
+   "en": "Bases are chemical substances that are corrosive and bitter in taste, and they release hydroxide ions when dissolved in water.",
+   "ta": "காரங்கள் கசப்புச் சுவை கொண்டவை, அரிக்கும் தன்மை கொண்டவை, மற்றும் நீரில் கரைந்தால் ஹைட்ராக்சைடு அயனிகளை வெளியிடுகின்றன.",
+   "probe_ta": "காரங்கள் ஏன் கசப்பா இருக்கு?",
+   "terms": [
+    "base",
+    "hydroxide ions"
+   ],
+   "evidence": "Bases are chemical substances that are corrosive and bitter in taste.",
+   "chunk_id": "en-c8-14.2-01",
+   "page": 158,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c8-14.2-i2",
+   "en": "Water soluble bases like sodium hydroxide and potassium hydroxide are called alkalis.",
+   "ta": "நீரில் எளிதில் கரையும் காரங்கள் காராயிலிகள் என்று அழைக்கப்படுகின்றன.",
+   "probe_ta": "சோடியம் ஹைட்ராக்சைடு தண்ணியில கரைஞ்சா என்ன பெயர்?",
+   "terms": [
+    "base",
+    "alkali"
+   ],
+   "evidence": "Bases like sodium hydroxide, potassium hydroxide, calcium hydroxide and ammonium hydroxide are highly soluble in water and hence they are called alkalis.",
+   "chunk_id": "en-c8-14.2-01",
+   "page": 158,
+   "evidence_score": 74.3
+  },
+  {
+   "id": "c8-14.2-i3",
+   "en": "Bases generally exist in solid state but some exist in liquid state, and they change the colour of indicators such as red litmus turning blue.",
+   "ta": "காரங்கள் பொதுவாக திட நிலையில் இருக்கும், சில திரவ நிலையில் இருக்கும், மற்றும் நிறங்காட்டியின் நிறத்தை மாற்றும்.",
+   "probe_ta": "காரத்தால் சிவப்பு லிட்மஸ் பேப்பர் என்ன நிறமாகும்?",
+   "terms": [
+    "base",
+    "indicator"
+   ],
+   "evidence": "Physical properties Bases generally exist in solid state but some bases exist in liquid state also.",
+   "chunk_id": "en-c8-14.2-05",
+   "page": 158,
+   "evidence_score": 81.7
+  },
+  {
+   "id": "c8-14.2-i4",
+   "en": "Bases react with non-metallic oxides to form salt and water, for example sodium hydroxide reacts with carbon dioxide to form sodium carbonate.",
+   "ta": "காரங்கள் உலோகமல்லாத ஆக்சைடுகளுடன் வினைபுரிந்து உப்பு மற்றும் நீரை உருவாக்குகின்றன.",
+   "probe_ta": "சோடியம் ஹைட்ராக்சைடு கார்பன் டை ஆக்சைடுடன் சேர்ந்தா என்ன கிடைக்கும்?",
+   "terms": [
+    "base",
+    "salt",
+    "water"
+   ],
+   "evidence": "For example, sodium hydroxide reacts with carbon dioxide to form sodium carbonate.",
+   "chunk_id": "en-c8-14.2-05",
+   "page": 158,
+   "evidence_score": 99.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "base",
+   "ta": "காரம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-14.2-i1",
+   "ta": "காரங்கள் ஏன் கசப்பா இருக்கு?"
+  },
+  {
+   "idea_id": "c8-14.2-i2",
+   "ta": "சோடியம் ஹைட்ராக்சைடு தண்ணியில கரைஞ்சா என்ன பெயர்?"
+  },
+  {
+   "idea_id": "c8-14.2-i3",
+   "ta": "காரத்தால் சிவப்பு லிட்மஸ் பேப்பர் என்ன நிறமாகும்?"
+  },
+  {
+   "idea_id": "c8-14.2-i4",
+   "ta": "சோடியம் ஹைட்ராக்சைடு கார்பன் டை ஆக்சைடுடன் சேர்ந்தா என்ன கிடைக்கும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-14.0",
+   "reason": "Builds on the introduction of acids and bases to define bases specifically.",
+   "evidence": "In contrast to acids which release hydrogen ions in water, bases release hydroxide ions in water.",
+   "chunk_id": "en-c8-14.2-01",
+   "evidence_score": 100.0,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 14
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-14-q04",
+   "text": "Base is a substance that gives _____ on dissolving in water.",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "OH-",
+    "H+",
+    "OH",
+    "H"
+   ]
+  },
+  {
+   "id": "c8-14-q05",
+   "text": "Sodium hydroxide is a ____________",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "acid",
+    "base",
+    "oxide",
+    "alkali"
+   ]
+  },
+  {
+   "id": "c8-14-q13",
+   "text": "Bases are _____________ in taste.",
+   "part": "Fill in the blanks.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-14-q14",
+   "text": "Chemical formula of calcium oxide is _______",
+   "part": "Fill in the blanks.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-14-q20",
+   "text": "Bases are soapy to touch when they are dry.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-14-q22",
+   "text": "All bases are alkalis.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-14-q26",
+   "text": "What are the similarities between acids and bases?",
+   "part": "Answer briefly.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 4,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-14-q27",
+   "text": "State the difference between acids and bases.",
+   "part": "Answer briefly.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 4,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-14-q30",
+   "text": "Write any four physical properties of base.",
+   "part": "Answer briefly.",
+   "printed_page": 165,
+   "unit_no": 14,
+   "part_no": 4,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-14-q32",
+   "text": "What are the uses of bases?",
+   "part": "Answer in detail",
+   "printed_page": 165,
+   "unit_no": 14,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-14.2-01",
+   "en-c8-14.2-02",
+   "en-c8-14.2-03",
+   "en-c8-14.2-04",
+   "en-c8-14.2-05",
+   "en-c8-14.2-06",
+   "en-c8-14.2-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "eabcd3195b2357f9bb28",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

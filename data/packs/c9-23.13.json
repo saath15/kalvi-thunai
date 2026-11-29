@@ -1,0 +1,181 @@
+{
+ "id": "c9-23.13",
+ "section_id": "c9-23.13",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.13",
+ "title_en": "Vermitechnology",
+ "title_ta": "23.13 வார்மிடெக்னாலஜி",
+ "page": 283,
+ "pages": [
+  283,
+  284
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.13-i1",
+   "en": "Vermiculture is the artificial rearing or cultivation of earthworms to produce compost from natural organic wastes.",
+   "ta": "வார்மிகல்ச்சர் என்பது இயற்கை கழிவுகளிலிருந்து உரம் தயாரிக்க மண்புழுக்களை செயற்கையாக வளர்ப்பதாகும்.",
+   "probe_ta": "மண்புழுக்களை செயற்கையாக வளர்க்க என்னென்ன பொருட்கள் தேவை?",
+   "terms": [
+    "vermiculture",
+    "earthworms",
+    "organic wastes"
+   ],
+   "evidence": "Vermiculture involves the artificial rearing or cultivation of earthworms and using them for the production of compost from natural organic wastes.",
+   "chunk_id": "en-c9-23.13-01",
+   "page": 283,
+   "evidence_score": 76.5
+  },
+  {
+   "id": "c9-23.13-i2",
+   "en": "The earthworm species used for vermicompost production include Perionyx excavatus, Eisenia fetida, and Eudrilus eugeniae.",
+   "ta": "உரம் தயாரிக்க பயன்படுத்தப்படும் மண்புழு சிற்றினங்கள் Perionyx excavatus, Eisenia fetida மற்றும் Eudrilus eugeniae ஆகும்.",
+   "probe_ta": "உரம் தயாரிக்க எந்தெந்த மண்புழு சிற்றினங்கள் பயன்படுகின்றன?",
+   "terms": [
+    "species",
+    "Perionyx excavatus",
+    "Eisenia fetida"
+   ],
+   "evidence": "Earthworm Species used for Vermiculture: The earthworms used for vermicompost production are Perionyx excavatus (Indian blueworm), Eisenia fetida (Red worms), Eudrilus eugeniae (African night crawler).",
+   "chunk_id": "en-c9-23.13-01",
+   "page": 283,
+   "evidence_score": 76.0
+  },
+  {
+   "id": "c9-23.13-i3",
+   "en": "Vermicompost is the fine, granular organic matter formed by the decomposition of organic materials by earthworms, and it is an ideal fertilizer for the soil.",
+   "ta": "மண்புழுக்களால் சிதைக்கப்பட்டு உருவாகும் நுண்ணிய துகள்களைக் கொண்ட வார்மி கம்போஸ்ட், மண்ணுக்கு சிறந்த உரமாகும்.",
+   "probe_ta": "மண்புழு கழிவு எப்படி உரமாக மாறுகிறது?",
+   "terms": [
+    "vermicompost",
+    "castings",
+    "fertilizer"
+   ],
+   "evidence": "It is an ideal fertilizer for the soil.",
+   "chunk_id": "en-c9-23.13-01",
+   "page": 283,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-23.13-i4",
+   "en": "Biologically degradable organic wastes such as agricultural wastes, leaf litter, fruit and vegetable wastes, animal wastes, and biogas slurry are used as potential organic resources for vermicomposting.",
+   "ta": "உரம் தயாரிக்க விவசாய கழிவுகள், இலை குப்பைகள், பழம் காய்கறி கழிவுகள், விலங்கு கழிவுகள் மற்றும் பயோகேஸ் ஸ்லரி போன்றவை பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "உரம் தயாரிக்க எந்தெந்த கழிவுகளைப் பயன்படுத்தலாம்?",
+   "terms": [
+    "biogas slurry",
+    "agricultural wastes",
+    "organic resources"
+   ],
+   "evidence": "Biologically degradable organic wastes are used as potential organic resources for vermicomposting.",
+   "chunk_id": "en-c9-23.13-01",
+   "page": 283,
+   "evidence_score": 79.8
+  },
+  {
+   "id": "c9-23.13-i5",
+   "en": "The vermicomposting bin is half filled with bedding materials like shredded cardboard, leaves, and paddy husk, and covered to conserve moisture and keep out pests.",
+   "ta": "உரம் தொட்டியில் பாதி அளவு அட்டைகள், இலைகள், வைக்கோல் போன்ற பொருட்கள் வைக்கப்பட்டு, ஈரப்பதத்தை பாதுகாக்க மூடப்படுகிறது.",
+   "probe_ta": "மண்புழு தொட்டியில் என்னென்ன பொருட்கள் சேர்க்க வேண்டும்?",
+   "terms": [
+    "bedding materials",
+    "vermicomposting bin",
+    "pests"
+   ],
+   "evidence": "The container is half filled with bedding materials such as shredded cardboard, leaves, paddy husk, chopped straw, saw dust and manure.",
+   "chunk_id": "en-c9-23.13-02",
+   "page": 284,
+   "evidence_score": 74.8
+  },
+  {
+   "id": "c9-23.13-i6",
+   "en": "After 60 days, the organic wastes are completely transformed into nutrient-rich worm castings which are harvested and used as organic manure.",
+   "ta": "60 நாட்களுக்குப் பிறகு கழிவுகள் முழுமையாக ஊட்டச்சத்து நிறைந்த மண்புழு கழிவாக மாறி உரமாகப் பயன்படுத்தப்படுகிறது.",
+   "probe_ta": "கழிவு உரமாக மாற எத்தனை நாட்கள் ஆகும்?",
+   "terms": [
+    "worm castings",
+    "organic manure",
+    "nutrients"
+   ],
+   "evidence": "These castings are harvested and used as organic manure.",
+   "chunk_id": "en-c9-23.13-02",
+   "page": 284,
+   "evidence_score": 89.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Vermiculture",
+   "ta": "மண்புழு வளரபியல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Species",
+   "ta": "சிற்றினம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Plants",
+   "ta": "தாவரங்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.13-i1",
+   "ta": "மண்புழுக்களை செயற்கையாக வளர்க்க என்னென்ன பொருட்கள் தேவை?"
+  },
+  {
+   "idea_id": "c9-23.13-i2",
+   "ta": "உரம் தயாரிக்க எந்தெந்த மண்புழு சிற்றினங்கள் பயன்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-23.13-i3",
+   "ta": "மண்புழு கழிவு எப்படி உரமாக மாறுகிறது?"
+  },
+  {
+   "idea_id": "c9-23.13-i4",
+   "ta": "உரம் தயாரிக்க எந்தெந்த கழிவுகளைப் பயன்படுத்தலாம்?"
+  },
+  {
+   "idea_id": "c9-23.13-i5",
+   "ta": "மண்புழு தொட்டியில் என்னென்ன பொருட்கள் சேர்க்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-23.13-i6",
+   "ta": "கழிவு உரமாக மாற எத்தனை நாட்கள் ஆகும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.13-01",
+   "en-c9-23.13-02",
+   "en-c9-23.13-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "28a8f2aa730e23133913",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-23.17.1",
+    "reason": "not an earlier section"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

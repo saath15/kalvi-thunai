@@ -1,0 +1,96 @@
+{
+ "id": "c8-16.3",
+ "section_id": "c8-16.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.3",
+ "title_en": "Fungi",
+ "title_ta": "பூஞ்சை",
+ "page": 182,
+ "pages": [
+  182
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.3-i1",
+   "en": "Fungi are eukaryotic organisms that lack chlorophyll, grow in dark environments, and can be unicellular like yeast or multicellular like Penicillium.",
+   "ta": "பூஞ்சைகள் குளோரோபில் இல்லாத யூகேரியோட்டிக் உயிரினங்கள், இவை இருண்ட சூழலில் வளர்கின்றன, மேலும் இவை ஈஸ்ட் போன்ற ஒற்றைச் செல்லாகவும் பெனிசிலியம் போன்ற பல செல்களாகவும் இருக்கலாம்.",
+   "probe_ta": "இருட்டுல வளரும்போது இது எப்படி சாப்பாடு தயாரிக்கிறது?",
+   "terms": [
+    "eukaryotic",
+    "chlorophyll"
+   ],
+   "evidence": "They grow in dark environments.",
+   "chunk_id": "en-c8-16.3-01",
+   "page": 182,
+   "evidence_score": 90.3
+  },
+  {
+   "id": "c8-16.3-i2",
+   "en": "Yeast is a unicellular fungus that aids in fermentation via the enzyme zymase, respires anaerobically, and reproduces by budding.",
+   "ta": "ஈஸ்ட் என்பது ஒற்றைச் செல் பூஞ்சை, இது ஜைமேஸ் என்ற என்சைம் உதவியுடன் நொதித்தலுக்கு உதவுகிறது, காற்றில்லா முறையில் சுவாசிக்கிறது, மற்றும் மொட்டு விடுதல் மூலம் இனப்பெருக்கம் செய்கிறது.",
+   "probe_ta": "நொதித்தல்னா என்ன, இது எப்படி நடக்குது?",
+   "terms": [
+    "fermentation",
+    "zymase"
+   ],
+   "evidence": "It respires anaerobically and reproduces by budding.",
+   "chunk_id": "en-c8-16.3-01",
+   "page": 182,
+   "evidence_score": 97.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "fungi",
+   "ta": "பூஞ்சை",
+   "source": "llm"
+  },
+  {
+   "en": "mycology",
+   "ta": "மைக்காலஜி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.3-i1",
+   "ta": "இருட்டுல வளரும்போது இது எப்படி சாப்பாடு தயாரிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-16.3-i2",
+   "ta": "நொதித்தல்னா என்ன, இது எப்படி நடக்குது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-16.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a70162f21d7bc251888f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-16.0",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

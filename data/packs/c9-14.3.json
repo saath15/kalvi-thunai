@@ -1,0 +1,105 @@
+{
+ "id": "c9-14.3",
+ "section_id": "c9-14.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids, Bases and Salts",
+ "section_no": "14.3",
+ "title_en": "Tests for Acids and Bases",
+ "title_ta": "அமிலங்கள் மற்றும் காரங்களுக்கான சோதனைகள்",
+ "page": 167,
+ "pages": [
+  167
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-14.3-i1",
+   "en": "An acid turns blue litmus paper red, while a base turns red litmus paper blue.",
+   "ta": "அமிலம் நீல நிற லிட்மஸ் தாளைச் சிவப்பாக மாற்றுகிறது, காரம் சிவப்பு நிற லிட்மஸ் தாளை நீலமாக மாற்றுகிறது.",
+   "probe_ta": "லிட்மஸ் தாளைப் பயன்படுத்தி அமிலத்தையும் காரத்தையும் எப்படி வேறுபடுத்துவது?",
+   "terms": [
+    "litmus paper",
+    "acid",
+    "base"
+   ],
+   "evidence": "a) Test with a litmus paper: An acid turns blue litmus paper into red.",
+   "chunk_id": "en-c9-14.3-01",
+   "page": 167,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c9-14.3-i2",
+   "en": "Phenolphthalein is colourless in acid medium and pink in basic medium, while methyl orange is pink in acid medium and yellow in basic medium.",
+   "ta": "அமில ஊடகத்தில் பினಾಲ್ಫ್தலின் நிறமற்றதாகவும், கார ஊடகத்தில் இளஞ்சிவப்பாகவும் இருக்கும், மெத்தில் ஆரஞ்சு அமில ஊடகத்தில் இளஞ்சிவப்பாகவும் கார ஊடகத்தில் மஞ்சளாகவும் இருக்கும்.",
+   "probe_ta": "பினಾಲ್ಫ್தலின் மற்றும் மெத்தில் ஆரஞ்சு போன்ற குறிகாட்டிகள் அமிலத்தையும் காரத்தையும் கண்டுபிடிக்க எப்படி உதவுகின்றன?",
+   "terms": [
+    "indicators",
+    "phenolphthalein",
+    "methyl orange"
+   ],
+   "evidence": "In basic medium, methyl orange is yellow in colour.",
+   "chunk_id": "en-c9-14.3-01",
+   "page": 167,
+   "evidence_score": 76.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "indicators",
+   "ta": "குறிகாட்டிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "litmus paper",
+   "ta": "லிட்மஸ் தாள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-14.3-i1",
+   "ta": "லிட்மஸ் தாளைப் பயன்படுத்தி அமிலத்தையும் காரத்தையும் எப்படி வேறுபடுத்துவது?"
+  },
+  {
+   "idea_id": "c9-14.3-i2",
+   "ta": "பினಾಲ್ಫ್தலின் மற்றும் மெத்தில் ஆரஞ்சு போன்ற குறிகாட்டிகள் அமிலத்தையும் காரத்தையும் கண்டுபிடிக்க எப்படி உதவுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-14.3-01",
+   "en-c9-14.3-02",
+   "en-c9-14.3-03",
+   "en-c9-14.3-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a796e297f37ff2c975b4",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-14.1",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-14.2",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "id": "c8-5.3",
+ "section_id": "c8-5.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.3",
+ "title_en": "Transfer of Charges",
+ "title_ta": "மின்துகள்களின் இடமாற்றம்",
+ "page": 47,
+ "pages": [
+  47,
+  48,
+  49
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-5.3-i1",
+   "en": "Electrons in the outermost orbit of an atom can be easily removed and transferred from one substance to another.",
+   "ta": "அணுவின் வெளி ஆர்பிட்டில் உள்ள எலக்ட்ரான்களை எளிதில் நீக்கி ஒரு பொருளிலிருந்து மற்றொரு பொருளுக்கு மாற்றலாம்.",
+   "probe_ta": "எந்த எலக்ட்ரான்களை எளிதாக நீக்க முடியும்?",
+   "terms": [
+    "outermost orbit",
+    "electrons"
+   ],
+   "evidence": "They can be transferred from one substance to another.",
+   "chunk_id": "en-c8-5.3-01",
+   "page": 47,
+   "evidence_score": 91.3
+  },
+  {
+   "id": "c8-5.3-i2",
+   "en": "The substance that gains electrons becomes negatively charged, and the substance that loses electrons becomes positively charged.",
+   "ta": "எலக்ட்ரான்களைப் பெறும் பொருள் எதிர்மின் சுமையுடனும், எலக்ட்ரான்களை இழக்கும் பொருள் நேர்மின் சுமையுடனும் மாறுகிறது.",
+   "probe_ta": "எலக்ட்ரானை இழந்த பொருள் என்ன சுமையைப் பெறும்?",
+   "terms": [
+    "negatively charged",
+    "positively charged"
+   ],
+   "evidence": "The substance which gains electrons become negatively charged and the substance which looses electrons becomes positively charged.",
+   "chunk_id": "en-c8-5.3-01",
+   "page": 47,
+   "evidence_score": 93.0
+  },
+  {
+   "id": "c8-5.3-i3",
+   "en": "Transfer of charges occurs by friction, conduction, and induction, where rubbing materials together causes charge build-up on surfaces.",
+   "ta": "மின்துகள்கள் உராய்வு, கடத்துதல், தூண்டல் மூலம் மாற்றப்படுகின்றன, பொருட்களைத் தேய்ப்பதால் மேற்பரப்பில் மின்துகள்கள் குவிகின்றன.",
+   "probe_ta": "மின்துகள்களை மாற்றும் மூன்று முறைகள் யாவை?",
+   "terms": [
+    "friction",
+    "conduction",
+    "induction"
+   ],
+   "evidence": "Hence, rubbing certain materials with one another can cause the build-up of electrical charges on the surfaces.",
+   "chunk_id": "en-c8-5.3-02",
+   "page": 47,
+   "evidence_score": 67.4
+  },
+  {
+   "id": "c8-5.3-i4",
+   "en": "Transfer by conduction occurs when a charged body touches an uncharged object, transferring charge to it, and materials that allow charges to pass easily are called conductors while those that do not are called insulators.",
+   "ta": "கடத்துதல் மூலம் மின்னூட்டம் கொண்ட பொருள் தொடும்போது மின்னூட்டம் மாற்றப்படுகிறது, மின்னூட்டத்தை எளிதாகக் கடத்தும் பொருட்கள் கடத்திகள், கடத்தாதவை மின்கடத்தாப் பொருட்கள்.",
+   "probe_ta": "கடத்துதல் மூலம் மின்துகள்கள் எப்படி மாற்றப்படுகிறது?",
+   "terms": [
+    "conductors",
+    "insulators"
+   ],
+   "evidence": "The materials which allow electric charges to pass through them easily are called conductors of electricity.",
+   "chunk_id": "en-c8-5.3-06",
+   "page": 49,
+   "evidence_score": 64.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "friction",
+   "ta": "உராய்வு",
+   "source": "glossary"
+  },
+  {
+   "en": "conduction",
+   "ta": "கடத்துதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "induction",
+   "ta": "தூண்டல்",
+   "source": "glossary"
+  },
+  {
+   "en": "conductors",
+   "ta": "நறகடத்தி",
+   "source": "glossary"
+  },
+  {
+   "en": "insulators",
+   "ta": "மின்கடத்தாப் பொருட்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-5.3-i1",
+   "ta": "எந்த எலக்ட்ரான்களை எளிதாக நீக்க முடியும்?"
+  },
+  {
+   "idea_id": "c8-5.3-i2",
+   "ta": "எலக்ட்ரானை இழந்த பொருள் என்ன சுமையைப் பெறும்?"
+  },
+  {
+   "idea_id": "c8-5.3-i3",
+   "ta": "மின்துகள்களை மாற்றும் மூன்று முறைகள் யாவை?"
+  },
+  {
+   "idea_id": "c8-5.3-i4",
+   "ta": "கடத்துதல் மூலம் மின்துகள்கள் எப்படி மாற்றப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-5.2",
+   "reason": "Uses the definitions of positive and negative charge to explain which substance gains or loses electrons during transfer.",
+   "evidence": "So, it becomes negatively charged.",
+   "chunk_id": "en-c8-5.3-03",
+   "evidence_score": 66.7,
+   "title_en": "Charges",
+   "class": 8,
+   "term": null,
+   "chapter": 5
+  },
+  {
+   "section_id": "c8-5.1",
+   "reason": "Uses the concept of outermost orbit electrons being loosely bound to explain why they can be transferred.",
+   "evidence": "with fur, the fur transfers electrons to the ebonite rod because the electrons in the outermost orbit of the atoms in fur are loosely bound as compared to the ebonite",
+   "chunk_id": "en-c8-5.3-03",
+   "evidence_score": 71.0,
+   "title_en": "Atom",
+   "class": 8,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-5-q01",
+   "text": "When an ebonite rod is rubbed with fur, the charge acquired by the fur is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "negative",
+    "positive",
+    "partly positive and partly negative",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-5-q02",
+   "text": "The electrification of two different bodies on rubbing is because of the transfer of",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "neutrons",
+    "protons",
+    "electrons",
+    "protons and neutrons"
+   ]
+  },
+  {
+   "id": "c8-5-q06",
+   "text": "_______takes place by rubbing objects together.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-5-q07",
+   "text": "The body which has lost electrons becomes ________",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-5-q11",
+   "text": "The charge acquired by an ebonite rod rubbed with a piece of flannel is negative.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-5-q12",
+   "text": "A charged body induces an opposite charge on an uncharged body when they are brought near.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-5-q16",
+   "text": "When a glass rod is rubbed with silk cloth both get charged.",
+   "part": "\u0007Give reason for the following.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-5-q17",
+   "text": "When a comb is rubbed with dry hair it attracts small bits of paper.",
+   "part": "\u0007Give reason for the following.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-5-q23",
+   "text": "How charges are produced by friction?",
+   "part": "Answer briefly.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-5-q28",
+   "text": "Explain three ways of charge transfer.",
+   "part": "Answer in detail.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 8,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-5.3-01",
+   "en-c8-5.3-02",
+   "en-c8-5.3-03",
+   "en-c8-5.3-04",
+   "en-c8-5.3-05",
+   "en-c8-5.3-06",
+   "en-c8-5.3-07",
+   "en-c8-5.3-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "36ee0ae6c049adde8f25",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

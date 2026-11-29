@@ -1,0 +1,159 @@
+{
+ "id": "c8-13.5",
+ "section_id": "c8-13.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Water",
+ "section_no": "13.5",
+ "title_en": "Water Pollution",
+ "title_ta": "நீர் மாசுபடுதல்",
+ "page": 148,
+ "pages": [
+  148,
+  149,
+  151
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-13.5-i1",
+   "en": "Water pollution is the contamination of water bodies by harmful substances like chemicals, sewage, and waste from human activities, producing physical, chemical, and biological changes that degrade water quality and harm living organisms.",
+   "ta": "மனித செயல்பாடுகளால தண்ணில ரசாயனம், கழிவு சேர்றது நீர் மாசுபடுதல், இது உயிர்களுக்கு தீங்கு விளைவிக்கும்.",
+   "probe_ta": "தண்ணீர் எப்படி மாசுபடுது?",
+   "terms": [
+    "water pollution",
+    "pollutants"
+   ],
+   "evidence": "It produces physical, chemical and biological change in the quality of water.",
+   "chunk_id": "en-c8-13.5-01",
+   "page": 148,
+   "evidence_score": 79.2
+  },
+  {
+   "id": "c8-13.5-i2",
+   "en": "Domestic sewage is a major source of water pollution in India, containing organic matter, toxic chemicals, and disease-causing microbes from household waste, and untreated sewage can cause water-borne diseases like typhoid and cholera.",
+   "ta": "வீட்டு கழிவுநீர்ல உணவு கழிவு, கிருமி இருக்கும், இதை சுத்திகரிக்காம விட்டா டைபாய்டு வரும்.",
+   "probe_ta": "வீட்டு கழிவுநீர்ல என்னென்ன கெட்ட பொருட்கள் இருக்கு?",
+   "terms": [
+    "domestic sewage",
+    "water-borne diseases"
+   ],
+   "evidence": "The largest source of water pollution in India is untreated sewage.",
+   "chunk_id": "en-c8-13.5-04",
+   "page": 149,
+   "evidence_score": 68.7
+  },
+  {
+   "id": "c8-13.5-i3",
+   "en": "Agricultural activities using fertilizers and pesticides cause excess nutrients like nitrates and phosphates in water bodies, leading to eutrophication which harms aquatic life.",
+   "ta": "விவசாயத்துல உரம், பூச்சிக்கொல்லி பயன்படுத்தும்போது நைட்ரேட் பாஸ்பேட் அதிகமாகி நீர்வாழ் உயிர்களுக்கு தீங்கு விளைவிக்கும்.",
+   "probe_ta": "விவசாய கழிவு தண்ணில கலந்தா என்ன ஆகும்?",
+   "terms": [
+    "eutrophication",
+    "fertilizers"
+   ],
+   "evidence": "It is called Eutrophication.",
+   "chunk_id": "en-c8-13.5-05",
+   "page": 149,
+   "evidence_score": 71.4
+  },
+  {
+   "id": "c8-13.5-i4",
+   "en": "Industrial waste releases toxic substances like lead, mercury, and cadmium into water bodies, while oil spills block sunshine, reduce dissolved oxygen, and suffocate marine organisms.",
+   "ta": "தொழிற்சாலை கழிவுல ஈயம் பாதரசம் இருக்கும், எண்ணெய் கசிவு தண்ணில ஆக்சிஜனை குறைச்சு கடல் உயிர்களை கொல்லும்.",
+   "probe_ta": "கடல்ல எண்ணெய் கசிவு ஏற்பட்டா என்ன பாதிப்பு வரும்?",
+   "terms": [
+    "industrial waste",
+    "oil spills"
+   ],
+   "evidence": "Industrial waste Many industries release toxic wastes such as lead, mercury, cyanides, cadmium, etc.",
+   "chunk_id": "en-c8-13.5-05",
+   "page": 149,
+   "evidence_score": 73.1
+  }
+ ],
+ "terms": [],
+ "probes": [
+  {
+   "idea_id": "c8-13.5-i1",
+   "ta": "தண்ணீர் எப்படி மாசுபடுது?"
+  },
+  {
+   "idea_id": "c8-13.5-i2",
+   "ta": "வீட்டு கழிவுநீர்ல என்னென்ன கெட்ட பொருட்கள் இருக்கு?"
+  },
+  {
+   "idea_id": "c8-13.5-i3",
+   "ta": "விவசாய கழிவு தண்ணில கலந்தா என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c8-13.5-i4",
+   "ta": "கடல்ல எண்ணெய் கசிவு ஏற்பட்டா என்ன பாதிப்பு வரும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-13-q04",
+   "text": "Which of the following is a water pollutant?",
+   "part": "Choose the correct answer.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "Lead",
+    "Alum",
+    "Oxygen",
+    "Chlorine"
+   ]
+  },
+  {
+   "id": "c8-13-q13",
+   "text": "Excessive use of chemical fertilizers depletes the soil and causes water pollution.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-13-q35",
+   "text": "Explain the different ways by which water gets polluted.",
+   "part": "Answer in detail.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 8,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-13.5-01",
+   "en-c8-13.5-02",
+   "en-c8-13.5-03",
+   "en-c8-13.5-04",
+   "en-c8-13.5-05",
+   "en-c8-13.5-06",
+   "en-c8-13.5-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4f1e4d1acea13ea6327a",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

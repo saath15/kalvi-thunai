@@ -1,0 +1,209 @@
+{
+ "id": "c8-22.1",
+ "section_id": "c8-22.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.1",
+ "title_en": "Deforestation",
+ "title_ta": "காடு அழிப்பு",
+ "page": 260,
+ "pages": [
+  260,
+  262,
+  263
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.1-i1",
+   "en": "Forests are renewable resources that cover about 30 percent of the world’s land surface, produce oxygen, maintain carbon dioxide levels, provide goods like timber and paper, control water runoff, protect soil, and regulate climate changes.",
+   "ta": "காடுகள் புதுப்பிக்கக்கூடிய வளங்கள்; இவை உலகின் நிலப்பரப்பில் 30 சதவீதத்தை உள்ளடக்கியவை. இவை ஆக்ஸிஜனை உற்பத்தி செய்து கார்பன் டை ஆக்சைடை கட்டுப்படுத்துகின்றன, மரம், காகிதம் போன்ற பொருட்களைத் தருகின்றன, நீரோட்டத்தைக் கட்டுப்படுத்தி மண்ணைப் பாதுகாக்கின்றன.",
+   "probe_ta": "காடுகள் ஏன் பூமியின் காலநிலையைச் சீராக வைத்திருக்க உதவுகின்றன?",
+   "terms": [
+    "renewable resources",
+    "carbon dioxide"
+   ],
+   "evidence": "They control water runoff, protect soil, and regulate climate changes.",
+   "chunk_id": "en-c8-22.1-01",
+   "page": 260,
+   "evidence_score": 97.1
+  },
+  {
+   "id": "c8-22.1-i2",
+   "en": "Deforestation is the destruction of forests to make land available for different uses, and it results in ecological imbalances such as increased temperature, rainfall deficiency, and the extinction of several species of animals and plants.",
+   "ta": "விவசாயம், நகரமயமாக்கல், சுரங்கப்பணி போன்ற தேவைகளுக்காக காடுகளை அழிப்பது காடு அழிப்பு ஆகும்; இதனால் வெப்பநிலை அதிகரிப்பு, மழைப்பொழிவு குறைபாடு மற்றும் பல உயிரினங்கள் அழிந்து போகின்றன.",
+   "probe_ta": "மனித செயல்பாடுகளால் காடுகள் அழிவதால் என்னென்ன பாதிப்புகள் ஏற்படும்?",
+   "terms": [
+    "deforestation",
+    "ecological imbalances"
+   ],
+   "evidence": "It has also resulted in the extinction of several species of animals and plants.",
+   "chunk_id": "en-c8-22.1-01",
+   "page": 260,
+   "evidence_score": 85.1
+  },
+  {
+   "id": "c8-22.1-i3",
+   "en": "Natural causes of deforestation include fires and floods, while human activities responsible for it include agricultural expansion, cattle breeding, illegal logging, mining, oil extraction, dam construction, and infrastructure development.",
+   "ta": "இயற்கை காரணங்களாக தீ மற்றும் வெள்ளம் உள்ளன; மனித காரணங்களாக விவசாய விரிவாக்கம், கால்நடை வளர்ப்பு, சட்டவிரோத மரக்கட்டை வெட்டுதல், சுரங்கப்பணி, அணை கட்டுதல் போன்றவை உள்ளன.",
+   "probe_ta": "நகரங்கள் விரிவடைவதால் காடுகள் எப்படி அழிக்கப்படுகின்றன?",
+   "terms": [
+    "agricultural expansion",
+    "mining"
+   ],
+   "evidence": "Human activities which are responsible for deforestation include agricultural expansion, cattle breeding, illegal logging, mining, oil extraction, dam construction and infrastructure development.",
+   "chunk_id": "en-c8-22.1-01",
+   "page": 260,
+   "evidence_score": 93.5
+  },
+  {
+   "id": "c8-22.1-i4",
+   "en": "Deforestation leads to the extinction of species, soil erosion, disruption of the water cycle, floods, and global warming by increasing carbon dioxide and other greenhouse gases in the atmosphere.",
+   "ta": "காடு அழிப்பால் உயிரினங்கள் அழிந்து போகின்றன, மண் அரிப்பு ஏற்படுகிறது, நீர் சுழற்சி பாதிக்கப்படுகிறது, வெள்ளம் வருகிறது, மற்றும் கார்பன் டை ஆக்சைடு அதிகரிப்பதால் உலக வெப்பமயமாதல் ஏற்படுகிறது.",
+   "probe_ta": "மரங்களை வெட்டுவதால் வெள்ளம் எப்படி ஏற்படுகிறது?",
+   "terms": [
+    "soil erosion",
+    "global warming"
+   ],
+   "evidence": "This is called global warming.",
+   "chunk_id": "en-c8-22.1-07",
+   "page": 262,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c8-22.1-i5",
+   "en": "The Chipko Movement, founded by Sunderlal Bahuguna in the 1970s, means 'to stick' or 'to hug' and aims to protect and conserve trees and preserve forests from being destroyed.",
+   "ta": "சுந்தர்லால் பகுகுனா அவர்களால் 1970களில் தொடங்கப்பட்ட சிப்கோ இயக்கம் என்றால் 'ஒட்டிக்கொள்வது' அல்லது 'கட்டிப்பிடிப்பது' என்று பொருள்; இது மரங்களைப் பாதுகாக்கவும் காடுகளை அழிக்காமல் காக்கவும் தொடங்கப்பட்டது.",
+   "probe_ta": "சிப்கோ இயக்கத்தின் நோக்கம் என்ன?",
+   "terms": [
+    "Chipko Movement"
+   ],
+   "evidence": "The word ‘Chipko’ means ‘to stick’ or ‘to hug’.",
+   "chunk_id": "en-c8-22.1-02",
+   "page": 260,
+   "evidence_score": 70.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Deforestation",
+   "ta": "காடு அழிப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Global warming",
+   "ta": "உலக வெப்பமயமாதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Soil erosion",
+   "ta": "மண் அரிப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "Renewable resources",
+   "ta": "புதுப்பிக்கக்கூடிய வளங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.1-i1",
+   "ta": "காடுகள் ஏன் பூமியின் காலநிலையைச் சீராக வைத்திருக்க உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c8-22.1-i2",
+   "ta": "மனித செயல்பாடுகளால் காடுகள் அழிவதால் என்னென்ன பாதிப்புகள் ஏற்படும்?"
+  },
+  {
+   "idea_id": "c8-22.1-i3",
+   "ta": "நகரங்கள் விரிவடைவதால் காடுகள் எப்படி அழிக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-22.1-i4",
+   "ta": "மரங்களை வெட்டுவதால் வெள்ளம் எப்படி ஏற்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-22.1-i5",
+   "ta": "சிப்கோ இயக்கத்தின் நோக்கம் என்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-22-q02",
+   "text": "Deforestation means ______",
+   "part": "Choose the best answer.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "cleaning of forest",
+    "to grow plants",
+    "to look after plants",
+    "None of these."
+   ]
+  },
+  {
+   "id": "c8-22-q20",
+   "text": "Mention four main reasons for the conservation of forests.",
+   "part": "Answer briefly.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-22-q23",
+   "text": "What is deforestation? Explain the causes and effects of deforestation.",
+   "part": "Answer in detail.",
+   "printed_page": 274
+  },
+  {
+   "id": "c8-22-q28",
+   "text": "Animals are affected by deforestation. How?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 275,
+   "unit_no": 22,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-22.1-01",
+   "en-c8-22.1-02",
+   "en-c8-22.1-03",
+   "en-c8-22.1-04",
+   "en-c8-22.1-05",
+   "en-c8-22.1-06",
+   "en-c8-22.1-07",
+   "en-c8-22.1-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:42:05+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "63cf7da5d17ebcb34cdc",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-22.0",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

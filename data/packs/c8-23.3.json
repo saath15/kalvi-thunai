@@ -1,0 +1,90 @@
+{
+ "id": "c8-23.3",
+ "section_id": "c8-23.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Libre Office Calc",
+ "section_no": "23.3",
+ "title_en": "Merge cells",
+ "title_ta": "செல்களை இணைத்தல்",
+ "page": 278,
+ "pages": [
+  278
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-23.3-i1",
+   "en": "When you type text that is too long to fit in the cell, the text will overlap on the next cell, so you can merge the cell to display it in a single line.",
+   "ta": "ஒரு செல்லில் பொருந்தாத அளவுக்கு நீளமான உரையை தட்டச்சு செய்யும் போது, உரை அடுத்த செல்லில் மேலெழும்பும், எனவே அதை ஒரே வரியில் காட்ட செல்லில் இணைக்கலாம்.",
+   "probe_ta": "உரை அடுத்த செல்லில் மேலெழும்பினால் என்ன செய்வது?",
+   "terms": [
+    "merge cells"
+   ],
+   "evidence": "When you type text that is too long to fit in the cell, the text will overlap on the next cell.",
+   "chunk_id": "en-c8-23.3-01",
+   "page": 278,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c8-23.3-i2",
+   "en": "To merge cells, move to cell A1, type text, go to format in the menu bar and choose merge cells, or select the cells and press right click of the mouse button then select merge cells option.",
+   "ta": "செல்களை இணைக்க, செல் A1-க்கு செல்லவும், உரையை தட்டச்சு செய்யவும், மெனு பாரில் ஃபார்மேட் சென்று மெர்ஜ் செல்கள் என்பதைத் தேர்ந்தெடுக்கவும், அல்லது செல்களைத் தேர்ந்தெடுத்து மவுஸின் வலது கிளிக் செய்து மெர்ஜ் செல்கள் விருப்பத்தைத் தேர்ந்தெடுக்கவும்.",
+   "probe_ta": "மெர்ஜ் செல்கள்-ஐ எப்படி செய்வது?",
+   "terms": [
+    "menu bar",
+    "merge cells"
+   ],
+   "evidence": "Then select merge cells option.",
+   "chunk_id": "en-c8-23.3-01",
+   "page": 278,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "merge cells",
+   "ta": "செல்களை இணைத்தல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-23.3-i1",
+   "ta": "உரை அடுத்த செல்லில் மேலெழும்பினால் என்ன செய்வது?"
+  },
+  {
+   "idea_id": "c8-23.3-i2",
+   "ta": "மெர்ஜ் செல்கள்-ஐ எப்படி செய்வது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-23.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "8ab8355759598a5de543",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-23.2",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

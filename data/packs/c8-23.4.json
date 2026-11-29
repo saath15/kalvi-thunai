@@ -1,0 +1,78 @@
+{
+ "id": "c8-23.4",
+ "section_id": "c8-23.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Libre Office Calc",
+ "section_no": "23.4",
+ "title_en": "Generate Auto Numbers",
+ "title_ta": "தானியங்கி எண்களை உருவாக்குதல்",
+ "page": 279,
+ "pages": [
+  279
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-23.4-i1",
+   "en": "Libre Office Calc allows you to generate auto numbers by entering the first two numbers of the series in two cells, selecting both cells, moving the cursor to the right-side bottom of the cell, dragging the plus sign, and the numbers will be generated automatically.",
+   "ta": "லிப்ரே ஆபீஸ் கால்ச்-ல் தொடரின் முதல் இரண்டு எண்களை இரண்டு செல்களில் உள்ளிட்டு, இரண்டு செல்களையும் தேர்ந்தெடுத்து, செல்லின் வலது பக்க கீழ் பகுதிக்கு கர்சரை நகர்த்தி, பிளஸ் குறியை இழுப்பதன் மூலம் எண்கள் தானாக உருவாக்கப்படும்.",
+   "probe_ta": "தானியங்கி எண்களை எப்படி உருவாக்குவது?",
+   "terms": [
+    "auto numbers"
+   ],
+   "evidence": "The numbers will be generated automatically.",
+   "chunk_id": "en-c8-23.4-01",
+   "page": 279,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "auto numbers",
+   "ta": "தானியங்கி எண்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-23.4-i1",
+   "ta": "தானியங்கி எண்களை எப்படி உருவாக்குவது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-23.2",
+   "reason": "This section builds on the concept of cells to explain how to generate auto numbers within them.",
+   "evidence": "To generate auto numbers, follow the steps given below.",
+   "chunk_id": "en-c8-23.4-01",
+   "evidence_score": 71.7,
+   "title_en": "Worksheet and Workbook",
+   "class": 8,
+   "term": null,
+   "chapter": 23
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-23.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7e898b1279c1e4a3aba3",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

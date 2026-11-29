@@ -1,0 +1,107 @@
+{
+ "id": "c8-21.3",
+ "section_id": "c8-21.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Crop Production and Management",
+ "section_no": "21.3",
+ "title_en": "Rotation of Crops",
+ "title_ta": "பயிர்ச் சுழற்சி",
+ "page": 251,
+ "pages": [
+  251
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-21.3-i1",
+   "en": "Crop rotation is planting a series of different crops in the same field following a defined order, which has many advantages over mono cropping and mixed cropping.",
+   "ta": "பயிர்ச் சுழற்சி என்பது ஒரே வயலில் வரையறுக்கப்பட்ட வரிசையைப் பின்பற்றி வெவ்வேறு பயிர்களைத் தொடர்ச்சியாகப் பயிரிடுவதாகும், இது ஒற்றைப் பயிரிடல் மற்றும் கலவைப் பயிரிடலை விட பல நன்மைகளைக் கொண்டுள்ளது.",
+   "probe_ta": "ஒரே பயிரை திரும்பத் திரும்ப போட்டா மண்ணுக்கு என்ன ஆகும்?",
+   "terms": [
+    "crop rotation",
+    "mono cropping"
+   ],
+   "evidence": "Crop rotation is planting a series of different crops in the same field following a defined order.",
+   "chunk_id": "en-c8-21.3-01",
+   "page": 251,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c8-21.3-i2",
+   "en": "Leguminous crops have a symbiotic relation with Rhizobium bacteria in their root nodules, enabling them to fix atmospheric nitrogen in their roots.",
+   "ta": "பருப்பு வகைப் பயிர்கள் அவற்றின் வேர் முடிச்சுகளில் காணப்படும் ரைசோபியம் பாக்டீரியாவுடன் கூட்டுவாழ்வு உறவைக் கொண்டுள்ளன, இதனால் அவை வளிமண்டல நைட்ரஜனை வேர்களில் நிலைநிறுத்த முடிகிறது.",
+   "probe_ta": "பருப்பு வகைப் பயிர்கள் ஏன் மண்ணுக்கு நைட்ரஜனை கொடுக்கிறது?",
+   "terms": [
+    "leguminous crops",
+    "symbiotic relation"
+   ],
+   "evidence": "Figure 21.17 Intercropping (Maize + Black Gram) Leguminous plants have symbiotic relation with the Rhizobium bacteria found in the root nodules of these plants.",
+   "chunk_id": "en-c8-21.3-01",
+   "page": 251,
+   "evidence_score": 72.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Crop production",
+   "ta": "பயிர்ப் பெருக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Weed",
+   "ta": "களை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-21.3-i1",
+   "ta": "ஒரே பயிரை திரும்பத் திரும்ப போட்டா மண்ணுக்கு என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c8-21.3-i2",
+   "ta": "பருப்பு வகைப் பயிர்கள் ஏன் மண்ணுக்கு நைட்ரஜனை கொடுக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-21-q18",
+   "text": "What is crop rotation?",
+   "part": "Answer briefly.",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 4,
+   "q_no": 7,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-21.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "676f548beaa7b157285e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-21.2",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

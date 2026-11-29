@@ -1,0 +1,184 @@
+{
+ "id": "c9-16.6",
+ "section_id": "c9-16.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Applied Chemistry",
+ "section_no": "16.6",
+ "title_en": "Agricultural and Food Chemistry",
+ "title_ta": "வேளாண் மற்றும் உணவு வேதியியல்",
+ "page": 193,
+ "pages": [
+  193
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-16.6-i1",
+   "en": "Agricultural chemistry applies chemical and biochemical knowledge to agricultural production, food processing, and environmental monitoring, focusing on the scientific relationship between plants, animals, bacteria, and the environment.",
+   "ta": "வேளாண் வேதியியல் என்பது விவசாய உற்பத்தி, உணவு பதப்படுத்துதல் மற்றும் சுற்றுச்சூழல் கண்காணிப்புக்கு வேதியியல் அறிவைப் பயன்படுத்துகிறது, மேலும் இது தாவரங்கள், விலங்குகள், பாக்டீரியாக்கள் மற்றும் சுற்றுச்சூழலுக்கு இடையிலான அறிவியல் உறவைக் கையாளுகிறது.",
+   "probe_ta": "இந்த வேதியியல் செடிகள் மற்றும் விலங்குகளுக்கு இடையிலான உறவை எப்படிப் பார்க்கிறது?",
+   "terms": [
+    "Agricultural chemistry",
+    "biochemical knowledge"
+   ],
+   "evidence": "It deals with scientific relation between plants, animals, bacteria and environment.",
+   "chunk_id": "en-c9-16.6-01",
+   "page": 193,
+   "evidence_score": 88.1
+  },
+  {
+   "id": "c9-16.6-i2",
+   "en": "The goals of agricultural chemistry include increasing crop yield and livestock, improving food quality, and reducing the cost of food production through modern practices like synthetic fertilizers and genetically modified crops.",
+   "ta": "வேளாண் வேதியியலின் இலக்குகள் பயிர் மற்றும் கால்நடை விளைச்சலை அதிகரிப்பது, உணவின் தரத்தை மேம்படுத்துவது மற்றும் செயற்கை உரங்கள் மற்றும் மரபணு மாற்றப்பட்ட பயிர்கள் போன்ற நவீன நடைமுறைகள் மூலம் உணவு உற்பத்தியின் செலவைக் குறைப்பது ஆகியவை ஆகும்.",
+   "probe_ta": "பயிர் விளைச்சலை அதிகரிக்க விவசாயத்தில் என்னென்ன நவீன முறைகள் பயன்படுத்தப்படுகின்றன?",
+   "terms": [
+    "Synthetic fertilizers",
+    "Genetically modified crops"
+   ],
+   "evidence": "Based on the issues and challenges in agricultural production, agricultural chemistry mainly focusses to achieve the following: Increase in crop yield and livestock Improvement of food quality Reducing cost of",
+   "chunk_id": "en-c9-16.6-01",
+   "page": 193,
+   "evidence_score": 65.7
+  },
+  {
+   "id": "c9-16.6-i3",
+   "en": "Soil testing involves determining the pH, porosity, and texture of the soil, which is important for selecting crops or remediating the soil.",
+   "ta": "மண் பரிசோதனையில் மண்ணின் pH, நுண்துளை மற்றும் அமைப்பு ஆகியவை தீர்மானிக்கப்படுகின்றன, இது பயிர்களைத் தேர்ந்தெடுக்க அல்லது மண்ணைச் சீரமைக்க முக்கிய அளவுகோலாகும்.",
+   "probe_ta": "மண்ணின் எந்தெந்த பண்புகளைப் பரிசோதித்து பயிர்களைத் தேர்ந்தெடுக்க வேண்டும்?",
+   "terms": [
+    "Soil testing",
+    "pH",
+    "porosity"
+   ],
+   "evidence": "Soil testing involves determination of pH, porosity and texture.",
+   "chunk_id": "en-c9-16.6-01",
+   "page": 193,
+   "evidence_score": 91.3
+  },
+  {
+   "id": "c9-16.6-i4",
+   "en": "Chemical fertilizers are chemical compounds added to crop fields to supply essential micro and macro nutrients required for crop growth, such as ammonium nitrate, calcium phosphate, urea, and NPK.",
+   "ta": "வேதி உரங்கள் என்பவை பயிர் வளர்ச்சிக்குத் தேவையான நுண்ணூட்டங்கள் மற்றும் பெரு ஊட்டச்சத்துக்களை வழங்க பயிர் நிலங்களில் சேர்க்கப்படும் வேதிச் சேர்மங்கள் ஆகும், எடுத்துக்காட்டாக அம்மோனியம் நைட்ரேட், கால்சியம் பாஸ்பேட், யூரியா மற்றும் NPK.",
+   "probe_ta": "பயிர் வளர்ச்சிக்கு எந்தெந்த வேதி உரங்கள் சேர்க்கப்படுகின்றன?",
+   "terms": [
+    "Chemical fertilizers",
+    "NPK"
+   ],
+   "evidence": "Chemical Fertilizers: Fertilizers are chemical compounds added to crop field for supplying essential micro and macro nutrients required for crop growth.",
+   "chunk_id": "en-c9-16.6-01",
+   "page": 193,
+   "evidence_score": 92.7
+  },
+  {
+   "id": "c9-16.6-i5",
+   "en": "Food chemistry involves the analysis, processing, packaging, and utilization of materials including bioenergy for food safety and quality, and its main goal is to provide quality food to the population in a sustainable way.",
+   "ta": "உணவு வேதியியல் என்பது உணவுப் பாதுகாப்பு மற்றும் தரத்திற்காக பகுப்பாய்வு, பதப்படுத்துதல், பேக்கிங் மற்றும் பயோஎனர்ஜி உள்ளிட்ட பொருட்களைப் பயன்படுத்துவதை உள்ளடக்கியது, மேலும் இதன் முக்கிய இலக்கு மக்கள் தொகைக்கு நிலையான முறையில் தரமான உணவை வழங்குவதாகும்.",
+   "probe_ta": "உணவு வேதியியலின் முக்கிய நோக்கம் என்ன?",
+   "terms": [
+    "Food chemistry",
+    "Bioenergy"
+   ],
+   "evidence": "Food chemistry is the chemistry of foods which involves the analysis, processing, packaging, and utilization of materials including bioenergy for food safety and quality.",
+   "chunk_id": "en-c9-16.6-02",
+   "page": 193,
+   "evidence_score": 89.3
+  },
+  {
+   "id": "c9-16.6-i6",
+   "en": "The food we eat contains natural or synthetic chemicals, including nutrients like carbohydrates, proteins, vitamins, and minerals, and food additives which are added for specialized functions.",
+   "ta": "நாம் உண்ணும் உணவில் இயற்கை அல்லது செயற்கை வேதிப்பொருட்கள் உள்ளன, அவற்றில் வளர்ச்சிக்குத் தேவையான ஊட்டச்சத்துக்களான கார்போஹைட்ரேட்டுகள், புரதங்கள், வைட்டமின்கள் மற்றும் தாதுக்கள், மற்றும் சிறப்பு செயல்பாடுகளுக்காக சேர்க்கப்படும் உணவு சேர்க்கைகள் அடங்கும்.",
+   "probe_ta": "உணவில் உள்ள வேதிப்பொருட்கள் என்னென்ன வகைகளாகப் பிரிக்கப்படுகின்றன?",
+   "terms": [
+    "Nutrients",
+    "Food additives"
+   ],
+   "evidence": "Carbohydrates, proteins, vitamins and minerals.",
+   "chunk_id": "en-c9-16.6-03",
+   "page": 193,
+   "evidence_score": 97.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Agricultural chemistry",
+   "ta": "வேளாண் வேதியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Food chemistry",
+   "ta": "உணவு வேதியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Chemical fertilizers",
+   "ta": "வேதி உரங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Soil testing",
+   "ta": "மண் பரிசோதனை",
+   "source": "llm"
+  },
+  {
+   "en": "Nutrients",
+   "ta": "ஊட்டச்சத்துக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Food additives",
+   "ta": "உணவு சேர்க்கைகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-16.6-i1",
+   "ta": "இந்த வேதியியல் செடிகள் மற்றும் விலங்குகளுக்கு இடையிலான உறவை எப்படிப் பார்க்கிறது?"
+  },
+  {
+   "idea_id": "c9-16.6-i2",
+   "ta": "பயிர் விளைச்சலை அதிகரிக்க விவசாயத்தில் என்னென்ன நவீன முறைகள் பயன்படுத்தப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-16.6-i3",
+   "ta": "மண்ணின் எந்தெந்த பண்புகளைப் பரிசோதித்து பயிர்களைத் தேர்ந்தெடுக்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-16.6-i4",
+   "ta": "பயிர் வளர்ச்சிக்கு எந்தெந்த வேதி உரங்கள் சேர்க்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-16.6-i5",
+   "ta": "உணவு வேதியியலின் முக்கிய நோக்கம் என்ன?"
+  },
+  {
+   "idea_id": "c9-16.6-i6",
+   "ta": "உணவில் உள்ள வேதிப்பொருட்கள் என்னென்ன வகைகளாகப் பிரிக்கப்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-16.6-01",
+   "en-c9-16.6-02",
+   "en-c9-16.6-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:30+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e22342e7038433a15642",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

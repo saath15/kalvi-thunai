@@ -1,0 +1,158 @@
+{
+ "id": "c9-5.6",
+ "section_id": "c9-5.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.6",
+ "title_en": "Electric motor",
+ "title_ta": "மின் மோட்டார்",
+ "page": 58,
+ "pages": [
+  58
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.6-i1",
+   "en": "An electric motor is a device which converts electrical energy into mechanical energy and is used in devices like water pumps, fans, and washing machines.",
+   "ta": "மின் மோட்டார் என்பது மின் ஆற்றலை இயந்திர ஆற்றலாக மாற்றும் ஒரு சாதனம், இது தண்ணீர் பம்ப், விசிறி, வாஷிங் மெஷின் போன்றவற்றில் பயன்படுத்தப்படுகிறது.",
+   "probe_ta": "மின் மோட்டார் எப்படி மின் ஆற்றலை இயந்திர ஆற்றலாக மாற்றுகிறது?",
+   "terms": [
+    "electric motor",
+    "mechanical energy",
+    "electrical energy"
+   ],
+   "evidence": "An electric motor is a device which converts electrical energy into mechanical energy.",
+   "chunk_id": "en-c9-5.6-01",
+   "page": 58,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c9-5.6-i2",
+   "en": "When electric current passes through a conductor placed normally in a magnetic field, a force acts on the conductor and makes it move, which is harnessed to construct an electric motor.",
+   "ta": "காந்தப்புலத்தில் செங்குத்தாக வைக்கப்பட்டுள்ள ஒரு கடத்தியின் வழியாக மின்சாரம் பாயும்போது, அதன் மீது விசை செயல்பட்டு அது நகர்கிறது, இது மின் மோட்டாரை உருவாக்கப் பயன்படுகிறது.",
+   "probe_ta": "காந்தப்புலத்தில் உள்ள கடத்தியின் மீது விசை எப்படி உருவாகிறது?",
+   "terms": [
+    "magnetic field",
+    "conductor",
+    "force"
+   ],
+   "evidence": "This is harnessed to construct an electric motor.",
+   "chunk_id": "en-c9-5.6-01",
+   "page": 58,
+   "evidence_score": 96.8
+  },
+  {
+   "id": "c9-5.6-i3",
+   "en": "When the current flow is along the line ABCD, the coil rotates clockwise first and then anticlockwise, and to make it rotate in one direction, a split ring commutator is used to change the direction of the current.",
+   "ta": "மின்னோட்டம் ABCD வழியே பாயும்போது சுருள் முதலில் கடிகார திசையிலும் பின்னர் எதிர் கடிகார திசையிலும் சுழல்கிறது, மேலும் ஒரு திசையில் சுழல பிரித்த வளைய கம்யூட்டேட்டர் (split ring commutator) மூலம் மின்னோட்டத்தின் திசை மாற்றப்படுகிறது.",
+   "probe_ta": "சுருள் ஒரே திசையில் தொடர்ந்து சுழல கம்யூட்டேட்டர் எப்படி உதவுகிறது?",
+   "terms": [
+    "split ring commutator",
+    "coil",
+    "rotation"
+   ],
+   "evidence": "If we want to make the coil rotate in any one direction, say clockwise, then the direction of the current should be along ABCD in the first half of the",
+   "chunk_id": "en-c9-5.6-02",
+   "page": 58,
+   "evidence_score": 60.7
+  },
+  {
+   "id": "c9-5.6-i4",
+   "en": "The speed of rotation of the coil can be increased by increasing the strength of current, the number of turns in the coil, the area of the coil, and the strength of the magnetic field.",
+   "ta": "சுருளின் சுழற்சி வேகத்தை மின்னோட்டத்தின் வலிமை, சுருளின் சுற்றுகளின் எண்ணிக்கை, சுருளின் பரப்பு மற்றும் காந்தப்புலத்தின் வலிமை ஆகியவற்றை அதிகரிப்பதன் மூலம் கூட்டலாம்.",
+   "probe_ta": "மோட்டாரின் சுழற்சி வேகத்தை அதிகரிக்க என்னென்ன மாற்றங்களைச் செய்யலாம்?",
+   "terms": [
+    "magnetic field",
+    "turns",
+    "current"
+   ],
+   "evidence": "The speed of rotation of coil can be increased by: i. increasing the strength of current in the coil. ii. increasing the number of turns in the coil. iii. increasing",
+   "chunk_id": "en-c9-5.6-02",
+   "page": 58,
+   "evidence_score": 81.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "electric motor",
+   "ta": "மின் மோட்டார்",
+   "source": "llm"
+  },
+  {
+   "en": "mechanical energy",
+   "ta": "இயந்திர ஆற்றல்",
+   "source": "llm"
+  },
+  {
+   "en": "magnetic field",
+   "ta": "காந்தப்புலம்",
+   "source": "llm"
+  },
+  {
+   "en": "split ring commutator",
+   "ta": "பிரித்த வளைய கம்யூட்டேட்டர்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.6-i1",
+   "ta": "மின் மோட்டார் எப்படி மின் ஆற்றலை இயந்திர ஆற்றலாக மாற்றுகிறது?"
+  },
+  {
+   "idea_id": "c9-5.6-i2",
+   "ta": "காந்தப்புலத்தில் உள்ள கடத்தியின் மீது விசை எப்படி உருவாகிறது?"
+  },
+  {
+   "idea_id": "c9-5.6-i3",
+   "ta": "சுருள் ஒரே திசையில் தொடர்ந்து சுழல கம்யூட்டேட்டர் எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-5.6-i4",
+   "ta": "மோட்டாரின் சுழற்சி வேகத்தை அதிகரிக்க என்னென்ன மாற்றங்களைச் செய்யலாம்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-5.4",
+   "reason": "Uses the concept of force on a current carrying conductor in a magnetic field to explain motor operation.",
+   "evidence": "Now look at the current carrying conductor segment AB.",
+   "chunk_id": "en-c9-5.6-01",
+   "evidence_score": 70.4,
+   "title_en": "Force on a current carrying conductor in a magnetic field",
+   "class": 9,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.6-01",
+   "en-c9-5.6-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6bd2a69d9f56104cb1c8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-5.5",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

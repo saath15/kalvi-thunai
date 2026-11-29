@@ -1,0 +1,108 @@
+{
+ "id": "c8-17.0",
+ "section_id": "c8-17.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 192,
+ "pages": [
+  192
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.0-i1",
+   "en": "The living organisms found on the earth differ in their structures, habit, habitat, mode of nutrition and physiology.",
+   "ta": "பூமியில் உள்ள உயிரினங்கள் அவற்றின் அமைப்பு, பழக்கம், வாழிடம், ஊட்டச்சத்து முறை மற்றும் உடலியல் ஆகியவற்றில் வேறுபடுகின்றன.",
+   "probe_ta": "பூமியில் உள்ள எல்லா உயிரினங்களும் ஒரே மாதிரி அமைப்பைக் கொண்டிருக்கின்றனவா?",
+   "terms": [
+    "classification",
+    "physiology"
+   ],
+   "evidence": "The living organisms found on the earth differ in their structures, habit, habitat, mode of nutrition and physiology.",
+   "chunk_id": "en-c8-17.0-01",
+   "page": 192,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-17.0-i2",
+   "en": "The estimated number of plant species on the earth is 8.7 million (1 million = 10 lakhs).",
+   "ta": "பூமியில் உள்ள தாவர வகைகளின் மதிப்பிடப்பட்ட எண்ணிக்கை 8.7 மில்லியன் ஆகும்.",
+   "probe_ta": "இந்த 8.7 மில்லியன் தாவரங்களில் பூக்கும் தாவரங்கள் எத்தனை?",
+   "terms": [
+    "plant species",
+    "estimate"
+   ],
+   "evidence": "The estimated number of plant species on the earth is 8.7 million (1 million = 10 lakhs).",
+   "chunk_id": "en-c8-17.0-01",
+   "page": 192,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-17.0-i3",
+   "en": "In traditional system of classification, plant kingdom is divided into two sub-kingdoms called non flowering plants (Cryptogams) and flowering plants (Phenerogams).",
+   "ta": "பாரம்பரிய வகைப்பாட்டு முறையில், தாவர உலகம் பூக்காத தாவரங்கள் மற்றும் பூக்கும் தாவரங்கள் என இரண்டு துணை உலகங்களாக பிரிக்கப்படுகிறது.",
+   "probe_ta": "பூக்காத தாவரங்களை வேறு எப்படி அழைப்பார்கள்?",
+   "terms": [
+    "sub-kingdoms",
+    "classification"
+   ],
+   "evidence": "In traditional system of classification, plant kingdom is divided into two sub-kingdoms called non flowering plants (Cryptogams) and flowering plants (Phenerogams).",
+   "chunk_id": "en-c8-17.0-01",
+   "page": 192,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Cryptogams",
+   "ta": "பூக்காத தாவரங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Phenerogams",
+   "ta": "பூக்கும் தாவரங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.0-i1",
+   "ta": "பூமியில் உள்ள எல்லா உயிரினங்களும் ஒரே மாதிரி அமைப்பைக் கொண்டிருக்கின்றனவா?"
+  },
+  {
+   "idea_id": "c8-17.0-i2",
+   "ta": "இந்த 8.7 மில்லியன் தாவரங்களில் பூக்கும் தாவரங்கள் எத்தனை?"
+  },
+  {
+   "idea_id": "c8-17.0-i3",
+   "ta": "பூக்காத தாவரங்களை வேறு எப்படி அழைப்பார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-17.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7150fb11d79623d96ce3",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

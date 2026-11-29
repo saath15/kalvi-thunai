@@ -1,0 +1,169 @@
+{
+ "id": "c8-2.1",
+ "section_id": "c8-2.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Pressure",
+ "section_no": "2.1",
+ "title_en": "Force",
+ "title_ta": "விசை",
+ "page": 12,
+ "pages": [
+  12,
+  13
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-2.1-i1",
+   "en": "Force is an external agency that changes or tends to change the state of rest, uniform motion, direction, or shape of a body.",
+   "ta": "விசை என்பது ஒரு பொருளின் ஓய்வு நிலை, சீரான இயக்கம், திசை அல்லது வடிவத்தை மாற்றும் ஒரு வெளிப்புற முகவர் ஆகும்.",
+   "probe_ta": "ஒரு பொருளை இயக்க வைக்க வெளிப்புற முகவர் ஏன் தேவைப்படுகிறது?",
+   "terms": [
+    "force",
+    "external agency"
+   ],
+   "evidence": "Force is defined as an external agency which changes or tends to change the state of rest or the state of uniform motion of a body or the direction of a moving body or the shape of a body.",
+   "chunk_id": "en-c8-2.1-01",
+   "page": 12,
+   "evidence_score": 76.2
+  },
+  {
+   "id": "c8-2.1-i2",
+   "en": "Force is a vector quantity having magnitude and direction, and it is measured in newtons (N).",
+   "ta": "விசையானது அளவு மற்றும் திசையைக் கொண்ட ஒரு vector quantity ஆகும், இது newton (N) என்ற அலகால் அளவிடப்படுகிறது.",
+   "probe_ta": "விசையின் அளவும் திசையும் எப்படி இருக்கும்?",
+   "terms": [
+    "vector quantity",
+    "newton"
+   ],
+   "evidence": "Force is a vector quantity, which has magnitude and direction.",
+   "chunk_id": "en-c8-2.1-01",
+   "page": 12,
+   "evidence_score": 89.1
+  },
+  {
+   "id": "c8-2.1-i3",
+   "en": "A greater force applied on a body produces a greater effect on it.",
+   "ta": "ஒரு பொருளின் மீது அதிக விசையைப் பயன்படுத்தினால், அதன் விளைவும் அதிகமாக இருக்கும்.",
+   "probe_ta": "பேட்மேன் பந்தை எல்லைக் கோட்டைத் தாண்டி அடிக்க அதிக விசையைப் பயன்படுத்தினால் என்ன நடக்கும்?",
+   "terms": [
+    "effect"
+   ],
+   "evidence": "So, the greater the force you apply on a body, greater will be its effect on it.",
+   "chunk_id": "en-c8-2.1-01",
+   "page": 12,
+   "evidence_score": 70.2
+  },
+  {
+   "id": "c8-2.1-i4",
+   "en": "The effect of a force depends on both the magnitude of the force and the area over which it acts, where force acting perpendicularly on a surface is known as thrust.",
+   "ta": "விசையின் விளைவு விசையின் அளவு மற்றும் அது செயல்படும் பரப்பளவைப் பொறுத்தது; ஒரு பரப்பின் மீது செங்குத்தாகச் செயல்படும் விசை thrust எனப்படும்.",
+   "probe_ta": "பல ஊசிகளைக் கொண்ட பலூனை ஏன் அது வெடிக்காது?",
+   "terms": [
+    "thrust",
+    "area"
+   ],
+   "evidence": "Thus, we can conclude that the effect of a force depends on the magnitude of the force and the area over which it acts.",
+   "chunk_id": "en-c8-2.1-03",
+   "page": 13,
+   "evidence_score": 84.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Force",
+   "ta": "விசை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-2.1-i1",
+   "ta": "ஒரு பொருளை இயக்க வைக்க வெளிப்புற முகவர் ஏன் தேவைப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-2.1-i2",
+   "ta": "விசையின் அளவும் திசையும் எப்படி இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-2.1-i3",
+   "ta": "பேட்மேன் பந்தை எல்லைக் கோட்டைத் தாண்டி அடிக்க அதிக விசையைப் பயன்படுத்தினால் என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c8-2.1-i4",
+   "ta": "பல ஊசிகளைக் கொண்ட பலூனை ஏன் அது வெடிக்காது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-2-q01",
+   "text": "If we apply force against the direction of motion of the body, then the body will",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "stop moving",
+    "move with an increased speed",
+    "move with a decreased speed",
+    "move in a different direction"
+   ]
+  },
+  {
+   "id": "c8-2-q26",
+   "text": "Give two examples to verify that a force changes the shape of a body.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-2-q27",
+   "text": "Give two examples to verify that a force tends to change the static condition of a body.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-2.1-01",
+   "en-c8-2.1-02",
+   "en-c8-2.1-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:33+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ba86239bd9c2bd75a8ef",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-2.0",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-2.1",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

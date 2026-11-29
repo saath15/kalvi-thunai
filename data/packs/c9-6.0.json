@@ -1,0 +1,100 @@
+{
+ "id": "c9-6.0",
+ "section_id": "c9-6.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Light",
+ "section_no": "6.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 66,
+ "pages": [
+  66
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-6.0-i1",
+   "en": "Light is a form of energy that travels as electromagnetic waves, and the branch of physics dealing with its properties and applications is called optics.",
+   "ta": "ஒளி என்பது மின்காந்த அலைகளாகப் பயணிக்கும் ஒரு ஆற்றல் வடிவம், மேலும் ஒளியின் பண்புகள் மற்றும் பயன்பாடுகளைப் பற்றிப் படிக்கும் இயற்பியல் பிரிவு ஒளியியல் என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "இந்த ஒளியியல் பிரிவில் என்னென்ன கருவிகள் பற்றிப் படிப்போம்?",
+   "terms": [
+    "light",
+    "optics"
+   ],
+   "evidence": "Light is a form of energy which travels as electromagnetic waves.",
+   "chunk_id": "en-c9-6.0-01",
+   "page": 66,
+   "evidence_score": 93.8
+  },
+  {
+   "id": "c9-6.0-i2",
+   "en": "Spherical mirrors, including concave and convex types, and the properties of reflection and refraction are covered in this lesson.",
+   "ta": "இந்த பாடத்தில் கோள ஆடி்கள் (concave மற்றும் convex), மற்றும் ஒளி பிரதிபலிப்பு, ஒளி வில்கல் ஆகியவற்றின் பண்புகள் பற்றிப் படிப்போம்.",
+   "probe_ta": "இந்த பாடத்தில் வேறு என்னென்ன கருவிகள் பற்றிப் படிப்போம்?",
+   "terms": [
+    "spherical mirrors",
+    "reflection",
+    "refraction"
+   ],
+   "evidence": "Also, you will learn about the properties of light, namely reflection and refraction and their applications.",
+   "chunk_id": "en-c9-6.0-01",
+   "page": 66,
+   "evidence_score": 65.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "optics",
+   "ta": "ஒளியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "spherical mirrors",
+   "ta": "கோள ஆடி்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "reflection",
+   "ta": "பிரதிபலிப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "refraction",
+   "ta": "ஒளி வில்கல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-6.0-i1",
+   "ta": "இந்த ஒளியியல் பிரிவில் என்னென்ன கருவிகள் பற்றிப் படிப்போம்?"
+  },
+  {
+   "idea_id": "c9-6.0-i2",
+   "ta": "இந்த பாடத்தில் வேறு என்னென்ன கருவிகள் பற்றிப் படிப்போம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-6.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:54+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2250edb816194bf9f656",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

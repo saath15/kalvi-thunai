@@ -1,0 +1,153 @@
+{
+ "id": "c9-14.1",
+ "section_id": "c9-14.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids, Bases and Salts",
+ "section_no": "14.1",
+ "title_en": "Acids",
+ "title_ta": "அமிலங்கள்",
+ "page": 162,
+ "pages": [
+  162,
+  163,
+  164
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-14.1-i1",
+   "en": "Substances with a sour taste are called acids, and the word 'acid' is derived from the Latin name 'acidus' which means sour taste.",
+   "ta": "புளிப்புச் சுவை கொண்ட பொருட்கள் அமிலங்கள் எனப்படும், 'acid' என்ற சொல் 'acidus' என்ற இலத்தீன் பெயரிலிருந்து வந்தது, இதற்குப் புளிப்புச் சுவை என்று பொருள்.",
+   "probe_ta": "புளிப்புச் சுவை கொண்ட பொருட்கள் ஏன் அமிலங்கள் என்று அழைக்கப்படுகின்றன?",
+   "terms": [
+    "acids",
+    "sour taste"
+   ],
+   "evidence": "Substances with sour taste are called acids.",
+   "chunk_id": "en-c9-14.1-01",
+   "page": 162,
+   "evidence_score": 95.5
+  },
+  {
+   "id": "c9-14.1-i2",
+   "en": "According to Arrhenius theory, an acid is a substance which furnishes H+ ions or H3O+ ions in aqueous solution.",
+   "ta": "அர்ஹெனியஸ் கோட்பாட்டின்படி, நீர்க் கரைசலில் H+ அயனிகள் அல்லது H3O+ அயனிகளை வழங்கும் பொருள் அமிலம் ஆகும்.",
+   "probe_ta": "தண்ணீரில் கரையும்போது அமிலம் என்ன அயனிகளைத் தருகிறது?",
+   "terms": [
+    "Arrhenius theory",
+    "aqueous solution"
+   ],
+   "evidence": "According to Arrhenius theory, an acid is a substance which furnishes H+ ions or H3O+ ions in aqueous solution.",
+   "chunk_id": "en-c9-14.1-03",
+   "page": 163,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-14.1-i3",
+   "en": "Acids are classified based on their sources into organic acids present in plants and animals, and inorganic acids prepared from rocks and minerals.",
+   "ta": "மூலங்களின் அடிப்படையில் அமிலங்கள் தாவரங்கள் மற்றும் விலங்குகளில் உள்ள ஆர்கானிக் அமிலங்கள் என்றும், பாறைகள் மற்றும் கனிமங்களிலிருந்து தயாரிக்கப்படும் இன்ஆர்கானிக் அமிலங்கள் என்றும் வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "தாவரங்களில் உள்ள அமிலங்களுக்கும் பாறைகளில் உள்ள அமிலங்களுக்கும் உள்ள வேறுபாடு என்ன?",
+   "terms": [
+    "organic acids",
+    "inorganic acids"
+   ],
+   "evidence": "Acetic Acid Formic Acid Acid Acid Acids are classified in different ways as given below: (a) Based on their sources: Organic Acids: Acids present in plants and animals (living things) are organic acids.",
+   "chunk_id": "en-c9-14.1-05",
+   "page": 163,
+   "evidence_score": 68.2
+  },
+  {
+   "id": "c9-14.1-i4",
+   "en": "Acids are also classified based on basicity, which refers to the number of replaceable hydrogen atoms present in one molecule of the acid.",
+   "ta": "அமிலங்களின் பேசிகிட்டி என்பது ஒரு மூலக்கூறில் உள்ள மாற்று ஹைட்ரஜன் அணுக்களின் எண்ணிக்கையைக் குறிக்கிறது, இதன் அடிப்படையில் அவை மோனோபேசிக், டைபேசிக், ட்ரைபேசிக் என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "ஒரு அமில மூலக்கூறில் எத்தனை ஹைட்ரஜன் அணுக்களை மாற்ற முடியும் என்பதை வைத்து எப்படி வகைப்படுத்துகிறார்கள்?",
+   "terms": [
+    "basicity",
+    "monobasic acid",
+    "dibasic acid",
+    "tribasic acid"
+   ],
+   "evidence": "Example: HCl, HNO3 For acids, we use the term basicity that refers to the number of replaceable hydrogen atoms present in one molecule of an acid.",
+   "chunk_id": "en-c9-14.1-05",
+   "page": 163,
+   "evidence_score": 83.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "acids",
+   "ta": "அமிலங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "organic acids",
+   "ta": "ஆர்கானிக் அமிலங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "inorganic acids",
+   "ta": "இன்ஆர்கானிக் அமிலங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-14.1-i1",
+   "ta": "புளிப்புச் சுவை கொண்ட பொருட்கள் ஏன் அமிலங்கள் என்று அழைக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-14.1-i2",
+   "ta": "தண்ணீரில் கரையும்போது அமிலம் என்ன அயனிகளைத் தருகிறது?"
+  },
+  {
+   "idea_id": "c9-14.1-i3",
+   "ta": "தாவரங்களில் உள்ள அமிலங்களுக்கும் பாறைகளில் உள்ள அமிலங்களுக்கும் உள்ள வேறுபாடு என்ன?"
+  },
+  {
+   "idea_id": "c9-14.1-i4",
+   "ta": "ஒரு அமில மூலக்கூறில் எத்தனை ஹைட்ரஜன் அணுக்களை மாற்ற முடியும் என்பதை வைத்து எப்படி வகைப்படுத்துகிறார்கள்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-14.0",
+   "reason": "Uses the definition of acid introduced in the introduction section",
+   "evidence": "Do acids produce ions only in aqueous solution?",
+   "chunk_id": "en-c9-14.1-03",
+   "evidence_score": 60.2,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 14
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-14.1-01",
+   "en-c9-14.1-02",
+   "en-c9-14.1-03",
+   "en-c9-14.1-04",
+   "en-c9-14.1-05",
+   "en-c9-14.1-06",
+   "en-c9-14.1-07",
+   "en-c9-14.1-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4d34436339729eebeb2f",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

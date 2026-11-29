@@ -1,0 +1,122 @@
+{
+ "id": "c9-11.7",
+ "section_id": "c9-11.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Atomic Structure",
+ "section_no": "11.7",
+ "title_en": "Laws of Chemical",
+ "title_ta": "வேதியியல் சேர்க்கை விதிகள்",
+ "page": 133,
+ "pages": [
+  133,
+  134
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-11.7-i1",
+   "en": "The law of multiple proportions states that when two elements combine to form different compounds, the masses of one element that combine with a fixed mass of the other are in a simple whole number ratio.",
+   "ta": "பல விகித விதிப்படி, இரண்டு தனிமங்கள் வெவ்வேறு சேர்மங்களை உருவாக்கும்போது, ஒரு தனிமத்தின் நிலையான நிறையுடன் இணையும் மற்றொரு தனிமத்தின் நிறைகளின் விகிதம் எளிய முழு எண் விகிதத்தில் இருக்கும்.",
+   "probe_ta": "கார்பனும் ஆக்ஸிஜனும் இணைந்து இரண்டு வெவ்வேறு சேர்மங்களை உருவாக்கினால், அவற்றின் நிறை விகிதம் என்னவாக இருக்கும்?",
+   "terms": [
+    "law of multiple proportions"
+   ],
+   "evidence": "Law of multiple proportions 4.",
+   "chunk_id": "en-c9-11.7-01",
+   "page": 133,
+   "evidence_score": 93.3
+  },
+  {
+   "id": "c9-11.7-i2",
+   "en": "The law of reciprocal proportions states that when two different elements combine separately with the same weight of a third element, the ratio of the masses in which they combine are either the same or a simple multiple of the ratio in which they combine among themselves.",
+   "ta": "பரஸ்பர விகித விதிப்படி, இரண்டு வெவ்வேறு தனிமங்கள் ஒரே எடை கொண்ட மூன்றாவது தனிமத்துடன் தனித்தனியாக இணையும்போது, அவை தங்களுக்குள் இணையும் விகிதத்தின் அதே விகிதத்திலோ அல்லது அதன் எளிய மடங்கிலோ இருக்கும்.",
+   "probe_ta": "ஹைட்ரஜனும் ஆக்ஸிஜனும் கார்பனுடன் தனித்தனியாக இணையும்போது அவற்றின் நிறை விகிதம் என்ன?",
+   "terms": [
+    "law of reciprocal proportions"
+   ],
+   "evidence": "third element, the ratio of the masses in which they do so are either same or a simple multiple of the mass ratio in which they combine among themselves.” Consider",
+   "chunk_id": "en-c9-11.7-03",
+   "page": 133,
+   "evidence_score": 90.9
+  },
+  {
+   "id": "c9-11.7-i3",
+   "en": "Gay Lussac’s law of gaseous volumes states that when gases react together, the volumes of the reacting gases bear a simple ratio, which extends to the product when it is also in a gaseous state under similar conditions of temperature and pressure.",
+   "ta": "கே லூசாக் வாயுக்களின் கனஅளவு விதிப்படி, வாயுக்கள் ஒன்றாக வினைபுரியும்போது, வினைபுரியும் வாயுக்களின் கனஅளவுகள் எளிய விகிதத்தில் இருக்கும், மேலும் தயாரிப்பும் வாயு நிலையில் இருந்தால் அந்த விகிதம் தொடரும்.",
+   "probe_ta": "ஹைட்ரஜனும் குளோரினும் வினைபுரிந்து ஹைட்ரஜன் குளோரைடு வாயுவை உருவாக்கும்போது அவற்றின் கனஅளவு விகிதம் என்ன?",
+   "terms": [
+    "gaseous volumes"
+   ],
+   "evidence": "together, the volumes of the reacting gases bear a simple ratio, and the ratio is extended to the product when the product is also in gaseous state, provided all the",
+   "chunk_id": "en-c9-11.7-05",
+   "page": 134,
+   "evidence_score": 78.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Compound",
+   "ta": "கலவை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-11.7-i1",
+   "ta": "கார்பனும் ஆக்ஸிஜனும் இணைந்து இரண்டு வெவ்வேறு சேர்மங்களை உருவாக்கினால், அவற்றின் நிறை விகிதம் என்னவாக இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-11.7-i2",
+   "ta": "ஹைட்ரஜனும் ஆக்ஸிஜனும் கார்பனுடன் தனித்தனியாக இணையும்போது அவற்றின் நிறை விகிதம் என்ன?"
+  },
+  {
+   "idea_id": "c9-11.7-i3",
+   "ta": "ஹைட்ரஜனும் குளோரினும் வினைபுரிந்து ஹைட்ரஜன் குளோரைடு வாயுவை உருவாக்கும்போது அவற்றின் கனஅளவு விகிதம் என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-11.6",
+   "reason": "Builds on the concepts of atomic number and mass number to classify atoms in chemical combinations.",
+   "evidence": "These generalisations are known as laws of chemical combination.",
+   "chunk_id": "en-c9-11.7-01",
+   "evidence_score": 62.1,
+   "title_en": "Isotopes, Isobars and",
+   "class": 9,
+   "term": null,
+   "chapter": 11
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-11.7-01",
+   "en-c9-11.7-02",
+   "en-c9-11.7-03",
+   "en-c9-11.7-04",
+   "en-c9-11.7-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:13+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f46aa7a097f3f0ad4fa3",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-11.3",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

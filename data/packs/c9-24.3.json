@@ -1,0 +1,136 @@
+{
+ "id": "c9-24.3",
+ "section_id": "c9-24.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 24,
+ "chapter_title": "Environmental Science",
+ "section_no": "24.3",
+ "title_en": "Adaptations of Animals",
+ "title_ta": "விலங்குகளின் தகவமைப்புகள்",
+ "page": 295,
+ "pages": [
+  295,
+  296
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-24.3-i1",
+   "en": "Animals can adapt themselves according to their habitat, developing special features or behaviour patterns to escape from extreme conditions of temperature and light.",
+   "ta": "விலங்குகள் தங்கள் வாழ்விடத்திற்கு ஏற்ப தங்களை தகவமைத்துக் கொள்ள முடியும், வெப்பநிலை மற்றும் ஒளியின் தீவிர நிலைமைகளில் இருந்து தப்பிக்க சிறப்பு அம்சங்கள் அல்லது நடத்தை முறைகளை உருவாக்குகின்றன.",
+   "probe_ta": "விலங்குகள் கடுமையான வெப்பம் மற்றும் ஒளியை எப்படி சமாளிக்கின்றன?",
+   "terms": [
+    "adaptations"
+   ],
+   "evidence": "Animals can adapt themselves according to their habitat.",
+   "chunk_id": "en-c9-24.3-01",
+   "page": 295,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-24.3-i2",
+   "en": "Bats are active at night to conserve energy, use echolocation with high-frequency ultrasonic sounds to locate prey, and undergo hibernation where their internal temperature drops and metabolic rate lowers during winter rest.",
+   "ta": "பறவைகள் இரவில் சுறுசுறுப்பாக செயல்பட்டு ஆற்றலைச் சேமிக்கின்றன, இரையைக் கண்டுபிடிக்க உயர் அதிர்வெண் அல்ட்ராசோனிக் ஒலிகளைப் பயன்படுத்தி எதிகராளியிடம் முறையைப் பயன்படுத்துகின்றன, மேலும் குளிர்காலத்தில் ஓய்வெடுக்கும் போது அவற்றின் உள் வெப்பநிலை குறைந்து வளர்சிதை மாற்ற விகிதம் குறையும் குளிர்கால உறக்க நிலைக்குச் செல்கின்றன.",
+   "probe_ta": "பறவைகள் இரவில் ஏன் சுறுசுறுப்பாக இருக்கின்றன?",
+   "terms": [
+    "echolocation",
+    "hibernation"
+   ],
+   "evidence": "Bats are active at night.",
+   "chunk_id": "en-c9-24.3-01",
+   "page": 295,
+   "evidence_score": 98.0
+  },
+  {
+   "id": "c9-24.3-i3",
+   "en": "Earthworms have a cylindrical, elongated, segmented body with mucus-covered skin for easy soil penetration, flexible muscles for movement, setae on the lower surface segments for anchoring in burrows, and they undergo aestivation by moving deeper into the soil and lowering metabolic rate to reduce water loss when soil is too hot or dry.",
+   "ta": "பிரித்துண்ணிகள் உருளை வடிவ, நீளமான, பிரிக்கப்பட்ட உடலைக் கொண்டுள்ளன, மண்ணில் எளிதாக ஊடுருவ சளி மூடிய தோல், நகர்வுக்கு நெகிழ்வான தசைகள், மண்ணடி வளைவுகளில் பிடிமானத்திற்கு கீழ் மேற்பரப்புப் பிரிவுகளில் செட்டைகள், மேலும் மண் மிகவும் சூடான அல்லது வறண்டதாக இருக்கும்போது மண்ணுக்குள் ஆழமாகச் சென்று வளர்சிதை மாற்ற விகிதத்தைக் குறைத்து நீர் இழப்பைக் குறைக்க க்காழட்கால உறக்க நிலைக்குச் செல்கின்றன.",
+   "probe_ta": "பிரித்துண்ணிகள் அதிக வெப்பத்தில் எப்படி உயிர்வாழ்கின்றன?",
+   "terms": [
+    "aestivation"
+   ],
+   "evidence": "Earthworm moves deeper into the soil.",
+   "chunk_id": "en-c9-24.3-02",
+   "page": 295,
+   "evidence_score": 75.7
+  },
+  {
+   "id": "c9-24.3-i4",
+   "en": "Earthworms are sensitive to light, have no eyes but sense light through photoreceptors in their skin, react negatively to bright light, and remain in their burrows during the day to avoid light.",
+   "ta": "பிரித்துண்ணிகள் ஒளிக்கு உணர்திறன் கொண்டவை, கண்கள் இல்லை ஆனால் தோலில் உள்ள ஒளி உணர்திறன் செல்கள் மூலம் ஒளியை உணரக்கூடியவை, பிரகாசமான ஒளிக்கு எதிர்மறையாக செயல்படுகின்றன, மேலும் பகலில் ஒளியைத் தவிர்க்க வளைவுகளில் இருக்கின்றன.",
+   "probe_ta": "பிரித்துண்ணிகளுக்கு கண்கள் இல்லாவிட்டாலும் ஒளியை எப்படி உணர்கின்றன?",
+   "terms": [
+    "photoreceptors"
+   ],
+   "evidence": "Earthworms are sensitive to light.",
+   "chunk_id": "en-c9-24.3-03",
+   "page": 296,
+   "evidence_score": 98.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Echolocation",
+   "ta": "எதிகராளியிடம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Hibernation",
+   "ta": "குளிர்கால உறக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Aestivation",
+   "ta": "க்காழட்கால உறக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-24.3-i1",
+   "ta": "விலங்குகள் கடுமையான வெப்பம் மற்றும் ஒளியை எப்படி சமாளிக்கின்றன?"
+  },
+  {
+   "idea_id": "c9-24.3-i2",
+   "ta": "பறவைகள் இரவில் ஏன் சுறுசுறுப்பாக இருக்கின்றன?"
+  },
+  {
+   "idea_id": "c9-24.3-i3",
+   "ta": "பிரித்துண்ணிகள் அதிக வெப்பத்தில் எப்படி உயிர்வாழ்கின்றன?"
+  },
+  {
+   "idea_id": "c9-24.3-i4",
+   "ta": "பிரித்துண்ணிகளுக்கு கண்கள் இல்லாவிட்டாலும் ஒளியை எப்படி உணர்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-24.3-01",
+   "en-c9-24.3-02",
+   "en-c9-24.3-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6fe7f70a4e24dd296c44",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-24.0",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

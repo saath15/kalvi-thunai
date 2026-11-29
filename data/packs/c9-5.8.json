@@ -1,0 +1,126 @@
+{
+ "id": "c9-5.8",
+ "section_id": "c9-5.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.8",
+ "title_en": "Electric generator",
+ "title_ta": "மின்னாக்கி",
+ "page": 60,
+ "pages": [
+  60
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.8-i1",
+   "en": "An alternating current (AC) generator consists of a rotating rectangular coil called an armature placed between the poles of a permanent magnet, with its ends connected to slip rings.",
+   "ta": "மாறுநிலை மின்னோட்ட (AC) மின்னாக்கியில், நிரந்தர காந்தத்தின் துருவங்களுக்கு இடையே சுழலும் செவ்வக சுருள் (armature) உள்ளது, அதன் முனைகள் நழுவும் வளையங்களுடன் (slip rings) இணைக்கப்பட்டுள்ளன.",
+   "probe_ta": "மின்னாக்கியின் சுருள் எப்படி சுழன்று மின்னோட்டத்தை உருவாக்குகிறது?",
+   "terms": [
+    "AC generator",
+    "armature",
+    "slip rings"
+   ],
+   "evidence": "An alternating current (AC) generator, as shown in Figure 5.18, consists of a rotating rectangular coil ABCD called armature placed between the two poles of a permanent magnet.",
+   "chunk_id": "en-c9-5.8-01",
+   "page": 60,
+   "evidence_score": 87.8
+  },
+  {
+   "id": "c9-5.8-i2",
+   "en": "When the coil rotates, the magnetic flux linked with it changes, which leads to the generation of induced current.",
+   "ta": "சுருள் சுழலும்போது, அதனுடன் இணைக்கப்பட்ட காந்தப் பாயம் மாறுகிறது, இதனால் தூண்டப்பட்ட மின்னோட்டம் உருவாகிறது.",
+   "probe_ta": "சுருள் சுழல்வதால் காந்தப் பாயம் எப்படி மாறுகிறது?",
+   "terms": [
+    "magnetic flux",
+    "induced current"
+   ],
+   "evidence": "This change in magnetic flux will lead to generation of induced current.",
+   "chunk_id": "en-c9-5.8-01",
+   "page": 60,
+   "evidence_score": 76.5
+  },
+  {
+   "id": "c9-5.8-i3",
+   "en": "To obtain a direct current (DC), a split ring type commutator must be used so that one brush is always in contact with the arm moving up while the other contacts the arm moving down, producing a unidirectional current.",
+   "ta": "நேர்நிலை மின்னோட்டத்தை (DC) பெற, பிரித்த வளைய கம்யூட்டேட்டர் பயன்படுத்தப்பட வேண்டும், இதனால் ஒரு பிரஷ் மேல்நோக்கி நகரும் பகுதியுடனும் மற்றொன்று கீழ்நோக்கி நகரும் பகுதியுடனும் தொடர்பில் இருந்து ஒரு திசை மின்னோட்டத்தை உருவாக்குகிறது.",
+   "probe_ta": "DC மின்னோட்டத்தை உருவாக்க கம்யூட்டேட்டர் எப்படி உதவுகிறது?",
+   "terms": [
+    "DC generator",
+    "commutator",
+    "unidirectional current"
+   ],
+   "evidence": "To get a direct current (DC), a split ring type commutator must be used.",
+   "chunk_id": "en-c9-5.8-02",
+   "page": 60,
+   "evidence_score": 93.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "AC generator",
+   "ta": "மாறுநிலை மின்னோட்ட மின்னாக்கி",
+   "source": "llm"
+  },
+  {
+   "en": "DC generator",
+   "ta": "நேர்நிலை மின்னோட்ட மின்னாக்கி",
+   "source": "llm"
+  },
+  {
+   "en": "slip rings",
+   "ta": "நழுவும் வளையங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.8-i1",
+   "ta": "மின்னாக்கியின் சுருள் எப்படி சுழன்று மின்னோட்டத்தை உருவாக்குகிறது?"
+  },
+  {
+   "idea_id": "c9-5.8-i2",
+   "ta": "சுருள் சுழல்வதால் காந்தப் பாயம் எப்படி மாறுகிறது?"
+  },
+  {
+   "idea_id": "c9-5.8-i3",
+   "ta": "DC மின்னோட்டத்தை உருவாக்க கம்யூட்டேட்டர் எப்படி உதவுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.8-01",
+   "en-c9-5.8-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "8d93165d806b9a0cfe4c",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-5.7",
+    "reason": "no sentence of this section supports the link (best 49 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-5.6",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

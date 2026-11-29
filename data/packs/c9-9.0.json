@@ -1,0 +1,104 @@
+{
+ "id": "c9-9.0",
+ "section_id": "c9-9.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Universe",
+ "section_no": "9.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 102,
+ "pages": [
+  102
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-9.0-i1",
+   "en": "Before astronomical instruments, people believed Earth was the center of space, a view known as the geocentric model held by Ptolemy and Aryabhatta.",
+   "ta": "வானியல் கருவிகள் கண்டுபிடிக்கப்படுவதற்கு முன்பு, பூமியை பிரபஞ்சத்தின் மையமாக மக்கள் நினைத்தார்கள், இது ஜியோசென்ட்ரிக் மாடல் என்று அழைக்கப்பட்டது, இதை Ptolemy மற்றும் Aryabhatta நம்பினார்கள்.",
+   "probe_ta": "ஆனா Ptolemy மற்றும் Aryabhatta பூமியை மையமா ஏன் நினைச்சாங்க?",
+   "terms": [
+    "geocentric model"
+   ],
+   "evidence": "In the earlier days, before the invention of astronomical instruments, people thought that Earth is the centre of all the objects in the space.",
+   "chunk_id": "en-c9-9.0-01",
+   "page": 102,
+   "evidence_score": 60.6
+  },
+  {
+   "id": "c9-9.0-i2",
+   "en": "Copernicus later proposed the heliocentric model with the Sun at the center of the solar system.",
+   "ta": "Copernicus பிறகு சூரியனை மையமாக வைத்து ஹெலியோசென்ட்ரிக் மாடலை முன்மொழிந்தார்.",
+   "probe_ta": "ஹெலியோசென்ட்ரிக் மாடல்ல சூரியன் எங்க இருக்கு?",
+   "terms": [
+    "heliocentric model"
+   ],
+   "evidence": "Later Polish astronomer Nicolaus Copernicus proposed the heliocentric model (helios = Sun), with Sun at the centre of the solar system.",
+   "chunk_id": "en-c9-9.0-01",
+   "page": 102,
+   "evidence_score": 82.3
+  },
+  {
+   "id": "c9-9.0-i3",
+   "en": "The invention of the telescope in the Netherlands in 1608 created a revolution in astronomy.",
+   "ta": "1608-ல நெதர்லாந்துல டெலஸ்கோப் கண்டுபிடிக்கப்பட்டது, இது வானியல்ல ஒரு புரட்சியை உருவாக்கியது.",
+   "probe_ta": "டெலஸ்கோப் கண்டுபிடிக்கப்பட்ட பிறகு வானியல்ல என்ன மாற்றம் வந்துச்சு?",
+   "terms": [
+    "telescope"
+   ],
+   "evidence": "Invention of the telescope in the Netherlands, in 1608, created a revolution in astronomy.",
+   "chunk_id": "en-c9-9.0-01",
+   "page": 102,
+   "evidence_score": 98.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "geocentric model",
+   "ta": "ஜியோசென்ட்ரிக் மாடல்",
+   "source": "llm"
+  },
+  {
+   "en": "heliocentric model",
+   "ta": "ஹெலியோசென்ட்ரிக் மாடல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-9.0-i1",
+   "ta": "ஆனா Ptolemy மற்றும் Aryabhatta பூமியை மையமா ஏன் நினைச்சாங்க?"
+  },
+  {
+   "idea_id": "c9-9.0-i2",
+   "ta": "ஹெலியோசென்ட்ரிக் மாடல்ல சூரியன் எங்க இருக்கு?"
+  },
+  {
+   "idea_id": "c9-9.0-i3",
+   "ta": "டெலஸ்கோப் கண்டுபிடிக்கப்பட்ட பிறகு வானியல்ல என்ன மாற்றம் வந்துச்சு?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-9.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a126245bae0ed15dac73",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "id": "c8-20.7",
+ "section_id": "c8-20.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.7",
+ "title_en": "Nutritional needs of Adolescents",
+ "title_ta": "வளரிளம் பருவத்தினரின்",
+ "page": 239,
+ "pages": [
+  239
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.7-i1",
+   "en": "Adolescence is a stage of rapid growth and development requiring a diet with proper calories and nutrients for proper growth and physical activity.",
+   "ta": "வளரிளம் பருவம் வேகமான வளர்ச்சியும் மேம்பாடும் கொண்ட கட்டம், அதனால் சரியான வளர்ச்சிக்கும் உடல் செயல்பாட்டுக்கும் சரியான கலோரிகளும் ஊட்டச்சத்துக்களும் தேவை.",
+   "probe_ta": "இந்த பருவத்துல உடம்பு வேகமா வளருது, அப்போ என்ன சாப்பாடு சாப்பிடணும்?",
+   "terms": [
+    "adolescence",
+    "nutrients"
+   ],
+   "evidence": "Adolescence is a stage of rapid growth and development.",
+   "chunk_id": "en-c8-20.7-01",
+   "page": 239,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-20.7-i2",
+   "en": "A balanced diet includes proteins, carbohydrates, fats and vitamins in requisite proportions.",
+   "ta": "சரிவிகித உணவுல புரதங்கள், கார்போஹைட்ரேட்டுகள், கொழுப்புகள் மற்றும் வைட்டமின்கள் சரியான விகிதத்துல இருக்கணும்.",
+   "probe_ta": "சரிவிகித உணவுல என்னென்ன பகுதிப்பொ ருட்கள் இருக்கணும்?",
+   "terms": [
+    "balanced diet",
+    "proportions"
+   ],
+   "evidence": "Balanced diet includes proteins, carbohydrates, fats and vitamins in requisite proportions.",
+   "chunk_id": "en-c8-20.7-01",
+   "page": 239,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.7-i3",
+   "en": "The body needs calcium, phosphorus and iron because there is an increase in skeletal mass and blood volume during adolescence.",
+   "ta": "வளரிளம் பருவத்துல எலும்பு நிறை மற்றும் இரத்த அளவு அதிகரிப்பதால் உடலுக்கு கால்சியம், பாஸ்பரஸ் மற்றும் இரும்பு தேவைப்படுது.",
+   "probe_ta": "எலும்பு நிறை அதிகமாறதால எந்தெந்த சத்துக்கள் தேவைப்படுது?",
+   "terms": [
+    "skeletal mass",
+    "blood volume"
+   ],
+   "evidence": "Since there is an increase in skeletal mass and blood volume during adolescence, the body needs calcium, phosphorus and iron.",
+   "chunk_id": "en-c8-20.7-01",
+   "page": 239,
+   "evidence_score": 76.2
+  },
+  {
+   "id": "c8-20.7-i4",
+   "en": "Iron builds blood and prevents anemia, with iron-rich foods including green leafy vegetables, jaggery, meat, dates, fish, chicken, citrus, Indian gooseberry and whole pulses.",
+   "ta": "இரும்பு ரத்தத்தை உருவாக்குது மற்றும் ரத்த சோகையைத் தடுக்கிறது, இதற்கான உணவுகள்ல கீரை, வெல்லம், இறைச்சி, பேரீச்சம் பழம், மீன், கோழி, சிட்ரஸ், நெல்லி மற்றும் முழு பருப்புகள் அடங்கும்.",
+   "probe_ta": "இரும்பு குறைபாடு இருந்தா என்ன நோய் வரும்?",
+   "terms": [
+    "anemia",
+    "iron"
+   ],
+   "evidence": "Iron builds blood, and iron-rich foods such as green leafy vegetables, jaggery, meat, dates, fish, chicken, citrus, Indian gooseberry (Nelli) and whole pulses are good for adolescents.",
+   "chunk_id": "en-c8-20.7-03",
+   "page": 239,
+   "evidence_score": 86.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "balanced diet",
+   "ta": "சரிவிகித உணவு",
+   "source": "glossary"
+  },
+  {
+   "en": "osteoporosis",
+   "ta": "எலும்பு மென் மையாதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "deficiency",
+   "ta": "குறைபாட்டு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.7-i1",
+   "ta": "இந்த பருவத்துல உடம்பு வேகமா வளருது, அப்போ என்ன சாப்பாடு சாப்பிடணும்?"
+  },
+  {
+   "idea_id": "c8-20.7-i2",
+   "ta": "சரிவிகித உணவுல என்னென்ன பகுதிப்பொ ருட்கள் இருக்கணும்?"
+  },
+  {
+   "idea_id": "c8-20.7-i3",
+   "ta": "எலும்பு நிறை அதிகமாறதால எந்தெந்த சத்துக்கள் தேவைப்படுது?"
+  },
+  {
+   "idea_id": "c8-20.7-i4",
+   "ta": "இரும்பு குறைபாடு இருந்தா என்ன நோய் வரும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-6.1",
+   "reason": "This section builds on the earlier understanding of food components to discuss balanced diet proportions.",
+   "evidence": "Balanced diet includes proteins, carbohydrates, fats and vitamins in requisite proportions.",
+   "chunk_id": "en-c8-20.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Components of Food",
+   "class": 6,
+   "term": 1,
+   "chapter": 6
+  },
+  {
+   "section_id": "c6-t1-6.2",
+   "reason": "This section builds on the earlier understanding of health and nutrients to discuss nutritional deficiencies.",
+   "evidence": "The nutritional deficiencies during this period not only retard the physical growth, but also impair the intellectual development and may also delay sexual maturation.",
+   "chunk_id": "en-c8-20.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Health and Nutrients",
+   "class": 6,
+   "term": 1,
+   "chapter": 6
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-20-q10",
+   "text": "___________ intake needs to be increased to prevent osteoporosis in later life.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 10,
+   "options": [
+    "Potassium",
+    "Phosphorus",
+    "Iron",
+    "Calcium"
+   ]
+  },
+  {
+   "id": "c8-20-q17",
+   "text": "_____________ includes protein, carbohydrates, fats and vitamins in requisite proportion.",
+   "part": "Fill in the blanks.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 2,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-20-q18",
+   "text": "____________ helps to prevent thyroid gland related diseases.",
+   "part": "Fill in the blanks.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 2,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-20-q19",
+   "text": "Iron deficiency leads to ____________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 2,
+   "q_no": 9,
+   "options": []
+  },
+  {
+   "id": "c8-20-q37",
+   "text": "Explain the nutritional needs of adolescence in brief.",
+   "part": "Answer in detail.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-20.7-01",
+   "en-c8-20.7-02",
+   "en-c8-20.7-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "fdac1e52aae42f627520",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

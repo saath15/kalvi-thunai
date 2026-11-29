@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7fbf2">
+  <meta name="color-scheme" content="light">
+  <title>Kalvi Thunai</title>
+  <!-- Fonts load at run time; if the CDN is blocked the system fallback stack is used. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700&family=Noto+Sans+Tamil:wght@400;600&display=swap">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- Material icon paths (Apache 2.0), inline so nothing is downloaded. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7z"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M7 7h10v10H7z"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></symbol>
+    <symbol id="i-insights" viewBox="0 0 24 24"><path d="M21 8c-1.45 0-2.26 1.44-1.93 2.51l-3.55 3.56c-.3-.09-.74-.09-1.04 0l-2.55-2.55C12.27 10.45 11.46 9 10 9c-1.45 0-2.27 1.44-1.93 2.52l-4.56 4.55C2.44 15.74 1 16.55 1 18c0 1.1.9 2 2 2 1.45 0 2.26-1.44 1.93-2.51l4.55-4.56c.3.09.74.09 1.04 0l2.55 2.55C12.73 16.55 13.54 18 15 18c1.45 0 2.27-1.44 1.93-2.52l3.56-3.55c1.07.33 2.51-.48 2.51-1.93 0-1.1-.9-2-2-2z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.48.48 0 0 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></symbol>
+    <symbol id="i-eco" viewBox="0 0 24 24"><path d="M6.05 8.05a7 7 0 0 0-.02 9.88c1.47-3.4 4.09-6.24 7.36-7.93A15.95 15.95 0 0 0 8 19.32c2.6 1.23 5.8.78 7.95-1.37C19.43 14.47 20 4 20 4S9.53 4.57 6.05 8.05z"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M19.48 12.35c-1.57-4.08-7.16-4.3-5.81-10.23.1-.44-.37-.78-.75-.55C9.29 3.71 6.68 8 8.87 13.62c.18.46-.36.89-.75.59-1.81-1.37-2-3.34-1.84-4.75.06-.52-.62-.77-.91-.34C4.69 10.16 4 11.84 4 14.37c.38 5.6 5.11 7.32 6.81 7.54 2.43.31 5.06-.14 6.95-1.87 2.08-1.93 2.84-5.01 1.72-7.69zm-9.28 5.03c1.44-.35 2.18-1.39 2.38-2.31.33-1.43-.96-2.83-.09-5.09.33 1.87 3.27 3.04 3.27 5.08.08 2.53-2.66 4.7-5.56 2.32z"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M23 5.5V20c0 2.2-1.8 4-4 4h-7.3c-1.08 0-2.1-.43-2.85-1.19L1 14.83s1.26-1.23 1.3-1.25c.22-.19.49-.29.79-.29.22 0 .42.06.6.16.04.01 4.31 2.46 4.31 2.46V4c0-.83.67-1.5 1.5-1.5S11 3.17 11 4v7h1V1.5c0-.83.67-1.5 1.5-1.5S15 .67 15 1.5V11h1V2.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5V11h1V5.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path d="M12.65 10A5.99 5.99 0 0 0 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6a5.99 5.99 0 0 0 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M22 11V3h-7v3H9V3H2v8h7V8h2v10h4v3h7v-8h-7v3h-2V8h2v3z"/></symbol>
+  </svg>
+
+  <header class="topbar"><div class="topbar-in wrap">
+    <button class="iconbtn tb-menu" id="menu-btn" type="button" aria-label="Open menu"><svg class="ic"><use href="#i-menu"/></svg></button>
+    <div class="tb-title"><h1>Kalvi Thunai</h1><span class="ta">கல்வித் துணை</span></div>
+    <div class="streak" id="streak" title="Days in a row you practised on this phone">
+      <svg class="ic sm"><use href="#i-fire"/></svg><span id="streak-days">0</span>
+    </div>
+    <div class="me" aria-hidden="true"><svg class="ic"><use href="#i-person"/></svg></div>
+  </div></header>
+
+  <nav class="rail" aria-label="Main">
+    <button class="nb" type="button" data-v="learn" aria-current="page"><span class="pill"><svg class="ic"><use href="#i-school"/></svg></span>Learn</button>
+    <button class="nb" type="button" data-v="doubt"><span class="pill"><svg class="ic"><use href="#i-help"/></svg></span>Doubt</button>
+    <button class="nb" type="button" data-v="report"><span class="pill"><svg class="ic"><use href="#i-insights"/></svg></span>Reports</button>
+    <button class="nb" type="button" data-v="settings"><span class="pill"><svg class="ic"><use href="#i-settings"/></svg></span>Settings</button>
+  </nav>
+
+  <main class="main wrap">
+    <!-- LEARN -->
+    <section class="view" id="v-learn" data-state="idle" aria-label="Learn">
+      <div class="hello"><h2 class="ta">வணக்கம்!</h2><p id="hello-sub">Tap the mic and say the topic you want help with.</p></div>
+      <div id="banner" class="card warm banner" role="status" hidden></div>
+      <div class="home-grid">
+        <div class="orb-panel">
+          <div id="orb" class="orb-wrap" data-state="idle" role="img" aria-label="Ready">
+            <div class="ring"></div><div class="ring r2"></div><div class="orb"></div>
+          </div>
+          <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <p id="orb-label" class="state">Ready</p>
+          <div id="captions" class="caption" aria-live="polite">
+            <small id="who"><svg class="ic xs"><use href="#i-eco"/></svg><span>Kalvi Thunai</span></small>
+            <p class="line hint" id="line">Tap the mic and say the topic you want help with.</p>
+            <p class="line partial" id="partial" hidden></p>
+            <div class="progress" aria-hidden="true"></div>
+          </div>
+          <button class="interrupt" id="interrupt" type="button" hidden><svg class="ic"><use href="#i-hand"/></svg>Interrupt</button>
+        </div>
+        <div class="side-col">
+          <button id="map-open" class="card green map-card" type="button" hidden>
+            <span class="tile g1"><svg class="ic"><use href="#i-map"/></svg></span>
+            <span><b>Your idea map</b><small>Leaves turn green as you teach</small></span>
+          </button>
+          <div class="sec"><h2>Lessons</h2><span id="topics-meta"></span></div>
+          <div id="topic-cards" class="chips" role="list"></div>
+          <p id="topics-empty" class="empty" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Not built yet: honest empty states, no sample content. -->
+    <section class="view soon" id="v-doubt" hidden aria-label="Doubt">
+      <span class="tile big g2"><svg class="ic"><use href="#i-help"/></svg></span>
+      <h2>Ask a doubt</h2><p>Coming soon. Answers will come from your textbook, with the page.</p>
+    </section>
+    <section class="view soon" id="v-report" hidden aria-label="Reports">
+      <span class="tile big g1"><svg class="ic"><use href="#i-insights"/></svg></span>
+      <h2>Reports</h2><p>Coming soon. Your week fills in here after you teach a few topics.</p>
+    </section>
+    <section class="view" id="v-settings" hidden aria-label="Settings">
+      <div class="hello"><h2>Settings</h2><p>This phone</p></div>
+      <div class="set">
+        <label class="set-row switch-row">
+          <svg class="ic"><use href="#i-key"/></svg>
+          <span class="t"><b>Demo mode</b><span>Replays recorded audio, no keys needed</span></span>
+          <input id="demo-toggle" type="checkbox" role="switch">
+          <span class="switch" aria-hidden="true"></span>
+        </label>
+        <div class="set-row"><svg class="ic"><use href="#i-hand"/></svg>
+          <span class="t"><b>Interrupt by speaking</b><span>Start talking any time to stop the voice</span></span>
+          <span class="on-label">On</span>
+        </div>
+        <div class="set-row"><svg class="ic"><use href="#i-mic"/></svg>
+          <span class="t"><b>Voice detection</b><span id="vad-mode">Starts with the first Talk tap</span></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottombar" aria-label="Main">
+    <button class="nb" type="button" data-v="learn" aria-current="page"><span class="pill"><svg class="ic"><use href="#i-school"/></svg></span>Learn</button>
+    <button class="nb" type="button" data-v="doubt"><span class="pill"><svg class="ic"><use href="#i-help"/></svg></span>Doubt</button>
+    <button id="talk" class="micfab" type="button" aria-label="Talk"><svg class="ic" id="talk-icon"><use href="#i-mic"/></svg></button>
+    <button class="nb" type="button" data-v="report"><span class="pill"><svg class="ic"><use href="#i-insights"/></svg></span>Reports</button>
+    <button class="nb" type="button" data-v="settings"><span class="pill"><svg class="ic"><use href="#i-settings"/></svg></span>Settings</button>
+  </nav>
+  <div class="saychip" id="talk-text">பேசு · Tap to talk</div>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-label="Menu" inert>
+    <div class="dhead"><div class="me big"><svg class="ic"><use href="#i-person"/></svg></div><div><b>Kalvi Thunai</b><span class="ta">கல்வித் துணை</span></div></div>
+    <button class="ditem" type="button" data-v="learn" aria-current="page"><svg class="ic"><use href="#i-school"/></svg>Learn</button>
+    <button class="ditem" type="button" data-v="doubt"><svg class="ic"><use href="#i-help"/></svg>Ask a doubt</button>
+    <button class="ditem" type="button" data-v="report"><svg class="ic"><use href="#i-insights"/></svg>Reports</button>
+    <div class="dsep"></div>
+    <button class="ditem" type="button" data-v="settings"><svg class="ic"><use href="#i-settings"/></svg>Settings</button>
+  </aside>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" aria-hidden="true" inert>
+    <div class="handle"></div>
+    <div id="sheet-body"></div>
+  </div>
+  <div class="snack" id="snack" role="status" aria-live="polite"></div>
+  <div class="burst" id="burst" aria-hidden="true"></div>
+
+  <script src="/static/voice.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

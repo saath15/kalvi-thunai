@@ -1,0 +1,104 @@
+{
+ "id": "c6-t1-4.0",
+ "section_id": "c6-t1-4.0",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "The World of Plants",
+ "section_no": "4.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 56,
+ "pages": [
+  56
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-4.0-i1",
+   "en": "Vegetables can come from different parts of a plant, such as stems, roots, and flowers, and some leaves like curry leaves and coriander are used in cooking to add medicinal value and aroma.",
+   "ta": "காய்கறிகள் செடியின் வெவ்வேறு பகுதிகளான தண்டு, வேர் மற்றும் பூக்களிலிருந்து கிடைக்கின்றன; கீரை போன்ற இலைகள் சமையலில் மருத்துவ மதிப்பு மற்றும் வாசனையை சேர்க்கப் பயன்படுகின்றன.",
+   "probe_ta": "ஆனா எல்லா காய்கறிகளும் மண்ணுக்கு அடியிலதான் வளருமா?",
+   "terms": [
+    "vegetables",
+    "stems",
+    "roots",
+    "flowers"
+   ],
+   "evidence": "Even some flowers are used for cooking\".",
+   "chunk_id": "en-c6-t1-4.0-01",
+   "page": 56,
+   "evidence_score": 65.0
+  },
+  {
+   "id": "c6-t1-4.0-i2",
+   "en": "Biology is the natural science that studies life and living organisms, including their structure and functions.",
+   "ta": "Biology என்பது உயிரினங்களின் அமைப்பு மற்றும் செயல்பாடுகளைப் படிக்கும் இயற்கை அறிவியல் ஆகும்.",
+   "probe_ta": "Biology-ல என்னென்ன விஷயங்களை படிப்பாங்க?",
+   "terms": [
+    "Biology",
+    "living organisms"
+   ],
+   "evidence": "Biology is a natural science concerned with the study of life and living organisms, including their structure and functions.",
+   "chunk_id": "en-c6-t1-4.0-01",
+   "page": 56,
+   "evidence_score": 82.9
+  },
+  {
+   "id": "c6-t1-4.0-i3",
+   "en": "Plants can prepare their own food, grow in size, and reproduce, and various parts of plants are used as food, medicine, wood, and shelter.",
+   "ta": "தாவரங்கள் தாமாகவே உணவை தயாரித்து, வளரவும் இனப்பெருக்கம் செய்யவும் செய்கின்றன; அவற்றின் பல்வேறு பகுதிகள் உணவு, மருந்து, மரம் மற்றும் தங்குமிடமாக பயன்படுகின்றன.",
+   "probe_ta": "செடிகள் எப்படி தங்களுக்குத் தேவையான உணவை தயாரிக்கின்றன?",
+   "terms": [
+    "reproduce",
+    "photosynthesis"
+   ],
+   "evidence": "Various parts of the plants are used as food, medicine, wood, and shelter.",
+   "chunk_id": "en-c6-t1-4.0-01",
+   "page": 56,
+   "evidence_score": 97.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "living organisms",
+   "ta": "உயிரினங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-4.0-i1",
+   "ta": "ஆனா எல்லா காய்கறிகளும் மண்ணுக்கு அடியிலதான் வளருமா?"
+  },
+  {
+   "idea_id": "c6-t1-4.0-i2",
+   "ta": "Biology-ல என்னென்ன விஷயங்களை படிப்பாங்க?"
+  },
+  {
+   "idea_id": "c6-t1-4.0-i3",
+   "ta": "செடிகள் எப்படி தங்களுக்குத் தேவையான உணவை தயாரிக்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-4.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a46df4e80a2671992f2a",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

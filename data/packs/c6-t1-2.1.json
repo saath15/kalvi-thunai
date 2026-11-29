@@ -1,0 +1,226 @@
+{
+ "id": "c6-t1-2.1",
+ "section_id": "c6-t1-2.1",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Motion",
+ "section_no": "2.1",
+ "title_en": "Motion and Rest",
+ "title_ta": "இயக்கமும் ஓய்வும்",
+ "page": 15,
+ "pages": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-2.1-i1",
+   "en": "An object is at rest when it stays in the same position with respect to its surroundings, and it is in motion when its position changes.",
+   "ta": "ஒரு பொருள் தன் சுற்றுப்புறத்தைப் பொறுத்து ஒரே இடத்தில் இருந்தால் அது ஓய்விலும், இடம் மாறினால் அது இயக்கத்திலும் உள்ளது.",
+   "probe_ta": "மேசையின் நடுவில் உள்ள புத்தகம் நகர்கிறதா அல்லது ஓய்வில் இருக்கிறதா?",
+   "terms": [
+    "rest",
+    "motion"
+   ],
+   "evidence": "He is at rest with respect to the boat.",
+   "chunk_id": "en-c6-t1-2.1-14",
+   "page": 17,
+   "evidence_score": 69.2
+  },
+  {
+   "id": "c6-t1-2.1-i2",
+   "en": "Motion is defined as a change in the position of an object with respect to time, and rest is when it remains stationary.",
+   "ta": "நேரத்தைப் பொறுத்து ஒரு பொருளின் நிலையில் ஏற்படும் மாற்றம் இயக்கமாகும்; நிலையாக இருந்தால் அது ஓய்வு.",
+   "probe_ta": "நேரம் மாறும்போது பொருளின் நிலை மாறினால் அதை என்னவென்று சொல்வோம்?",
+   "terms": [
+    "motion",
+    "rest"
+   ],
+   "evidence": "When there is a change in the position of an object with respect to time, then it is called motion.",
+   "chunk_id": "en-c6-t1-2.1-03",
+   "page": 16,
+   "evidence_score": 79.8
+  },
+  {
+   "id": "c6-t1-2.1-i3",
+   "en": "Rest and motion are relative because an object may appear stationary to one observer and moving to another depending on the reference objects.",
+   "ta": "ஓய்வு மற்றும் இயக்கம் ஆகியவை சார்புடையவை; ஒரு பொருளைப் பார்க்கும்வரின் நிலையைப் பொறுத்து அது நகர்வதாகவும் ஓய்விலும் தோன்றலாம்.",
+   "probe_ta": "பஸ்ஸில் இருக்கும்போது மரங்கள் நகர்வது போல ஏன் தெரிகிறது?",
+   "terms": [
+    "relative",
+    "rest",
+    "motion"
+   ],
+   "evidence": "This implies that rest and motion are relative.",
+   "chunk_id": "en-c6-t1-2.1-16",
+   "page": 17,
+   "evidence_score": 74.7
+  },
+  {
+   "id": "c6-t1-2.1-i4",
+   "en": "Forces are push or pull actions performed by animate or inanimate agencies, and they are classified as contact or non-contact forces.",
+   "ta": "விசைகள் என்பவை உயிருள்ள அல்லது உயிரற்ற காரணிகளால் செய்யப்படும் தள்ளுதல் அல்லது இழுத்தல் ஆகும்; இவை தொடு விசைகள் மற்றும் தொடா விசைகள் என இருவகைப்படும்.",
+   "probe_ta": "காற்று வீசும்போது கொடி பறப்பது தொடு விசையா அல்லது தொடா விசையா?",
+   "terms": [
+    "contact forces",
+    "non-contact forces",
+    "agency"
+   ],
+   "evidence": "Forces can be classified into two major types; contact and non-contact forces.",
+   "chunk_id": "en-c6-t1-2.1-22",
+   "page": 18,
+   "evidence_score": 72.9
+  },
+  {
+   "id": "c6-t1-2.1-i5",
+   "en": "Applying a force to an object can change its state from rest to motion or vice versa, change its speed or direction, or change its shape.",
+   "ta": "ஒரு பொருளின் மீது விசை செலுத்தும்போது அது ஓய்விலிருந்து இயக்கத்திற்கு மாறலாம், அதன் வேகம் அல்லது திசை மாறலாம், அல்லது அதன் வடிவம் சுருங்கவோ விரிவடையவோ செய்யலாம்.",
+   "probe_ta": "பந்தை அடிக்கும்போது அதன் திசை மட்டும் மாறுகிறதா அல்லது வேகமும் மாறுகிறதா?",
+   "terms": [
+    "force",
+    "speed",
+    "direction"
+   ],
+   "evidence": "Either change the speed or direction or both of the body.",
+   "chunk_id": "en-c6-t1-2.1-23",
+   "page": 19,
+   "evidence_score": 70.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "rest",
+   "ta": "ஓய்வு",
+   "source": "glossary"
+  },
+  {
+   "en": "motion",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "contact forces",
+   "ta": "தொடு விசைகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "non-contact forces",
+   "ta": "தொடா விசைகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "force",
+   "ta": "விசை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-2.1-i1",
+   "ta": "மேசையின் நடுவில் உள்ள புத்தகம் நகர்கிறதா அல்லது ஓய்வில் இருக்கிறதா?"
+  },
+  {
+   "idea_id": "c6-t1-2.1-i2",
+   "ta": "நேரம் மாறும்போது பொருளின் நிலை மாறினால் அதை என்னவென்று சொல்வோம்?"
+  },
+  {
+   "idea_id": "c6-t1-2.1-i3",
+   "ta": "பஸ்ஸில் இருக்கும்போது மரங்கள் நகர்வது போல ஏன் தெரிகிறது?"
+  },
+  {
+   "idea_id": "c6-t1-2.1-i4",
+   "ta": "காற்று வீசும்போது கொடி பறப்பது தொடு விசையா அல்லது தொடா விசையா?"
+  },
+  {
+   "idea_id": "c6-t1-2.1-i5",
+   "ta": "பந்தை அடிக்கும்போது அதன் திசை மட்டும் மாறுகிறதா அல்லது வேகமும் மாறுகிறதா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-2-q06",
+   "text": "Gravitational force is a force.",
+   "part": "Fill in the blanks.",
+   "printed_page": 31
+  },
+  {
+   "id": "c6-t1-2-q17",
+   "text": "The force which acts on an object without physical contact.",
+   "part": "\u0007Answer in a word or two.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q18",
+   "text": "A change in the position of an object with time.",
+   "part": "\u0007Answer in a word or two.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q22",
+   "text": "Define force.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 32
+  },
+  {
+   "id": "c6-t1-2-q24",
+   "text": "If you are sitting in a moving car, will you be at rest or motion with respect your friend sitting next to you?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 32
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-2.1-01",
+   "en-c6-t1-2.1-02",
+   "en-c6-t1-2.1-03",
+   "en-c6-t1-2.1-04",
+   "en-c6-t1-2.1-05",
+   "en-c6-t1-2.1-06",
+   "en-c6-t1-2.1-07",
+   "en-c6-t1-2.1-08",
+   "en-c6-t1-2.1-09",
+   "en-c6-t1-2.1-10",
+   "en-c6-t1-2.1-11",
+   "en-c6-t1-2.1-12",
+   "en-c6-t1-2.1-13",
+   "en-c6-t1-2.1-14",
+   "en-c6-t1-2.1-15",
+   "en-c6-t1-2.1-16",
+   "en-c6-t1-2.1-17",
+   "en-c6-t1-2.1-18",
+   "en-c6-t1-2.1-19",
+   "en-c6-t1-2.1-20",
+   "en-c6-t1-2.1-21",
+   "en-c6-t1-2.1-22",
+   "en-c6-t1-2.1-23",
+   "en-c6-t1-2.1-24"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f8fd9bcf682bc6885a5b",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-2.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

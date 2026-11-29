@@ -1,0 +1,143 @@
+{
+ "id": "c8-3.4",
+ "section_id": "c8-3.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.4",
+ "title_en": "Applications of Curved Mirrors",
+ "title_ta": "வளைவு ஆடியின் பயனகள் குழி ஆடிகள்",
+ "page": 26,
+ "pages": [
+  26
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.4-i1",
+   "en": "Concave mirrors are used while applying make-up or shaving, as they provide a magnified image.",
+   "ta": "குழி ஆடிகள் ஒப்பனை அல்லது தாடி அமைக்கப் பயன்படுகின்றன, ஏனெனில் அவை உருப்பெருக்கப்பட்ட பிம்பத்தை வழங்குகின்றன.",
+   "probe_ta": "குழி ஆடி ஏன் உருப்பெருக்கப்பட்ட பிம்பத்தைக் கொடுக்குது?",
+   "terms": [
+    "concave mirror",
+    "magnified image"
+   ],
+   "evidence": "Concave mirrors are used while applying make-up or shaving, as they provide a magnified image.",
+   "chunk_id": "en-c8-3.4-01",
+   "page": 26,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-3.4-i2",
+   "en": "Convex mirrors are used in vehicles as rear view mirrors because they give an upright image and provide a wider field of view as they are curved outwards.",
+   "ta": "குவி ஆடிகள் வாகனங்களில் பின்புறக் காட்சி ஆடிகளாகப் பயன்படுத்தப்படுகின்றன, ஏனெனில் அவை நேராக நிற்கும் பிம்பத்தை வழங்கி பரந்த பார்வைத் தளத்தைக் கொடுக்கின்றன.",
+   "probe_ta": "வாகனங்கள்ல குவி ஆடி ஏன் பயன்படுத்துறாங்க?",
+   "terms": [
+    "convex mirror",
+    "rear view mirror"
+   ],
+   "evidence": "Convex mirrors are used in vehicles as rear view mirrors because they give an upright image and provide a wider field of view as they are curved outwards.",
+   "chunk_id": "en-c8-3.4-01",
+   "page": 26,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "concave mirror",
+   "ta": "குழி ஆடி",
+   "source": "llm"
+  },
+  {
+   "en": "convex mirror",
+   "ta": "குவி ஆடி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.4-i1",
+   "ta": "குழி ஆடி ஏன் உருப்பெருக்கப்பட்ட பிம்பத்தைக் கொடுக்குது?"
+  },
+  {
+   "idea_id": "c8-3.4-i2",
+   "ta": "வாகனங்கள்ல குவி ஆடி ஏன் பயன்படுத்துறாங்க?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-3-q03",
+   "text": "The spherical mirror used as a rear view mirror in the vehicle is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "concave mirror",
+    "convex mirror",
+    "plane mirror",
+    "None of the above"
+   ]
+  },
+  {
+   "id": "c8-3-q08",
+   "text": "The spherical mirror used in a beauty parlour as make-up mirror is ___________.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-3-q11",
+   "text": "The mirror used by the ophthalmologist to examine the eye is ___________.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-3-q15",
+   "text": "Give any two applications of a concave and convex mirror.",
+   "part": "Answer briefly.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 4,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-3.4-01",
+   "en-c8-3.4-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "139935aced56b8e9b9cf",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-3.3",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

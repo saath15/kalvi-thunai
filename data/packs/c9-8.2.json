@@ -1,0 +1,123 @@
+{
+ "id": "c9-8.2",
+ "section_id": "c9-8.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.2",
+ "title_en": "Propagation of Sound Waves",
+ "title_ta": "ஒலி அலைகளின் பரவல்",
+ "page": 91,
+ "pages": [
+  91,
+  92
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.2-i1",
+   "en": "Sound needs a material medium like air, water, or steel for propagation and cannot travel through a vacuum, as demonstrated by the Bell-Jar experiment.",
+   "ta": "ஒலி பரவ காற்று, நீர், எஃகு போன்ற பொருள் ஊடகம் தேவை, வெற்றிடத்தின் வழியாகப் பயணிக்க முடியாது, இது பெல்-ஜார் பரிசோதனையால் நிரூபிக்கப்பட்டுள்ளது.",
+   "probe_ta": "வெற்றிடத்துல ஒலி கேட்குமா?",
+   "terms": [
+    "propagation",
+    "medium",
+    "vacuum"
+   ],
+   "evidence": "It cannot travel through vacuum.",
+   "chunk_id": "en-c9-8.2-01",
+   "page": 91,
+   "evidence_score": 90.6
+  },
+  {
+   "id": "c9-8.2-i2",
+   "en": "Only the disturbance created by a source of sound travels through the medium, not the particles themselves, and this disturbance carried forward in a medium is called a wave.",
+   "ta": "ஒலி மூலத்தால் உருவாக்கப்படும் இடையூறு மட்டுமே ஊடகத்தின் வழியாகப் பயணிக்கிறது, துகள்கள் அல்ல, ஊடகத்தில் முன்னெடுத்துச் செல்லப்படும் இந்த இடையூறு அலை எனப்படுகிறது.",
+   "probe_ta": "துகள்கள் நகராமல் ஒலி எப்படிப் போகுது?",
+   "terms": [
+    "wave",
+    "disturbance"
+   ],
+   "evidence": "It is to be noted that only the disturbance created by a source of sound travels through the medium not the particles of the medium.",
+   "chunk_id": "en-c9-8.2-02",
+   "page": 92,
+   "evidence_score": 85.5
+  },
+  {
+   "id": "c9-8.2-i3",
+   "en": "Sound is a longitudinal wave that propagates with compressions and rarefactions, where particles move to and fro along the direction of propagation.",
+   "ta": "ஒலி என்பது சுருக்கங்கள் மற்றும் பரவளையங்களுடன் பரவும் ஒரு longitudinal wave ஆகும், இதில் துகள்கள் அலையின் பரவல் திசையிலேயே முன்னும் பின்னுமாக நகர்கின்றன.",
+   "probe_ta": "longitudinal waves-ல துகள்கள் எந்தப் பக்கம் நகரும்?",
+   "terms": [
+    "longitudinal waves",
+    "compressions",
+    "rarefactions"
+   ],
+   "evidence": "The waves that propagates with compressions and rarefactions are called longitudinal waves.",
+   "chunk_id": "en-c9-8.2-02",
+   "page": 92,
+   "evidence_score": 75.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "propagation",
+   "ta": "பரவு்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "longitudinal waves",
+   "ta": "கேடடழல்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "rarefactions",
+   "ta": "ளரசி்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.2-i1",
+   "ta": "வெற்றிடத்துல ஒலி கேட்குமா?"
+  },
+  {
+   "idea_id": "c9-8.2-i2",
+   "ta": "துகள்கள் நகராமல் ஒலி எப்படிப் போகுது?"
+  },
+  {
+   "idea_id": "c9-8.2-i3",
+   "ta": "longitudinal waves-ல துகள்கள் எந்தப் பக்கம் நகரும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.2-01",
+   "en-c9-8.2-02",
+   "en-c9-8.2-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:01+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5ac7f3f575a737f48c3b",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.1",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

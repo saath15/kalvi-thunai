@@ -1,0 +1,106 @@
+{
+ "id": "c8-16.6",
+ "section_id": "c8-16.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.6",
+ "title_en": "Prions",
+ "title_ta": "பிரியான்கன்கள்",
+ "page": 184,
+ "pages": [
+  184
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.6-i1",
+   "en": "A prion is an abnormal form of a normally harmless protein that lacks DNA or RNA.",
+   "ta": "ஒரு பிரியான் என்பது பொதுவாக தீங்கு செய்யாத புரதத்தின் மாறிய வடிவம்; இதில் DNA அல்லது RNA இல்லை.",
+   "probe_ta": "இந்த பிரியான்களில் DNA இல்லாவிட்டால், அவை எப்படி நோயை உருவாக்குகின்றன?",
+   "terms": [
+    "prion",
+    "protein"
+   ],
+   "evidence": "A prion is a mutted form of a usually harmless protein.",
+   "chunk_id": "en-c8-16.6-01",
+   "page": 184,
+   "evidence_score": 78.2
+  },
+  {
+   "id": "c8-16.6-i2",
+   "en": "Prions cause diseases by affecting brain or neural tissue, with examples including Creutzfeldt-Jakob disease and Kuru.",
+   "ta": "பிரியான்கள் மூளை அல்லது நரம்பு திசுக்களை பாதிப்பதன் மூலம் நோய்களை ஏற்படுத்துகின்றன; எடுத்துக்காட்டாக Creutzfeldt-Jakob நோய் மற்றும் Kuru நோய்கள் உள்ளன.",
+   "probe_ta": "பிரியான்கள் மூளையை பாதிப்பதால் என்னென்ன நோய்கள் வரும்?",
+   "terms": [
+    "neural tissue",
+    "prion diseases"
+   ],
+   "evidence": "Prions cause Figure 16.10 Structure of Prion diseases by affecting brain or neural tissue.",
+   "chunk_id": "en-c8-16.6-01",
+   "page": 184,
+   "evidence_score": 77.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "prion",
+   "ta": "பிரியான்",
+   "source": "llm"
+  },
+  {
+   "en": "protein",
+   "ta": "புரதம்",
+   "source": "llm"
+  },
+  {
+   "en": "neural tissue",
+   "ta": "நரம்பு திசு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.6-i1",
+   "ta": "இந்த பிரியான்களில் DNA இல்லாவிட்டால், அவை எப்படி நோயை உருவாக்குகின்றன?"
+  },
+  {
+   "idea_id": "c8-16.6-i2",
+   "ta": "பிரியான்கள் மூளையை பாதிப்பதால் என்னென்ன நோய்கள் வரும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-16-q07",
+   "text": "_______ are the infectious protein particles.",
+   "part": "Fill in the blanks.",
+   "printed_page": 189,
+   "unit_no": 16,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-16.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1700cc6199ba42cd6894",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

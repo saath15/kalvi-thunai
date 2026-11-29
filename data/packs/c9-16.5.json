@@ -1,0 +1,137 @@
+{
+ "id": "c9-16.5",
+ "section_id": "c9-16.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Applied Chemistry",
+ "section_no": "16.5",
+ "title_en": "Dye Chemistry",
+ "title_ta": "சாய வேதியியல்",
+ "page": 192,
+ "pages": [
+  192
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-16.5-i1",
+   "en": "Colourants are chemicals that give colour to plants, flowers, food and materials; the organic compounds used as colourants are called dyes, which are aromatic compounds originating from plants, insects, fungi and lichens.",
+   "ta": "நிறமிகள் என்பவை தாவரங்கள், பூக்கள், உணவு மற்றும் பொருட்களுக்கு நிறம் தரும் வேதிப்பொருட்கள் ஆகும்; நிறமிகளாகப் பயன்படுத்தப்படும் கரிம சேர்மங்கள் சாயங்கள் எனப்படும், இவை தாவரங்கள், பூச்சிகள், பூஞ்சைகள் மற்றும் லைகன்களிலிருந்து உருவாகும் aromatic சேர்மங்கள் ஆகும்.",
+   "probe_ta": "சாயங்களுக்கும் சாதாரண நிறமிகளுக்கும் உள்ள வித்தியாசம் என்ன?",
+   "terms": [
+    "dyes",
+    "colourants"
+   ],
+   "evidence": "The organic compounds that are used as colourants are called dyes.",
+   "chunk_id": "en-c9-16.5-01",
+   "page": 192,
+   "evidence_score": 84.8
+  },
+  {
+   "id": "c9-16.5-i2",
+   "en": "A dye should have a suitable colour, be capable of fixing itself or being fixed to the fabric, be fast to light, and be resistant to water, dilute acids and alkalies.",
+   "ta": "ஒரு சாயம் பொருத்தமான நிறத்தைக் கொண்டிருக்க வேண்டும், துணியில் தானே நிலைநிறுத்திக் கொள்ளும் திறனைக் கொண்டிருக்க வேண்டும் அல்லது துணியில் நிலைநிறுத்தப்படக்கூடியதாக இருக்க வேண்டும், ஒளியில் நிலையானதாக இருக்க வேண்டும், மேலும் நீர், நீர்த்த அமிலங்கள் மற்றும் காரங்களுக்கு எதிர்ப்புத் தெரிவிக்க வேண்டும்.",
+   "probe_ta": "ஒரு நல்ல சாயம் துணியில் நிலைத்திருக்க என்னென்ன பண்புகள் இருக்க வேண்டும்?",
+   "terms": [
+    "dyes"
+   ],
+   "evidence": "It should be able to fix itself or be capable of being fixed to the fabric.",
+   "chunk_id": "en-c9-16.5-01",
+   "page": 192,
+   "evidence_score": 73.3
+  },
+  {
+   "id": "c9-16.5-i3",
+   "en": "Dyes are classified based on method of application into acid dyes, basic dyes, direct dyes, and vat dyes, and based on structure into azo dyes, diphenyl methane dye, triphenyl methane dye, phthalein dye, anthraquinone dye, indigo dyes, phthalo cyanine dye, nitro and nitroso dyes.",
+   "ta": "சாயங்கள் பயன்பாட்டு முறையின் அடிப்படையில் அமிலச் சாயங்கள், காரச் சாயங்கள், நேரடிச் சாயங்கள் மற்றும் வாட் சாயங்கள் எனவும், கட்டமைப்பின் அடிப்படையில் azo சாயங்கள், diphenyl methane சாயங்கள், triphenyl methane சாயங்கள், phthalein சாயங்கள், anthraquinone சாயங்கள், indigo சாயங்கள், phthalo cyanine சாயங்கள், nitro மற்றும் nitroso சாயங்கள் எனவும் வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "சாயங்களை எப்படி இரண்டு முக்கிய வழிகளில் வகைப்படுத்துகிறார்கள்?",
+   "terms": [
+    "acid dyes",
+    "vat dyes"
+   ],
+   "evidence": "Indigo (b) Based on Structure Based on the structure, dyes are classified as: Azo dyes Diphenyl methane dye Triphenyl methane dye Phthalein dye Anthraquinone dye Indigo dyes Phthalo cyanine dye Nitro and nitroso dyes",
+   "chunk_id": "en-c9-16.5-03",
+   "page": 192,
+   "evidence_score": 83.8
+  },
+  {
+   "id": "c9-16.5-i4",
+   "en": "A mordant is a substance fixed to the fibre and then combined with the dye to form an insoluble complex called a lake; aluminium, chromium, and iron salts are widely used as mordants.",
+   "ta": "மொர்டன்ட் என்பது ஒரு பொருளை இழையில் நிலைநிறுத்தி, பின்னர் சாயத்துடன் இணைத்து கரையாத கலவையான லேக்கை உருவாக்கும் பொருளாகும்; அலுமினியம், குரோமியம் மற்றும் இரும்பு உப்புகள் பரவலாக மொர்டன்ட்களாகப் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "சாயத்தை துணியில் நிலைநிறுத்த உதவும் பொருள் எது?",
+   "terms": [
+    "Mordant",
+    "lake"
+   ],
+   "evidence": "Mordant (latin : mordere = to bite) is a substance which can be fixed to the fibre and then can be combined with the dye to form an insoluble complex called lake.",
+   "chunk_id": "en-c9-16.5-02",
+   "page": 192,
+   "evidence_score": 81.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Dye chemistry",
+   "ta": "சாய வேதியியல்",
+   "source": "llm"
+  },
+  {
+   "en": "dyes",
+   "ta": "சாயங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Mordant",
+   "ta": "மொர்டன்ட்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-16.5-i1",
+   "ta": "சாயங்களுக்கும் சாதாரண நிறமிகளுக்கும் உள்ள வித்தியாசம் என்ன?"
+  },
+  {
+   "idea_id": "c9-16.5-i2",
+   "ta": "ஒரு நல்ல சாயம் துணியில் நிலைத்திருக்க என்னென்ன பண்புகள் இருக்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-16.5-i3",
+   "ta": "சாயங்களை எப்படி இரண்டு முக்கிய வழிகளில் வகைப்படுத்துகிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-16.5-i4",
+   "ta": "சாயத்தை துணியில் நிலைநிறுத்த உதவும் பொருள் எது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-16.5-01",
+   "en-c9-16.5-02",
+   "en-c9-16.5-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "df145056c1c961501d50",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-16.0",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "c6-t1-3.7",
+ "section_id": "c6-t1-3.7",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Matter Around Us",
+ "section_no": "3.7",
+ "title_en": "Food Adulteration",
+ "title_ta": "உணவு கலப்படம்",
+ "page": 49,
+ "pages": [
+  49
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-3.7-i1",
+   "en": "Adulteration is the mixing of harmful and unwanted substances into goods, especially food, which makes consumption a health hazard.",
+   "ta": "கலப்படம் என்பது பொருட்களில், குறிப்பாக உணவில், தீங்கு விளைவிக்கும் மற்றும் தேவையற்ற பொருட்களைக் கலப்பதாகும்; இதனை உட்கொள்வது உடல்நலத்திற்கு ஆபத்தானது.",
+   "probe_ta": "சந்தையில் வாங்கும் உணவில் கலப்படம் இருக்கிறதா என்பதை எப்படி கண்டுபிடிப்பது?",
+   "terms": [
+    "adulteration",
+    "health hazard"
+   ],
+   "evidence": "Sometimes, things that we buy in the market are mixed with harmful and unwanted substances.",
+   "chunk_id": "en-c6-t1-3.7-01",
+   "page": 49,
+   "evidence_score": 63.2
+  },
+  {
+   "id": "c6-t1-3.7-i2",
+   "en": "Adulterants do not show the true properties of the original substance, such as using used tea leaves in tea or adding poisonous yellow chemicals to turmeric powder.",
+   "ta": "கலப்படப் பொருட்கள் உண்மையான பொருளின் பண்புகளைக் காட்டாது; எடுத்துக்காட்டாக, தேநீரில் பயன்படுத்தப்பட்ட தேயிலைகளும், மஞ்சள் பொடியில் விஷத்தன்மை கொண்ட மஞ்சள் நிற இரசாயனமும் கலக்கப்படுகின்றன.",
+   "probe_ta": "மஞ்சள் பொடியில் சேர்க்கப்படும் இரசாயனம் ஏன் ஆபத்தானது?",
+   "terms": [
+    "adulterants"
+   ],
+   "evidence": "An adulterated substance will not indicate the true properties of the original substance.",
+   "chunk_id": "en-c6-t1-3.7-01",
+   "page": 49,
+   "evidence_score": 78.5
+  },
+  {
+   "id": "c6-t1-3.7-i3",
+   "en": "Reverse Osmosis (RO) is a process that removes impurities from water to make it potable, often using UV rays in commercial filters to kill harmful germs.",
+   "ta": "தலைகீழ் சவ்வழுத்தம் (Reverse Osmosis) என்பது தண்ணீரிலிருந்து அசுத்தங்களை நீக்கி குடிநீராக்கும் செயல்முறையாகும்; வணிக நீர் வடிகட்டிகளில் புறஊதா கதிர்கள் மூலம் தீங்கு விளைவிக்கும் கிருமிகளும் கொல்லப்படுகின்றன.",
+   "probe_ta": "வணிக நீர் வடிகட்டிகளில் கிருமிகளை அழிக்க என்ன பயன்படுகிறது?",
+   "terms": [
+    "Reverse Osmosis",
+    "impurities"
+   ],
+   "evidence": "Reverse Osmosis (RO) is a process of removing impurities from water to make it potable.",
+   "chunk_id": "en-c6-t1-3.7-01",
+   "page": 49,
+   "evidence_score": 93.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Adulteration",
+   "ta": "கலப்படம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Mixtures",
+   "ta": "கலழவ",
+   "source": "glossary"
+  },
+  {
+   "en": "Plants",
+   "ta": "தாவரங்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-3.7-i1",
+   "ta": "சந்தையில் வாங்கும் உணவில் கலப்படம் இருக்கிறதா என்பதை எப்படி கண்டுபிடிப்பது?"
+  },
+  {
+   "idea_id": "c6-t1-3.7-i2",
+   "ta": "மஞ்சள் பொடியில் சேர்க்கப்படும் இரசாயனம் ஏன் ஆபத்தானது?"
+  },
+  {
+   "idea_id": "c6-t1-3.7-i3",
+   "ta": "வணிக நீர் வடிகட்டிகளில் கிருமிகளை அழிக்க என்ன பயன்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-3-q40",
+   "text": "\u0007What is meant by food adulteration?",
+   "part": "Answer briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 7,
+   "q_no": 6,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-3.7-01",
+   "en-c6-t1-3.7-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5cbc4b3f40a3cf785d27",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.6",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "c8-19.3",
+ "section_id": "c8-19.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Movements in Animals",
+ "section_no": "19.3",
+ "title_en": "Types of Movements",
+ "title_ta": "இயக்கங்களின் வகைகள்",
+ "page": 221,
+ "pages": [
+  221
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-19.3-i1",
+   "en": "There are three types of movements: those brought about by pseudopodia within a cell, those brought about by cilia which are hair-like extensions of the epithelium, and complex movements brought about by the musculoskeletal system in higher vertebrates.",
+   "ta": "மூன்று வகையான இயக்கங்கள் உள்ளன: செல் உள்ளே சூடோபோடியா மூலம் வருவது, எபிதீலியத்தின் முடி போன்ற நீட்சிகளான சிலியா மூலம் வருவது, மற்றும் உயர் முதுகெலும்பிகளில் தசைக்கூட்டு அமைப்பு மூலம் வரும் சிக்கலான இயக்கம்.",
+   "probe_ta": "உயிருள்ள செல்களில் உள்ள சிலியா எப்படி இயக்கத்தை உருவாக்குகின்றன?",
+   "terms": [
+    "pseudopodia",
+    "cilia",
+    "musculoskeletal"
+   ],
+   "evidence": "It is a more complex movement which is brought about by the musculoskeletal system.",
+   "chunk_id": "en-c8-19.3-01",
+   "page": 221,
+   "evidence_score": 80.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "pseudopodia",
+   "ta": "சூடோபோடியா",
+   "source": "llm"
+  },
+  {
+   "en": "cilia",
+   "ta": "நுண் கேசங்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-19.3-i1",
+   "ta": "உயிருள்ள செல்களில் உள்ள சிலியா எப்படி இயக்கத்தை உருவாக்குகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-19.1",
+   "reason": "This section builds on the distinction between movement and locomotion to classify three types of movements.",
+   "evidence": "When we talk about locomotion and movement, there are three types of movements.",
+   "chunk_id": "en-c8-19.3-01",
+   "evidence_score": 100.0,
+   "title_en": "Movement and Locomotion",
+   "class": 8,
+   "term": null,
+   "chapter": 19
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-19-q34",
+   "text": "Discuss various types of movements seen in living organisms.",
+   "part": "Answer briefly.",
+   "printed_page": 231
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-19.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d9dc9c8877a3f354c8ee",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

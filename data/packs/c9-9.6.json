@@ -1,0 +1,167 @@
+{
+ "id": "c9-9.6",
+ "section_id": "c9-9.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Universe",
+ "section_no": "9.6",
+ "title_en": "International Space Station",
+ "title_ta": "சர்வதேச விண்வெளி நிலையம்",
+ "page": 109,
+ "pages": [
+  109,
+  110,
+  111
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-9.6-i1",
+   "en": "The ISS is a large spacecraft that houses astronauts, orbits at approximately 400 km in low Earth orbit, and is the largest man-made object visible to the naked eye from Earth.",
+   "ta": "ISS என்பது விண்வெளி வீரர்களை தங்க வைக்கும் ஒரு பெரிய விண்கலம், இது பூமியிலிருந்து சுமார் 400 கிமீ உயரத்தில் சுற்றுகிறது, மேலும் இது பூமியிலிருந்து வெறும் கண்ணால் பார்க்கக்கூடிய மிகப்பெரிய மனிதனால் உருவாக்கப்பட்ட பொருளாகும்.",
+   "probe_ta": "ISS பூமியிலிருந்து வெறும் கண்ணால் பார்க்க முடியாத அளவுக்குச் சிறியதா?",
+   "terms": [
+    "spacecraft",
+    "low Earth orbit"
+   ],
+   "evidence": "ISS is a large spacecraft which can house astronauts.",
+   "chunk_id": "en-c9-9.6-01",
+   "page": 109,
+   "evidence_score": 85.7
+  },
+  {
+   "id": "c9-9.6-i2",
+   "en": "The first part of the ISS was placed in orbit in 1998, its core construction was completed by 2011, and it has been continuously occupied by humans since the first crew arrived in 2000.",
+   "ta": "ISS-இன் முதல் பகுதி 1998-இல் சுற்றுப்பாதையில் வைக்கப்பட்டது, அதன் முக்கிய கட்டமைப்பு 2011-இல் முடிந்தது, மேலும் 2000-ஆம் ஆண்டில் முதல் குழு வந்ததிலிருந்து இது மனிதர்கள் இல்லாமல் காலியாக இருந்ததில்லை.",
+   "probe_ta": "2000-ஆம் ஆண்டிற்குப் பிறகு ISS-இல் எப்போதாவது மனிதர்கள் இல்லாமல் இருந்ததா?",
+   "terms": [
+    "orbit",
+    "core construction"
+   ],
+   "evidence": "Its very first part was placed in orbit in 1998 and its core construction was completed by 2011.",
+   "chunk_id": "en-c9-9.6-01",
+   "page": 109,
+   "evidence_score": 87.5
+  },
+  {
+   "id": "c9-9.6-i3",
+   "en": "The ISS serves as a science laboratory and its technology has benefited areas with water scarcity through advanced water filtration, while the WRS and OGS saved a village in Iraq from desertion.",
+   "ta": "ISS ஒரு அறிவியல் ஆய்வகமாகச் செயல்படுகிறது, மேலும் இதன் தொழில்நுட்பம் தண்ணீர் பற்றாக்குறை உள்ள பகுதிகளுக்கு மேம்பட்ட நீர் வடிகட்டுதல் அமைப்புகளை வழங்கியுள்ளது, WRS மற்றும் OGS ஆகியவை ஈராக்கில் உள்ள ஒரு கிராமத்தை தண்ணீர் பற்றாக்குறையால் கைவிடப்படுவதிலிருந்து காப்பாற்றியுள்ளன.",
+   "probe_ta": "ISS-இல் உருவாக்கப்பட்ட தண்ணீர் சுத்திகரிப்பு அமைப்பு ஈராக்கில் எப்படி உதவியது?",
+   "terms": [
+    "water recovery system",
+    "oxygen generation system"
+   ],
+   "evidence": "It is also a science laboratory.",
+   "chunk_id": "en-c9-9.6-01",
+   "page": 109,
+   "evidence_score": 81.2
+  },
+  {
+   "id": "c9-9.6-i4",
+   "en": "Technologies developed for the ISS, such as the Eye Tracking Device, robotic arms, and research on vaccines and cancer detection, are applied in laser surgeries, assistive technology for the disabled, and medical advancements.",
+   "ta": "ISS-க்காக உருவாக்கப்பட்ட Eye Tracking Device, ரோபோடிக் கைகள், மற்றும் தடுப்பூசிகள் மற்றும் புற்றுநோய் கண்டறிதல் குறித்த ஆராய்ச்சிகள் லேசர் அறுவை சிகிச்சைகள், உடல் இயக்கம் மற்றும் பேச்சு குறைபாடு உள்ளவர்களுக்கு உதவும் தொழில்நுட்பம், மற்றும் மருத்துவ முன்னேற்றங்களில் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "ISS-இல் உள்ள கண் கண்காணிப்பு கருவி அறுவை சிகிச்சையில் எப்படி உதவுகிறது?",
+   "terms": [
+    "Eye Tracking Device",
+    "robotic arms"
+   ],
+   "evidence": "The Eye Tracking Device, built for a microgravity experiment, has proved ideal to be used in many laser surgeries.",
+   "chunk_id": "en-c9-9.6-02",
+   "page": 109,
+   "evidence_score": 60.5
+  },
+  {
+   "id": "c9-9.6-i5",
+   "en": "The ISS is a result of international cooperation among five space agencies from 16 countries, specifically NASA, Roskosmos, ESA, JAXA, and CSA, with additional countries part of the consortium.",
+   "ta": "ISS என்பது 16 நாடுகளைச் சேர்ந்த ஐந்து விண்வெளி நிறுவனங்களான NASA, Roskosmos, ESA, JAXA, மற்றும் CSA ஆகியவற்றின் சர்வதேச ஒத்துழைப்பால் உருவாக்கப்பட்டது, மேலும் பெல்ஜியம், பிரேசில், டென்மார்க் போன்ற நாடுகளும் இந்த கூட்டமைப்பில் உள்ளன.",
+   "probe_ta": "ISS-ஐ எந்தெந்த நாடுகள் இணைந்து இயக்குகின்றன?",
+   "terms": [
+    "international cooperation",
+    "space agencies"
+   ],
+   "evidence": "An international collaboration of five different space agencies of 16 countries provides, maintains and operates the ISS.",
+   "chunk_id": "en-c9-9.6-02",
+   "page": 109,
+   "evidence_score": 63.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Space Station",
+   "ta": "விண்கவளி நிழலயம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Satellite",
+   "ta": "சிறுக்கை",
+   "source": "glossary"
+  },
+  {
+   "en": "Asteroid",
+   "ta": "சிறுக்காள்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Universe",
+   "ta": "பிர்பஞ்சம் / அண்டம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-9.6-i1",
+   "ta": "ISS பூமியிலிருந்து வெறும் கண்ணால் பார்க்க முடியாத அளவுக்குச் சிறியதா?"
+  },
+  {
+   "idea_id": "c9-9.6-i2",
+   "ta": "2000-ஆம் ஆண்டிற்குப் பிறகு ISS-இல் எப்போதாவது மனிதர்கள் இல்லாமல் இருந்ததா?"
+  },
+  {
+   "idea_id": "c9-9.6-i3",
+   "ta": "ISS-இல் உருவாக்கப்பட்ட தண்ணீர் சுத்திகரிப்பு அமைப்பு ஈராக்கில் எப்படி உதவியது?"
+  },
+  {
+   "idea_id": "c9-9.6-i4",
+   "ta": "ISS-இல் உள்ள கண் கண்காணிப்பு கருவி அறுவை சிகிச்சையில் எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-9.6-i5",
+   "ta": "ISS-ஐ எந்தெந்த நாடுகள் இணைந்து இயக்குகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-9.6-01",
+   "en-c9-9.6-02",
+   "en-c9-9.6-03",
+   "en-c9-9.6-04",
+   "en-c9-9.6-05",
+   "en-c9-9.6-06",
+   "en-c9-9.6-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:05+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "dadc684029f86a263a0d",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-9.2",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

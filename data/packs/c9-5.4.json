@@ -1,0 +1,102 @@
+{
+ "id": "c9-5.4",
+ "section_id": "c9-5.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.4",
+ "title_en": "Force on a current carrying conductor in a magnetic field",
+ "title_ta": "மின்னோட்டம் பாயும் கடத்தியின் மீது விசையும் காந்தப்புலமும்",
+ "page": 55,
+ "pages": [
+  55
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.4-i1",
+   "en": "A charge moving in a magnetic field experiences a force called the magnetic Lorentz force, and since charge in motion constitutes a current, a conductor carrying moving charges placed in a magnetic field will also experience a force.",
+   "ta": "காந்தப்புலத்தில் நகரும் ஒரு மின்னூட்டம் காந்த லோரென்ட்ஸ் விசை எனப்படும் விசையை அனுபவிக்கிறது, நகரும் மின்னூட்டம் மின்னோட்டமாக இருப்பதால், காந்தப்புலத்தில் வைக்கப்படும் மின்னோட்டம் பாயும் கடத்தியும் ஒரு விசையை அனுபவிக்கும்.",
+   "probe_ta": "காந்தப்புலத்துல நகரும் மின்னூட்டத்துக்கு விசை ஏன் வருது?",
+   "terms": [
+    "Magnetic Lorentz force"
+   ],
+   "evidence": "It is called the magnetic Lorentz force.",
+   "chunk_id": "en-c9-5.4-01",
+   "page": 55,
+   "evidence_score": 87.5
+  },
+  {
+   "id": "c9-5.4-i2",
+   "en": "In 1821, Michael Faraday discovered that a current carrying conductor gets deflected when placed in a magnetic field, and the force experienced is given by F = I L B when perpendicular.",
+   "ta": "1821 இல், மைக்கேல் ஃபாரடே ஒரு மின்னோட்டம் பாயும் கடத்தியை காந்தப்புலத்தில் வைக்கும்போது அது விலகுவதைக் கண்டுபிடித்தார், மேலும் செங்குத்தாக இருக்கும்போது அது அனுபவிக்கும் விசை F = I L B எனக் கொடுக்கப்படுகிறது.",
+   "probe_ta": "ஃபாரடே எப்படி மின்னோட்டம் பாயும் கம்பியில விசையைக் கண்டுபிடிச்சாரு?",
+   "terms": [
+    "Force",
+    "Magnetic field"
+   ],
+   "evidence": "In 1821, Michael Faraday discovered that a current carrying conductor also gets deflected when it is placed in a magnetic field.",
+   "chunk_id": "en-c9-5.4-02",
+   "page": 55,
+   "evidence_score": 95.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Magnetic Lorentz force",
+   "ta": "காந்த லோரென்ட்ஸ் விசை",
+   "source": "llm"
+  },
+  {
+   "en": "Force",
+   "ta": "விசை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.4-i1",
+   "ta": "காந்தப்புலத்துல நகரும் மின்னூட்டத்துக்கு விசை ஏன் வருது?"
+  },
+  {
+   "idea_id": "c9-5.4-i2",
+   "ta": "ஃபாரடே எப்படி மின்னோட்டம் பாயும் கம்பியில விசையைக் கண்டுபிடிச்சாரு?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.4-01",
+   "en-c9-5.4-02",
+   "en-c9-5.4-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:48+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ae471a5242743e80378c",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "The direction of the force on a current carrying conductor is found using Fleming’s Left hand Rule, where the middle finger denotes current, the second finger denotes magnetic field, and the thumb denotes the direction of force.",
+    "reason": "no Latin-script terms",
+    "chunk_id": "en-c9-5.4-02"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-5.3",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

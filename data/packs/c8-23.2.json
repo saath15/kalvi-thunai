@@ -1,0 +1,170 @@
+{
+ "id": "c8-23.2",
+ "section_id": "c8-23.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Libre Office Calc",
+ "section_no": "23.2",
+ "title_en": "Worksheet and Workbook",
+ "title_ta": "வொர்க்ஷீட் மற்றும் வொர்க் புக்",
+ "page": 277,
+ "pages": [
+  277,
+  278
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-23.2-i1",
+   "en": "A worksheet is the area where you perform all the tasks, and you can enter and edit data in a worksheet.",
+   "ta": "வொர்க்ஷீட் என்பது அனைத்து பணிகளையும் செய்யும் பகுதி, இதில் தரவை உள்ளிடவும் திருத்தவும் முடியும்.",
+   "probe_ta": "வொர்க்ஷீட்-ல் என்ன செய்யலாம்?",
+   "terms": [
+    "worksheet",
+    "data"
+   ],
+   "evidence": "A worksheet is the area where you perform all the tasks.",
+   "chunk_id": "en-c8-23.2-01",
+   "page": 277,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-23.2-i2",
+   "en": "Combination of one or more worksheet forms a workbook, and every workbook contains three worksheets by default.",
+   "ta": "ஒன்று அல்லது அதற்கு மேற்பட்ட வொர்க்ஷீட்களின் கலவை ஒரு வொர்க் புக்-ஐ உருவாக்குகிறது, ஒவ்வொரு வொர்க் புக்-லும் இயல்பாக மூன்று வொர்க்ஷீட்கள் இருக்கும்.",
+   "probe_ta": "வொர்க் புக் எப்படி உருவாகிறது?",
+   "terms": [
+    "workbook",
+    "worksheets"
+   ],
+   "evidence": "Every workbook contains three worksheets by default.",
+   "chunk_id": "en-c8-23.2-01",
+   "page": 277,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-23.2-i3",
+   "en": "A column is a vertical line of boxes labeled from A to Z and thereafter as AA, AB……….up to AMJ, and a row is a horizontal line of boxes labeled with numbers.",
+   "ta": "நெடுவரிசை என்பது செங்குத்தான பெட்டிகளின் வரிசை, இது A முதல் Z வரையிலும் பின்னர் AA, AB……….AMJ வரையிலும் குறிக்கப்படுகிறது, வரிசை என்பது கிடைமட்ட பெட்டிகளின் வரிசை, இது எண்களால் குறிக்கப்படுகிறது.",
+   "probe_ta": "நெடுவரிசை மற்றும் வரிசை எப்படி குறிக்கப்படுகின்றன?",
+   "terms": [
+    "column",
+    "row",
+    "vertical",
+    "horizontal"
+   ],
+   "evidence": "A column is a vertical line of boxes.",
+   "chunk_id": "en-c8-23.2-01",
+   "page": 277,
+   "evidence_score": 98.6
+  },
+  {
+   "id": "c8-23.2-i4",
+   "en": "The intersection of a row and a column is known as cell, and each cell is identified by its address which is a combination of column letter and row number.",
+   "ta": "வரிசை மற்றும் நெடுவரிசையின் வெட்டுப்புள்ளி செல் என்று அழைக்கப்படுகிறது, ஒவ்வொரு செல்லும் அதன் முகவரியால் அடையாளம் காணப்படுகிறது, இது நெடுவரிசை எழுத்து மற்றும் வரிசை எண்ணின் கலவையாகும்.",
+   "probe_ta": "செல் எப்படி அடையாளம் காணப்படுகிறது?",
+   "terms": [
+    "cell",
+    "address"
+   ],
+   "evidence": "The intersection of a row and a column is known as cell.",
+   "chunk_id": "en-c8-23.2-01",
+   "page": 277,
+   "evidence_score": 99.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "worksheet",
+   "ta": "வொர்க்ஷீட்",
+   "source": "llm"
+  },
+  {
+   "en": "workbook",
+   "ta": "வொர்க் புக்",
+   "source": "llm"
+  },
+  {
+   "en": "column",
+   "ta": "நெடுவரிசை",
+   "source": "glossary"
+  },
+  {
+   "en": "row",
+   "ta": "வரிசை",
+   "source": "llm"
+  },
+  {
+   "en": "cell",
+   "ta": "செல்",
+   "source": "llm"
+  },
+  {
+   "en": "vertical",
+   "ta": "செங்குத்து",
+   "source": "glossary"
+  },
+  {
+   "en": "horizontal",
+   "ta": "கிடைமட்டம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-23.2-i1",
+   "ta": "வொர்க்ஷீட்-ல் என்ன செய்யலாம்?"
+  },
+  {
+   "idea_id": "c8-23.2-i2",
+   "ta": "வொர்க் புக் எப்படி உருவாகிறது?"
+  },
+  {
+   "idea_id": "c8-23.2-i3",
+   "ta": "நெடுவரிசை மற்றும் வரிசை எப்படி குறிக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-23.2-i4",
+   "ta": "செல் எப்படி அடையாளம் காணப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-23-q11",
+   "text": "What is cell address?",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 281
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-23.2-01",
+   "en-c8-23.2-02",
+   "en-c8-23.2-03",
+   "en-c8-23.2-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "3ebddfd47d01a40f4081",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-23.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

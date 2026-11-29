@@ -1,0 +1,161 @@
+{
+ "id": "c8-2.6",
+ "section_id": "c8-2.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Pressure",
+ "section_no": "2.6",
+ "title_en": "Viscous Force or Viscosity",
+ "title_ta": "பாகுநிலை",
+ "page": 16,
+ "pages": [
+  16,
+  17
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-2.6-i1",
+   "en": "When a liquid slides down a smooth surface, the layers of the moving liquid experience a frictional force parallel to the layers that opposes their motion.",
+   "ta": "ஒரு மென்மையான பரப்பின் மீது திரவம் சறுக்கும்போது, நகரும் திரவத்தின் அடுக்குகளுக்கு இடையே உள்ள உராய்வு விசை அவற்றின் இயக்கத்தை எதிர்க்கிறது.",
+   "probe_ta": "ஆனால் தேன் ஏன் தண்ணீரை விட மெதுவாக நகர்கிறது?",
+   "terms": [
+    "viscous force",
+    "layers"
+   ],
+   "evidence": "Between the layers of the liquid, which is in motion, there is a frictional force parallel to the layers of the liquid.",
+   "chunk_id": "en-c8-2.6-01",
+   "page": 16,
+   "evidence_score": 69.5
+  },
+  {
+   "id": "c8-2.6-i2",
+   "en": "The frictional force acting between successive layers of a liquid to oppose relative motion is known as viscous force, and this property is called viscosity.",
+   "ta": "திரவத்தின் அடுத்தடுத்த அடுக்குகளுக்கு இடையே ஏற்படும் உராய்வு விசை சார்பு இயக்கத்தை எதிர்க்கிறது, இது பாகுநிலை விசை எனப்படுகிறது.",
+   "probe_ta": "இந்த விசையை எந்த அலகுகளில் அளக்கிறோம்?",
+   "terms": [
+    "viscous force",
+    "viscosity"
+   ],
+   "evidence": "The frictional force acting between the successive layers of the liquid which acts in order to oppose the relative motion of the layer",
+   "chunk_id": "en-c8-2.6-01",
+   "page": 16,
+   "evidence_score": 80.5
+  },
+  {
+   "id": "c8-2.6-i3",
+   "en": "Viscous force is measured by the unit called poise in CGS system and kgm–1s–1 or Nsm–2 in SI system.",
+   "ta": "பாகுநிலை விசை CGS முறையில் poise எனவும், SI முறையில் kgm–1s–1 அல்லது Nsm–2 எனவும் அளக்கப்படுகிறது.",
+   "probe_ta": "SI முறையில் இதன் அலகுகள் என்ன?",
+   "terms": [
+    "poise",
+    "SI system"
+   ],
+   "evidence": "Viscous force is measured by the unit called poise in CGS system and kgm–1s–1 or Nsm–2 in SI system.",
+   "chunk_id": "en-c8-2.6-02",
+   "page": 17,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "viscous force",
+   "ta": "பாகுநிலை விசை",
+   "source": "llm"
+  },
+  {
+   "en": "viscosity",
+   "ta": "பாகுநிலை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-2.6-i1",
+   "ta": "ஆனால் தேன் ஏன் தண்ணீரை விட மெதுவாக நகர்கிறது?"
+  },
+  {
+   "idea_id": "c8-2.6-i2",
+   "ta": "இந்த விசையை எந்த அலகுகளில் அளக்கிறோம்?"
+  },
+  {
+   "idea_id": "c8-2.6-i3",
+   "ta": "SI முறையில் இதன் அலகுகள் என்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-2-q06",
+   "text": "Which of the following liquids has more viscosity?",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "Grease",
+    "Water",
+    "Coconut oil",
+    "Ghee"
+   ]
+  },
+  {
+   "id": "c8-2-q07",
+   "text": "The unit of viscosity is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "Nm2",
+    "poise",
+    "kgms–1",
+    "No unit"
+   ]
+  },
+  {
+   "id": "c8-2-q19",
+   "text": "Viscosity depends on the pressure of a liquid.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 3,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-2-q34",
+   "text": "Which has greater viscosity, oil or honey? Why?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 9,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-2.6-01",
+   "en-c8-2.6-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4331352ff6da5c8ea509",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

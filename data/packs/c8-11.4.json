@@ -1,0 +1,150 @@
+{
+ "id": "c8-11.4",
+ "section_id": "c8-11.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Air",
+ "section_no": "11.4",
+ "title_en": "Green House Effect and Global Warming",
+ "title_ta": "பசுமை இல்ல விளைவு மற்றும்",
+ "page": 120,
+ "pages": [
+  120
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-11.4-i1",
+   "en": "The solar radiation is absorbed by the surface of land and ocean, in turn, they release infra red radiation or heat into the atmosphere.",
+   "ta": "சூரிய கதிர்வீச்சு நிலம் மற்றும் பெருங்கடலின் மேற்பரப்பால் உறிஞ்சப்படுகிறது, பின்னர் அவை அகச்சிவப்பு கதிர்வீச்சு அல்லது வெப்பத்தை வளிமண்டலத்தில் வெளியிடுகின்றன.",
+   "probe_ta": "நிலமும் பெருங்கடலும் உறிஞ்சிய சூரிய கதிர்வீச்சை என்ன செய்கின்றன?",
+   "terms": [
+    "solar radiation",
+    "infra red radiation"
+   ],
+   "evidence": "In turn, they release infra red radiation or heat into the atmosphere.",
+   "chunk_id": "en-c8-11.4-01",
+   "page": 120,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-11.4-i2",
+   "en": "Certain gaseous molecules present in the atmosphere absorb the infra red rays and reradiate the heat in all directions.",
+   "ta": "வளிமண்டலத்தில் உள்ள சில வாயு மூலக்கூறுகள் அகச்சிவப்பு கதிர்களை உறிஞ்சி வெப்பத்தை எல்லா திசைகளிலும் மீண்டும் கதிர்வீச்சு செய்கின்றன.",
+   "probe_ta": "வளிமண்டலத்தில் உள்ள எந்த வாயுக்கள் அகச்சிவப்பு கதிர்களை உறிஞ்சுகின்றன?",
+   "terms": [
+    "green house gases"
+   ],
+   "evidence": "Certain gaseous molecules present in the atmosphere absorb the infra red Atmosphere Sun Solar Radiation Figure 11.6 Greenhouse effect rays and reradiate the heat in all directions.",
+   "chunk_id": "en-c8-11.4-01",
+   "page": 120,
+   "evidence_score": 80.2
+  },
+  {
+   "id": "c8-11.4-i3",
+   "en": "The increase in the levels of these gases results in the gradual increase of temperature of the earth’s surface.",
+   "ta": "இந்த வாயுக்களின் அளவுகள் அதிகரிப்பது பூமியின் மேற்பரப்பின் வெப்பநிலையில் படிப்படியான அதிகரிப்பை ஏற்படுத்துகிறது.",
+   "probe_ta": "பசுமை இல்ல வாயுக்கள் அதிகரித்தால் பூமியின் வெப்பநிலை என்னவாகும்?",
+   "terms": [
+    "global warming"
+   ],
+   "evidence": "The increase in the levels of these gases results in the gradual increase of temperature of the earth’s surface.",
+   "chunk_id": "en-c8-11.4-01",
+   "page": 120,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "green house effect",
+   "ta": "பசுமை இல்ல விளைவு",
+   "source": "glossary"
+  },
+  {
+   "en": "global warming",
+   "ta": "புவி வெப்ப ப்பமயமாதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "solar radiation",
+   "ta": "சூரிய ஆறறல்",
+   "source": "glossary"
+  },
+  {
+   "en": "radiation",
+   "ta": "வெப்பக்கதிர்வீச்சு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-11.4-i1",
+   "ta": "நிலமும் பெருங்கடலும் உறிஞ்சிய சூரிய கதிர்வீச்சை என்ன செய்கின்றன?"
+  },
+  {
+   "idea_id": "c8-11.4-i2",
+   "ta": "வளிமண்டலத்தில் உள்ள எந்த வாயுக்கள் அகச்சிவப்பு கதிர்களை உறிஞ்சுகின்றன?"
+  },
+  {
+   "idea_id": "c8-11.4-i3",
+   "ta": "பசுமை இல்ல வாயுக்கள் அதிகரித்தால் பூமியின் வெப்பநிலை என்னவாகும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-11.3",
+   "reason": "Uses the property of carbon dioxide as a greenhouse gas mentioned in the carbon dioxide section.",
+   "evidence": "The green house gases are CO2, N2O, CH4, CFC (Chlorofluoro carbon) etc.",
+   "chunk_id": "en-c8-11.4-01",
+   "evidence_score": 100.0,
+   "title_en": "Carbon dioxide",
+   "class": 8,
+   "term": null,
+   "chapter": 11
+  },
+  {
+   "section_id": "c8-11.0",
+   "reason": "Builds on the introduction of air pollutants and temperature increase.",
+   "evidence": "This green house effect is caused due to increase in the air pollutants and it results in the average increase of temperature of the atmosphere.",
+   "chunk_id": "en-c8-11.4-01",
+   "evidence_score": 61.4,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 11
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-11-q14",
+   "text": "What is global warming?",
+   "part": "Answer briefly.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 4,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-11.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "737d223ed71348d2faa3",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "c9-14.4",
+ "section_id": "c9-14.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids, Bases and Salts",
+ "section_no": "14.4",
+ "title_en": "Strenght of Acidic or Basic solutions",
+ "title_ta": "அமில அல்லது கார கரைசல்களின் வலிமை",
+ "page": 168,
+ "pages": [
+  168
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-14.4-i1",
+   "en": "The pH scale is a set of numbers from 0 to 14 used to indicate whether a solution is acidic, basic, or neutral.",
+   "ta": "pH அளவு என்பது 0 முதல் 14 வரையிலான எண்களின் தொகுப்பாகும், இது ஒரு கரைசல் அமிலத்தன்மையுடையதா, காரத்தன்மையுடையதா அல்லது நடுநிலையானதா என்பதைக் குறிக்கப் பயன்படுகிறது.",
+   "probe_ta": "pH அளவு 0 முதல் 14 வரை ஏன் உள்ளது?",
+   "terms": [
+    "pH scale",
+    "solution"
+   ],
+   "evidence": "The ‘p’ in pH stands for ‘potenz’ in German meaning power. pH scale is a set of numbers from 0 to 14 which is used to indicate whether a solution is acidic, basic or neutral.",
+   "chunk_id": "en-c9-14.4-01",
+   "page": 168,
+   "evidence_score": 91.9
+  },
+  {
+   "id": "c9-14.4-i2",
+   "en": "Acids have a pH less than 7, bases have a pH greater than 7, and a neutral solution has a pH equal to 7.",
+   "ta": "அமிலங்கள் 7-ஐ விடக் குறைவான pH மதிப்பையும், காரங்கள் 7-ஐ விட அதிகமான pH மதிப்பையும், நடுநிலை கரைசல்கள் 7-க்கு சமமான pH மதிப்பையும் கொண்டுள்ளன.",
+   "probe_ta": "pH மதிப்பு 7-ஐ விடக் குறைவாக இருந்தால் அது அமிலமா, அதிகமாக இருந்தால் அது காரமா?",
+   "terms": [
+    "pH",
+    "acidic",
+    "basic",
+    "neutral"
+   ],
+   "evidence": "9 Acids have pH less than 7 9 Bases have pH greater than 7 9 A neutral solution has pH equal to 7",
+   "chunk_id": "en-c9-14.4-01",
+   "page": 168,
+   "evidence_score": 88.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "pH scale",
+   "ta": "pH அளவு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-14.4-i1",
+   "ta": "pH அளவு 0 முதல் 14 வரை ஏன் உள்ளது?"
+  },
+  {
+   "idea_id": "c9-14.4-i2",
+   "ta": "pH மதிப்பு 7-ஐ விடக் குறைவாக இருந்தால் அது அமிலமா, அதிகமாக இருந்தால் அது காரமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-14.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "457d78dc032415aa6639",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-14.0",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

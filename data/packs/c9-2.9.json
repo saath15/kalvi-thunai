@@ -1,0 +1,137 @@
+{
+ "id": "c9-2.9",
+ "section_id": "c9-2.9",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.9",
+ "title_en": "Centripetal Acceleration",
+ "title_ta": "மையநோக்கு முடுக்கம்",
+ "page": 21,
+ "pages": [
+  21
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.9-i1",
+   "en": "A body is said to be accelerated if its velocity changes either in magnitude or in direction, so circular motion with constant speed is an accelerated motion.",
+   "ta": "ஒரு பொருளின் திசைவேகம் அதன் அளவிலோ அல்லது திசையிலோ மாறினால் அது முடுக்கப்பட்ட இயக்கம் எனப்படும், எனவே மாறாத வேகத்தில் வட்டப் பாதையில் நகரும் பொருளின் இயக்கமும் முடுக்கப்பட்ட இயக்கமே.",
+   "probe_ta": "வேகம் மாறலைனாலும் வட்டத்துல போறது ஏன் முடுக்கம்?",
+   "terms": [
+    "velocity",
+    "accelerated motion"
+   ],
+   "evidence": "A body is said to be accelerated, if the velocity of the body changes either in magnitude or in direction.",
+   "chunk_id": "en-c9-2.9-01",
+   "page": 21,
+   "evidence_score": 90.9
+  },
+  {
+   "id": "c9-2.9-i2",
+   "en": "An acceleration acting along the string directed inwards makes the stone move in a circular path, and this is known as centripetal acceleration.",
+   "ta": "நூலின் வழியே உள்நோக்கி செயல்படும் ஒரு முடுக்கம் கல்லை வட்டப் பாதையில் நகர்த்துகிறது, இது மையநோக்கு முடுக்கம் எனப்படும்.",
+   "probe_ta": "கல்லை வட்டத்துல சுத்துறதுக்கு எது காரணம்?",
+   "terms": [
+    "centripetal acceleration",
+    "inwards"
+   ],
+   "evidence": "In this case, there must be an acceleration acting along the string directed inwards, which makes the stone to move in circular path.",
+   "chunk_id": "en-c9-2.9-01",
+   "page": 21,
+   "evidence_score": 82.1
+  },
+  {
+   "id": "c9-2.9-i3",
+   "en": "The centripetal acceleration is given by a = v²/r, and the magnitude of the centripetal force is given by F = mv²/r.",
+   "ta": "மையநோக்கு முடுக்கம் a = v²/r எனவும், மையநோக்கு விசையின் அளவு F = mv²/r எனவும் கொடுக்கப்படுகிறது.",
+   "probe_ta": "மையநோக்கு முடுக்கத்தோட சமன்பாடு என்ன?",
+   "terms": [
+    "centripetal force",
+    "centripetal acceleration",
+    "mass"
+   ],
+   "evidence": "Its centripetal acceleration is given by a = v2 /r The magnitude of centripetal force is given by, F = Mass × Centripetal acceleration F = mv 2 /r A",
+   "chunk_id": "en-c9-2.9-01",
+   "page": 21,
+   "evidence_score": 90.0
+  },
+  {
+   "id": "c9-2.9-i4",
+   "en": "Any force like gravitational force, frictional force, magnetic force, or electrostatic force may act as a centripetal force.",
+   "ta": "ஈர்ப்பு விசை, உராய்வு விசை, காந்த விசை, நிலைமின் விசை போன்ற எந்தவொரு விசையும் மையநோக்கு விசையாக செயல்படலாம்.",
+   "probe_ta": "மையநோக்கு விசை எந்த விசையா வேணாலும் இருக்கலாம்?",
+   "terms": [
+    "gravitational force",
+    "centripetal force"
+   ],
+   "evidence": "upon the car, F = m a = 900 × 4 = 3600 N Any force like gravitational force, frictional force, magnetic force, electrostatic force etc., may act as a",
+   "chunk_id": "en-c9-2.9-01",
+   "page": 21,
+   "evidence_score": 87.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Acceleration",
+   "ta": "முடுக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Force",
+   "ta": "விழும்",
+   "source": "glossary"
+  },
+  {
+   "en": "Motion",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.9-i1",
+   "ta": "வேகம் மாறலைனாலும் வட்டத்துல போறது ஏன் முடுக்கம்?"
+  },
+  {
+   "idea_id": "c9-2.9-i2",
+   "ta": "கல்லை வட்டத்துல சுத்துறதுக்கு எது காரணம்?"
+  },
+  {
+   "idea_id": "c9-2.9-i3",
+   "ta": "மையநோக்கு முடுக்கத்தோட சமன்பாடு என்ன?"
+  },
+  {
+   "idea_id": "c9-2.9-i4",
+   "ta": "மையநோக்கு விசை எந்த விசையா வேணாலும் இருக்கலாம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.9-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b95216a9785684cdfdf8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-2.8",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

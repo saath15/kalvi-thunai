@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+data/cache/
+logs/
+.pytest_cache/
+data/models/
+data/state/
+frontend/dist/
+# Book text never enters the repo: PDFs, parse caches, per-book text and the full index are rebuilt locally
+data/source/*
+!data/source/MANIFEST.json
+data/book/
+data/index/
+# full exercise text from the books: built locally (python -m app.book.exercises), never committed
+data/exercises/
+docs/voice-bakeoff.html
+docs/voice-bakeoff/
+data/figures/

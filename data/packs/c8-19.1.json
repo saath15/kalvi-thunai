@@ -1,0 +1,168 @@
+{
+ "id": "c8-19.1",
+ "section_id": "c8-19.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Movements in Animals",
+ "section_no": "19.1",
+ "title_en": "Movement and Locomotion",
+ "title_ta": "இயக்கம் மற்றும் இடப்பெயர்வு",
+ "page": 218,
+ "pages": [
+  218,
+  219
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-19.1-i1",
+   "en": "Movement is defined as the act of changing the place or position by one or more parts of the body, and it can be either voluntary or involuntary.",
+   "ta": "உடலின் ஒரு அல்லது அதற்கு மேற்பட்ட பகுதிகள் இடத்தை அல்லது நிலையை மாற்றுவதே இயக்கம் ஆகும், இது தன்னார்வமாகவும் அல்லது தன்னிச்சையாகவும் இருக்கலாம்.",
+   "probe_ta": "நடைப்பயிற்சி தன்னார்வ இயக்கம், ஆனால் மூச்சுவிடுதல் தன்னிச்சையான இயக்கம், ஏன் இப்படி வேறுபடுகிறது?",
+   "terms": [
+    "movement",
+    "voluntary",
+    "involuntary"
+   ],
+   "evidence": "Movement is generally defined “as the act of changing the place or position by one or more parts of the body”.",
+   "chunk_id": "en-c8-19.1-01",
+   "page": 218,
+   "evidence_score": 93.7
+  },
+  {
+   "id": "c8-19.1-i2",
+   "en": "Locomotion is the movement of an organism from one place to another, which helps it to find food, avoid harsh weather, and escape predators.",
+   "ta": "ஒரு உயிரினம் ஒரு இடத்திலிருந்து மற்றொரு இடத்திற்கு நகர்வது இடப்பெயர்வு எனப்படும், இது உணவு தேடவும், மோசமான வானிலையைத் தவிர்க்கவும், வேட்டையாடுபவர்களிடமிருந்து தப்பிக்கவும் உதவுகிறது.",
+   "probe_ta": "இடப்பெயர்வின் போது மீன்கள் மற்றும் சுறாக்கள் எப்படி நகர்கின்றன?",
+   "terms": [
+    "locomotion",
+    "predator"
+   ],
+   "evidence": "The movement of an organism from one place to another is known as locomotion.",
+   "chunk_id": "en-c8-19.1-01",
+   "page": 218,
+   "evidence_score": 79.2
+  },
+  {
+   "id": "c8-19.1-i3",
+   "en": "Appendages such as limbs, wings, flagella and cilia are involved in locomotion, and in most aquatic animals like fish and whales, locomotion results from wave-like muscle contractions.",
+   "ta": "இடப்பெயர்வில் உறுப்புகள், இறக்கைகள், கொம்புகள் மற்றும் நுண் கேசங்கள் ஈடுபடுகின்றன, மேலும் மீன் போன்ற நீர்வாழ் விலங்குகளில் தசை சுருக்கங்களால் இடப்பெயர்வு ஏற்படுகிறது.",
+   "probe_ta": "மீனின் உடல் வடிவம் நீந்த எப்படி உதவுகிறது?",
+   "terms": [
+    "appendages",
+    "locomotion",
+    "muscle contractions"
+   ],
+   "evidence": "In most of the aquatic animals such as fish, whales, and shark, the locomotion results from a series of wave-like muscle contractions.",
+   "chunk_id": "en-c8-19.1-01",
+   "page": 218,
+   "evidence_score": 78.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Movement",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Locomotion",
+   "ta": "இடப்பெயர்வு",
+   "source": "llm"
+  },
+  {
+   "en": "Appendages",
+   "ta": "உறுப்புகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Flagella",
+   "ta": "கொம்புகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Cilia",
+   "ta": "நுண் கேசங்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-19.1-i1",
+   "ta": "நடைப்பயிற்சி தன்னார்வ இயக்கம், ஆனால் மூச்சுவிடுதல் தன்னிச்சையான இயக்கம், ஏன் இப்படி வேறுபடுகிறது?"
+  },
+  {
+   "idea_id": "c8-19.1-i2",
+   "ta": "இடப்பெயர்வின் போது மீன்கள் மற்றும் சுறாக்கள் எப்படி நகர்கின்றன?"
+  },
+  {
+   "idea_id": "c8-19.1-i3",
+   "ta": "மீனின் உடல் வடிவம் நீந்த எப்படி உதவுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-19-q07",
+   "text": "Movement of organisms from place to place is called __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-19-q08",
+   "text": "__________ refers to change in position of the part of an organism,s body.",
+   "part": "Fill in the blanks.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-19-q28",
+   "text": "Differentiate between the following.",
+   "part": "Answer briefly.",
+   "printed_page": 231,
+   "unit_no": 19,
+   "part_no": 5,
+   "q_no": 1,
+   "options": [
+    "Movement and Locomotion",
+    "Endoskeleton and Exoskleton",
+    "Pectoral and Pelvic girdle",
+    "Ball and socket joint and hinge joint e) Voluntary and Involuntary muscle"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-19.1-01",
+   "en-c8-19.1-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "82075b059e0b5265aa1e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-19.0",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

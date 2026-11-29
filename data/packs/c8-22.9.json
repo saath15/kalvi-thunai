@@ -1,0 +1,155 @@
+{
+ "id": "c8-22.9",
+ "section_id": "c8-22.9",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.9",
+ "title_en": "Animal Welfare Organisations",
+ "title_ta": "விலங்கு நல அமைப்புகள்",
+ "page": 272,
+ "pages": [
+  272
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.9-i1",
+   "en": "Animal welfare organizations are groups concerned with the health, safety, and psychological wellness of animals, including rescue groups and those helping animals suffering from epidemics.",
+   "ta": "விலங்கு நல அமைப்புகள் என்பவை விலங்குகளின் உடல்நலம், பாதுகாப்பு மற்றும் மனநலனில் அக்கறை கொண்ட மக்களின் குழுக்களாகும்; அவற்றுள் ஆபத்தில் உள்ள விலங்குகளைக் காப்பாற்றும் மீட்பு குழுக்களும், தொற்றுநோயால் பாதிக்கப்படும் விலங்குகளுக்கு உதவும் குழுக்களும் அடங்கும்.",
+   "probe_ta": "இந்த விலங்கு நல அமைப்புகள் விலங்குகளுக்கு என்னென்ன உதவிகளைச் செய்கின்றன?",
+   "terms": [
+    "animal welfare organizations",
+    "rescue groups"
+   ],
+   "evidence": "Animal welfare organizations are the group of people concerned with the health, safety and psychological wellness of animals.",
+   "chunk_id": "en-c8-22.9-01",
+   "page": 272,
+   "evidence_score": 92.8
+  },
+  {
+   "id": "c8-22.9-i2",
+   "en": "Blue Cross is a UK charity founded in 1897 to care for working horses, providing veterinary support, re-homing, and public education on animal ownership responsibilities.",
+   "ta": "Blue Cross என்பது 1897-ல் லண்டனில் வேலை செய்யும் குதிரைகளைக் கவனிப்பதற்காகத் தொடங்கப்பட்ட ஒரு பதிவு செய்யப்பட்ட விலங்கு நல தொண்டு நிறுவனமாகும்; இது தனியார் கால்நடை மருத்துவச் சிகிச்சையை வாங்க முடியாத செல்லப்பிராணி உரிமையாளர்களுக்கு ஆதரவு அளிக்கிறது, விரும்பத்தகாத விலங்குகளுக்கு வீடுகளைக் கண்டுபிடிக்க உதவுகிறது மற்றும் விலங்கு வளர்ப்பின் பொறுப்புகள் குறித்துப் பொதுமக்களுக்குக் கற்பிக்கிறது.",
+   "probe_ta": "Blue Cross நிறுவனம் முதலில் எந்த விலங்குகளுக்காகத் தொடங்கப்பட்டது?",
+   "terms": [
+    "charity",
+    "veterinary treatment"
+   ],
+   "evidence": "Blue cross was founded to care for working horses on the streets of London, UK.",
+   "chunk_id": "en-c8-22.9-01",
+   "page": 272,
+   "evidence_score": 65.8
+  },
+  {
+   "id": "c8-22.9-i3",
+   "en": "Captain V. Sundaram founded the Blue Cross of India in Chennai in 1959, which is Asia's largest animal welfare organization, running events like pet adaptation and animal rights awareness, and is managed entirely by volunteers.",
+   "ta": "கேப்டன் வி. சுந்தரம் அவர்கள் 1959-ஆம் ஆண்டு சென்னையில் ஆசியாவின் மிகப்பெரிய விலங்கு நல அமைப்பான Blue Cross of India-ஐ நிறுவினார்; இது செல்லப்பிராணி தகவமைப்பு மற்றும் விலங்கு உரிமை விழிப்புணர்வு போன்ற பல நல நிகழ்வுகளை நடத்துகிறது, மேலும் இந்த அமைப்பு முழுமையாகத் தன்னார்வலர்களால் நிர்வகிக்கப்படுகிறது.",
+   "probe_ta": "Blue Cross of India-வின் தலைமை அலுவலகம் எங்கு அமைந்துள்ளது?",
+   "terms": [
+    "animal welfare organization",
+    "volunteers"
+   ],
+   "evidence": "Now, Blue Cross of India is country’s largest animal welfare organizations and it runs several animal welfare events like pet adaptation and animal right awareness.",
+   "chunk_id": "en-c8-22.9-01",
+   "page": 272,
+   "evidence_score": 75.6
+  },
+  {
+   "id": "c8-22.9-i4",
+   "en": "CPCSEA is a statutory committee under the Prevention of Cruelty to Animals Act, 1960, functioning since 1991 to ensure animals do not suffer unnecessarily during experiments.",
+   "ta": "CPCSEA என்பது விலங்குகள் வதை தடுப்புச் சட்டம் 1960-ன் கீழ் அமைக்கப்பட்ட ஒரு சட்டபூர்வமான குழுவாகும்; இது 1991 முதல் விலங்குகள் மீது நடத்தப்படும் பரிசோதனைகளின் போது அவற்றுக்குத் தேவையற்ற துன்பம் ஏற்படாமல் இருப்பதை உறுதி செய்கிறது.",
+   "probe_ta": "CPCSEA குழுவின் முக்கிய நோக்கம் என்ன?",
+   "terms": [
+    "statutory committee",
+    "experiments"
+   ],
+   "evidence": "It is a statutory committee set up under the Prevention of Cruelty to Animals Act, 1960.",
+   "chunk_id": "en-c8-22.9-02",
+   "page": 272,
+   "evidence_score": 90.7
+  },
+  {
+   "id": "c8-22.9-i5",
+   "en": "CPCSEA provides guidelines for animal housing, breeding, and maintenance, and grants approval, permission, and registration for animal experimentation facilities while taking action against violations.",
+   "ta": "CPCSEA விலங்குகளுக்கான இருப்பிடம், இனப்பெருக்கம் மற்றும் பராமரிப்புக்கான வழிகாட்டுதல்களை வழங்குகிறது; மேலும் விலங்கு பரிசோதனை அல்லது இனப்பெருக்கத்திற்காகச் செயல்படும் நிறுவனங்களுக்கு ஒப்புதல், அனுமதி மற்றும் பதிவு ஆகியவற்றை வழங்கி, விதிமீறல் செய்யும் நிறுவனங்கள் மீது நடவடிக்கை எடுக்கிறது.",
+   "probe_ta": "பரிசோதனைகளில் விலங்குகளைப் பயன்படுத்த அனுமதிக்கும்போது CPCSEA என்னென்ன சரிபார்ப்புகளைச் செய்கிறது?",
+   "terms": [
+    "animal housing",
+    "breeding"
+   ],
+   "evidence": "iii) To provide guidelines for animal housing, breeding and maintenances. iv) To promote the human care of animal used in biomedical and behavioural research and testing. i) Approval of animal",
+   "chunk_id": "en-c8-22.9-02",
+   "page": 272,
+   "evidence_score": 62.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Unit",
+   "ta": "அலகு",
+   "source": "glossary"
+  },
+  {
+   "en": "Adaptation",
+   "ta": "தகவமைப்பு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.9-i1",
+   "ta": "இந்த விலங்கு நல அமைப்புகள் விலங்குகளுக்கு என்னென்ன உதவிகளைச் செய்கின்றன?"
+  },
+  {
+   "idea_id": "c8-22.9-i2",
+   "ta": "Blue Cross நிறுவனம் முதலில் எந்த விலங்குகளுக்காகத் தொடங்கப்பட்டது?"
+  },
+  {
+   "idea_id": "c8-22.9-i3",
+   "ta": "Blue Cross of India-வின் தலைமை அலுவலகம் எங்கு அமைந்துள்ளது?"
+  },
+  {
+   "idea_id": "c8-22.9-i4",
+   "ta": "CPCSEA குழுவின் முக்கிய நோக்கம் என்ன?"
+  },
+  {
+   "idea_id": "c8-22.9-i5",
+   "ta": "பரிசோதனைகளில் விலங்குகளைப் பயன்படுத்த அனுமதிக்கும்போது CPCSEA என்னென்ன சரிபார்ப்புகளைச் செய்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-22-q26",
+   "text": "Write a note on Blue Cross.",
+   "part": "Answer in detail.",
+   "printed_page": 275,
+   "unit_no": 22,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-22.9-01",
+   "en-c8-22.9-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "bb6247ba7f4f88274a86",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

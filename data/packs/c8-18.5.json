@@ -1,0 +1,283 @@
+{
+ "id": "c8-18.5",
+ "section_id": "c8-18.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Life",
+ "section_no": "18.5",
+ "title_en": "Organ System",
+ "title_ta": "உறுப்பு மண்டலம்",
+ "page": 209,
+ "pages": [
+  209,
+  210,
+  211
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-18.5-i1",
+   "en": "A group of organs forms an organ system that performs a particular function, such as the cardiovascular system made of the heart and blood vessels, or the respiratory system made of the nose, pharynx, trachea, lungs, and diaphragm.",
+   "ta": "உறுப்புகளின் குழு ஒரு உறுப்பு மண்டலத்தை உருவாக்குகிறது; இது ஒரு குறிப்பிட்ட செயல்பாட்டைச் செய்கிறது, எடுத்துக்காட்டாக இதயம் மற்றும் இரத்த நாளங்களால் ஆன இருதய மண்டலம், அல்லது மூக்கு, தொண்டை, மூச்சுக்குழாய், நுரையீரல் மற்றும் உதரவிதானத்தால் ஆன சுவாச மண்டலம்.",
+   "probe_ta": "இதயமும் இரத்த நாளங்களும் சேர்ந்து எந்த மண்டலத்தை உருவாக்குது?",
+   "terms": [
+    "organ system",
+    "cardiovascular system",
+    "respiratory system"
+   ],
+   "evidence": "A group of organs form the organ system, and together they perform a particular function.",
+   "chunk_id": "en-c8-18.5-01",
+   "page": 209,
+   "evidence_score": 85.4
+  },
+  {
+   "id": "c8-18.5-i2",
+   "en": "In the respiratory system, air enters through the nostrils into the nasal cavity lined with cilia and mucous cells that trap dust and germs, then passes through the pharynx, larynx (voice box), and trachea before reaching the lungs.",
+   "ta": "சுவாச மண்டலத்தில், காற்று மூக்கு வழியாக நாசி குழிக்குள் நுழைகிறது; இது நுண் கேசங்கள் மற்றும் சளியை உருவாக்கும் செல்களால் வரிசையாக மூடப்பட்டுள்ளது, இவை தூசு மற்றும் கிருமிகளை சிக்க வைக்கின்றன, பின்னர் தொண்டை, குரல் வளை (larynx), மூச்சுக்குழாய் வழியாக நுரையீரலை அடைகிறது.",
+   "probe_ta": "மூக்குல இருக்குற நுண் கேசங்கள் என்ன பண்ணுது?",
+   "terms": [
+    "cilia",
+    "nasal cavity",
+    "larynx",
+    "trachea"
+   ],
+   "evidence": "We inhale air through the nostrils, which lead to the nasal cavity.",
+   "chunk_id": "en-c8-18.5-01",
+   "page": 209,
+   "evidence_score": 71.6
+  },
+  {
+   "id": "c8-18.5-i3",
+   "en": "The trachea divides into bronchi leading to the lungs, which are spongy elastic bags in the thoracic cavity bound by the vertebral column, sternum, ribs, and diaphragm; inside, bronchioles lead to microscopic air sacs called alveoli for gas exchange.",
+   "ta": "மூச்சுக்குழாய் இரண்டு கிளைகளாக (bronchi) பிரிந்து நுரையீரலை அடைகிறது; இவை விலா எலும்பு, மார்பெலும்பு, முதுகெலும்பு மற்றும் உதரவிதானத்தால் சூழப்பட்ட மார்புப் பெட்டகத்தில் உள்ள ஸ்பாஞ்ச் போன்ற பைகள். உள்ளே, மூச்சுக்குழாய்கள் நுண்ணிய காற்றுப் பைகளான அல்வியோலியை (alveoli) அடைகின்றன, இவை வாயு பரிமாற்றத்திற்கு உதவுகின்றன.",
+   "probe_ta": "நுரையீரல் ஏன் ஸ்பாஞ்ச் மாதிரி இருக்கு?",
+   "terms": [
+    "bronchi",
+    "thoracic cavity",
+    "diaphragm",
+    "alveoli"
+   ],
+   "evidence": "The lungs are two spongy elastic bags, on each side of the thoracic cavity.",
+   "chunk_id": "en-c8-18.5-02",
+   "page": 209,
+   "evidence_score": 73.3
+  },
+  {
+   "id": "c8-18.5-i4",
+   "en": "Inhalation occurs when the diaphragm contracts and moves down while the ribs move up and out, increasing thoracic volume and decreasing pressure to draw air in, whereas exhalation is the passive process where muscles relax, the diaphragm moves up, volume decreases, and air rushes out due to pressure gradient.",
+   "ta": "மூச்சு இழுத்தலின் போது உதரவிதானம் சுருங்கி கீழ்நோக்கி நகர்கிறது மற்றும் விலா எலும்புகள் மேல்நோக்கியும் வெளியேயும் நகர்கின்றன; இது மார்புப் பெட்டகத்தின் அளவை அதிகரித்து அழுத்தத்தைக் குறைத்து காற்றை உள்ளே இழுக்கிறது. மூச்சு விடுதல் ஒரு செயலற்ற நிகழ்வு; தசைகள் தளர்கின்றன, உதரவிதானம் மேல்நோக்கி நகர்கிறது, அளவு குறைகிறது, மற்றும் அழுத்த வேறுபாட்டால் காற்று வெளியேறுகிறது.",
+   "probe_ta": "மூச்சு விடும்போது உதரவிதானம் ஏன் மேல போகும்?",
+   "terms": [
+    "inhalation",
+    "exhalation",
+    "diaphragm",
+    "thoracic cavity"
+   ],
+   "evidence": "Air rushes out of the lungs due to the pressure gradient.",
+   "chunk_id": "en-c8-18.5-03",
+   "page": 210,
+   "evidence_score": 82.5
+  },
+  {
+   "id": "c8-18.5-i5",
+   "en": "Oxygen from the inhaled air in the alveoli moves into the blood by simple diffusion because its concentration is higher than in the blood, where it combines with haemoglobin to form oxyhaemoglobin, while carbon dioxide diffuses from the blood to the alveoli to be exhaled.",
+   "ta": "நுரையீரல் காற்றுப் பைகளில் உள்ள ஆக்சிஜன் இரத்தத்தில் உள்ளதை விட அதிகமாக இருப்பதால், எளிய விரவுதல் (simple diffusion) மூலம் இரத்தத்திற்குள் செல்கிறது; அங்கு அது ஹீமோகுளோபினுடன் இணைந்து ஆக்சிஹீமோகுளோபினை உருவாக்குகிறது. கார்பன் டை ஆக்சைடு இரத்தத்திலிருந்து காற்றுப் பைகளுக்கு விரவி வெளியேற்றப்படுகிறது.",
+   "probe_ta": "ஆக்சிஜன் எப்படி ரத்தத்துக்குள்ள போகுது?",
+   "terms": [
+    "diffusion",
+    "oxygen",
+    "carbon dioxide",
+    "haemoglobin"
+   ],
+   "evidence": "So, the oxygen moves into the blood by simple diffusion.",
+   "chunk_id": "en-c8-18.5-04",
+   "page": 210,
+   "evidence_score": 83.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "organ system",
+   "ta": "உறுப்பு மண்டலம்",
+   "source": "llm"
+  },
+  {
+   "en": "respiratory system",
+   "ta": "சுவாச மண்டலம்",
+   "source": "llm"
+  },
+  {
+   "en": "cilia",
+   "ta": "நுண் கேசங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "larynx",
+   "ta": "குரல் வளை",
+   "source": "glossary"
+  },
+  {
+   "en": "diffusion",
+   "ta": "விரவுதல், பரவுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "alveoli",
+   "ta": "அல்வியோலி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-18.5-i1",
+   "ta": "இதயமும் இரத்த நாளங்களும் சேர்ந்து எந்த மண்டலத்தை உருவாக்குது?"
+  },
+  {
+   "idea_id": "c8-18.5-i2",
+   "ta": "மூக்குல இருக்குற நுண் கேசங்கள் என்ன பண்ணுது?"
+  },
+  {
+   "idea_id": "c8-18.5-i3",
+   "ta": "நுரையீரல் ஏன் ஸ்பாஞ்ச் மாதிரி இருக்கு?"
+  },
+  {
+   "idea_id": "c8-18.5-i4",
+   "ta": "மூச்சு விடும்போது உதரவிதானம் ஏன் மேல போகும்?"
+  },
+  {
+   "idea_id": "c8-18.5-i5",
+   "ta": "ஆக்சிஜன் எப்படி ரத்தத்துக்குள்ள போகுது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-18.2",
+   "reason": "Defines cells which make up the tissues in the organs.",
+   "evidence": "The inner surface of this cavity is lined with cilia and mucous producing cells, which make it sticky and moist.",
+   "chunk_id": "en-c8-18.5-01",
+   "evidence_score": 62.6,
+   "title_en": "Cells",
+   "class": 8,
+   "term": null,
+   "chapter": 18
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-18-q05",
+   "text": "The process of air passing in and out the lungs is called ______________.",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "inhalation",
+    "exhalation",
+    "breathing",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-18-q20",
+   "text": "Mention the function of ‘Alveoli’.",
+   "part": "Answer very briefly.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-18-q21",
+   "text": "Name the processes by which air enters and comes out of our lungs.",
+   "part": "Answer very briefly.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-18-q30",
+   "text": "Differentiate between inhalation and exhalation.",
+   "part": "Answer in detail.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-18-q32",
+   "text": "Explain the mechanism of breathing.",
+   "part": "Answer in detail.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-18-q35",
+   "text": "Dr. Usha is a pulmonologist (Doctor for respiratory diseases). One day, a school student named Arjun, met her with respiratory problems. After diagnosis, the doctor advised him to go to playground daily and play football or basketball. She also advised him to do pranayamam in the morning.",
+   "part": "Value based questions.",
+   "printed_page": 217,
+   "unit_no": 18,
+   "part_no": 9,
+   "q_no": 1,
+   "options": [
+    "\u0007Why did the doctor advise him to go to the playground?",
+    "\u0007What is the use of pranayamam?"
+   ]
+  },
+  {
+   "id": "c8-18-q36",
+   "text": "Explain why you are not able to breathe normally when you are in closed and crowded places?",
+   "part": "Value based questions.",
+   "printed_page": 217,
+   "unit_no": 18,
+   "part_no": 9,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-18.5-01",
+   "en-c8-18.5-02",
+   "en-c8-18.5-03",
+   "en-c8-18.5-04",
+   "en-c8-18.5-05",
+   "en-c8-18.5-06",
+   "en-c8-18.5-07",
+   "en-c8-18.5-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:53+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ee70138555883dcb4266",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-18.4",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-18.3",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

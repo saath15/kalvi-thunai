@@ -1,0 +1,102 @@
+{
+ "id": "c9-12.0",
+ "section_id": "c9-12.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Periodic Classification of Elements",
+ "section_no": "12.0",
+ "title_en": "Introduction",
+ "title_ta": "உலோகங்களின் காலமுறை வகைப்பாடு - அறிமுகம்",
+ "page": 138,
+ "pages": [
+  138
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-12.0-i1",
+   "en": "Substances are formed by combining various elements, and all elements are unique in their nature and properties.",
+   "ta": "பல்வேறு தனிமங்களை இணைத்து பொருள்கள் உருவாகின்றன, மேலும் எல்லா தனிமங்களும் அவற்றின் தன்மை மற்றும் பண்புகளில் தனித்துவமானவை.",
+   "probe_ta": "எல்லா தனிமங்களும் ஏன் ஒரே மாதிரி இல்லாமல் தனித்துவமாக இருக்கின்றன?",
+   "terms": [
+    "elements",
+    "substances"
+   ],
+   "evidence": "All the elements are unique in their nature and property.",
+   "chunk_id": "en-c9-12.0-01",
+   "page": 138,
+   "evidence_score": 92.9
+  },
+  {
+   "id": "c9-12.0-i2",
+   "en": "Scientists started looking for a pattern in element properties to study the growing number of known elements with ease.",
+   "ta": "அதிகரித்து வரும் தனிமங்களின் எண்ணிக்கையை எளிதாகப் படிக்க, விஞ்ஞானிகள் அவற்றின் பண்புகளில் ஒரு முறையைக் கண்டுபிடிக்கத் தொடங்கினர்.",
+   "probe_ta": "அதிக தனிமங்கள் கண்டுபிடிக்கப்பட்டதால், அவற்றை எப்படி எளிதாகப் படிக்க முடிந்தது?",
+   "terms": [
+    "pattern",
+    "classification"
+   ],
+   "evidence": "They started looking for some pattern in their properties, on the basis of which they could study such a large number of elements with ease.",
+   "chunk_id": "en-c9-12.0-01",
+   "page": 138,
+   "evidence_score": 62.1
+  },
+  {
+   "id": "c9-12.0-i3",
+   "en": "The number of known elements grew from 31 in 1800 to 63 by 1865, and now 118 elements have been discovered.",
+   "ta": "1800-ல் 31 தனிமங்கள் மட்டுமே தெரிந்திருந்தன, 1865-க்குள் 63 ஆக உயர்ந்தது, இப்போது 118 தனிமங்கள் கண்டுபிடிக்கப்பட்டுள்ளன.",
+   "probe_ta": "1800-க்கும் இப்போதைய காலத்திற்கும் இடையில் எத்தனை தனிமங்கள் கண்டுபிடிக்கப்பட்டன?",
+   "terms": [
+    "elements",
+    "discovered"
+   ],
+   "evidence": "Now 118 elements have been discovered.",
+   "chunk_id": "en-c9-12.0-01",
+   "page": 138,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "elements",
+   "ta": "தனிமம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-12.0-i1",
+   "ta": "எல்லா தனிமங்களும் ஏன் ஒரே மாதிரி இல்லாமல் தனித்துவமாக இருக்கின்றன?"
+  },
+  {
+   "idea_id": "c9-12.0-i2",
+   "ta": "அதிக தனிமங்கள் கண்டுபிடிக்கப்பட்டதால், அவற்றை எப்படி எளிதாகப் படிக்க முடிந்தது?"
+  },
+  {
+   "idea_id": "c9-12.0-i3",
+   "ta": "1800-க்கும் இப்போதைய காலத்திற்கும் இடையில் எத்தனை தனிமங்கள் கண்டுபிடிக்கப்பட்டன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-12.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:17+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "fa07cb03b9c77f2b1a07",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

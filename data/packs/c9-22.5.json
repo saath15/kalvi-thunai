@@ -1,0 +1,98 @@
+{
+ "id": "c9-22.5",
+ "section_id": "c9-22.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.5",
+ "title_en": "Waterborne Diseases",
+ "title_ta": "நீரில் பரவும் நோய்கள்",
+ "page": 264,
+ "pages": [
+  264
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.5-i1",
+   "en": "Contaminated water causes waterborne diseases such as cholera, typhoid, infectious hepatitis, poliomyelitis, and diarrhoea, which are transmitted through contaminated water, food, and the oral route.",
+   "ta": "மாசுபட்ட நீரால் காலரா, டைபாய்டு, தொற்று ஹெபடைடிஸ், போலியோ, வயிற்றுப்போக்கு போன்ற நோய்கள் ஏற்படுகின்றன; இவை மாசுபட்ட நீர், உணவு மூலம் வாய்வழியாகப் பரவுகின்றன.",
+   "probe_ta": "நீரில் பரவும் நோய்கள் எவை?",
+   "terms": [
+    "waterborne diseases"
+   ],
+   "evidence": "Some of the water borne diseases are cholera, typhoid, infectious hepatitis, poliomyelitis, diarrhoea, etc.",
+   "chunk_id": "en-c9-22.5-01",
+   "page": 264,
+   "evidence_score": 86.0
+  },
+  {
+   "id": "c9-22.5-i2",
+   "en": "Poliomyelitis is caused by Polio virus, affects the central nervous system causing paralysis of limbs, and is prevented by Salk’s vaccine or Oral Polio Vaccine (OPV).",
+   "ta": "போலியோ நோய் Polio வைரஸால் ஏற்படுகிறது; இது மைய நரம்பு மண்டலத்தைப் பாதித்து கைகால்களை முடக்குகிறது, Salk தடுப்பூசி அல்லது OPV மூலம் தடுக்கப்படுகிறது.",
+   "probe_ta": "போலியோவுக்கு தடுப்பூசி எது?",
+   "terms": [
+    "Poliomyelitis",
+    "Polio virus"
+   ],
+   "evidence": "infection, sputum discharge, secretion from nose, throat, contaminated water, food and milk; Tissue/Organ Afefcted: Central nervous system; Symptoms: Paralysis of limbs; Preventive and Control Measures: Salk’s vaccine or Oral Polio",
+   "chunk_id": "en-c9-22.5-02",
+   "page": 264,
+   "evidence_score": 65.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Waterborne diseases",
+   "ta": "நீரில் பரவும் நோய்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.5-i1",
+   "ta": "நீரில் பரவும் நோய்கள் எவை?"
+  },
+  {
+   "idea_id": "c9-22.5-i2",
+   "ta": "போலியோவுக்கு தடுப்பூசி எது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.5-01",
+   "en-c9-22.5-02",
+   "en-c9-22.5-03",
+   "en-c9-22.5-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "27054822463bc5dcae44",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Cholera is caused by Vibrio cholerae, affects the intestinal tract causing acute diarrhoea with rice-water stools, and is controlled by hygienic sanitary conditions and Oral Rehydration Solution (ORS).",
+    "reason": "no book sentence matches the idea (best partial_ratio 59 < 60)",
+    "chunk_id": "en-c9-22.5-04"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.3",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

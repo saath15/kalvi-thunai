@@ -1,0 +1,196 @@
+{
+ "id": "c8-18.2",
+ "section_id": "c8-18.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Life",
+ "section_no": "18.2",
+ "title_en": "Cells",
+ "title_ta": "செல்கள்",
+ "page": 206,
+ "pages": [
+  206,
+  207
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-18.2-i1",
+   "en": "Cells are the building blocks of life, consisting of cytoplasm enclosed within a membrane that contains proteins and nucleic acids, and they vary widely in shape and size.",
+   "ta": "செல்கள் உயிரின் கட்டுமானத் தொகுதிகள்; இவை சவ்விற்குள் சைட்டோபிளாசத்தைக் கொண்டுள்ளன, மேலும் இவற்றில் புரதங்கள் மற்றும் நியூக்ளிக் அமிலங்கள் போன்ற பயோமோலிக்யூல்கள் உள்ளன. செல்கள் வடிவம் மற்றும் அளவில் பெரிதும் மாறுபடுகின்றன.",
+   "probe_ta": "ஆனா செல்கள் எல்லா இடத்துலயும் ஒரே மாதிரி இருக்காதா?",
+   "terms": [
+    "cell",
+    "cytoplasm",
+    "membrane",
+    "biomolecules"
+   ],
+   "evidence": "Cells vary widely in shape and size.",
+   "chunk_id": "en-c8-18.2-01",
+   "page": 206,
+   "evidence_score": 92.8
+  },
+  {
+   "id": "c8-18.2-i2",
+   "en": "Animal cells contain a central spherical nucleus and various organelles such as the endoplasmic reticulum, mitochondria, Golgi bodies, centrioles, ribosomes, and lysosomes, with each organelle performing a specific function.",
+   "ta": "விலங்கு செல்களில் மைய அணுக்கருவும், எண்டோபிளாசமிக் ரெட்டிகுலம், மைட்டோகாண்ட்ரியா, கோல்கி உடல்கள், சென்ட்ரியோல்கள், ரைபோசோம்கள், லைசோசோம்கள் போன்ற பல உயிரணு உறுப்புகளும் உள்ளன; ஒவ்வொன்றும் ஒரு குறிப்பிட்ட செயல்பாட்டைச் செய்கின்றன.",
+   "probe_ta": "சென்ட்ரியோல்கள் என்ன வேலை செய்யுது?",
+   "terms": [
+    "organelles",
+    "nucleus",
+    "mitochondria",
+    "lysosomes"
+   ],
+   "evidence": "Each cell organelle performs a specific function.",
+   "chunk_id": "en-c8-18.2-01",
+   "page": 206,
+   "evidence_score": 90.5
+  },
+  {
+   "id": "c8-18.2-i3",
+   "en": "Cell sizes are measured in microns, with bacterial cells being the smallest at 1-2 µm, human red blood cells being 7 µm in diameter, nerve cells reaching 90-100 cm in length, and the human ovum being 100 µm.",
+   "ta": "செல் அளவுகள் மைக்ரான் (µm) அலகில் அளக்கப்படுகின்றன; பாக்டீரியா செல்கள் மிகச் சிறியவை (1-2 µm), மனித ரத்த சிவப்பணுக்கள் 7 µm, நரம்பு செல்கள் 90-100 செ.மீ நீளம், மனித முட்டை (Ovum) 100 µm அளவுடையவை.",
+   "probe_ta": "நரம்பு செல் ஏன் இவ்வளவு நீளமா இருக்கு?",
+   "terms": [
+    "micron",
+    "red blood cells",
+    "nerve cell",
+    "ovum"
+   ],
+   "evidence": "Human egg (Ovum) is 100 µm in size.",
+   "chunk_id": "en-c8-18.2-01",
+   "page": 206,
+   "evidence_score": 67.8
+  },
+  {
+   "id": "c8-18.2-i4",
+   "en": "The human body develops from a single zygote cell through continuous mitotic division, and the resulting fetal cells gradually change in structure and function, a process known as cell differentiation.",
+   "ta": "மனித உடல் ஒரே ஒரு சைகோட் (zygote) செல்லிலிருந்து உருவாகிறது; இது தொடர்ந்து மைட்டோடிக் பிரிவினையால் பல செல்களாக மாறுகிறது, மேலும் கருவுறு செல்களின் அமைப்பும் செயல்பாடும் படிப்படியாக மாறுவதை செல் வேறுபாடு (cell differentiation) என்கிறோம்.",
+   "probe_ta": "ஒரே ஒரு செல்லு எப்படி இவ்வளவு பெரிய உடலா மாறுது?",
+   "terms": [
+    "zygote",
+    "mitotic division",
+    "cell differentiation"
+   ],
+   "evidence": "This process is known as cell differentiation.",
+   "chunk_id": "en-c8-18.2-02",
+   "page": 206,
+   "evidence_score": 91.8
+  },
+  {
+   "id": "c8-18.2-i5",
+   "en": "White blood cells can be oval, round, elongated, branched like a neuron, or amoeba-like with irregular boundaries, correlating their shapes with their specific functions.",
+   "ta": "வெள்ளை ரத்த அணுக்கள் நீள்வட்டம், உருண்டை, நீளமான, நரம்பு செல் போல கிளைத்த, அல்லது அமீபா போல ஒழுங்கற்ற எல்லைகளுடன் இருக்கலாம்; இவை அவற்றின் செயல்பாட்டிற்கு ஏற்ப வடிவம் பெறுகின்றன.",
+   "probe_ta": "சில வெள்ளை ரத்த அணுக்கள் ஏன் அமீபா மாதிரி இருக்கு?",
+   "terms": [
+    "white blood cells",
+    "neuron"
+   ],
+   "evidence": "Some of our white blood cells are amoeba like with irregular boundaries.",
+   "chunk_id": "en-c8-18.2-02",
+   "page": 206,
+   "evidence_score": 66.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "cell",
+   "ta": "செல்",
+   "source": "llm"
+  },
+  {
+   "en": "cytoplasm",
+   "ta": "சைட்டோபிளாசம்",
+   "source": "llm"
+  },
+  {
+   "en": "nucleus",
+   "ta": "அணுக்கரு",
+   "source": "llm"
+  },
+  {
+   "en": "organelles",
+   "ta": "உயிரணு உறுப்புகள்",
+   "source": "llm"
+  },
+  {
+   "en": "zygote",
+   "ta": "சைகோட்",
+   "source": "llm"
+  },
+  {
+   "en": "cell differentiation",
+   "ta": "செல் வேறுபாடு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-18.2-i1",
+   "ta": "ஆனா செல்கள் எல்லா இடத்துலயும் ஒரே மாதிரி இருக்காதா?"
+  },
+  {
+   "idea_id": "c8-18.2-i2",
+   "ta": "சென்ட்ரியோல்கள் என்ன வேலை செய்யுது?"
+  },
+  {
+   "idea_id": "c8-18.2-i3",
+   "ta": "நரம்பு செல் ஏன் இவ்வளவு நீளமா இருக்கு?"
+  },
+  {
+   "idea_id": "c8-18.2-i4",
+   "ta": "ஒரே ஒரு செல்லு எப்படி இவ்வளவு பெரிய உடலா மாறுது?"
+  },
+  {
+   "idea_id": "c8-18.2-i5",
+   "ta": "சில வெள்ளை ரத்த அணுக்கள் ஏன் அமீபா மாதிரி இருக்கு?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-18-q08",
+   "text": "______________ is the structural and functional unit of living organisms.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-18.2-01",
+   "en-c8-18.2-02",
+   "en-c8-18.2-03",
+   "en-c8-18.2-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:52+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "788e8f8f99acbea4e81a",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-18.0",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-18.1",
+    "reason": "no sentence of this section supports the link (best 46 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

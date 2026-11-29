@@ -1,0 +1,115 @@
+{
+ "id": "c9-15.8",
+ "section_id": "c9-15.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.8",
+ "title_en": "New rules to make Tamil Nadu plastic free",
+ "title_ta": "15.8 தமிழ்நாட்டை பிளாஸ்டிக் இல்லாததாக மாற்ற புதிய விதிகள்",
+ "page": 180,
+ "pages": [
+  180,
+  181
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.8-i1",
+   "en": "The Government of Tamil Nadu banned the usage of one-time use and throwaway plastics from 1st January 2019 under the Environment (Protection) Act, 1988, to protect the state from plastic pollution.",
+   "ta": "தமிழ்நாடு அரசு 2019 ஜனவரி 1 முதல் ஒரு முறை பயன்படுத்தும் பிளாஸ்டிக் பொருட்களை தடை செய்துள்ளது.",
+   "probe_ta": "தமிழ்நாட்டில் பிளாஸ்டிக் தடை எந்த ஆண்டு முதல் அமலுக்கு வந்தது?",
+   "terms": [
+    "Environment Protection Act",
+    "one-time use plastics"
+   ],
+   "evidence": "As per the government order cited above, the Tamil Nadu Government has banned the usage of one-time use and throwaway plastics from 1st January 2019.",
+   "chunk_id": "en-c9-15.8-01",
+   "page": 180,
+   "evidence_score": 82.4
+  },
+  {
+   "id": "c9-15.8-i2",
+   "en": "Globally 2 million plastic bags are used each minute, 97% of which do not get recycled, and animals eat plastic bags by accident because they contain food.",
+   "ta": "உலகளவில் ஒவ்வொரு நிமிடமும் 2 மில்லியன் பிளாஸ்டிக் பைகள் பயன்படுத்தப்படுகின்றன, அவற்றில் 97% மறுசுழற்சி செய்யப்படுவதில்லை, விலங்குகள் அவற்றை உணவாக நினைத்து சாப்பிடுகின்றன.",
+   "probe_ta": "கடல் பறவைகளில் எத்தனை சதவீதம் பிளாஸ்டிக்கை சாப்பிட்டுள்ளன?",
+   "terms": [
+    "recycled",
+    "pollution"
+   ],
+   "evidence": "Animals eat plastic bags by accident as they contain food.",
+   "chunk_id": "en-c9-15.8-01",
+   "page": 180,
+   "evidence_score": 91.4
+  },
+  {
+   "id": "c9-15.8-i3",
+   "en": "Dirty plastics like used plates are difficult to recycle because most one-time use plates are made from Polystyrene (resin code #6) which is harmful to health, and water pouches are often littered and difficult to recycle due to leftover water and dirt.",
+   "ta": "அழுக்கான பிளாஸ்டிக் தட்டுகள் மறுசுழற்சி செய்ய கடினமாக உள்ளன, ஏனெனில் அவை பாலிஸ்டைரீனில் இருந்து செய்யப்படுகின்றன, தண்ணீர் பைகள் குப்பையாக வீசப்படுவதால் மறுசுழற்சி கடினம்.",
+   "probe_ta": "பயன்படுத்திய தண்ணீர் பைகளை ஏன் மறுசுழற்சி செய்ய முடியாது?",
+   "terms": [
+    "Polystyrene",
+    "recycled"
+   ],
+   "evidence": "Dirty plastics (like a used plate) are difficult to recycle.",
+   "chunk_id": "en-c9-15.8-02",
+   "page": 181,
+   "evidence_score": 94.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "one-time use plastic",
+   "ta": "ஒன்-டைம் யூஸ் பிளாஸ்டிக்",
+   "source": "glossary"
+  },
+  {
+   "en": "Environment Protection Act",
+   "ta": "சுற்றுச்சூழல் பாதுகாப்பு சட்டம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.8-i1",
+   "ta": "தமிழ்நாட்டில் பிளாஸ்டிக் தடை எந்த ஆண்டு முதல் அமலுக்கு வந்தது?"
+  },
+  {
+   "idea_id": "c9-15.8-i2",
+   "ta": "கடல் பறவைகளில் எத்தனை சதவீதம் பிளாஸ்டிக்கை சாப்பிட்டுள்ளன?"
+  },
+  {
+   "idea_id": "c9-15.8-i3",
+   "ta": "பயன்படுத்திய தண்ணீர் பைகளை ஏன் மறுசுழற்சி செய்ய முடியாது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.8-01",
+   "en-c9-15.8-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "afd78ad793b2b1a81fc2",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-15.7",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

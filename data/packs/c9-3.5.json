@@ -1,0 +1,135 @@
+{
+ "id": "c9-3.5",
+ "section_id": "c9-3.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.5",
+ "title_en": "Density",
+ "title_ta": "அடர்த்தி",
+ "page": 32,
+ "pages": [
+  32,
+  33
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.5-i1",
+   "en": "The density of a substance is the mass per unit volume of a given substance, and the SI unit of density is kilogram per cubic metre (kg/m³).",
+   "ta": "ஒரு பொருளின் அடர்த்தி என்பது அதன் ஒரு அலகு கனஅளவிற்கான நிறை ஆகும், மேலும் அடர்த்தியின் SI அலகு கிலோகிராம் பெர் கன மீட்டர் (kg/m³) ஆகும்.",
+   "probe_ta": "அடர்த்தி எப்படி கணக்கிடப்படும்?",
+   "terms": [
+    "density",
+    "mass",
+    "volume"
+   ],
+   "evidence": "Therefore, the density of a substance is the mass per unit volume of a given substance.",
+   "chunk_id": "en-c9-3.5-01",
+   "page": 32,
+   "evidence_score": 92.6
+  },
+  {
+   "id": "c9-3.5-i2",
+   "en": "The relative density of a substance is defined as the ratio of the density of the substance to the density of water at 4 °C.",
+   "ta": "ஒரு பொருளின் சார்பு அடர்த்தி என்பது அந்தப் பொருளின் அடர்த்திக்கும் 4 °C வெப்பநிலையில் உள்ள நீரின் அடர்த்திக்கும் உள்ள விகிதமாகும்.",
+   "probe_ta": "சார்பு அடர்த்தி எப்படி கணக்கிடப்படுகிறது?",
+   "terms": [
+    "relative density"
+   ],
+   "evidence": "Thus relative density of a substance is defined as ratio of density of the substance to density of water at 4 °C.",
+   "chunk_id": "en-c9-3.5-02",
+   "page": 32,
+   "evidence_score": 89.4
+  },
+  {
+   "id": "c9-3.5-i3",
+   "en": "Whether an object will sink or float in a liquid is determined by the density of the object compared to the density of the liquid; if the density of a substance is less than the density of the liquid it will float, and if it is more, it will sink.",
+   "ta": "ஒரு பொருள் திரவத்தில் மூழ்குமா அல்லது மிதக்குமா என்பது அதன் அடர்த்தியையும் திரவத்தின் அடர்த்தியையும் ஒப்பிடுவதால் தீர்மானிக்கப்படுகிறது; பொருளின் அடர்த்தி திரவத்தின் அடர்த்தியை விட குறைவாக இருந்தால் அது மிதக்கும், அதிகமாக இருந்தால் அது மூழ்கும்.",
+   "probe_ta": "ஒரு கல் ஏன் தண்ணீரில் மூழ்குகிறது?",
+   "terms": [
+    "sink",
+    "float",
+    "density"
+   ],
+   "evidence": "Whether an object will sink or float in a liquid is determined by the density of the object compared to the density of the liquid.",
+   "chunk_id": "en-c9-3.5-03",
+   "page": 32,
+   "evidence_score": 99.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "density",
+   "ta": "அடர்த்தி",
+   "source": "llm"
+  },
+  {
+   "en": "relative density",
+   "ta": "சார்பு அடர்த்தி",
+   "source": "llm"
+  },
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "llm"
+  },
+  {
+   "en": "volume",
+   "ta": "கனஅளவு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.5-i1",
+   "ta": "அடர்த்தி எப்படி கணக்கிடப்படும்?"
+  },
+  {
+   "idea_id": "c9-3.5-i2",
+   "ta": "சார்பு அடர்த்தி எப்படி கணக்கிடப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-3.5-i3",
+   "ta": "ஒரு கல் ஏன் தண்ணீரில் மூழ்குகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-3.0",
+   "reason": "Introduces density as one of the main topics to be studied in the lesson.",
+   "evidence": "The liquid to be tested is poured into the glass jar.",
+   "chunk_id": "en-c9-3.5-04",
+   "evidence_score": 63.9,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.5-01",
+   "en-c9-3.5-02",
+   "en-c9-3.5-03",
+   "en-c9-3.5-04",
+   "en-c9-3.5-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "461c91d4b3b052a747bc",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

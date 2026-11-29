@@ -1,0 +1,93 @@
+{
+ "id": "c9-13.0",
+ "section_id": "c9-13.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Chemical Bonding",
+ "section_no": "13.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 148,
+ "pages": [
+  148
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-13.0-i1",
+   "en": "Atoms are the building blocks of matter, and groups of atoms held together by an attractive force are called molecules.",
+   "ta": "அணுக்கள் பொருளின் கட்டிடத் தொகுதிகள், மற்றும் அவற்றை ஒன்றாகப் பிடித்து வைக்கும் ஈர்ப்பு விசை மூலக்கூறு என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "ஒரு தனி அணுவை விட மூலக்கூறு எப்படி வேறுபடுகிறது?",
+   "terms": [
+    "atoms",
+    "molecules"
+   ],
+   "evidence": "We already know that atoms are the building blocks of matter.",
+   "chunk_id": "en-c9-13.0-01",
+   "page": 148,
+   "evidence_score": 78.0
+  },
+  {
+   "id": "c9-13.0-i2",
+   "en": "The attractive force that holds atoms together in a molecule is called a chemical bond.",
+   "ta": "அணுக்களை ஒன்றாகப் பிடித்து வைக்கும் ஈர்ப்பு விசை இரசாயன பிணைப்பு என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "இந்த பிணைப்பு இல்லாமல் அணுக்கள் பிரிந்துவிடுமா?",
+   "terms": [
+    "chemical bond"
+   ],
+   "evidence": "This attractive force which holds the atoms together is called a bond.",
+   "chunk_id": "en-c9-13.0-01",
+   "page": 148,
+   "evidence_score": 77.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "atoms",
+   "ta": "அணுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "molecules",
+   "ta": "மூலக்கூறு",
+   "source": "llm"
+  },
+  {
+   "en": "chemical bond",
+   "ta": "கவதிபபிழணபபு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-13.0-i1",
+   "ta": "ஒரு தனி அணுவை விட மூலக்கூறு எப்படி வேறுபடுகிறது?"
+  },
+  {
+   "idea_id": "c9-13.0-i2",
+   "ta": "இந்த பிணைப்பு இல்லாமல் அணுக்கள் பிரிந்துவிடுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-13.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:17+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "dc66232bc5937d9b5c62",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

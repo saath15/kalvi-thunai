@@ -1,0 +1,319 @@
+{
+ "id": "c8-13.4",
+ "section_id": "c8-13.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Water",
+ "section_no": "13.4",
+ "title_en": "Potable Water",
+ "title_ta": "பபருக உகந்த நீர்",
+ "page": 145,
+ "pages": [
+  145,
+  146,
+  147
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-13.4-i1",
+   "en": "Sea water contains 35 grams of dissolved salts per litre and high salinity causes nausea, making it non-potable, whereas potable water contains only 1-2 grams of dissolved salts and is suitable for drinking.",
+   "ta": "கடல் நீரில் ஒரு லிட்டருக்கு 35 கிராம் கரைந்த உப்புகள் உள்ளன; இதனால் அது குடிப்பதற்கு உகந்ததல்ல. ஆனால் குடிநீரில் 1 முதல் 2 கிராம் உப்புகள் மட்டுமே உள்ளன, இது குடிக்க ஏற்றது.",
+   "probe_ta": "கடல் நீரை குடித்தால் ஏன் வாந்தி வருவது போல் உணர்கிறோம்?",
+   "terms": [
+    "saline water",
+    "potable water",
+    "salinity"
+   ],
+   "evidence": "Every litre of potable water contains 1- 2 grams of dissolved salts, mainly common salt.",
+   "chunk_id": "en-c8-13.4-01",
+   "page": 145,
+   "evidence_score": 72.7
+  },
+  {
+   "id": "c8-13.4-i2",
+   "en": "Potable water must be colourless, odourless, transparent, free from harmful micro-organisms like bacteria and viruses, and free from suspended solids, while containing necessary minerals and dissolved gases.",
+   "ta": "குடிநீரில் நிறமும் மணமும் இருக்கக்கூடாது, பாக்டீரியா போன்ற கிருமிகள் இருக்கக்கூடாது, மேலும் உடலுக்குத் தேவையான தாதுக்களும் வாயுக்களும் இருக்க வேண்டும்.",
+   "probe_ta": "குடிநீரில் கிருமிகள் இருந்தால் என்ன ஆகும்?",
+   "terms": [
+    "micro-organisms",
+    "suspended solids",
+    "potable water"
+   ],
+   "evidence": "Potable water should be colourless and odourless.",
+   "chunk_id": "en-c8-13.4-01",
+   "page": 145,
+   "evidence_score": 84.8
+  },
+  {
+   "id": "c8-13.4-i3",
+   "en": "Natural water from rivers and lakes contains suspended and dissolved impurities and micro-organisms, so it must be treated and purified through sedimentation, loading, and filtration to remove impurities before reaching homes.",
+   "ta": "நதிகள் மற்றும் ஏரிகளில் உள்ள நீரில் அசுத்தங்கள் இருப்பதால், அதை சுத்திகரிப்பு நிலையங்களில் படியவைத்தல் மற்றும் வடிகட்டுதல் மூலம் சுத்தப்படுத்த வேண்டும்.",
+   "probe_ta": "ஏரி நீரிலிருந்து அசுத்தங்களை எப்படி நீக்குகிறார்கள்?",
+   "terms": [
+    "sedimentation",
+    "loading",
+    "filtration"
+   ],
+   "evidence": "It also contains micro-organisms such as bacteria.",
+   "chunk_id": "en-c8-13.4-03",
+   "page": 145,
+   "evidence_score": 64.0
+  },
+  {
+   "id": "c8-13.4-i4",
+   "en": "After filtration, water is sterilised using chemicals like chlorine and ozone, or by aeration and sunlight, to remove remaining germs; some RO purifiers also use UV units.",
+   "ta": "வடிகட்டிய பிறகு, குளோரின், ஓசோன் அல்லது காற்றோட்டம் மூலம் கிருமிகளை அழிக்கிறார்கள்; சில RO சுத்திகரிப்பான்களில் UV கதிர்களும் பயன்படுகின்றன.",
+   "probe_ta": "வடிகட்டிய பிறகும் தண்ணீரில் கிருமிகள் இருந்தால் என்ன செய்வது?",
+   "terms": [
+    "sterilisation",
+    "chlorination",
+    "ozonisation",
+    "RO"
+   ],
+   "evidence": "Which water is soft?",
+   "chunk_id": "en-c8-13.4-06",
+   "page": 147,
+   "evidence_score": 65.0
+  },
+  {
+   "id": "c8-13.4-i5",
+   "en": "Hard water contains high amounts of calcium and magnesium salts, causing soaps to form scum instead of lather, damaging utensils, forming scales in machines, and causing stomach ailments.",
+   "ta": "கடின நீரில் கால்சியம் மற்றும் மெக்னீசியம் உப்புகள் அதிகம் இருப்பதால் சோப்பு நுரைக்கு பதிலாக அழுக்கு உருவாகிறது; இது பாத்திரங்களை சேதப்படுத்தி, இயந்திரங்களில் படிவுகளை உருவாக்கி வயிற்று உபாதைகளை உண்டாக்குகிறது.",
+   "probe_ta": "கடின நீர் துணிகளை கழுவ ஏன் சரியாக இல்லை?",
+   "terms": [
+    "hard water",
+    "scum",
+    "calcium",
+    "magnesium"
+   ],
+   "evidence": "Hardness of water is due to the presence of dissolved salts of calcium and magnesium.",
+   "chunk_id": "en-c8-13.4-05",
+   "page": 146,
+   "evidence_score": 63.4
+  },
+  {
+   "id": "c8-13.4-i6",
+   "en": "Temporary hardness is removed by boiling to form insoluble calcium carbonate, while permanent hardness is removed by adding washing soda to convert chlorides and sulphates into insoluble carbonates.",
+   "ta": "தற்காலிக கடினத்தன்மையை கொதிக்க வைத்து கால்சியம் கார்பனேட்டை அகற்றி நீக்குகிறார்கள்; நிரந்தர கடினத்தன்மையை வாஷிங் சோடா சேர்த்து கார்பனேட்டுகளாக மாற்றி அகற்றுவார்கள்.",
+   "probe_ta": "கடின நீரை மென்மையாக்க கொதிக்க வைத்தால் மட்டும் போதுமா?",
+   "terms": [
+    "temporary hardness",
+    "permanent hardness",
+    "washing soda"
+   ],
+   "evidence": "Adding washing soda converts chlorides and sulphates into insoluble carbonates.",
+   "chunk_id": "en-c8-13.4-08",
+   "page": 147,
+   "evidence_score": 96.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Potable water",
+   "ta": "குடிப்பதற் கு உகந்தநீர்",
+   "source": "glossary"
+  },
+  {
+   "en": "Saline water",
+   "ta": "உவர் நீர்",
+   "source": "glossary"
+  },
+  {
+   "en": "Hard water",
+   "ta": "கடின நீர்",
+   "source": "glossary"
+  },
+  {
+   "en": "Sedimentation",
+   "ta": "படியவைத்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Suspended",
+   "ta": "தொங்கவிடப்பட்ட",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-13.4-i1",
+   "ta": "கடல் நீரை குடித்தால் ஏன் வாந்தி வருவது போல் உணர்கிறோம்?"
+  },
+  {
+   "idea_id": "c8-13.4-i2",
+   "ta": "குடிநீரில் கிருமிகள் இருந்தால் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c8-13.4-i3",
+   "ta": "ஏரி நீரிலிருந்து அசுத்தங்களை எப்படி நீக்குகிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-13.4-i4",
+   "ta": "வடிகட்டிய பிறகும் தண்ணீரில் கிருமிகள் இருந்தால் என்ன செய்வது?"
+  },
+  {
+   "idea_id": "c8-13.4-i5",
+   "ta": "கடின நீர் துணிகளை கழுவ ஏன் சரியாக இல்லை?"
+  },
+  {
+   "idea_id": "c8-13.4-i6",
+   "ta": "கடின நீரை மென்மையாக்க கொதிக்க வைத்தால் மட்டும் போதுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-13-q05",
+   "text": "Permanent hardness of water is due to the presence of __________",
+   "part": "Choose the correct answer.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "sulphates and chlorides",
+    "dust particles",
+    "carbonates and bicarbonates",
+    "other soluble particles"
+   ]
+  },
+  {
+   "id": "c8-13-q08",
+   "text": "Temporary hardness of water can be removed by __________ of water.",
+   "part": "Fill in the blanks.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-13-q10",
+   "text": "Loading speeds up the process of __________",
+   "part": "Fill in the blanks.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-13-q12",
+   "text": "Sea water is suitable for irrigation as it contains dissolved salts.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-13-q15",
+   "text": "Soap lathers well in hard water.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-13-q16",
+   "text": "Alum is added to water in sedimentation tanks.",
+   "part": "\u0007Give reasons for the following.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-13-q20",
+   "text": "Sea water is unfit for drinking.",
+   "part": "\u0007Give reasons for the following.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-13-q21",
+   "text": "Hard water is not good for washing utensils.",
+   "part": "\u0007Give reasons for the following.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 5,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-13-q29",
+   "text": "What are the causes of temporary hardness and permanent hardness of water?",
+   "part": "\u0007Answer in brief.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-13-q31",
+   "text": "What are the methods of removing hardness of water?",
+   "part": "\u0007Answer in brief.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-13-q32",
+   "text": "How is water purified at a water purification plant?",
+   "part": "Answer in detail.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 8,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-13-q33",
+   "text": "What is permanent hardness of water? How can it be removed?",
+   "part": "Answer in detail.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 8,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-13.4-01",
+   "en-c8-13.4-02",
+   "en-c8-13.4-03",
+   "en-c8-13.4-04",
+   "en-c8-13.4-05",
+   "en-c8-13.4-06",
+   "en-c8-13.4-07",
+   "en-c8-13.4-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e1a8ee819034e711663e",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

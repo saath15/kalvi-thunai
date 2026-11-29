@@ -1,0 +1,216 @@
+{
+ "id": "c9-20.1",
+ "section_id": "c9-20.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Organ Systems in Animals",
+ "section_no": "20.1",
+ "title_en": "Human Digestive System",
+ "title_ta": "விலங்குகளில் உறுப்பு அமைப்புகள் > 20.1 மனித செரிமான அமைப்பு",
+ "page": 234,
+ "pages": [
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-20.1-i1",
+   "en": "The food we eat contains complex substances like carbohydrates, proteins, and fats, and the body must convert these into simple substances to use them.",
+   "ta": "நாம் உண்ணும் உணவில் கார்போஹைட்ரேட்டுகள், புரதங்கள் மற்றும் கொழுப்புகள் போன்ற சிக்கலான பொருட்கள் உள்ளன, உடலால் இவற்றைப் பயன்படுத்த அவை எளிய பொருட்களாக மாற்றப்பட வேண்டும்.",
+   "probe_ta": "உணவில் உள்ள சிக்கலான பொருட்கள் எப்படி எளிய பொருட்களாக மாறுகின்றன?",
+   "terms": [
+    "carbohydrates",
+    "proteins",
+    "fats"
+   ],
+   "evidence": "The food we eat contain not only simple substances like vitamins and minerals but also complex substances such as carbohydrates, proteins and fats.",
+   "chunk_id": "en-c9-20.1-01",
+   "page": 234,
+   "evidence_score": 68.1
+  },
+  {
+   "id": "c9-20.1-i2",
+   "en": "The five stages of the nutrition process are ingestion, digestion, absorption, assimilation, and egestion.",
+   "ta": "ஊட்டச் செயல்முறையின் ஐந்து நிலைகள் உட்கொள்ளல், செரிமானம், உறிஞ்சுதல், ஒருங்கிணைப்பு மற்றும் வெளியேற்றம் ஆகும்.",
+   "probe_ta": "ஊட்டச் செயல்முறையில் மொத்தம் எத்தனை நிலைகள் உள்ளன?",
+   "terms": [
+    "ingestion",
+    "digestion",
+    "absorption",
+    "assimilation"
+   ],
+   "evidence": "The five stages of nutrition process include ingestion, digestion, absorption, assimilation and egestion.",
+   "chunk_id": "en-c9-20.1-01",
+   "page": 234,
+   "evidence_score": 93.3
+  },
+  {
+   "id": "c9-20.1-i3",
+   "en": "The digestive system consists of the alimentary canal and digestive glands, including the salivary glands, gastric glands, pancreas, liver, and intestinal glands.",
+   "ta": "செரிமான அமைப்பில் உணவுப்பாதை மற்றும் செரிமான சுரப்பிகள் உள்ளன, அவை உமிழ்நீர்ச் சுரப்பிகள், இரைப்பைச் சுரப்பிகள், கணையம், கல்லீரல் மற்றும் குடல் சுரப்பிகள் ஆகும்.",
+   "probe_ta": "உணவுப்பாதையுடன் தொடர்புடைய முக்கிய சுரப்பிகள் யாவை?",
+   "terms": [
+    "digestive system",
+    "alimentary canal",
+    "digestive glands"
+   ],
+   "evidence": "Digestive glands: Glands associated with the alimentary canal are the salivary glands, gastric glands, pancreas, liver and intestinal glands.",
+   "chunk_id": "en-c9-20.1-01",
+   "page": 234,
+   "evidence_score": 80.0
+  },
+  {
+   "id": "c9-20.1-i4",
+   "en": "Teeth in humans are of four types—incisors, canines, premolars, and molars—and are replaced once from temporary milk teeth to permanent teeth.",
+   "ta": "மனிதர்களில் பற்கள் நான்கு வகைகளாக உள்ளன—உட்செதுக்குகள், கோரைப்பற்கள், முன்திமிலர்கள் மற்றும் கடைமறைகள்—மேலும் இவை பால் பற்களிலிருந்து நிரந்தரப் பற்களாக ஒருமுறை மாற்றப்படுகின்றன.",
+   "probe_ta": "நிரந்தரப் பற்களில் எத்தனை வகைகள் உள்ளன?",
+   "terms": [
+    "incisors",
+    "canines",
+    "premolars",
+    "molars"
+   ],
+   "evidence": "Incisors and Canines VI.",
+   "chunk_id": "en-c9-20.1-24",
+   "page": 244,
+   "evidence_score": 70.8
+  },
+  {
+   "id": "c9-20.1-i5",
+   "en": "Salivary glands secrete saliva, which contains the enzyme ptyalin to digest starch into maltose and an antibacterial enzyme called lysozyme.",
+   "ta": "உமிழ்நீர்ச் சுரப்பிகள் உமிழ்நீரைச் சுரக்கின்றன, இதில் ஸ்டார்ச்சை மால்டோஸாக மாற்றும் ptyalin என்ற நொதியும், பாக்டீரியாக்களை எதிர்க்கும் lysozyme என்ற நொதியும் உள்ளன.",
+   "probe_ta": "உமிழ்நீரில் ஸ்டார்ச்சை உடைக்கும் நொதி எது?",
+   "terms": [
+    "salivary glands",
+    "ptyalin",
+    "lysozyme"
+   ],
+   "evidence": "Saliva also contain an antibacterial enzyme called lysozyme.",
+   "chunk_id": "en-c9-20.1-05",
+   "page": 235,
+   "evidence_score": 85.0
+  },
+  {
+   "id": "c9-20.1-i6",
+   "en": "The stomach secretes gastric juice containing hydrochloric acid, mucus, pepsin, and rennin, which converts the bolus into a semi-digested food called chyme.",
+   "ta": "இரைப்பை இரைப்பைச் சாற்றைச் சுரக்கிறது, இதில் ஹைட்ரோகுளோரிக் அமிலம், சளி, பெப்சின் மற்றும் ரெனின் உள்ளன, இவை விழுங்கப்பட்ட உணவை அரை செரிமானமான கைம் (chyme) ஆக மாற்றுகின்றன.",
+   "probe_ta": "இரைப்பையில் உணவு அரை செரிமானமாக மாறுவதை என்னவென்று அழைப்பார்கள்?",
+   "terms": [
+    "gastric juice",
+    "chyme",
+    "pepsin"
+   ],
+   "evidence": "The action of the gastric juice and churning of food in the stomach convert the bolus into a semi-digested food called chyme.",
+   "chunk_id": "en-c9-20.1-06",
+   "page": 235,
+   "evidence_score": 72.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Buccal cavity",
+   "ta": "வாய்ககுழி",
+   "source": "glossary"
+  },
+  {
+   "en": "Catalyst",
+   "ta": "கிரியா ஊக்ககி",
+   "source": "glossary"
+  },
+  {
+   "en": "Dental Formula",
+   "ta": "பற்சூத்திரம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Toxic",
+   "ta": "நச்சு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-20.1-i1",
+   "ta": "உணவில் உள்ள சிக்கலான பொருட்கள் எப்படி எளிய பொருட்களாக மாறுகின்றன?"
+  },
+  {
+   "idea_id": "c9-20.1-i2",
+   "ta": "ஊட்டச் செயல்முறையில் மொத்தம் எத்தனை நிலைகள் உள்ளன?"
+  },
+  {
+   "idea_id": "c9-20.1-i3",
+   "ta": "உணவுப்பாதையுடன் தொடர்புடைய முக்கிய சுரப்பிகள் யாவை?"
+  },
+  {
+   "idea_id": "c9-20.1-i4",
+   "ta": "நிரந்தரப் பற்களில் எத்தனை வகைகள் உள்ளன?"
+  },
+  {
+   "idea_id": "c9-20.1-i5",
+   "ta": "உமிழ்நீரில் ஸ்டார்ச்சை உடைக்கும் நொதி எது?"
+  },
+  {
+   "idea_id": "c9-20.1-i6",
+   "ta": "இரைப்பையில் உணவு அரை செரிமானமாக மாறுவதை என்னவென்று அழைப்பார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-20.1-01",
+   "en-c9-20.1-02",
+   "en-c9-20.1-03",
+   "en-c9-20.1-04",
+   "en-c9-20.1-05",
+   "en-c9-20.1-06",
+   "en-c9-20.1-07",
+   "en-c9-20.1-08",
+   "en-c9-20.1-09",
+   "en-c9-20.1-10",
+   "en-c9-20.1-11",
+   "en-c9-20.1-12",
+   "en-c9-20.1-13",
+   "en-c9-20.1-14",
+   "en-c9-20.1-15",
+   "en-c9-20.1-16",
+   "en-c9-20.1-17",
+   "en-c9-20.1-18",
+   "en-c9-20.1-19",
+   "en-c9-20.1-20",
+   "en-c9-20.1-21",
+   "en-c9-20.1-22",
+   "en-c9-20.1-23",
+   "en-c9-20.1-24",
+   "en-c9-20.1-25",
+   "en-c9-20.1-26",
+   "en-c9-20.1-27"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b80348e38b93bb2adee8",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

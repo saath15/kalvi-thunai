@@ -1,0 +1,22 @@
+.git
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+tests/
+docs/
+data/state/
+frontend/node_modules/
+frontend/dist/
+# Book text, PDFs, local indexes, caches and models never go into the image, even when it is
+# built from a working copy that has them (a fresh clone has none of these).
+data/source/*
+data/book/
+data/index/
+data/exercises/
+data/cache/
+data/models/

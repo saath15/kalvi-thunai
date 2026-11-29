@@ -1,0 +1,120 @@
+{
+ "id": "c9-5.5",
+ "section_id": "c9-5.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.5",
+ "title_en": "Force on parallel current carrying conductors",
+ "title_ta": "இணையான மின்னோட்டம் பாயும் கடத்திகள் மீதான விசை",
+ "page": 56,
+ "pages": [
+  56,
+  57
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.5-i1",
+   "en": "If another conductor carrying current is placed parallel to the first one, the second conductor will experience a force due to the magnetic field of the first conductor, and these two forces will be equal in magnitude and opposite in direction.",
+   "ta": "மின்னோட்டம் பாயும் மற்றொரு கடத்தியை முதலாவதுக்கு இணையாக வைத்தால், முதலாவதன் காந்தப்புலத்தால் இரண்டாவது கடத்தி ஒரு விசையை அனுபவிக்கும், மேலும் இந்த இரண்டு விசைகளும் அளவில் சமமாகவும் திசையில் எதிராகவும் இருக்கும்.",
+   "probe_ta": "இரண்டு இணையான கம்பிகள் ஏன் ஒண்ணையொண்ணு ஈர்க்குது?",
+   "terms": [
+    "Magnetic field"
+   ],
+   "evidence": "These two forces will be equal in magnitude and opposite in direction.",
+   "chunk_id": "en-c9-5.5-01",
+   "page": 56,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-5.5-i2",
+   "en": "When the current in both conductors flows in the same direction, the wires experience an attractive force, but if the current flows in opposite directions, the force on each wire will be in opposite directions.",
+   "ta": "இரண்டு கடத்திகளிலும் மின்னோட்டம் ஒரே திசையில் பாயும்போது, கம்பிகள் ஈர்க்கும் விசையை அனுபவிக்கின்றன, ஆனால் மின்னோட்டம் எதிர் திசைகளில் பாயும்போது, ஒவ்வொரு கம்பியின் மீதான விசையும் எதிர் திசைகளில் இருக்கும்.",
+   "probe_ta": "மின்னோட்டம் எதிர் திசையில இருந்தா கம்பிகள் என்ன ஆகும்?",
+   "terms": [
+    "Attractive force",
+    "Repulsive force"
+   ],
+   "evidence": "However, if the direction of the flow of current is in opposite direction, then the force on each of the wire will be in opposite direction.",
+   "chunk_id": "en-c9-5.5-01",
+   "page": 56,
+   "evidence_score": 79.7
+  },
+  {
+   "id": "c9-5.5-i3",
+   "en": "After Oersted's experiment, electricity and magnetism were united into a single subject called electromagnetism, and in natural and artificial magnets, the magnetic property arises due to the motion of electrons around the nucleus.",
+   "ta": "ஓர்ஸ்டெட்டின் சோதனைக்குப் பிறகு, மின்சாரமும் காந்தமும் இணைந்து மின்காந்தவியல் என்ற ஒற்றைப் பாடமாக மாறியது, மேலும் இயற்கை மற்றும் செயற்கை காந்தங்களில் காந்தப் பண்பு அணு உட்கருவைச் சுற்றி எலக்ட்ரான்களின் இயக்கத்தால் ஏற்படுகிறது.",
+   "probe_ta": "இயற்கை காந்தங்கள்ல காந்தத்தன்மை எப்படி வருது?",
+   "terms": [
+    "Electromagnetism",
+    "Nucleus"
+   ],
+   "evidence": "Only in the twentieth century, we understood that the magnetic property arises due to the motion of electrons in the lodestone.",
+   "chunk_id": "en-c9-5.5-02",
+   "page": 57,
+   "evidence_score": 72.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Electromagnetism",
+   "ta": "மின்காந்தவியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Nucleus",
+   "ta": "அணு உட்கரு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.5-i1",
+   "ta": "இரண்டு இணையான கம்பிகள் ஏன் ஒண்ணையொண்ணு ஈர்க்குது?"
+  },
+  {
+   "idea_id": "c9-5.5-i2",
+   "ta": "மின்னோட்டம் எதிர் திசையில இருந்தா கம்பிகள் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-5.5-i3",
+   "ta": "இயற்கை காந்தங்கள்ல காந்தத்தன்மை எப்படி வருது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-5.4",
+   "reason": "Builds on the force on a current carrying conductor in a magnetic field and Fleming's left hand rule.",
+   "evidence": "We have seen that a current carrying conductor has a magnetic field around it.",
+   "chunk_id": "en-c9-5.5-01",
+   "evidence_score": 75.6,
+   "title_en": "Force on a current carrying conductor in a magnetic field",
+   "class": 9,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.5-01",
+   "en-c9-5.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:48+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4abe2ec9f8d8ab166cd3",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "id": "c8-1.3",
+ "section_id": "c8-1.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.3",
+ "title_en": "Clocks",
+ "title_ta": "கடிகாரங்கள்",
+ "page": 5,
+ "pages": [
+  5,
+  6,
+  7
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-1.3-i1",
+   "en": "Clocks are used to measure time intervals and scientists have modified their mechanisms over time to obtain accuracy.",
+   "ta": "கடிகாரங்கள் நேர இடைவெளிகளை அளக்க பயன்படுகின்றன. துல்லியத்தை பெற விஞ்ஞானிகள் ஒவ்வொரு முறையும் கடிகாரத்தின் அமைப்பை மாற்றியுள்ளனர்.",
+   "probe_ta": "பழங்கால கடிகாரங்களை விட இப்போது உள்ள கடிகாரங்கள் ஏன் அதிக துல்லியமாக இருக்கின்றன?",
+   "terms": [
+    "time intervals",
+    "accuracy"
+   ],
+   "evidence": "Clocks are used to measure time intervals.",
+   "chunk_id": "en-c8-1.3-01",
+   "page": 5,
+   "evidence_score": 98.8
+  },
+  {
+   "id": "c8-1.3-i2",
+   "en": "Based on display, there are two types of clocks: analog clocks and digital clocks.",
+   "ta": "காட்சி அமைப்பின் அடிப்படையில் இரண்டு வகையான கடிகாரங்கள் உள்ளன: அனலாக் கடிகாரங்கள் மற்றும் டிஜிட்டல் கடிகாரங்கள்.",
+   "probe_ta": "அனலாக் கடிகாரத்தில் உள்ள கைகள் என்னென்ன நேரத்தை காட்டுகின்றன?",
+   "terms": [
+    "analog clocks",
+    "digital clocks"
+   ],
+   "evidence": "There are two types of clocks based on display.",
+   "chunk_id": "en-c8-1.3-01",
+   "page": 5,
+   "evidence_score": 74.5
+  },
+  {
+   "id": "c8-1.3-i3",
+   "en": "Analog clocks have three hands: a short thick hand showing hours, a long thin hand showing minutes, and a very long thin hand showing seconds, making 60 rotations in one hour.",
+   "ta": "அனலாக் கடிகாரத்தில் மூன்று கைகள் உள்ளன: மணி நேரத்தை காட்டும் சிறிய தடிமனான கையும், நிமிடத்தை காட்டும் நீண்ட மெல்லிய கையும், வினாடியை காட்டும் மிக நீண்ட மெல்லிய கையும். இது ஒரு நிமிடத்தில் ஒரு சுற்று சுழலும்; ஒரு மணி நேரத்தில் 60 சுற்றுகள் சுழலும்.",
+   "probe_ta": "அனலாக் கடிகாரத்தின் இரண்டாவது கை எவ்வளவு நீளமாக இருக்கும்?",
+   "terms": [
+    "hour",
+    "minute",
+    "second"
+   ],
+   "evidence": "Figure 1.9 Analog clock",
+   "chunk_id": "en-c8-1.3-01",
+   "page": 5,
+   "evidence_score": 68.6
+  },
+  {
+   "id": "c8-1.3-i4",
+   "en": "Digital clocks display time directly in numerals or symbols, may show 12 or 24 hours, and recent models also show date, day, month, year, and temperature.",
+   "ta": "டிஜிட்டல் கடிகாரங்கள் நேரத்தை நேரடியாக எண்கள் அல்லது குறியீடுகளில் காட்டுகின்றன. இது 12 மணி நேரம் அல்லது 24 மணி நேரம் காட்டலாம். சமீபத்திய கடிகாரங்கள் தேதி, நாள், மாதம், ஆண்டு, வெப்பநிலை போன்றவற்றையும் காட்டுகின்றன.",
+   "probe_ta": "டிஜிட்டல் கடிகாரத்தில் நேரத்தை எப்படி நேரடியாக பார்க்கலாம்?",
+   "terms": [
+    "digital clocks",
+    "electronic clocks"
+   ],
+   "evidence": "A digital clock displays the time directly.",
+   "chunk_id": "en-c8-1.3-03",
+   "page": 6,
+   "evidence_score": 88.6
+  },
+  {
+   "id": "c8-1.3-i5",
+   "en": "Based on working mechanism, there are quartz clocks and atomic clocks, which are activated by electronic oscillations controlled by a quartz crystal or periodic vibrations within the atom, with atomic clocks being more accurate.",
+   "ta": "செயல்பாட்டு அமைப்பின் அடிப்படையில் குவார்ட்ஸ் கடிகாரங்கள் மற்றும் அட்டாமிக் கடிகாரங்கள் உள்ளன. இவை குவார்ட்ஸ் படிகத்தால் கட்டுப்படுத்தப்படும் எலக்ட்ரானிக் அலைவுகளால் அல்லது அணுவுக்குள் ஏற்படும் காலமுறை அதிர்வுகளால் செயல்படுகின்றன. அட்டாமிக் கடிகாரங்கள் மிகவும் துல்லியமானவை.",
+   "probe_ta": "அட்டாமிக் கடிகாரங்கள் குவார்ட்ஸ் கடிகாரங்களை விட ஏன் அதிக துல்லியமாக உள்ளன?",
+   "terms": [
+    "quartz clock",
+    "atomic clock",
+    "electronic oscillations",
+    "vibrating crystal"
+   ],
+   "evidence": "Atomic clock These clocks are activated by ‘electronic oscillations’, which are controlled by a ‘quartz crystal’.",
+   "chunk_id": "en-c8-1.3-05",
+   "page": 6,
+   "evidence_score": 78.8
+  },
+  {
+   "id": "c8-1.3-i6",
+   "en": "The Earth is divided into 24 time zones of 15 degrees width each, with a 1-hour difference between adjacent zones; Indian Standard Time uses Mirzapur at 82.5 degrees longitude as reference, where IST equals GMT plus 5:30 hours.",
+   "ta": "பூமி 24 நேர மண்டலங்களாக பிரிக்கப்பட்டுள்ளது; ஒவ்வொன்றும் 15 டிகிரி தீர்க்கரேகை அகலம் கொண்டது. அடுத்தடுத்த மண்டலங்களுக்கு இடையே 1 மணி நேர வித்தியாசம் உள்ளது. இந்திய நேரமானது மிர்சாபூரின் 82.5 டிகிரி தீர்க்கரேகையை குறிப்படையாகக் கொண்டு, IST = GMT + 5:30 மணிநேரம் என கணக்கிடப்படுகிறது.",
+   "probe_ta": "இரண்டு அடுத்தடுத்த நேர மண்டலங்களுக்கு இடையே எத்தனை மணி நேர வித்தியாசம் இருக்கும்?",
+   "terms": [
+    "Time Zones",
+    "Indian Standard Time",
+    "GMT"
+   ],
+   "evidence": "IST = GMT + 5:30 hours",
+   "chunk_id": "en-c8-1.3-07",
+   "page": 7,
+   "evidence_score": 77.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Base",
+   "ta": "காரம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Vibrations",
+   "ta": "அதிர்வுகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-1.3-i1",
+   "ta": "பழங்கால கடிகாரங்களை விட இப்போது உள்ள கடிகாரங்கள் ஏன் அதிக துல்லியமாக இருக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-1.3-i2",
+   "ta": "அனலாக் கடிகாரத்தில் உள்ள கைகள் என்னென்ன நேரத்தை காட்டுகின்றன?"
+  },
+  {
+   "idea_id": "c8-1.3-i3",
+   "ta": "அனலாக் கடிகாரத்தின் இரண்டாவது கை எவ்வளவு நீளமாக இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-1.3-i4",
+   "ta": "டிஜிட்டல் கடிகாரத்தில் நேரத்தை எப்படி நேரடியாக பார்க்கலாம்?"
+  },
+  {
+   "idea_id": "c8-1.3-i5",
+   "ta": "அட்டாமிக் கடிகாரங்கள் குவார்ட்ஸ் கடிகாரங்களை விட ஏன் அதிக துல்லியமாக உள்ளன?"
+  },
+  {
+   "idea_id": "c8-1.3-i6",
+   "ta": "இரண்டு அடுத்தடுத்த நேர மண்டலங்களுக்கு இடையே எத்தனை மணி நேர வித்தியாசம் இருக்கும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-1-q18",
+   "text": "Quartz clocks are used in GPS devices.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-1-q27",
+   "text": "What type of oscillations are used in atomic clocks?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-1-q28",
+   "text": "Mention the types of clocks based on their display.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 6,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-1-q29",
+   "text": "How many times will the ‘minute hand’ rotate in one hour?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 6,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-1-q30",
+   "text": "How many hours are there in a minute?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 6,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-1-q39",
+   "text": "Write a short note on different types of clocks.",
+   "part": "Answer in detail.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 8,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-1.3-01",
+   "en-c8-1.3-02",
+   "en-c8-1.3-03",
+   "en-c8-1.3-04",
+   "en-c8-1.3-05",
+   "en-c8-1.3-06",
+   "en-c8-1.3-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:28+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c3a526e555372b5ecbd7",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-1.3",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

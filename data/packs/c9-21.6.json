@@ -1,0 +1,143 @@
+{
+ "id": "c9-21.6",
+ "section_id": "c9-21.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Nutrition and Health",
+ "section_no": "21.6",
+ "title_en": "Food Quality Control",
+ "title_ta": "உணவு தரக் கட்டுப்பாடு",
+ "page": 252,
+ "pages": [
+  252,
+  253,
+  254,
+  255,
+  256,
+  257
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-21.6-i1",
+   "en": "The Indian Government enacted the Prevention of Food Adulteration Act in 1954 and Rules in 1955 to ensure pure and wholesome food and protect consumers from fraudulent trade.",
+   "ta": "நுகர்வோருக்கு தூய்மையான மற்றும் ஆரோக்கியமான உணவை உறுதி செய்யவும், மோசடியான வர்த்தக நடைமுறைகளில் இருந்து அவர்களைப் பாதுகாக்கவும் இந்திய அரசாங்கம் 1954 இல் உணவு கலப்படம் தடுப்புச் சட்டத்தையும், 1955 இல் விதிகளையும் இயற்றியது.",
+   "probe_ta": "இந்தச் சட்டம் நுகர்வோரை எப்படிப் பாதுகாக்கிறது?",
+   "terms": [
+    "Prevention of Food Adulteration Act",
+    "quality standards"
+   ],
+   "evidence": "as Prevention of Food Adulteration Act and the Prevention of Food Adulteration Rules in 1955 with the objective of ensuring pure and wholesome food to the consumers and protect them",
+   "chunk_id": "en-c9-21.6-01",
+   "page": 252,
+   "evidence_score": 70.2
+  },
+  {
+   "id": "c9-21.6-i2",
+   "en": "Standardized marks such as ISI, AGMARK, FPO, and FSSAI enforce minimum quality standards and certify specific products to ensure food safety.",
+   "ta": "ISI, AGMARK, FPO மற்றும் FSSAI போன்ற தரப்படுத்தப்பட்ட குறியீடுகள் குறைந்தபட்ச தரத் தரங்களை அமல்படுத்துகின்றன; ISI மற்றும் BIS மின் உபகரணங்களையும், AGMARK விவசாயப் பொருட்களையும், FPO பழப் பொருட்களையும், FSSAI பொது சுகாதாரத்தையும் சான்றளிக்கின்றன.",
+   "probe_ta": "ஜாம் பாட்டிலில் எந்த மார்க் இருக்க வேண்டும்?",
+   "terms": [
+    "ISI",
+    "AGMARK",
+    "FPO",
+    "FSSAI"
+   ],
+   "evidence": "ISI, AGMARK, FPO, FCI and other health departments enforce minimum standards for the consumer products.",
+   "chunk_id": "en-c9-21.6-01",
+   "page": 252,
+   "evidence_score": 62.1
+  },
+  {
+   "id": "c9-21.6-i3",
+   "en": "Simple home tests can detect adulteration in milk, honey, sugar, coffee powder, and food grains by observing physical behavior like flow, burning sound, settling, and floating.",
+   "ta": "சாய்வான பரப்பில் பால் ஓடும் விதம், தேனில் திரிக் குச்சியைப் பற்றவைக்கும்போது வரும் சத்தம், சர்க்கரை நீரில் சுண்ணாம்பு கலந்தால் கீழே தங்கும் விதம், காபிப் பொடி மிதப்பது அல்லது தங்குவது, மற்றும் தானியங்களில் உள்ள கற்கள் போன்றவற்றை வைத்து வீட்டில் எளிதாக கலப்படத்தைக் கண்டறியலாம்.",
+   "probe_ta": "கலப்படச் சர்க்கரையை தண்ணீரில் கலந்தால் என்ன ஆகும்?",
+   "terms": [
+    "adulteration",
+    "adulterants"
+   ],
+   "evidence": "What is an adulterant?",
+   "chunk_id": "en-c9-21.6-07",
+   "page": 256,
+   "evidence_score": 63.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Food Adulteration",
+   "ta": "கலப்படம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Preservatives",
+   "ta": "பாதுகாப்பிகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Canning",
+   "ta": "கலனழடத்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Absorption",
+   "ta": "உட்கவர்தல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-21.6-i1",
+   "ta": "இந்தச் சட்டம் நுகர்வோரை எப்படிப் பாதுகாக்கிறது?"
+  },
+  {
+   "idea_id": "c9-21.6-i2",
+   "ta": "ஜாம் பாட்டிலில் எந்த மார்க் இருக்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-21.6-i3",
+   "ta": "கலப்படச் சர்க்கரையை தண்ணீரில் கலந்தால் என்ன ஆகும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-21.6-01",
+   "en-c9-21.6-02",
+   "en-c9-21.6-03",
+   "en-c9-21.6-04",
+   "en-c9-21.6-05",
+   "en-c9-21.6-06",
+   "en-c9-21.6-07",
+   "en-c9-21.6-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:45+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f6ea2c3b4dce8c02fe45",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "The Food Corporation of India (FCI) was established in 1965 to support farmers, distribute food grains, maintain buffer stocks for national security, and regulate market prices.",
+    "reason": "no book sentence matches the idea (best partial_ratio 57 < 60)",
+    "chunk_id": "en-c9-21.6-01"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-21.5",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "id": "c8-15.1",
+ "section_id": "c8-15.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.1",
+ "title_en": "Hydrocarbons",
+ "title_ta": "ஹைட்ரோகார்பனகள்",
+ "page": 166,
+ "pages": [
+  166,
+  167,
+  168
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.1-i1",
+   "en": "Hydrocarbons are organic compounds made of carbon and hydrogen atoms that burn to release large amounts of heat energy, carbon dioxide, and water vapor, making many of them useful as fuels.",
+   "ta": "ஹைட்ரோகார்பன்கள் கார்பன் மற்றும் ஹைட்ரஜன் அணுக்களைக் கொண்ட organic compounds ஆகும்; இவற்றை எரிக்கும்போது அதிக அளவு வெப்ப ஆற்றல், கார்பன் டை ஆக்சைடு மற்றும் நீராவி உருவாகி, பலவற்றை எரிபொருளாகப் பயன்படுத்துகின்றன.",
+   "probe_ta": "எரிபொருளாகப் பயன்படும் இந்த ஹைட்ரோகார்பன்கள் இயற்கையில் எப்படி உருவாகின்றன?",
+   "terms": [
+    "hydrocarbons",
+    "combustible",
+    "fossil fuels"
+   ],
+   "evidence": "Hydrocarbons are the organic compounds consisting of carbon and hydrogen atoms.",
+   "chunk_id": "en-c8-15.1-01",
+   "page": 166,
+   "evidence_score": 87.1
+  },
+  {
+   "id": "c8-15.1-i2",
+   "en": "Hydrocarbons occur naturally in fossil fuels such as crude oil, natural gas, and coal, which were formed from dead plants and animals buried under ocean floors millions of years ago and converted by temperature and pressure.",
+   "ta": "ஹைட்ரோகார்பன்கள் crude oil, natural gas மற்றும் coal போன்ற fossil fuels-ல் இயற்கையாகக் காணப்படுகின்றன; இவை 300 மில்லியன் ஆண்டுகளுக்கு முன் கடல் தளத்தில் புதைந்த தாவரங்கள் மற்றும் விலங்குகளிலிருந்து வெப்பநிலை மற்றும் அழுத்தத்தால் உருவாயின.",
+   "probe_ta": "கடல் தளத்தில் புதைந்த தாவரங்கள் எப்படி நிலக்கரியாக மாறின?",
+   "terms": [
+    "fossil fuels",
+    "crude oil",
+    "natural gas"
+   ],
+   "evidence": "Hydrocarbons occur naturally and they are found in fossil fuels like crude oil, natural gas and coal.",
+   "chunk_id": "en-c8-15.1-01",
+   "page": 166,
+   "evidence_score": 82.8
+  },
+  {
+   "id": "c8-15.1-i3",
+   "en": "Most hydrocarbons are insoluble in water, less dense than water, and therefore float on top of it.",
+   "ta": "பெரும்பாலான ஹைட்ரோகார்பன்கள் நீரில் கரையாதவை மற்றும் நீரை விட குறைவான அடர்த்தி கொண்டவை என்பதால், நீரின் மேல் மிதக்கின்றன.",
+   "probe_ta": "ஹைட்ரோகார்பன்கள் ஏன் தண்ணீரின் மேல் மிதக்கின்றன?",
+   "terms": [
+    "insoluble",
+    "density"
+   ],
+   "evidence": "Most of the hydrocarbons are insoluble in water.",
+   "chunk_id": "en-c8-15.1-01",
+   "page": 166,
+   "evidence_score": 90.9
+  },
+  {
+   "id": "c8-15.1-i4",
+   "en": "Most hydrocarbons react with oxygen to produce carbon dioxide and water, and they can exist as gases like methane, liquids like hexane, or waxes like paraffin.",
+   "ta": "பெரும்பாலான ஹைட்ரோகார்பன்கள் ஆக்சிஜனுடன் வினைபுரிந்து கார்பன் டை ஆக்சைடு மற்றும் நீரை உருவாக்குகின்றன; இவை மீத்தேன் போன்ற வாயுக்கள், hexane போன்ற திரவங்கள் அல்லது paraffin போன்ற மெழுகுகளாக இருக்கலாம்.",
+   "probe_ta": "ஹைட்ரோகார்பன்கள் எந்தெந்த நிலைகளில் காணப்படுகின்றன?",
+   "terms": [
+    "methane",
+    "hexane",
+    "paraffin"
+   ],
+   "evidence": "Most hydrocarbons react with oxygen to produce carbon dioxide and water.",
+   "chunk_id": "en-c8-15.1-01",
+   "page": 166,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c8-15.1-i5",
+   "en": "Hydrocarbons can bond with one another in a property called catenation, which allows them to form more complex molecules with carbon and hydrogen atoms linked by different chemical bonds.",
+   "ta": "ஹைட்ரோகார்பன்கள் ஒன்றோடொன்று பிணைந்து catenation (சங்கிலி உருவாக்கம்) எனப்படும் பண்பின் மூலம் அதிக சிக்கலான மூலக்கூறுகளை உருவாக்குகின்றன; இதில் கார்பன் மற்றும் ஹைட்ரஜன் அணுக்கள் வெவ்வேறு chemical bonds மூலம் இணைக்கப்படுகின்றன.",
+   "probe_ta": "சங்கிலி உருவாக்கத்தால் ஹைட்ரோகார்பன்கள் எப்படி சிக்கலான மூலக்கூறுகளை உருவாக்குகின்றன?",
+   "terms": [
+    "catenation",
+    "chemical bonds"
+   ],
+   "evidence": "Hydrocarbons are capable of making bonds with one another.",
+   "chunk_id": "en-c8-15.1-01",
+   "page": 166,
+   "evidence_score": 79.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "hydrocarbons",
+   "ta": "ஹைட்ரோகார்பன்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "catenation",
+   "ta": "சங்கிலி உருவாக்கம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.1-i1",
+   "ta": "எரிபொருளாகப் பயன்படும் இந்த ஹைட்ரோகார்பன்கள் இயற்கையில் எப்படி உருவாகின்றன?"
+  },
+  {
+   "idea_id": "c8-15.1-i2",
+   "ta": "கடல் தளத்தில் புதைந்த தாவரங்கள் எப்படி நிலக்கரியாக மாறின?"
+  },
+  {
+   "idea_id": "c8-15.1-i3",
+   "ta": "ஹைட்ரோகார்பன்கள் ஏன் தண்ணீரின் மேல் மிதக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-15.1-i4",
+   "ta": "ஹைட்ரோகார்பன்கள் எந்தெந்த நிலைகளில் காணப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-15.1-i5",
+   "ta": "சங்கிலி உருவாக்கத்தால் ஹைட்ரோகார்பன்கள் எப்படி சிக்கலான மூலக்கூறுகளை உருவாக்குகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-11.1",
+   "reason": "Defines oxygen which is required to explain the combustion reaction of hydrocarbons producing carbon dioxide and water.",
+   "evidence": "Most hydrocarbons react with oxygen to produce carbon dioxide and water.",
+   "chunk_id": "en-c8-15.1-01",
+   "evidence_score": 76.4,
+   "title_en": "Oxygen",
+   "class": 8,
+   "term": null,
+   "chapter": 11
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-15-q11",
+   "text": "What do you mean by catenation?",
+   "part": "Answer briefly.",
+   "printed_page": 179
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-15.1-01",
+   "en-c8-15.1-02",
+   "en-c8-15.1-03",
+   "en-c8-15.1-04",
+   "en-c8-15.1-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:50+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0a134470f31efe2e574d",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-15.0",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

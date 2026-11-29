@@ -1,0 +1,169 @@
+{
+ "id": "c8-17.5",
+ "section_id": "c8-17.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.5",
+ "title_en": "Gymnosperms",
+ "title_ta": "ஜிம்னோஸ்பெர்ம்கள்",
+ "page": 198,
+ "pages": [
+  198
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.5-i1",
+   "en": "Gymnosperms are naked seed plants where the ovule is not enclosed by an ovary, and they have a dominant sporophytic plant body differentiated into root, stem, and leaf with well-developed vascular tissues xylem and phloem.",
+   "ta": "ஜிம்னோஸ்பெர்ம்கள் நிர்வாண விதைத் தாவரங்கள்; இவற்றின் அண்டம் ஓவரியால் மூடப்படவில்லை, மேலும் இவற்றின் ஆதிக்கம் செலுத்தும் ஸ்போரோஃபைட் தாவர உடல் வேர், தண்டு மற்றும் இலைகளாக வேறுபடுத்தப்பட்டுள்ளது, இவற்றில் சைலம் மற்றும் புளோயம் நன்கு வளர்ந்த வாஸ்குலர் திசுக்கள் உள்ளன.",
+   "probe_ta": "ஜிம்னோஸ்பெர்ம்களில் அண்டம் ஏன் நிர்வாணமாக இருக்கும்?",
+   "terms": [
+    "Gymnosperms",
+    "naked seed",
+    "xylem",
+    "phloem"
+   ],
+   "evidence": "They have well developed vascular tissues (xylem and phloem).",
+   "chunk_id": "en-c8-17.5-01",
+   "page": 198,
+   "evidence_score": 90.3
+  },
+  {
+   "id": "c8-17.5-i2",
+   "en": "Gymnosperms are classified into four types: Cycadales (Cycas), Ginkgoales (Ginkgo biloba), Coniferales (Pinus), and Gnetales (Gnetum), with distinct characteristics such as palm-like small plants, large trees with fan-shaped leaves, evergreen trees with cone-like appearance and needle-like leaves, and a small group with advanced angiosperm-like characters.",
+   "ta": "ஜிம்னோஸ்பெர்ம்கள் நான்கு வகைகளாகப் பிரிக்கப்படுகின்றன: சைகாடேல்ஸ் (சைகாஸ்), ஜின்கோலேஸ் (ஜின்கோ பிலோபா), கோனிஃபெரலேஸ் (பைனஸ்), மற்றும் நெட்டேல்ஸ் (நெட்டம்); இவற்றில் பனை போன்ற சிறிய தாவரங்கள், விசிறி வடிவ இலைகள் கொண்ட பெரிய மரங்கள், கூம்பு போன்ற தோற்றம் மற்றும் ஊசி போன்ற இலைகள் கொண்ட பசுமை மாறா மரங்கள், மற்றும் ஆஞ்சியோஸ்பெர்ம் போன்ற மேம்பட்ட பண்புகள் கொண்ட சிறிய குழு ஆகியவை உள்ளன.",
+   "probe_ta": "ஜிம்னோஸ்பெர்ம்களின் நான்கு வகுப்புகள் என்னென்ன, ஒவ்வொன்றின் சிறப்பு என்ன?",
+   "terms": [
+    "Cycadales",
+    "Coniferales",
+    "Ginkgoales",
+    "Gnetales"
+   ],
+   "evidence": "Gymnosperm are classified into four different types.",
+   "chunk_id": "en-c8-17.5-01",
+   "page": 198,
+   "evidence_score": 87.2
+  },
+  {
+   "id": "c8-17.5-i3",
+   "en": "Woods of conifers like Pinus and Agathis are used in paper industries, conifers provide soft wood for construction, packing, and plywood, turpentine extracted from Pinus resin is used for paint preparation and medicinally for pain and bronchitis relief, Pinus gerardiana seeds are edible, Ephedrine from Ephedra cures asthma and respiratory problems, and Araucaria bidwillii is an ornamental plant.",
+   "ta": "கோனிஃபர்களின் மரங்கள் பைனஸ் மற்றும் அகாதিস போன்றவை காகிதத் தொழில்களில் பயன்படுத்தப்படுகின்றன; கோனிஃபர்கள் கட்டுமானம், பேக்கிங் மற்றும் ப்ளைவுட் தொழிலுக்கு மென்மையான மரத்தை வழங்குகின்றன; பைனஸின் பிசினிலிருந்து எடுக்கப்படும் டர்பெண்டைன் பெயிண்ட் தயாரிப்பிலும், வலி, மூச்சுக்குழாய் அழற்சி போன்ற மருத்துவ நிவாரணத்திற்கும் பயன்படுகிறது; பைனஸ் ஜெரார்டியானாவின் விதைகள் உண்ணக்கூடியவை; எபெட்ராவிலிருந்து எடுக்கப்படும் எஃபிடிரின் ஆஸ்துமா மற்றும் சுவாசப் பிரச்சனைகளைக் குணப்படுத்துகிறது; அரௌகாரியா பிட்வில்லி ஒரு அலங்காரத் தாவரமாகும்.",
+   "probe_ta": "பைனஸ் மரம் மற்றும் டர்பெண்டைன் மனிதர்களுக்கு எப்படிப் பயன்படுகின்றன?",
+   "terms": [
+    "turpentine",
+    "conifers",
+    "Ephedrine"
+   ],
+   "evidence": "Araucaria bidwillii is an ornamental plant.",
+   "chunk_id": "en-c8-17.5-01",
+   "page": 198,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Gymnosperms",
+   "ta": "ஜிம்னோஸ்பெர்ம்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Tracheid",
+   "ta": "ட்ரேகீட்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.5-i1",
+   "ta": "ஜிம்னோஸ்பெர்ம்களில் அண்டம் ஏன் நிர்வாணமாக இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-17.5-i2",
+   "ta": "ஜிம்னோஸ்பெர்ம்களின் நான்கு வகுப்புகள் என்னென்ன, ஒவ்வொன்றின் சிறப்பு என்ன?"
+  },
+  {
+   "idea_id": "c8-17.5-i3",
+   "ta": "பைனஸ் மரம் மற்றும் டர்பெண்டைன் மனிதர்களுக்கு எப்படிப் பயன்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q07",
+   "text": "The well-developed sporophytic plant body is seen in",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "bryophytes",
+    "pteridophytes",
+    "gymnosperms",
+    "angiosperms"
+   ]
+  },
+  {
+   "id": "c8-17-q24",
+   "text": "Pinus is a closed seeded plant.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-17-q33",
+   "text": "Seeds of gymnosperm plants are naked. Why?",
+   "part": "�Answer very briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-17-q43",
+   "text": "Write the economic importance of gymnosperms.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 7,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-17.5-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:57+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1471870cb439e41730e8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-17.4",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-4.1",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

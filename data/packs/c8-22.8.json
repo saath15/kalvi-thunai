@@ -1,0 +1,126 @@
+{
+ "id": "c8-22.8",
+ "section_id": "c8-22.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.8",
+ "title_en": "Biomagnification",
+ "title_ta": "உயிர்வழிப்பெருக்கம்",
+ "page": 271,
+ "pages": [
+  271,
+  272
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.8-i1",
+   "en": "Biomagnification is the increase in contaminated substances in the environment, where heavy metals and pesticides are taken up by organisms through food and accumulate in higher organisms in the food chain.",
+   "ta": "உயிர்வழிப்பெருக்கம் என்பது சுற்றுச்சூழலில் மாசடைந்த பொருட்கள் அதிகரிப்பதாகும்; கன உலோகங்கள் மற்றும் பூச்சிக்கொல்லிகள் உயிரினங்களால் உணவின் மூலம் எடுத்துக்கொள்ளப்பட்டு, உணவுச் சங்கிலியில் உயர்ந்த உயிரினங்களில் சேகரமாகின்றன.",
+   "probe_ta": "உயிரினங்களில் நச்சுப்பொருட்கள் எப்படி சேகரமாகின்றன?",
+   "terms": [
+    "biomagnification",
+    "heavy metals"
+   ],
+   "evidence": "Biomagnification is the increase in contaminated substances due to the intoxicating environment.",
+   "chunk_id": "en-c8-22.8-01",
+   "page": 271,
+   "evidence_score": 87.4
+  },
+  {
+   "id": "c8-22.8-i2",
+   "en": "Major causes of biomagnification include agricultural pesticides and fertilizers released into soil and water, organic contaminants, industrial toxic substances entering the food chain, and mining activities generating sulphide and selenium deposits in water.",
+   "ta": "உயிர்வழிப்பெருக்கத்தின் முக்கிய காரணங்களாக விவசாய பூச்சிக்கொல்லிகள், உரங்கள், கரிம மாசுகள், தொழிலக நச்சுப்பொருட்கள், மற்றும் சுரங்கப்பணி மூலம் நீர்நிலைகளில் சல்பைடு, செலினியம் படிவுகள் ஏற்படுவது ஆகியவை உள்ளன.",
+   "probe_ta": "வேளாணில் பயன்படுத்தும் பூச்சிக்கொல்லிகள் எப்படி நீர்நிலைகளை மாசுபடுத்துகின்றன?",
+   "terms": [
+    "pesticides",
+    "food chain"
+   ],
+   "evidence": "Following are the major causes of bio-magnification: a) The agricultural pesticides, insecticides, fertilizers and fungicides are very toxic and are released into the soil, rivers, lakes, and seas.",
+   "chunk_id": "en-c8-22.8-01",
+   "page": 271,
+   "evidence_score": 64.7
+  },
+  {
+   "id": "c8-22.8-i3",
+   "en": "Biomagnification causes health issues in humans such as cancer, kidney problems, liver failure, birth defects, respiratory disorders, and heart diseases, and it affects the reproduction and development of marine organisms and destroys coral reefs.",
+   "ta": "உயிர்வழிப்பெருக்கம் மனிதர்களுக்கு புற்றுநோய், சிறுநீரகப் பிரச்சனை, கல்லீரல் செயலிழப்பு, பிறவி குறைபாடு, சுவாசக் கோளாறு, இதய நோய் போன்ற பாதிப்புகளை ஏற்படுத்துகிறது; மேலும் இது கடல் உயிரினங்களின் இனப்பெருக்கத்தையும் வளர்ச்சியையும் பாதிக்கிறது மற்றும் பவளப்பாறைகளை அழிக்கிறது.",
+   "probe_ta": "மாசடைந்த நீர் மனிதர்களுக்கு என்னென்ன நோய்களைத் தருகிறது?",
+   "terms": [
+    "cancer",
+    "coral reefs"
+   ],
+   "evidence": "cancer, kidney problems, liver failure, birth defects, respiratory disorders, and heart diseases. b) It also affects the reproduction and development of marine organisms. c) The destruction of coral reefs affects",
+   "chunk_id": "en-c8-22.8-01",
+   "page": 271,
+   "evidence_score": 89.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Biomagnification",
+   "ta": "உயிர்வழிப்பெருக்கம்",
+   "source": "llm"
+  },
+  {
+   "en": "Pesticides",
+   "ta": "பூச்சிக்கொல்லிகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.8-i1",
+   "ta": "உயிரினங்களில் நச்சுப்பொருட்கள் எப்படி சேகரமாகின்றன?"
+  },
+  {
+   "idea_id": "c8-22.8-i2",
+   "ta": "வேளாணில் பயன்படுத்தும் பூச்சிக்கொல்லிகள் எப்படி நீர்நிலைகளை மாசுபடுத்துகின்றன?"
+  },
+  {
+   "idea_id": "c8-22.8-i3",
+   "ta": "மாசடைந்த நீர் மனிதர்களுக்கு என்னென்ன நோய்களைத் தருகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-22-q21",
+   "text": "What do you understand by the term bio magnification?",
+   "part": "Answer briefly.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 5,
+   "q_no": 6,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-22.8-01",
+   "en-c8-22.8-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:42:05+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "830733fd57c00f650c25",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-13.5",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

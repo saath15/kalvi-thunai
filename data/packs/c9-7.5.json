@@ -1,0 +1,89 @@
+{
+ "id": "c9-7.5",
+ "section_id": "c9-7.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Heat",
+ "section_no": "7.5",
+ "title_en": "Heat capacity or",
+ "title_ta": "வெப்ப ஏற்புத்திறன்",
+ "page": 85,
+ "pages": [
+  85
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-7.5-i1",
+   "en": "Heat capacity is the amount of heat energy required to raise the temperature of an entire body by 1°C, denoted by C', and its SI unit is J/K.",
+   "ta": "Heat capacity (C') என்பது ஒரு முழு பொருளின் வெப்பநிலையையும் 1°C உயர்த்தத் தேவையான heat energy அளவு, இதன் SI unit J/K ஆகும்.",
+   "probe_ta": "Heat capacity-க்கும் specific heat capacity-க்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "heat capacity",
+    "thermal capacity"
+   ],
+   "evidence": "But, heat capacity is the heat required to raise the temperature of the entire mass of the body by 1°C.",
+   "chunk_id": "en-c9-7.5-01",
+   "page": 85,
+   "evidence_score": 80.4
+  },
+  {
+   "id": "c9-7.5-i2",
+   "en": "Heat capacity is calculated by dividing the heat energy required by the rise in temperature, as shown in the example where an iron ball with Q = 5000 J and ΔT = 20 K has a heat capacity of 250 J/K.",
+   "ta": "Heat capacity-ஐ கண்டுபிடிக்க தேவையான heat energy-ஐ வெப்பநிலை உயர்வால வகுக்க வேண்டும், உதாரணமா 5000 J heat தேவைப்பட்டு 20 K வெப்பநிலை உயர்ந்தால், heat capacity 250 J/K ஆகும்.",
+   "probe_ta": "இரும்பு பந்தோட heat capacity-ஐ எப்படி கணக்கிடுறது?",
+   "terms": [
+    "heat capacity"
+   ],
+   "evidence": "Thus, heat capacity or thermal capacity is defined as the amount of heat energy required to raise the temperature of a body by 1°C.",
+   "chunk_id": "en-c9-7.5-01",
+   "page": 85,
+   "evidence_score": 65.3
+  }
+ ],
+ "terms": [],
+ "probes": [
+  {
+   "idea_id": "c9-7.5-i1",
+   "ta": "Heat capacity-க்கும் specific heat capacity-க்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c9-7.5-i2",
+   "ta": "இரும்பு பந்தோட heat capacity-ஐ எப்படி கணக்கிடுறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-7.4",
+   "reason": "Builds on the definition of specific heat capacity by extending it to the entire mass of the body",
+   "evidence": "Now, you are familiar with specific heat capacity.",
+   "chunk_id": "en-c9-7.5-01",
+   "evidence_score": 64.0,
+   "title_en": "Specific Heat Capacity",
+   "class": 9,
+   "term": null,
+   "chapter": 7
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-7.5-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "61a71c847fe41983035d",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

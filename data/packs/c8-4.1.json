@@ -1,0 +1,289 @@
+{
+ "id": "c8-4.1",
+ "section_id": "c8-4.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Heat",
+ "section_no": "4.1",
+ "title_en": "Effects of Heat",
+ "title_ta": "வெப்பத்தின் விளைவுகள்",
+ "page": 35,
+ "pages": [
+  35,
+  36
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-4.1-i1",
+   "en": "When heat energy is supplied to any substance, it brings about three important changes: expansion, increase in temperature, and change in state.",
+   "ta": "எந்தப் பொருளுக்கு வெப்ப ஆற்றல் கொடுக்கிறோமோ, அதில் விரிவடைதல், வெப்பநிலை அதிகரிப்பு, நிலை மாற்றம் ஆகிய மூன்று முக்கிய மாற்றங்கள் ஏற்படும்.",
+   "probe_ta": "வெப்பம் கொடுத்தா பொருள் விரிவடையுமா, வெப்பநிலை ஏறுமா, நிலை மாறுமா?",
+   "terms": [
+    "expansion",
+    "temperature",
+    "change in state"
+   ],
+   "evidence": "When heat energy is supplied to any substance, it brings about many changes.",
+   "chunk_id": "en-c8-4.1-01",
+   "page": 35,
+   "evidence_score": 90.9
+  },
+  {
+   "id": "c8-4.1-i2",
+   "en": "Heat energy causes expansion in solids, and this expansion takes place in liquids and gases also, being maximum in gases.",
+   "ta": "வெப்ப ஆற்றல் திடப்பொருட்களில் விரிவடையச் செய்கிறது, இது திரவங்களிலும் வாயுக்களிலும் நடக்கும், வாயுக்களில் இது அதிகபட்சமாக இருக்கும்.",
+   "probe_ta": "வெப்பம் கொடுத்தா இரும்புப் பந்து ஏன் வளையத்துக்குள்ள போகல?",
+   "terms": [
+    "expansion",
+    "solids",
+    "liquids",
+    "gases"
+   ],
+   "evidence": "This expansion takes place in liquids and gases also.",
+   "chunk_id": "en-c8-4.1-03",
+   "page": 35,
+   "evidence_score": 98.1
+  },
+  {
+   "id": "c8-4.1-i3",
+   "en": "Heat energy causes increase in temperature when water molecules receive heat energy, which increases the kinetic energy of the molecules.",
+   "ta": "தண்ணீர் மூலக்கூறுகள் வெப்ப ஆற்றலைப் பெறும்போது அவற்றின் இயக்க ஆற்றல் அதிகரித்து வெப்பநிலை உயர்கிறது.",
+   "probe_ta": "தண்ணீரைச் சூடாக்கும்போது ஏன் வெப்பநிலை ஏறுது?",
+   "terms": [
+    "kinetic energy",
+    "temperature"
+   ],
+   "evidence": "This shows that heat energy causes increase in temperature.",
+   "chunk_id": "en-c8-4.1-05",
+   "page": 36,
+   "evidence_score": 83.2
+  },
+  {
+   "id": "c8-4.1-i4",
+   "en": "Heat energy causes change in the state of substances, such as solid to liquid, liquid to gas, and reverse changes when heat is removed or supplied.",
+   "ta": "வெப்ப ஆற்றல் பொருளின் நிலையை மாற்றுகிறது, அதாவது திடத்திலிருந்து திரவத்திற்கும், திரவத்திலிருந்து வாயுவிற்கும் மாறும், வெப்பத்தைக் குறைத்தால் அல்லது கொடுத்தால் திசைமாறும்.",
+   "probe_ta": "பனிக்கட்டி ஏன் தண்ணியா மாறுது?",
+   "terms": [
+    "change in state",
+    "Melting",
+    "Vapourisation"
+   ],
+   "evidence": "From this we understand that heat energy causes change in the state of the substances.",
+   "chunk_id": "en-c8-4.1-06",
+   "page": 36,
+   "evidence_score": 75.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Expansion",
+   "ta": "விரிவடைதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Melting",
+   "ta": "உருகுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Vapourisation",
+   "ta": "ஆவி ஆதல்",
+   "source": "llm"
+  },
+  {
+   "en": "Sublimation",
+   "ta": "பதங்கமாதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Condensation",
+   "ta": "ஒடுக்குதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Freezing",
+   "ta": "உறைதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Deposition",
+   "ta": "படிதல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-4.1-i1",
+   "ta": "வெப்பம் கொடுத்தா பொருள் விரிவடையுமா, வெப்பநிலை ஏறுமா, நிலை மாறுமா?"
+  },
+  {
+   "idea_id": "c8-4.1-i2",
+   "ta": "வெப்பம் கொடுத்தா இரும்புப் பந்து ஏன் வளையத்துக்குள்ள போகல?"
+  },
+  {
+   "idea_id": "c8-4.1-i3",
+   "ta": "தண்ணீரைச் சூடாக்கும்போது ஏன் வெப்பநிலை ஏறுது?"
+  },
+  {
+   "idea_id": "c8-4.1-i4",
+   "ta": "பனிக்கட்டி ஏன் தண்ணியா மாறுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-4-q02",
+   "text": "If you apply some heat energy to a substance, which of the following can take place in it?",
+   "part": "Choose the best answer.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Expansion",
+    "Increase in temperature",
+    "Change of state",
+    "All the above."
+   ]
+  },
+  {
+   "id": "c8-4-q04",
+   "text": "If you apply equal amount of heat to a solid, liquid and gas individually, which of the following will have more expansion?",
+   "part": "Choose the best answer.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "Solid",
+    "Liquid",
+    "Gas",
+    "All of them"
+   ]
+  },
+  {
+   "id": "c8-4-q05",
+   "text": "The process of converting a liquid into a solid is called_________.",
+   "part": "Choose the best answer.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "sublimation",
+    "condensation",
+    "freezing",
+    "deposition"
+   ]
+  },
+  {
+   "id": "c8-4-q10",
+   "text": "The process of converting a substance from gaseous state to solid state is called _________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-4-q11",
+   "text": "If you apply heat energy, the temperature of a system will ________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-4-q12",
+   "text": "If the temperature of a liquid in a container is decreased, then the interatomic distance will ___________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-4-q14",
+   "text": "The dimensions of a substance are increased if the temperature of the substance is decreased.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-4-q15",
+   "text": "The process of converting a substance from solid state to gaseous state is called condensation.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-4-q20",
+   "text": "Assertion: A system can be converted from one state to another state. Reason: It takes place when the temperature of the system is constant.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 5,
+   "q_no": 2,
+   "options": [
+    "Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "Both assertion and reason are true, but reason is not the correct explanation of assertion.",
+    "Assertion is true, but the reason is false.",
+    "Assertion is false, but the reason is true."
+   ]
+  },
+  {
+   "id": "c8-4-q22",
+   "text": "What are the effects of heat?",
+   "part": "Answer briefly.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-4.1-01",
+   "en-c8-4.1-02",
+   "en-c8-4.1-03",
+   "en-c8-4.1-04",
+   "en-c8-4.1-05",
+   "en-c8-4.1-06",
+   "en-c8-4.1-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "84079e68f72b040bf45a",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-4.0",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

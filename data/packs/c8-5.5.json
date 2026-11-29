@@ -1,0 +1,222 @@
+{
+ "id": "c8-5.5",
+ "section_id": "c8-5.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.5",
+ "title_en": "Electroscope",
+ "title_ta": "எலக்ட்ரோஸ்கோப்",
+ "page": 50,
+ "pages": [
+  50
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-5.5-i1",
+   "en": "An electroscope is a scientific instrument used to detect the presence of electric charge on a body, and the first one was invented by William Gilbert in 1600.",
+   "ta": "எலக்ட்ரோஸ்கோப் என்பது ஒரு உடலில் மின்சுமை இருப்பதை அறியப் பயன்படும் கருவி; 1600 ஆம் ஆண்டில் வில்லியம் கில்பர்ட் என்பவர் முதல் எலக்ட்ரோஸ்கோப்பை உருவாக்கினார்.",
+   "probe_ta": "முதல் எலக்ட்ரோஸ்கோப்பை கண்டுபிடித்தவர் யார்?",
+   "terms": [
+    "electroscope",
+    "electric charge"
+   ],
+   "evidence": "An electroscope is a scientific instrument used to detect the presence of electric charge on a body.",
+   "chunk_id": "en-c8-5.5-01",
+   "page": 50,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c8-5.5-i2",
+   "en": "It works on the principle that like charges repel each other, and it is generally made out of conducting materials such as metal.",
+   "ta": "ஒத்த மின்சுமைகள் ஒன்றையொன்று விலக்கும் கொள்கையின் அடிப்படையில் இது செயல்படுகிறது; இது பொதுவாக உலோகம் போன்ற கடத்தும் பொருட்களால் செய்யப்படுகிறது.",
+   "probe_ta": "எலக்ட்ரோஸ்கோப் ஏன் உலோகத்தால் செய்யப்படுகிறது?",
+   "terms": [
+    "conducting materials",
+    "like charges"
+   ],
+   "evidence": "It works on the principle that like charges repel each other.",
+   "chunk_id": "en-c8-5.5-01",
+   "page": 50,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c8-5.5-i3",
+   "en": "When a charged object is brought near the knob, electrons move into or out of the electroscope, causing charges to accumulate on the metal leaves inside, which then repel and move apart.",
+   "ta": "மின்னூட்டம் கொண்ட பொருள் அதன் குமிழியை அருகில் கொண்டுவரும்போது, எலக்ட்ரான்கள் உள்ளே அல்லது வெளியே நகர்ந்து, உள்ளே இருக்கும் உலோக இலைகளில் மின்சுமை குவிகிறது; இதனால் அவை விலகிப் பிரிகின்றன.",
+   "probe_ta": "இலைகள் ஏன் விலகிப் பிரிகின்றன?",
+   "terms": [
+    "electrons",
+    "metal leaves"
+   ],
+   "evidence": "This will result in charges accumulating on the metal leaves inside the electroscope.",
+   "chunk_id": "en-c8-5.5-01",
+   "page": 50,
+   "evidence_score": 69.4
+  },
+  {
+   "id": "c8-5.5-i4",
+   "en": "The gold-leaf electroscope was developed in 1787 by Abraham Bennet, and it is made up of a glass jar with a vertical brass rod inserted through a cork, supporting two suspended gold leaves.",
+   "ta": "தங்க இலை எலக்ட்ரோஸ்கோப்பை 1787 இல் ஆபிரகாம் பென்னட் உருவாக்கினார்; இது ஒரு கண்ணாடி ஜாடியால் ஆனது, அதன் உள்ளே ஒரு செங்குத்து பித்தளை கம்பி செருகப்பட்டு, இரண்டு தங்க இலைகள் தொங்கவிடப்பட்டுள்ளன.",
+   "probe_ta": "தங்க இலை எலக்ட்ரோஸ்கோப்பில் கண்ணாடி ஜாடி ஏன் பயன்படுகிறது?",
+   "terms": [
+    "gold-leaf electroscope",
+    "brass rod"
+   ],
+   "evidence": "The gold-leaf electroscope was developed in 1787 by a British scientist named Abraham Bennet.",
+   "chunk_id": "en-c8-5.5-02",
+   "page": 50,
+   "evidence_score": 83.0
+  },
+  {
+   "id": "c8-5.5-i5",
+   "en": "When the brass disc is touched by a charged object, charge is transferred to the gold leaves through the rod, causing them to move apart; they later resume their normal position because they lose their charge, a process called electrical discharge.",
+   "ta": "மின்னூட்டம் கொண்ட பொருள் பித்தளை வட்டைத் தொடும்போது, கம்பி வழியாக தங்க இலைகளுக்கு மின்சுமை கடத்தப்பட்டு அவை விலகுகின்றன; பின்னர் அவை தங்கள் மின்சுமையை இழந்து இயல்பு நிலைக்குத் திரும்புகின்றன, இந்த நிகழ்வு மின்னிறக்கம் எனப்படும்.",
+   "probe_ta": "தங்க இலைகள் ஏன் மீண்டும் இயல்பு நிலைக்கு வருகின்றன?",
+   "terms": [
+    "electrical discharge",
+    "transfer of charge"
+   ],
+   "evidence": "This process is called electrical discharge.",
+   "chunk_id": "en-c8-5.5-02",
+   "page": 50,
+   "evidence_score": 91.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "electroscope",
+   "ta": "எலக்ட்ரோஸ்கோப்",
+   "source": "llm"
+  },
+  {
+   "en": "electric charge",
+   "ta": "மின்சுமை",
+   "source": "glossary"
+  },
+  {
+   "en": "electrical discharge",
+   "ta": "மின்னிறக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "metals",
+   "ta": "உலோகங்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-5.5-i1",
+   "ta": "முதல் எலக்ட்ரோஸ்கோப்பை கண்டுபிடித்தவர் யார்?"
+  },
+  {
+   "idea_id": "c8-5.5-i2",
+   "ta": "எலக்ட்ரோஸ்கோப் ஏன் உலோகத்தால் செய்யப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-5.5-i3",
+   "ta": "இலைகள் ஏன் விலகிப் பிரிகின்றன?"
+  },
+  {
+   "idea_id": "c8-5.5-i4",
+   "ta": "தங்க இலை எலக்ட்ரோஸ்கோப்பில் கண்ணாடி ஜாடி ஏன் பயன்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-5.5-i5",
+   "ta": "தங்க இலைகள் ஏன் மீண்டும் இயல்பு நிலைக்கு வருகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-5.2",
+   "reason": "Uses the concept of electric charge to explain how the electroscope detects it.",
+   "evidence": "If a positive object is brought Figure 5.7 Movement of charges in electroscope near the top knob of the electroscope, the free electrons in the electroscope start to move up towards the knob.",
+   "chunk_id": "en-c8-5.5-01",
+   "evidence_score": 62.0,
+   "title_en": "Charges",
+   "class": 8,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-5-q04",
+   "text": "An electroscope has been charged by induction with the help of charged glassrod. The charge on the electroscope is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "negative",
+    "positive",
+    "both positive and negative",
+    "None of the above"
+   ]
+  },
+  {
+   "id": "c8-5-q13",
+   "text": "Electroscope is a device used to charge a body by induction.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-5-q18",
+   "text": "When you touch the metal disc of an electroscope with a charged glass rod the metal leaves get diverged.",
+   "part": "\u0007Give reason for the following.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-5-q19",
+   "text": "In an electroscope the connecting rod and the leaves are all metals.",
+   "part": "\u0007Give reason for the following.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-5-q29",
+   "text": "What is electroscope? Explain how it works.",
+   "part": "Answer in detail.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 8,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-5.5-01",
+   "en-c8-5.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:32+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "8091542b64a7474b2e39",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

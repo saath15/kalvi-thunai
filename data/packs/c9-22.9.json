@@ -1,0 +1,137 @@
+{
+ "id": "c9-22.9",
+ "section_id": "c9-22.9",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.9",
+ "title_en": "Immunization",
+ "title_ta": "22.9 தடுப்பூசி",
+ "page": 268,
+ "pages": [
+  268,
+  269,
+  270,
+  271
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.9-i1",
+   "en": "Immunization is a process of developing resistance to infections by administration of antigens or antibodies, and inoculation of vaccines into the body to prevent diseases is called vaccination.",
+   "ta": "Immunization என்பது antigens அல்லது antibodies-ஐ செலுத்துவதன் மூலம் தொற்றுகளுக்கு எதிரான எதிர்ப்பாற்றலை உருவாக்கும் ஒரு செயல்முறை ஆகும், மேலும் நோய்களை தடுக்க உடலுக்குள் vaccines-ஐ செலுத்துவது vaccination என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "தடுப்பூசி என்றால் என்ன, அது எப்படி வேலை செய்கிறது?",
+   "terms": [
+    "Immunization",
+    "vaccination",
+    "antigens"
+   ],
+   "evidence": "Immunization is a process of developing resistance to infections by administration of antigens or antibodies.",
+   "chunk_id": "en-c9-22.9-01",
+   "page": 268,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c9-22.9-i2",
+   "en": "Live vaccines are prepared from living organisms where the pathogen is weakened and administered, e.g. BCG vaccine and oral polio vaccine, while killed vaccines use microorganisms killed by heat or chemicals and require a primary dose followed by a booster dose, e.g. Typhoid vaccine and cholera vaccine.",
+   "ta": "Live vaccines உயிருள்ள உயிரினங்களிலிருந்து தயாரிக்கப்படுகின்றன, இதில் பாதிப்பு ஏற்படுத்தும் agent பலவீனப்படுத்தப்பட்டு செலுத்தப்படுகிறது, எ.கா. BCG vaccine மற்றும் oral polio vaccine; Killed vaccines வெப்பம் அல்லது chemicals மூலம் கொல்லப்பட்ட microorganisms-ஐ பயன்படுத்துகின்றன, இதற்கு முதன்மை dose-ஐ தொடர்ந்து booster dose தேவைப்படுகிறது, எ.கா. Typhoid vaccine மற்றும் cholera vaccine.",
+   "probe_ta": "Live vaccine-க்கும் killed vaccine-க்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "Live vaccines",
+    "Killed vaccines",
+    "pathogen"
+   ],
+   "evidence": "They require a primary dose followed by a subsequent booster dose. e.g.",
+   "chunk_id": "en-c9-22.9-03",
+   "page": 269,
+   "evidence_score": 80.3
+  },
+  {
+   "id": "c9-22.9-i3",
+   "en": "The process of vaccination was introduced by Edward Jenner, and according to WHO, Jennerian vaccination has eliminated small pox totally from the human population, while Louis Pasteur coined the term vaccine and developed vaccines against chicken pox, cholera and anthrax.",
+   "ta": "தடுப்பூசி செய்யும் முறை Edward Jenner-ஆல் அறிமுகப்படுத்தப்பட்டது, மேலும் WHO-ன் படி Jennerian vaccination மனித மக்களிடமிருந்து small pox-ஐ முழுமையாக ஒழித்துவிட்டது, Louis Pasteur என்பவர் vaccine என்ற சொல்லை உருவாக்கினார் மற்றும் chicken pox, cholera மற்றும் anthrax-க்கு எதிரான தடுப்பூசிகளை உருவாக்கினார்.",
+   "probe_ta": "முதல் தடுப்பூசியை கண்டுபிடித்தவர் யார்?",
+   "terms": [
+    "Edward Jenner",
+    "Louis Pasteur",
+    "small pox"
+   ],
+   "evidence": "The process of vaccination was introduced by Edward Jenner.",
+   "chunk_id": "en-c9-22.9-03",
+   "page": 269,
+   "evidence_score": 99.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Immunization",
+   "ta": "கோய்த்தடுபு",
+   "source": "glossary"
+  },
+  {
+   "en": "Vaccination",
+   "ta": "தடுப்பான்கள் / அம்ழம குத்து்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Pathogen",
+   "ta": "பாதிப்பு ஏற்படுத்தும் agent",
+   "source": "glossary"
+  },
+  {
+   "en": "Vaccines",
+   "ta": "தடுப்பூசிகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.9-i1",
+   "ta": "தடுப்பூசி என்றால் என்ன, அது எப்படி வேலை செய்கிறது?"
+  },
+  {
+   "idea_id": "c9-22.9-i2",
+   "ta": "Live vaccine-க்கும் killed vaccine-க்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c9-22.9-i3",
+   "ta": "முதல் தடுப்பூசியை கண்டுபிடித்தவர் யார்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.9-01",
+   "en-c9-22.9-02",
+   "en-c9-22.9-03",
+   "en-c9-22.9-04",
+   "en-c9-22.9-05",
+   "en-c9-22.9-06",
+   "en-c9-22.9-07",
+   "en-c9-22.9-08",
+   "en-c9-22.9-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:53+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2c32001f5e7ba81e9a72",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.3",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

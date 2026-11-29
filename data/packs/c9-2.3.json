@@ -1,0 +1,95 @@
+{
+ "id": "c9-2.3",
+ "section_id": "c9-2.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.3",
+ "title_en": "Distance and",
+ "title_ta": "தூரம் மற்றும் இடப்பெயர்ச்சி",
+ "page": 15,
+ "pages": [
+  15
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.3-i1",
+   "en": "The total length of the path travelled by a body from point A to point B is called distance travelled, which is a scalar quantity measured in metres.",
+   "ta": "ஒரு பொருள் A புள்ளியிலிருந்து B புள்ளிக்கு செல்லும் பாதையின் மொத்த நீளம் தூரம் எனப்படும், இது அளபு மட்டுமே கொண்ட ஸ்கேலார் அளவு மற்றும் மீட்டர் என்ற SI அலகில் அளவிடப்படுகிறது.",
+   "probe_ta": "ஒரு கார் வளைந்து செல்லும் பாதையில் சென்றால், அது கடக்கும் தூரமும் நேர்கோட்டு தூரமும் சமமாக இருக்குமா?",
+   "terms": [
+    "distance",
+    "scalar quantity"
+   ],
+   "evidence": "The total length of the path travelled by the body from A to B is called distance travelled by the body.",
+   "chunk_id": "en-c9-2.3-01",
+   "page": 15,
+   "evidence_score": 86.0
+  },
+  {
+   "id": "c9-2.3-i2",
+   "en": "The length of the straight line AB is called displacement, which is a vector quantity having both magnitude and direction, and is also measured in metres.",
+   "ta": "நேர்கோடு AB இன் நீளம் இடப்பெயர்ச்சி எனப்படும், இது அளபு மற்றும் திசையையும் கொண்ட வெக்டார் அளவு மற்றும் மீட்டர் என்ற SI அலகில் அளவிடப்படுகிறது.",
+   "probe_ta": "நேர்கோட்டு தூரத்திற்கும் உண்மையான பாதையின் நீளத்திற்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "displacement",
+    "vector quantity"
+   ],
+   "evidence": "It is a vector quantity having both magnitude and direction.",
+   "chunk_id": "en-c9-2.3-01",
+   "page": 15,
+   "evidence_score": 96.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Displacement",
+   "ta": "இடபக்பயரசசி",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.3-i1",
+   "ta": "ஒரு கார் வளைந்து செல்லும் பாதையில் சென்றால், அது கடக்கும் தூரமும் நேர்கோட்டு தூரமும் சமமாக இருக்குமா?"
+  },
+  {
+   "idea_id": "c9-2.3-i2",
+   "ta": "நேர்கோட்டு தூரத்திற்கும் உண்மையான பாதையின் நீளத்திற்கும் என்ன வித்தியாசம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:31+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "36b07ac2ab9213a73400",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-2.0",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-2.1",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "c8-17.4",
+ "section_id": "c8-17.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.4",
+ "title_en": "Pteridophytes",
+ "title_ta": "டெரிடோஃபைட்டுகள்",
+ "page": 197,
+ "pages": [
+  197
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.4-i1",
+   "en": "Pteridophytes are the first true land plants with xylem and phloem, making them vascular cryptogams whose main plant body is differentiated into true root, stem, and leaves.",
+   "ta": "டெரிடோஃபைட்டுகள் சைலம் மற்றும் புளோயம் கொண்ட முதல் உண்மையான நிலத் தாவரங்கள்; இவை வாஸ்குலர் கிரிப்டோகேம்கள், இவற்றின் முக்கிய தாவர உடல் உண்மையான வேர், தண்டு மற்றும் இலைகளாக வேறுபடுத்தப்பட்டுள்ளது.",
+   "probe_ta": "டெரிடோஃபைட்டுகள் ஏன் முதல் உண்மையான நிலத் தாவரங்கள் என்று அழைக்கப்படுகின்றன?",
+   "terms": [
+    "Pteridophytes",
+    "vascular cryptogams",
+    "xylem",
+    "phloem"
+   ],
+   "evidence": "Pteridophytes are the first true land plants with xylem and phloem.",
+   "chunk_id": "en-c8-17.4-01",
+   "page": 197,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c8-17.4-i2",
+   "en": "Pteridophytes exhibit alternation of generations with the diploid sporophytic phase dominant, reproducing by spores produced in sporangium on sporophylls, which give rise to a short-lived independent gametophytic prothallus that produces antheridia and archegonia.",
+   "ta": "டெரிடோஃபைட்டுகளில் தலைமுறை மாற்றம் உள்ளது, இதில் இருமய ஸ்போரோஃபைட் கட்டம் ஆதிக்கம் செலுத்துகிறது; இவை ஸ்போராஞ்சியத்தில் ஸ்போர்களை உருவாக்குகின்றன, இவை ஸ்போரோபில்லில் உள்ளன, இவை குறுகிய கால சுதந்திர கேமட்டோஃபைட் புரோத்தல்லஸை உருவாக்குகின்றன, இது ஆந்த்ரிடியம் மற்றும் ஆர்கோனியம் ஆகியவற்றை உருவாக்குகிறது.",
+   "probe_ta": "ஸ்போர்கள் எப்படி கேமட்டோஃபைட் புரோத்தல்லஸை உருவாக்கும்?",
+   "terms": [
+    "sporophyll",
+    "sporangium",
+    "prothallus"
+   ],
+   "evidence": "Pteridophytes also exhibit alternation of generation.",
+   "chunk_id": "en-c8-17.4-01",
+   "page": 197,
+   "evidence_score": 94.0
+  },
+  {
+   "id": "c8-17.4-i3",
+   "en": "Pteridophytes are classified into four classes: Psilopsida (Psilotum), Lycopsida (Lycopodium), Sphenopsida (Equisetum), and Pteropsida (Nephrolepis), with some plants being homosporous and others heterosporous.",
+   "ta": "டெரிடோஃபைட்டுகள் நான்கு வகுப்புகளாகப் பிரிக்கப்படுகின்றன: சிலோப்சிடா (சிலோட்டம்), லைகோப்சிடா (லைகோபோடியம்), ஸ்பெனopsிடா (ஈக்விசெட்டம்), மற்றும் டெரோப்சிடா (நெப்ரோலெபிஸ்); சில தாவரங்கள் ஒரே வகையான ஸ்போரை (ஹோமோஸ்போரஸ்) உருவாக்குகின்றன, சில இரு வகையான ஸ்போரை (ஹெட்டரோஸ்போரஸ்) உருவாக்குகின்றன.",
+   "probe_ta": "டெரிடோஃபைட்டுகள் எத்தனை வகுப்புகளாகப் பிரிக்கப்படுகின்றன, ஹோமோஸ்போரஸ் மற்றும் ஹெட்டரோஸ்போரஸ் என்றால் என்ன?",
+   "terms": [
+    "Psilopsida",
+    "Lycopsida",
+    "Sphenopsida",
+    "Pteropsida"
+   ],
+   "evidence": "Pteridophytes are classified into four classes.",
+   "chunk_id": "en-c8-17.4-01",
+   "page": 197,
+   "evidence_score": 98.9
+  },
+  {
+   "id": "c8-17.4-i4",
+   "en": "Ferns are used as ornamental plants, the rhizome and petioles of Dryopteris yield vermifuge drugs, and the sporocarp of Marsilea is used as food by some people.",
+   "ta": "பெரணிகள் அலங்காரத் தாவரங்களாகப் பயன்படுத்தப்படுகின்றன; டிரைப்டெரிஸின் வேர்க்கிழங்கு மற்றும் இலைக்காம்புகள் குடற்புழு நீக்கியை தருகின்றன; மார்சிலியாவின் ஸ்போரோகார்ப் சிலரால் உணவாகப் பயன்படுத்தப்படுகிறது.",
+   "probe_ta": "பெரணிகள் மற்றும் மார்சிலியா மனிதர்களுக்கு எப்படிப் பயன்படுகின்றன?",
+   "terms": [
+    "vermicifuge",
+    "sporocarp"
+   ],
+   "evidence": "Ferns are used as ornamental plants.",
+   "chunk_id": "en-c8-17.4-03",
+   "page": 197,
+   "evidence_score": 98.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Pteridophytes",
+   "ta": "டெரிடோஃபைட்டுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Sporangium",
+   "ta": "ஸ்போராஞ்சியம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.4-i1",
+   "ta": "டெரிடோஃபைட்டுகள் ஏன் முதல் உண்மையான நிலத் தாவரங்கள் என்று அழைக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-17.4-i2",
+   "ta": "ஸ்போர்கள் எப்படி கேமட்டோஃபைட் புரோத்தல்லஸை உருவாக்கும்?"
+  },
+  {
+   "idea_id": "c8-17.4-i3",
+   "ta": "டெரிடோஃபைட்டுகள் எத்தனை வகுப்புகளாகப் பிரிக்கப்படுகின்றன, ஹோமோஸ்போரஸ் மற்றும் ஹெட்டரோஸ்போரஸ் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-17.4-i4",
+   "ta": "பெரணிகள் மற்றும் மார்சிலியா மனிதர்களுக்கு எப்படிப் பயன்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-4.1",
+   "reason": "Uses plant forms and functions to explain true root, stem, and leaf differentiation.",
+   "evidence": "The main plant body is differentiated into true root, stem and leaves.",
+   "chunk_id": "en-c8-17.4-01",
+   "evidence_score": 64.7,
+   "title_en": "Plant forms and functions",
+   "class": 6,
+   "term": 1,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q06",
+   "text": "The first land plants are",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "bryophytes",
+    "pteridophytes",
+    "gymnosperm",
+    "angiosperm"
+   ]
+  },
+  {
+   "id": "c8-17-q17",
+   "text": "The first true land plant is ____________",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-17-q29",
+   "text": "The dominant phase of the pteridophyte is gametophytic phase.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 10,
+   "options": []
+  },
+  {
+   "id": "c8-17-q39",
+   "text": "Write any four characters of pteridophytes.",
+   "part": "�Answer briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 6,
+   "q_no": 5,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-17.4-01",
+   "en-c8-17.4-02",
+   "en-c8-17.4-03",
+   "en-c8-17.4-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:57+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2b837d18746c706dbe0c",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-17.3",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

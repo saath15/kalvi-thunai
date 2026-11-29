@@ -1,0 +1,212 @@
+{
+ "id": "c8-17.6",
+ "section_id": "c8-17.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.6",
+ "title_en": "Angiosperms",
+ "title_ta": "ஆஞ்சியோஸ்பெர்ம்கர்ம்கள்",
+ "page": 198,
+ "pages": [
+  198,
+  199
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.6-i1",
+   "en": "The term Angiosperm comes from Greek words meaning box or closed and seed.",
+   "ta": "ஆஞ்சியோஸ்பெர்ம் என்ற சொல் கிரேக்க வார்த்தைகளில் இருந்து வந்தது, அதாவது பெட்டி அல்லது மூடியது மற்றும் விதை என்று பொருள்.",
+   "probe_ta": "ஆஞ்சியோஸ்பெர்ம் என்ற பேருக்கு என்ன அர்த்தம்?",
+   "terms": [
+    "Angiosperm",
+    "Greek words"
+   ],
+   "evidence": "The term ‘Angiosperm’ is derived from two Greek words, i.e. ‘angio’ which means box or closed and ‘sperma’ which means seed.",
+   "chunk_id": "en-c8-17.6-01",
+   "page": 198,
+   "evidence_score": 64.2
+  },
+  {
+   "id": "c8-17.6-i2",
+   "en": "These plants have well developed vascular tissues called xylem and phloem.",
+   "ta": "இந்தத் தாவரங்களில் நன்கு வளர்ந்த வாஸ்குலர் திசுக்கள் உள்ளன, அவை xylem மற்றும் phloem என்று அழைக்கப்படுகின்றன.",
+   "probe_ta": "இந்தத் தாவரங்களில் xylem மற்றும் phloem என்ன செய்கிறது?",
+   "terms": [
+    "vascular tissues",
+    "xylem",
+    "phloem"
+   ],
+   "evidence": "They have well developed vascular tissues called xylem and phloem.",
+   "chunk_id": "en-c8-17.6-01",
+   "page": 198,
+   "evidence_score": 96.9
+  },
+  {
+   "id": "c8-17.6-i3",
+   "en": "Angiosperms are divided into two classes: Dicotyledons and Monocotyledons based on seed cotyledons.",
+   "ta": "ஆஞ்சியோஸ்பெர்ம்கள் இரண்டு வகுப்புகளாகப் பிரிக்கப்படுகின்றன: Dicotyledons மற்றும் Monocotyledons, இவை விதையின் கோட்டிலிடன்களை அடிப்படையாகக் கொண்டவை.",
+   "probe_ta": "ஆஞ்சியோஸ்பெர்ம்களை எப்படி இரண்டு வகுப்புகளாகப் பிரிக்கிறார்கள்?",
+   "terms": [
+    "Dicotyledons",
+    "Monocotyledons",
+    "cotyledons"
+   ],
+   "evidence": "Angiosperms are divided into two classes.",
+   "chunk_id": "en-c8-17.6-01",
+   "page": 198,
+   "evidence_score": 98.8
+  },
+  {
+   "id": "c8-17.6-i4",
+   "en": "Dicotyledons have two cotyledons, tap root system, reticulate venation, and flowers that are tetramerous or pentamerous.",
+   "ta": "Dicotyledons-ல் இரண்டு கோட்டிலிடன்கள் உள்ளன, தண்டுவேர் அமைப்பு உள்ளது, இலைகளில் வலை போன்ற நரம்பு அமைப்பு உள்ளது, மற்றும் பூக்கள் நான்கு அல்லது ஐந்து பாகங்களைக் கொண்டவை.",
+   "probe_ta": "Dicotyledons-ன் இலை நரம்புகள் எப்படி இருக்கும்?",
+   "terms": [
+    "cotyledons",
+    "tap root system",
+    "reticulate venation"
+   ],
+   "evidence": "Flowers are tetramerous or pentamerous.",
+   "chunk_id": "en-c8-17.6-01",
+   "page": 198,
+   "evidence_score": 90.1
+  },
+  {
+   "id": "c8-17.6-i5",
+   "en": "Monocotyledons have one cotyledon, fibrous root system, parallel venation, trimerous flowers, and pollination mostly by wind.",
+   "ta": "Monocotyledons-ல் ஒரு கோட்டிலிடன் மட்டுமே உள்ளது, நார்வேர் அமைப்பு உள்ளது, இலைகளில் இணையான நரம்பு அமைப்பு உள்ளது, பூக்கள் மூன்று பாகங்களைக் கொண்டவை, மற்றும் மகரந்தச் சேர்க்கை பெரும்பாலும் காற்றால் நடக்கிறது.",
+   "probe_ta": "Monocotyledons-ல் இலை நரம்புகள் எப்படி இருக்கும்?",
+   "terms": [
+    "Monocotyledons",
+    "fibrous root system",
+    "parallel venation"
+   ],
+   "evidence": "Pollination occurs mostly by wind.",
+   "chunk_id": "en-c8-17.6-01",
+   "page": 198,
+   "evidence_score": 88.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Angiosperm",
+   "ta": "ஆஞ்சியோஸ்பெர்ம்",
+   "source": "llm"
+  },
+  {
+   "en": "Dicotyledons",
+   "ta": "இருகோட்டிலிடன்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Monocotyledons",
+   "ta": "ஒற்றைக்கோட்டிலிடன்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.6-i1",
+   "ta": "ஆஞ்சியோஸ்பெர்ம் என்ற பேருக்கு என்ன அர்த்தம்?"
+  },
+  {
+   "idea_id": "c8-17.6-i2",
+   "ta": "இந்தத் தாவரங்களில் xylem மற்றும் phloem என்ன செய்கிறது?"
+  },
+  {
+   "idea_id": "c8-17.6-i3",
+   "ta": "ஆஞ்சியோஸ்பெர்ம்களை எப்படி இரண்டு வகுப்புகளாகப் பிரிக்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-17.6-i4",
+   "ta": "Dicotyledons-ன் இலை நரம்புகள் எப்படி இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-17.6-i5",
+   "ta": "Monocotyledons-ல் இலை நரம்புகள் எப்படி இருக்கும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q13",
+   "text": "Monocotyledon seed bears only ________ cotyledon.",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-17-q19",
+   "text": "Reticulate venation is present in _______ plants.",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202
+  },
+  {
+   "id": "c8-17-q26",
+   "text": "Dicotyledons have well developed characters than the gymnosperms.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-17-q32",
+   "text": "Write any two characters of dicotyledons.",
+   "part": "�Answer very briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-17-q41",
+   "text": "Write any five differences between monocot and dicot plants.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-17-q42",
+   "text": "Write the differences between gymnosperm and angiosperm.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-17.6-01",
+   "en-c8-17.6-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5f7493914c33349e96de",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

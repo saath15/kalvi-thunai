@@ -1,0 +1,89 @@
+{
+ "id": "c8-22.0",
+ "section_id": "c8-22.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.0",
+ "title_en": "Introduction",
+ "title_ta": "தாவரங்கள் மற்றும் விலங்குகளின் பாதுகாப்பு அறிமுகம்",
+ "page": 260,
+ "pages": [
+  260
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.0-i1",
+   "en": "The sum total of all these animals is called biodiversity, which means variety of life forms on the earth and the essential interdependence of all living things.",
+   "ta": "பூமியில் உள்ள அனைத்து உயிரினங்களின் பன்முகத்தன்மை மற்றும் அவற்றின் பரஸ்பர சார்புதான் பல்லுயிர் பெருக்கம் எனப்படும்.",
+   "probe_ta": "காடுகளில் வாழும் பறவைகள், மான்கள் மற்றும் மரங்கள் எல்லாம் எப்படி ஒன்றுக்கொன்று சார்ந்து இருக்கு?",
+   "terms": [
+    "biodiversity",
+    "interdependence"
+   ],
+   "evidence": "The sum total of all these animals is called biodiversity.",
+   "chunk_id": "en-c8-22.0-01",
+   "page": 260,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-22.0-i2",
+   "en": "Most of these forests have been cut down, and this phenomenon is seen all across the world, with forests decreasing in area in recent years.",
+   "ta": "இந்தியாவில் உள்ள பெரும்பாலான காடுகள் வெட்டப்பட்டுவிட்டன, இது உலகம் முழுவதும் நடக்கும் ஒரு நிகழ்வாகும்.",
+   "probe_ta": "காடுகள் குறைவதால் காட்டு விலங்குகளுக்கு என்ன ஆகும்?",
+   "terms": [
+    "deforestation"
+   ],
+   "evidence": "This phenomenon is seen all across the world.",
+   "chunk_id": "en-c8-22.0-01",
+   "page": 260,
+   "evidence_score": 97.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "biodiversity",
+   "ta": "பல்லுயிர் பெருக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "deforestation",
+   "ta": "காடு அழிப்பு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.0-i1",
+   "ta": "காடுகளில் வாழும் பறவைகள், மான்கள் மற்றும் மரங்கள் எல்லாம் எப்படி ஒன்றுக்கொன்று சார்ந்து இருக்கு?"
+  },
+  {
+   "idea_id": "c8-22.0-i2",
+   "ta": "காடுகள் குறைவதால் காட்டு விலங்குகளுக்கு என்ன ஆகும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-22.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a2f00b5e247e0d54044a",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

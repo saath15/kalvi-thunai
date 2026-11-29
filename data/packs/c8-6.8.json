@@ -1,0 +1,187 @@
+{
+ "id": "c8-6.8",
+ "section_id": "c8-6.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.8",
+ "title_en": "Noise Pollution",
+ "title_ta": "ஒலி மாசுபாடு",
+ "page": 67,
+ "pages": [
+  67
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.8-i1",
+   "en": "Any sound that is unpleasant to the ear is called noise, produced by irregular and non-periodic vibrations, and it causes stress and health hazards.",
+   "ta": "காதுக்கு விரும்பத்தகாத எந்த ஒலியும் இரைச்சல் எனப்படும், இது ஒழுங்கற்ற மற்றும் கால ஒழுங்கற்ற அதிர்வுகளால் உருவாகிறது, இது மன அழுத்தத்தையும் உடல்நலக் கேடுகளையும் ஏற்படுத்துகிறது.",
+   "probe_ta": "திருவிழாக்களில் பட்டாசு வெடிப்பது ஏன் இரைச்சல் மாசுபாடாகக் கருதப்படுகிறது?",
+   "terms": [
+    "noise",
+    "non-periodic"
+   ],
+   "evidence": "Any sound that is unpleasant to the ear is called noise.",
+   "chunk_id": "en-c8-6.8-01",
+   "page": 67,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-6.8-i2",
+   "en": "Noise pollution is the disturbance in the environment by loud and harsh sounds from sources like busy roads, airplanes, and industries, and can be reduced by setting guidelines and using silencers.",
+   "ta": "இரைச்சல் மாசுபாடு என்பது பரபரப்பான சாலைகள், விமானங்கள், தொழிலகங்கள் போன்ற பல்வேறு மூலங்களிலிருந்து வரும் உரத்த மற்றும் கடுமையான ஒலிகளால் சுற்றுச்சூழலில் ஏற்படும் இடையூறு ஆகும், இதனை வழிகாட்டுதல்களை அமைப்பதன் மூலமும் சைலன்சர்களைப் பயன்படுத்துவதன் மூலமும் குறைக்கலாம்.",
+   "probe_ta": "தொழிற்சாலைகளிலிருந்து வரும் இரைச்சலைக் குறைக்க என்ன செய்யலாம்?",
+   "terms": [
+    "noise pollution"
+   ],
+   "evidence": "The disturbance produced in the environment by loud and harsh sounds from various sources is known as noise pollution.",
+   "chunk_id": "en-c8-6.8-01",
+   "page": 67,
+   "evidence_score": 72.9
+  },
+  {
+   "id": "c8-6.8-i3",
+   "en": "Long term exposure to noise may change sleeping patterns, affect hearing ability, and lead to loss of hearing, heart attack, and lack of concentration.",
+   "ta": "இரைச்சலுக்கு நீண்ட காலம் தொடர்ந்து ஆட்படுவது தூக்க முறையை மாற்றலாம், கேட்கும் திறனைப் பாதிக்கலாம், கேட்கும் திறனை இழக்கச் செய்யலாம், இதயத் தாக்குதல் மற்றும் கவனக்குறைவை ஏற்படுத்தலாம்.",
+   "probe_ta": "அதிக இரைச்சலில் வேலை செய்பவர்களுக்கு காது கேளாமை ஏற்பட வாய்ப்பு உள்ளதா?",
+   "terms": [
+    "hearing ability"
+   ],
+   "evidence": "Sometimes, it leads to loss of hearing.",
+   "chunk_id": "en-c8-6.8-01",
+   "page": 67,
+   "evidence_score": 69.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Noise",
+   "ta": "இரைச்சல்",
+   "source": "llm"
+  },
+  {
+   "en": "Non-periodic",
+   "ta": "கால ஒழுங்கற்ற",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.8-i1",
+   "ta": "திருவிழாக்களில் பட்டாசு வெடிப்பது ஏன் இரைச்சல் மாசுபாடாகக் கருதப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-6.8-i2",
+   "ta": "தொழிற்சாலைகளிலிருந்து வரும் இரைச்சலைக் குறைக்க என்ன செய்யலாம்?"
+  },
+  {
+   "idea_id": "c8-6.8-i3",
+   "ta": "அதிக இரைச்சலில் வேலை செய்பவர்களுக்கு காது கேளாமை ஏற்பட வாய்ப்பு உள்ளதா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-6-q06",
+   "text": "Noise is produced by",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "vibrations with high frequency.",
+    "regular vibrations.",
+    "regular and periodic vibrations.",
+    "irregular and non-periodic vibrations."
+   ]
+  },
+  {
+   "id": "c8-6-q09",
+   "text": "Which of the following may be caused by noise?",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 9,
+   "options": [
+    "Irratition",
+    "\u0007Stress",
+    "\u0007Nervousness",
+    "\u0007All the above"
+   ]
+  },
+  {
+   "id": "c8-6-q22",
+   "text": "Give two differences between music and noise.",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-6-q23",
+   "text": "What are the hazards of noise pollution?",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-6-q24",
+   "text": "Mention few measures to be taken to reduce the effect of noise pollution.",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-6-q26",
+   "text": "How does planting trees help in reducing noise pollution?",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 9,
+   "options": []
+  },
+  {
+   "id": "c8-6-q29",
+   "text": "What steps should be taken to reduce the effect of noise pollution?",
+   "part": "Answer in detail.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-6.8-01",
+   "en-c8-6.8-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f54a837331f56056460e",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

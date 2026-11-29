@@ -1,0 +1,203 @@
+{
+ "id": "c8-22.4",
+ "section_id": "c8-22.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.4",
+ "title_en": "Endangered Species",
+ "title_ta": "ஆபத்தான இனங்கள்",
+ "page": 265,
+ "pages": [
+  265,
+  266,
+  267
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.4-i1",
+   "en": "Flora is the plant life in a particular area and fauna is the animal life in a particular area; due to pollution, deforestation, habitat loss, human interference, poaching, and hunting, many animals in India are extinct or endangered.",
+   "ta": "தாவர உலகம் என்பது ஒரு பகுதியில் உள்ள தாவர வாழ்வு, விலங்கின உலகம் என்பது ஒரு பகுதியில் உள்ள விலங்கு வாழ்வு; மாசு, காடு அழிப்பு, வாழ்விட இழப்பு, மனித தலையீடு, வேட்டையாடுதல் போன்றவற்றால் இந்தியாவில் பல விலங்குகள் அழிந்துவிட்டன அல்லது ஆபத்தான நிலையில் உள்ளன.",
+   "probe_ta": "விலங்குகள் ஏன் ஆபத்தான நிலையில் உள்ளன?",
+   "terms": [
+    "flora",
+    "fauna"
+   ],
+   "evidence": "Flora is the plant life occurring in a particular area.",
+   "chunk_id": "en-c8-22.4-01",
+   "page": 265,
+   "evidence_score": 88.9
+  },
+  {
+   "id": "c8-22.4-i2",
+   "en": "Species which no longer exist on earth are called extinct species, and an endangered species is an animal or plant considered to be at risk of extinction with only a few left on earth.",
+   "ta": "பூமியில் இனி இல்லை என்று கருதப்படும் உயிரினங்கள் அழிந்த இனங்கள் எனப்படும்; ஆபத்தான இனம் என்பது பூமியில் மிகக் குறைவாகவே எஞ்சியுள்ள விலங்கு அல்லது தாவரம் ஆகும்.",
+   "probe_ta": "அழிந்த இனங்களுக்கும் ஆபத்தான இனங்களுக்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "extinct species",
+    "endangered species"
+   ],
+   "evidence": "Species which no longer exist on earth are called extinct species.",
+   "chunk_id": "en-c8-22.4-01",
+   "page": 265,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c8-22.4-i3",
+   "en": "A species may become endangered or extinct due to loss of habitat, over hunting and poaching, pollution, introduction to new habitats, chemicals like pesticides, diseases, and natural calamities.",
+   "ta": "வாழ்விட இழப்பு, அதிகப்படியான வேட்டையாடுதல், மாசு, புதிய இடங்களுக்கு மாற்றுதல், பூச்சிக்கொல்லிகள் போன்ற ரசாயனங்கள், நோய்கள், இயற்கை பேரிடர்கள் ஆகியவற்றால் ஒரு இனம் ஆபத்தான நிலைக்கு அல்லது அழிவுக்கு உள்ளாகலாம்.",
+   "probe_ta": "பிளாஸ்டிக் கழிவுகள் விலங்குகளை எப்படி பாதிக்கின்றன?",
+   "terms": [
+    "poaching",
+    "pollution"
+   ],
+   "evidence": "There are various reasons why a species may become endangered or extinct.",
+   "chunk_id": "en-c8-22.4-07",
+   "page": 266,
+   "evidence_score": 73.0
+  },
+  {
+   "id": "c8-22.4-i4",
+   "en": "To protect endangered species, the government has initiated Project Tiger in 1972 and enacted acts such as the All India Wildlife Protection Act, 1972, and the Environmental Protection Act, 1986.",
+   "ta": "ஆபத்தான விலங்குகளைப் பாதுகாக்க அரசு 1972 இல் புலி பாதுகாப்புத் திட்டத்தைத் தொடங்கியது மற்றும் 1972 வனவிலங்கு பாதுகாப்புச் சட்டம், 1986 சுற்றுச்சூழல் பாதுகாப்புச் சட்டம் போன்ற சட்டங்களைக் கொண்டுவந்துள்ளது.",
+   "probe_ta": "புலி பாதுகாப்புத் திட்டம் எப்போது தொடங்கப்பட்டது?",
+   "terms": [
+    "Project Tiger",
+    "Wildlife Protection Act"
+   ],
+   "evidence": "Environmental Protection Act, 1986.",
+   "chunk_id": "en-c8-22.4-10",
+   "page": 267,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Endangered species",
+   "ta": "ஆபத்தான இனங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Extinct species",
+   "ta": "அழிந்த இனங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Biodiversity",
+   "ta": "பல்லுயிர்ச் செறிவு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.4-i1",
+   "ta": "விலங்குகள் ஏன் ஆபத்தான நிலையில் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-22.4-i2",
+   "ta": "அழிந்த இனங்களுக்கும் ஆபத்தான இனங்களுக்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c8-22.4-i3",
+   "ta": "பிளாஸ்டிக் கழிவுகள் விலங்குகளை எப்படி பாதிக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-22.4-i4",
+   "ta": "புலி பாதுகாப்புத் திட்டம் எப்போது தொடங்கப்பட்டது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-22-q01",
+   "text": "The plants found in a particular area are known as ________",
+   "part": "Choose the best answer.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "fauna",
+    "flora",
+    "endemic",
+    "rare"
+   ]
+  },
+  {
+   "id": "c8-22-q07",
+   "text": "The animal found in a particular area is known as ___________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-22-q14",
+   "text": "Name two endangered animals.",
+   "part": "Answer very briefly.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 4,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-22-q18",
+   "text": "What is endangered species? Give two examples.",
+   "part": "Answer briefly.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-22-q29",
+   "text": "Why did the numbers of tiger and black buck decrease?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 275,
+   "unit_no": 22,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-22.4-01",
+   "en-c8-22.4-02",
+   "en-c8-22.4-03",
+   "en-c8-22.4-04",
+   "en-c8-22.4-05",
+   "en-c8-22.4-06",
+   "en-c8-22.4-07",
+   "en-c8-22.4-08",
+   "en-c8-22.4-09",
+   "en-c8-22.4-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:42:05+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ad24e3a83d6532baa24c",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-22.1",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

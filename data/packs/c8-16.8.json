@@ -1,0 +1,246 @@
+{
+ "id": "c8-16.8",
+ "section_id": "c8-16.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.8",
+ "title_en": "Uses of Microorganisms",
+ "title_ta": "நுண்ணுயிரிகளின் பயன்பாடுகள்",
+ "page": 184,
+ "pages": [
+  184,
+  185,
+  186,
+  187
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.8-i1",
+   "en": "Microorganisms are useful in medicine, agriculture, and industry, providing antibiotics like penicillin from Penicillium fungi and streptomycin from Streptomyces bacteria, as well as vaccines prepared from dead or weakened microbes.",
+   "ta": "நுண்ணுயிரிகள் மருத்துவம், வேளாண்மை மற்றும் தொழில்துறையில் பயன்படுகின்றன, இவை Penicillium fungi மற்றும் Streptomyces bacteria மூலம் penicillin, streptomycin போன்ற antibiotics-ஐயும், இறந்த அல்லது பலவீனமான நுண்ணுயிரிகளிலிருந்து தயாரிக்கப்படும் vaccines-ஐயும் வழங்குகின்றன.",
+   "probe_ta": "பெனிசிலின் என்ற மருந்து எந்த நுண்ணுயிரியிலிருந்து கிடைக்கிறது?",
+   "terms": [
+    "antibiotics",
+    "vaccines"
+   ],
+   "evidence": "Vaccines are prepared from dead or weakened microbes.",
+   "chunk_id": "en-c8-16.8-01",
+   "page": 184,
+   "evidence_score": 96.1
+  },
+  {
+   "id": "c8-16.8-i2",
+   "en": "Microorganisms act as decomposers that break down degradable wastes, releasing nitrates and inorganic nutrients into the soil to create natural fertilizer, with Rhizobium bacteria in root nodules fixing atmospheric nitrogen.",
+   "ta": "நுண்ணுயிரிகள் சிதைவடையக்கூடிய கழிவுகளைச் சிதைக்கும் decomposers ஆக செயல்படுகின்றன, இவை nitrates மற்றும் கனிம ஊட்டச்சத்துக்களை மண்ணில் வெளியிட்டு இயற்கை உரத்தை உருவாக்குகின்றன, leguminous தாவரங்களின் வேர் முடிச்சுகளில் உள்ள Rhizobium bacteria வளிமண்டல நைட்ரஜனை nitrates ஆக நிலைநிறுத்துகின்றன.",
+   "probe_ta": "வேர்களில் உள்ள பாக்டீரியாக்கள் மண்ணை எப்படி வளமாக்குகின்றன?",
+   "terms": [
+    "decomposers",
+    "biofertilizers",
+    "nitrogen fixation"
+   ],
+   "evidence": "This compost is called as natural fertilizer.",
+   "chunk_id": "en-c8-16.8-02",
+   "page": 185,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c8-16.8-i3",
+   "en": "Microbes are used as biocontrol agents to protect crops, with Bacillus thuringiensis controlling insects, Trichoderma protecting roots, and Baculoviruses attacking insects and arthropods.",
+   "ta": "பயிர்களைப் பாதுகாக்க நுண்ணுயிரிகள் biocontrol agents ஆக பயன்படுத்தப்படுகின்றன, Bacillus thuringiensis பூச்சிகளைக் கட்டுப்படுத்துகிறது, Trichoderma வேர்களைப் பாதுகாக்கிறது, Baculoviruses பூச்சிகள் மற்றும் arthropods-ஐ தாக்குகின்றன.",
+   "probe_ta": "Bt cotton-ல் பயன்படுத்தப்படும் நுண்ணுயிரி எது?",
+   "terms": [
+    "biocontrol agents"
+   ],
+   "evidence": "Baculoviruses (Virus) attack insects and other arthropods.",
+   "chunk_id": "en-c8-16.8-02",
+   "page": 185,
+   "evidence_score": 83.8
+  },
+  {
+   "id": "c8-16.8-i4",
+   "en": "Anaerobic bacteria like Methanobacterium break down human and animal faecal matter and plant wastes to produce methane (biogas) with carbon dioxide and hydrogen, while yeast ferments sugars to produce alcoholic drinks.",
+   "ta": "Methanobacterium போன்ற anaerobic bacteria மனித மற்றும் விலங்கு கழிவுகள் மற்றும் தாவரக் கழிவுகளைச் சிதைத்து methane (biogas)-ஐ கார்பன் டை ஆக்சைடு மற்றும் ஹைட்ரஜனுடன் உற்பத்தி செய்கின்றன, yeast சர்க்கரையை ferment செய்து மதுபானங்களைத் தயாரிக்கிறது.",
+   "probe_ta": "பயோகேஸ் எப்படி உருவாகிறது?",
+   "terms": [
+    "anaerobic bacteria",
+    "methanogens",
+    "fermentation"
+   ],
+   "evidence": "Human and animal faecal matter and plant wastes are broken down by anaerobic bacteria to produce methane (biogas) along with carbon dioxide and hydrogen.",
+   "chunk_id": "en-c8-16.8-03",
+   "page": 186,
+   "evidence_score": 70.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Antibiotics",
+   "ta": "நுண்ணுயிர் எதிர்ப்பிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Vaccines",
+   "ta": "தடுப்பூசிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Decomposers",
+   "ta": "சிதைப்பிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Biocontrol agents",
+   "ta": "உயிரியல் கட்டுப்பாட்டு முகவர்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.8-i1",
+   "ta": "பெனிசிலின் என்ற மருந்து எந்த நுண்ணுயிரியிலிருந்து கிடைக்கிறது?"
+  },
+  {
+   "idea_id": "c8-16.8-i2",
+   "ta": "வேர்களில் உள்ள பாக்டீரியாக்கள் மண்ணை எப்படி வளமாக்குகின்றன?"
+  },
+  {
+   "idea_id": "c8-16.8-i3",
+   "ta": "Bt cotton-ல் பயன்படுத்தப்படும் நுண்ணுயிரி எது?"
+  },
+  {
+   "idea_id": "c8-16.8-i4",
+   "ta": "பயோகேஸ் எப்படி உருவாகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-16.2",
+   "reason": "References specific bacteria like Streptomyces and Rhizobium that were introduced in the bacteria section.",
+   "evidence": "He coined the term vaccination.",
+   "chunk_id": "en-c8-16.8-01",
+   "evidence_score": 65.5,
+   "title_en": "Bacteria",
+   "class": 8,
+   "term": null,
+   "chapter": 16
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-16-q06",
+   "text": "_______ is prepared from a mould called penicillium.",
+   "part": "Fill in the blanks.",
+   "printed_page": 189,
+   "unit_no": 16,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-16-q15",
+   "text": "Yeast is used in the large scale production of alcohol.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-16-q18",
+   "text": "Write the name of any nitrogen fixing bacteria.",
+   "part": "Answer very briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-16-q19",
+   "text": "Name the bacteria used in the production of vinegar.",
+   "part": "Answer very briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-16-q21",
+   "text": "Who discovered penicillin?",
+   "part": "Answer very briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-16-q22",
+   "text": "Which diseases can be prevented by vaccination?",
+   "part": "Answer very briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 6,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-16-q24",
+   "text": "What are antibiotics?",
+   "part": "Answer briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-16-q27",
+   "text": "Why microorganisms are essential for agriculture?",
+   "part": "Answer briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-16-q29",
+   "text": "How microorganisms are useful in the field of medicine?",
+   "part": "Answer in detail.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 8,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-16.8-01",
+   "en-c8-16.8-02",
+   "en-c8-16.8-03",
+   "en-c8-16.8-04",
+   "en-c8-16.8-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d3f0a82e534e89425cf0",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

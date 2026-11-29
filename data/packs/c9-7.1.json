@@ -1,0 +1,124 @@
+{
+ "id": "c9-7.1",
+ "section_id": "c9-7.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Heat",
+ "section_no": "7.1",
+ "title_en": "Effects of Heat",
+ "title_ta": "வெப்பத்தின் விளைவுகள்",
+ "page": 80,
+ "pages": [
+  80
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-7.1-i1",
+   "en": "When heat is added to a substance, its molecules gain energy, vibrate, and push other molecules apart, causing expansion.",
+   "ta": "ஒரு பொருளுக்கு சூடு கொடுக்கும்போது, molecules-க்கு energy கிடைத்து அதிர்ந்து, மற்ற molecules-ஐ விலக்கி வைக்கின்றன, இதனால் விரிவாக்கம் ஏற்படுகிறது.",
+   "probe_ta": "ரயில் தண்டவாளத்துல ஏன் சின்ன இடைவெளி விட்டு வைப்பாங்க?",
+   "terms": [
+    "expansion"
+   ],
+   "evidence": "Expansion: When heat is added to a substance, the molecules gain energy and vibrate, and force other molecules apart.",
+   "chunk_id": "en-c9-7.1-01",
+   "page": 80,
+   "evidence_score": 86.2
+  },
+  {
+   "id": "c9-7.1-i2",
+   "en": "Adding heat to ice causes it to melt into water and further heating changes water into vapour, while removing heat reverses this state change.",
+   "ta": "ஐஸ்-க்கு சூடு கொடுத்தால் அது தண்ணீராகவும், மேலும் சூடு கொடுத்தால் ஆவியாகவும் மாறும்; சூட்டை எடுத்தால் இதற்கு நேர்மாறாக நடக்கும்.",
+   "probe_ta": "பனிக்கட்டியை சூடு பண்ணா என்னென்ன நிலைகள் மாறும்?",
+   "terms": [
+    "melting",
+    "change of state"
+   ],
+   "evidence": "Figure 7.1 Gap in railway track Change in State: When you heat ice cubes, they become water and water on further heating changes into vapour.",
+   "chunk_id": "en-c9-7.1-01",
+   "page": 80,
+   "evidence_score": 61.5
+  },
+  {
+   "id": "c9-7.1-i3",
+   "en": "Heat increases the kinetic energy and speed of particles, raising temperature, while removing heat lowers temperature as molecules lose heat.",
+   "ta": "சூடு சேர்க்கும்போது particles-ஓட kinetic energy அதிகமாகி வேகம் கூடி வெப்பநிலை உயரும்; சூட்டை எடுத்தால் வெப்பநிலை குறையும்.",
+   "probe_ta": "பொருளை குளிர வச்சா molecules-க்கு என்ன ஆகும்?",
+   "terms": [
+    "kinetic energy",
+    "temperature"
+   ],
+   "evidence": "This causes rise in temperature.",
+   "chunk_id": "en-c9-7.1-01",
+   "page": 80,
+   "evidence_score": 71.9
+  },
+  {
+   "id": "c9-7.1-i4",
+   "en": "Heat acts as a form of energy that drives chemical changes, sometimes needing heat to start reactions and determining their speed.",
+   "ta": "சூடு ஒரு energy வடிவம் என்பதால், chemical மாற்றங்களில் முக்கிய பங்கு வகிக்கிறது; சில reactions தொடங்க சூடு தேவை, அதன் வேகத்தையும் தீர்மானிக்கிறது.",
+   "probe_ta": "சமைக்கும்போது சூடு எப்படி உணவை மெதுவாக்குது?",
+   "terms": [
+    "chemical changes"
+   ],
+   "evidence": "Chemical changes: Since heat is a form of energy it plays a major role in chemical changes.",
+   "chunk_id": "en-c9-7.1-01",
+   "page": 80,
+   "evidence_score": 65.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "melting",
+   "ta": "உருகு்தல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-7.1-i1",
+   "ta": "ரயில் தண்டவாளத்துல ஏன் சின்ன இடைவெளி விட்டு வைப்பாங்க?"
+  },
+  {
+   "idea_id": "c9-7.1-i2",
+   "ta": "பனிக்கட்டியை சூடு பண்ணா என்னென்ன நிலைகள் மாறும்?"
+  },
+  {
+   "idea_id": "c9-7.1-i3",
+   "ta": "பொருளை குளிர வச்சா molecules-க்கு என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-7.1-i4",
+   "ta": "சமைக்கும்போது சூடு எப்படி உணவை மெதுவாக்குது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-7.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "406ccb2073bc50abfce8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-7.0",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

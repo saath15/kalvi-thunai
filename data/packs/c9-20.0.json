@@ -1,0 +1,158 @@
+{
+ "id": "c9-20.0",
+ "section_id": "c9-20.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Organ Systems in Animals",
+ "section_no": "20.0",
+ "title_en": "Introduction",
+ "title_ta": "விலங்குகளில் உள்ள உறுப்பு அமைப்புகள் - அறிமுகம்",
+ "page": 233,
+ "pages": [
+  233,
+  234
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-20.0-i1",
+   "en": "Living organisms evolve from the simplest form to a complex level of organization, where cells form tissues, tissues form organs, and organs form organ systems that make up the entire organism.",
+   "ta": "உயிரினங்கள் எளிமையான அமைப்பிலிருந்து சிக்கலான அமைப்புக்கு மாறுகின்றன; செல்கள் திசுக்களாகவும், திசுக்கள் உறுப்புகளாகவும், உறுப்புகள் உறுப்பு அமைப்புகளாகவும் இணைந்து முழு உயிரினத்தையும் உருவாக்குகின்றன.",
+   "probe_ta": "ஆனா செல்கள் எப்படி திசுக்களாக மாறுது?",
+   "terms": [
+    "cells",
+    "tissues",
+    "organs",
+    "organ systems"
+   ],
+   "evidence": "Living organisms are evolved from the simplest form to complex level of organization.",
+   "chunk_id": "en-c9-20.0-01",
+   "page": 233,
+   "evidence_score": 95.2
+  },
+  {
+   "id": "c9-20.0-i2",
+   "en": "The different organs and organ systems of an organism function by depending on one another with harmonious coordination.",
+   "ta": "உயிரினத்தின் வெவ்வேறு உறுப்புகளும் உறுப்பு அமைப்புகளும் ஒன்றுக்கொன்று சார்ந்து ஒருங்கிணைந்து செயல்படுகின்றன.",
+   "probe_ta": "ஆனா இதயமும் நரம்பு மண்டலமும் எப்படி ஒண்ணா வேலை செய்யுது?",
+   "terms": [
+    "harmonious coordination"
+   ],
+   "evidence": "The different organs and organ systems of an organism function by depending on one another with harmonious coordination.",
+   "chunk_id": "en-c9-20.0-01",
+   "page": 233,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-20.0-i3",
+   "en": "Organ and organ systems have appeared first in the Phylum platyhelminthes and continue till mammals.",
+   "ta": "உறுப்புகளும் உறுப்பு அமைப்புகளும் முதன்முதலில் Phylum platyhelminthes-ல் தோன்றி, பாலூட்டிகள் வரை தொடர்கின்றன.",
+   "probe_ta": "ஆனா இந்த உறுப்பு அமைப்புகள் முதன்முதல்ல எந்த Phylum-ல தோன்றுச்சு?",
+   "terms": [
+    "Phylum platyhelminthes"
+   ],
+   "evidence": "Organ and organ systems have appeared first in the Phylum platyhelminthes and continues till mammals.",
+   "chunk_id": "en-c9-20.0-01",
+   "page": 233,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c9-20.0-i4",
+   "en": "Similar groups of cells form tissues like muscle tissue and nervous tissue, tissues are organised to form organs like heart and brain, and two or more organs together form organ systems to perform common functions.",
+   "ta": "ஒத்த செல்கள் தசை திசு மற்றும் நரம்பு திசு போன்ற திசுக்களை உருவாக்குகின்றன, திசுக்கள் இதயம் மற்றும் மூளை போன்ற உறுப்புகளை உருவாக்குகின்றன, மேலும் இரண்டு அல்லது அதற்கு மேற்பட்ட உறுப்புகள் இணைந்து செரிமானம், சுழற்சி, நரம்பு தூண்டல் கடத்தல் போன்ற பொதுவான செயல்பாடுகளைச் செய்யும் உறுப்பு அமைப்புகளை உருவாக்குகின்றன.",
+   "probe_ta": "இதயமும் மூளையும் எப்படி உறுப்புகளா மாறுது?",
+   "terms": [
+    "muscle tissue",
+    "nervous tissue",
+    "organs",
+    "organ systems"
+   ],
+   "evidence": "Similar groups of cells form tissues like muscle tissue, nervous tissue, etc.",
+   "chunk_id": "en-c9-20.0-01",
+   "page": 233,
+   "evidence_score": 94.8
+  },
+  {
+   "id": "c9-20.0-i5",
+   "en": "In this chapter we shall learn about the structure and functions of various organ systems like digestive system, excretory system and reproductive system in human beings.",
+   "ta": "இந்த அத்தியாயத்தில் மனிதர்களில் செரிமான அமைப்பு, கழிவு நீக்க அமைப்பு மற்றும் இனப்பெருக்க அமைப்பு போன்ற பல்வேறு உறுப்பு அமைப்புகளின் அமைப்பு மற்றும் செயல்பாடுகளைப் பற்றி கற்கப் போகிறோம்.",
+   "probe_ta": "இந்த அத்தியாயத்துல நாம எந்தெந்த உறுப்பு அமைப்புகளைப் பத்தி படிக்கப் போறோம்?",
+   "terms": [
+    "digestive system",
+    "excretory system",
+    "reproductive system"
+   ],
+   "evidence": "In this chapter we shall learn about the structure and functions of various organ systems like digestive system, excretory system and reproductive system in human beings.",
+   "chunk_id": "en-c9-20.0-01",
+   "page": 233,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Absorption",
+   "ta": "உட்கவர்தல், உறிஞ்சுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Excretion",
+   "ta": "கழிவு நீக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Phylum",
+   "ta": "க்தாகுதி",
+   "source": "glossary"
+  },
+  {
+   "en": "Animals",
+   "ta": "விலங்குகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-20.0-i1",
+   "ta": "ஆனா செல்கள் எப்படி திசுக்களாக மாறுது?"
+  },
+  {
+   "idea_id": "c9-20.0-i2",
+   "ta": "ஆனா இதயமும் நரம்பு மண்டலமும் எப்படி ஒண்ணா வேலை செய்யுது?"
+  },
+  {
+   "idea_id": "c9-20.0-i3",
+   "ta": "ஆனா இந்த உறுப்பு அமைப்புகள் முதன்முதல்ல எந்த Phylum-ல தோன்றுச்சு?"
+  },
+  {
+   "idea_id": "c9-20.0-i4",
+   "ta": "இதயமும் மூளையும் எப்படி உறுப்புகளா மாறுது?"
+  },
+  {
+   "idea_id": "c9-20.0-i5",
+   "ta": "இந்த அத்தியாயத்துல நாம எந்தெந்த உறுப்பு அமைப்புகளைப் பத்தி படிக்கப் போறோம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-20.0-01",
+   "en-c9-20.0-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b143d92411794c4edde6",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

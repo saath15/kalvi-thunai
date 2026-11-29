@@ -1,0 +1,264 @@
+{
+ "id": "c8-9.1",
+ "section_id": "c8-9.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Matter around Us",
+ "section_no": "9.1",
+ "title_en": "Elements",
+ "title_ta": "தனிமங்கள்",
+ "page": 94,
+ "pages": [
+  94,
+  95,
+  96
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-9.1-i1",
+   "en": "An element is a pure substance that cannot be broken down by chemical methods into simpler components, and it consists of only one type of atoms.",
+   "ta": "ஒரு தனிமம் என்பது வேதியியல் முறைகளால் எளிமையான கூறுகளாக உடைக்க முடியாத சுத்தமான பொருளாகும்; அதில் ஒரே வகையான அணுக்கள் மட்டுமே இருக்கும்.",
+   "probe_ta": "தங்கத்தை சுத்தியலால் அடித்தால் அது தங்கமாகவே இருக்குமா, வேற பொருளா மாறுமா?",
+   "terms": [
+    "element",
+    "atom",
+    "pure substance"
+   ],
+   "evidence": "An element is a pure substance that cannot be broken down by chemical methods into simpler components.",
+   "chunk_id": "en-c8-9.1-01",
+   "page": 94,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c8-9.1-i2",
+   "en": "All atoms of a specific element have exactly the same chemical makeup, size, and mass, and each atom has an atomic number representing the number of protons in its nucleus.",
+   "ta": "ஒரு குறிப்பிட்ட தனிமத்தின் அனைத்து அணுக்களும் ஒரே வேதியியல் அமைப்பு, அளவு மற்றும் நிறையைக் கொண்டுள்ளன; ஒவ்வொரு அணுவிலும் உள்ள புரோட்டான்களின் எண்ணிக்கையை அணு எண் குறிக்கிறது.",
+   "probe_ta": "ஒரு தனிமத்தின் எல்லா அணுக்களும் ஒரே அளவு மற்றும் நிறையைக் கொண்டிருக்குமா?",
+   "terms": [
+    "atomic number",
+    "protons",
+    "nucleus"
+   ],
+   "evidence": "All atoms of a specific element have exactly the same chemical makeup, size, and mass.",
+   "chunk_id": "en-c8-9.1-01",
+   "page": 94,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c8-9.1-i3",
+   "en": "Elements are denoted by symbols, which are shortened forms of their names, and there are 118 elements in total.",
+   "ta": "தனிமங்களின் பெயர்களை சுருக்கமாகக் குறிக்க குறியீடுகள் (symbols) பயன்படுத்தப்படுகின்றன; மொத்தம் 118 தனிமங்கள் உள்ளன.",
+   "probe_ta": "தனிமங்களின் முழுப் பெயரையும் எழுதாமல் சின்னங்களை மட்டும் ஏன் பயன்படுத்துகிறார்கள்?",
+   "terms": [
+    "symbol",
+    "elements"
+   ],
+   "evidence": "There are a total of 118 elements.",
+   "chunk_id": "en-c8-9.1-01",
+   "page": 94,
+   "evidence_score": 69.7
+  },
+  {
+   "id": "c8-9.1-i4",
+   "en": "The present system for determining symbols uses the first letter of the English name for most common non-metals, with the first letter in uppercase and the second in lowercase if two elements share the same first letter.",
+   "ta": "தற்போதைய முறையில் பெரும்பாலான பொதுவான தனிமங்களின் ஆங்கிலப் பெயரின் முதல் எழுத்து குறியீடாகப் பயன்படுத்தப்படுகிறது; இரண்டு தனிமங்களுக்கு ஒரே முதல் எழுத்து இருந்தால், முதல் எழுத்து பெரியதாகவும் இரண்டாவது சிறிய எழுத்துமாகவும் இருக்கும்.",
+   "probe_ta": "இரண்டு தனிமங்களுக்கு ஒரே முதல் எழுத்து வந்தால் சின்னத்தை எப்படி எழுதுவது?",
+   "terms": [
+    "symbol",
+    "uppercase",
+    "lowercase"
+   ],
+   "evidence": "Present system for determining symbols of the elements 1.",
+   "chunk_id": "en-c8-9.1-04",
+   "page": 95,
+   "evidence_score": 82.5
+  },
+  {
+   "id": "c8-9.1-i5",
+   "en": "Some symbols are based on the Greek or Latin names of elements, and some elements are named using the names of countries, scientists, colours, mythological characters, or planets.",
+   "ta": "சில தனிமங்களின் குறியீடுகள் அவற்றின் கிரேக்கம் அல்லது இலத்தீன் பெயர்களை அடிப்படையாகக் கொண்டவை; மேலும் சில தனிமங்கள் நாடு, அறிவியலாளர், நிறம், புராண பாத்திரம் அல்லது கோள் பெயர்களால் அழைக்கப்படுகின்றன.",
+   "probe_ta": "தனிமங்களுக்குப் பெயர்கள் எப்படி வந்தன, அவை எல்லாம் ஆங்கிலப் பெயராகவே இருக்குமா?",
+   "terms": [
+    "Greek name",
+    "Latin name",
+    "symbol"
+   ],
+   "evidence": "Table 9.4 Greek or Latin name of elements",
+   "chunk_id": "en-c8-9.1-10",
+   "page": 96,
+   "evidence_score": 82.9
+  },
+  {
+   "id": "c8-9.1-i6",
+   "en": "When writing a symbol, a single-letter symbol must be in capital letter, and a two-letter symbol must have the first letter in capital followed by a small letter.",
+   "ta": "ஒரு தனிமத்தின் குறியீடு ஒரு எழுத்து மட்டும் இருந்தால் அது பெரிய எழுத்தில் இருக்க வேண்டும்; இரண்டு எழுத்துகள் இருந்தால் முதல் எழுத்து பெரியதாகவும் அடுத்தது சிறிய எழுத்துமாகவும் இருக்க வேண்டும்.",
+   "probe_ta": "இரண்டு எழுத்து குறியீட்டில் முதல் எழுத்து சிறியதாக எழுதினால் தவறாகிவிடுமா?",
+   "terms": [
+    "symbol",
+    "capital letter",
+    "lowercase"
+   ],
+   "evidence": "For elements having two letter symbols, the first letter should be in capital followed by small letter",
+   "chunk_id": "en-c8-9.1-14",
+   "page": 96,
+   "evidence_score": 78.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "element",
+   "ta": "தனிமம்",
+   "source": "llm"
+  },
+  {
+   "en": "atom",
+   "ta": "அணு",
+   "source": "llm"
+  },
+  {
+   "en": "symbol",
+   "ta": "குறியீடு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-9.1-i1",
+   "ta": "தங்கத்தை சுத்தியலால் அடித்தால் அது தங்கமாகவே இருக்குமா, வேற பொருளா மாறுமா?"
+  },
+  {
+   "idea_id": "c8-9.1-i2",
+   "ta": "ஒரு தனிமத்தின் எல்லா அணுக்களும் ஒரே அளவு மற்றும் நிறையைக் கொண்டிருக்குமா?"
+  },
+  {
+   "idea_id": "c8-9.1-i3",
+   "ta": "தனிமங்களின் முழுப் பெயரையும் எழுதாமல் சின்னங்களை மட்டும் ஏன் பயன்படுத்துகிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-9.1-i4",
+   "ta": "இரண்டு தனிமங்களுக்கு ஒரே முதல் எழுத்து வந்தால் சின்னத்தை எப்படி எழுதுவது?"
+  },
+  {
+   "idea_id": "c8-9.1-i5",
+   "ta": "தனிமங்களுக்குப் பெயர்கள் எப்படி வந்தன, அவை எல்லாம் ஆங்கிலப் பெயராகவே இருக்குமா?"
+  },
+  {
+   "idea_id": "c8-9.1-i6",
+   "ta": "இரண்டு எழுத்து குறியீட்டில் முதல் எழுத்து சிறியதாக எழுதினால் தவறாகிவிடுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-3.5",
+   "reason": "Uses the concept of pure substances to define elements as pure substances that cannot be broken down.",
+   "evidence": "An element is a pure substance that cannot be broken down by chemical methods into simpler components.",
+   "chunk_id": "en-c8-9.1-01",
+   "evidence_score": 69.6,
+   "title_en": "\u0007Pure Substances and Mixtures",
+   "class": 6,
+   "term": 1,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-9-q04",
+   "text": "Symbol of mercury is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 101,
+   "unit_no": 9,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "Ag",
+    "Hg",
+    "Au",
+    "Pb GLOSSARY Disinfectant Chemical substance which kills or prevents the disease causing microorganism. Semiconductor Substance which acts as bad conductor at low temperature and as good conductor at high temperature. Reducing agent Substance which undergoes oxidation reaction. Carbohydrate Compound which contains carbon, hydrogen and oxygen. Bleaching agent Substance which is used to remove the colour. Preservative Substance which prevents food being spoiled by microorganism. ¾ ¾ Material which has neither definite shape nor definite volume, is easily compressible and has no free surface is called gas. ¾ ¾ Metals are elements that are hard and shiny in appearance. Some metals used in our daily life are iron, copper, gold, silver, etc. Metals conduct heat and electricity. ¾ ¾ Elements that generally do not shine, that are neither too hard nor too soft are non-metals. All gases are non-metals."
+   ]
+  },
+  {
+   "id": "c8-9-q11",
+   "text": "The symbol of tungsten is __________",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-9-q16",
+   "text": "Write the symbols for the following elements.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 3,
+   "options": [
+    "Oxygen",
+    "Gold",
+    "Calcium",
+    "Cadmium e) Iron"
+   ]
+  },
+  {
+   "id": "c8-9-q19",
+   "text": "What does a chemical symbol represent?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-9-q27",
+   "text": "Name the elements with the following symbols.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 5,
+   "q_no": 5,
+   "options": [
+    "Na",
+    "W",
+    "Ba",
+    "Al e) U"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-9.1-01",
+   "en-c8-9.1-02",
+   "en-c8-9.1-03",
+   "en-c8-9.1-04",
+   "en-c8-9.1-05",
+   "en-c8-9.1-06",
+   "en-c8-9.1-07",
+   "en-c8-9.1-08",
+   "en-c8-9.1-09",
+   "en-c8-9.1-10",
+   "en-c8-9.1-11",
+   "en-c8-9.1-12",
+   "en-c8-9.1-13",
+   "en-c8-9.1-14"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f3ebc24bb5881cf6c2df",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

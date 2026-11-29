@@ -1,0 +1,192 @@
+{
+ "id": "c8-20.6",
+ "section_id": "c8-20.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.6",
+ "title_en": "Reproductive Health",
+ "title_ta": "இனப்பெருக்க ஆரோக்கியம்",
+ "page": 238,
+ "pages": [
+  238
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.6-i1",
+   "en": "Reproductive health includes the total well-being of behavioural, emotional, physical and social aspects of adolescence.",
+   "ta": "இனப்பெருக்க ஆரோக்கியம் என்பது வளரிளம் பருவத்தினரின் நடத்தை, உணர்ச்சி, உடல் மற்றும் சமூக அம்சங்களின் மொத்த நல்வாழ்வாகும்.",
+   "probe_ta": "ஆனா இந்த பருவத்துல உடம்புக்கும் மனசுக்கும் என்னென்ன ஆரோக்கியம் தேவை?",
+   "terms": [
+    "reproductive health",
+    "well-being"
+   ],
+   "evidence": "The World Health Organisation (WHO) has defined the reproductive health as the total well-being of behavioural, emotional, physical and social aspects of adolescence.",
+   "chunk_id": "en-c8-20.6-01",
+   "page": 238,
+   "evidence_score": 96.6
+  },
+  {
+   "id": "c8-20.6-i2",
+   "en": "Daily bathing and changing cotton underwear helps prevent fungal and bacterial infections during increased sweat gland activity.",
+   "ta": "தினமும் குளிச்சு, காட்டன் உள்ளாடைகளை மாத்துறது வியர்வை சுரப்பிகளோட செயல்பாட்டால வர்ற பூஞ்சை மற்றும் பாக்டீரியா தொற்றுகளைத் தடுக்க உதவும்.",
+   "probe_ta": "வியர்வை அதிகமா வந்தா உடம்புல தொற்று வராம இருக்க என்ன பண்ணனும்?",
+   "terms": [
+    "cotton",
+    "infections"
+   ],
+   "evidence": "Change the underwear daily.",
+   "chunk_id": "en-c8-20.6-01",
+   "page": 238,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c8-20.6-i3",
+   "en": "Girls should use sanitary napkins or tampons and change them frequently depending on menstrual flow to reduce infection chances.",
+   "ta": "பெண்கள் மாதவிடாய் நேரத்துல சானிட்டரி நாப்கின் அல்லது டாம்பான்களைப் பயன்படுத்தி, ஓட்டத்தைப் பொறுத்து அடிக்கடி மாற்றணும், அப்போதான் தொற்றுகள் குறையும்.",
+   "probe_ta": "மாதவிடாய் நேரத்துல துணியை விட நாப்கின் ஏன் நல்லது?",
+   "terms": [
+    "sanitary napkins",
+    "menstrual flow"
+   ],
+   "evidence": "Girls are advised to use sanitary napkins or tampons rather than cloth.",
+   "chunk_id": "en-c8-20.6-01",
+   "page": 238,
+   "evidence_score": 76.0
+  },
+  {
+   "id": "c8-20.6-i4",
+   "en": "Getting 8 to 10 hours of sleep each night is necessary for adolescent well-being and helps reduce stress.",
+   "ta": "இந்த பருவத்துல ராத்திரிக்கு 8 முதல் 10 மணி நேரம் தூக்கம் தேவை, அது மன அழுத்தத்தைக் குறைச்சு நல்வாழ்வுக்கு உதவும்.",
+   "probe_ta": "தூக்கம் கம்மியா இருந்தா உடம்புக்கும் மனசுக்கும் என்ன பாதிப்பு வரும்?",
+   "terms": [
+    "adolescents",
+    "stress"
+   ],
+   "evidence": "During this period about 8 to 10 hours of sleep each night is necessary.",
+   "chunk_id": "en-c8-20.6-02",
+   "page": 238,
+   "evidence_score": 79.4
+  },
+  {
+   "id": "c8-20.6-i5",
+   "en": "Walking and playing in fresh air leads to better health, sound sleep, and mental peace.",
+   "ta": "தூய்மையான காத்துல நடக்குறதும் விளையாடுறதும் நல்ல ஆரோக்கியம், நல்ல தூக்கம், மன அமைதியைத் தரும்.",
+   "probe_ta": "வெளியில விளையாடுறதுனால மன அமைதி எப்படி கிடைக்கும்?",
+   "terms": [
+    "physical activity",
+    "mental peace"
+   ],
+   "evidence": "Walking and playing in fresh air keeps the body fit and healthy.",
+   "chunk_id": "en-c8-20.6-02",
+   "page": 238,
+   "evidence_score": 79.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "reproductive health",
+   "ta": "இனப்பெருக்க ஆரோக்கியம்",
+   "source": "llm"
+  },
+  {
+   "en": "menstruation",
+   "ta": "மாதவிடாய்",
+   "source": "glossary"
+  },
+  {
+   "en": "infections",
+   "ta": "தொற்றுகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.6-i1",
+   "ta": "ஆனா இந்த பருவத்துல உடம்புக்கும் மனசுக்கும் என்னென்ன ஆரோக்கியம் தேவை?"
+  },
+  {
+   "idea_id": "c8-20.6-i2",
+   "ta": "வியர்வை அதிகமா வந்தா உடம்புல தொற்று வராம இருக்க என்ன பண்ணனும்?"
+  },
+  {
+   "idea_id": "c8-20.6-i3",
+   "ta": "மாதவிடாய் நேரத்துல துணியை விட நாப்கின் ஏன் நல்லது?"
+  },
+  {
+   "idea_id": "c8-20.6-i4",
+   "ta": "தூக்கம் கம்மியா இருந்தா உடம்புக்கும் மனசுக்கும் என்ன பாதிப்பு வரும்?"
+  },
+  {
+   "idea_id": "c8-20.6-i5",
+   "ta": "வெளியில விளையாடுறதுனால மன அமைதி எப்படி கிடைக்கும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-20-q24",
+   "text": "Making use of disposable napkins or tampons may increase the chances of infections.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-20-q25",
+   "text": "Using clean toilets for defecation is a good practice.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-20-q32",
+   "text": "Explain the importance of cleanliness during the time of menstrual cycle in girls.",
+   "part": "Answer briefly.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 5,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-20-q39",
+   "text": "Adolescence is the energistic stage. What health and good habits you want to develop during this period?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-20.6-01",
+   "en-c8-20.6-02",
+   "en-c8-20.6-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a22e80f157723f37b482",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

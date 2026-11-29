@@ -1,0 +1,163 @@
+{
+ "id": "c9-1.7",
+ "section_id": "c9-1.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.7",
+ "title_en": "Screw Gauge",
+ "title_ta": "ஸ்க்ரூ காஜ் (Screw Gauge)",
+ "page": 7,
+ "pages": [
+  7
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.7-i1",
+   "en": "A screw gauge is an instrument that can measure dimensions up to 1/100th of a millimetre or 0.01 mm, and it is used to measure the diameter of a thin wire and the thickness of thin metallic plates.",
+   "ta": "ஸ்க்ரூ காஜ் என்பது 0.01 mm வரை அளவிடக்கூடிய ஒரு கருவி; இது மெல்லிய கம்பி மற்றும் மெல்லிய உலோகத் தகடுகளின் தடிமனைக் அளக்கப் பயன்படுகிறது.",
+   "probe_ta": "ஸ்க்ரூ காஜ் எந்த அளவுக்குத் துல்லியமாக அளக்க முடியும்?",
+   "terms": [
+    "screw gauge",
+    "diameter",
+    "thickness"
+   ],
+   "evidence": "Screw gauge is an instrument that can measure the dimensions upto 1/100th of a millimetre or 0.01 mm.",
+   "chunk_id": "en-c9-1.7-01",
+   "page": 7,
+   "evidence_score": 96.0
+  },
+  {
+   "id": "c9-1.7-i2",
+   "en": "The screw gauge consists of a U-shaped metal frame with a hollow cylinder attached to one end, grooves on the inner surface for the screw to pass through, a Pitch Scale graduated in millimetres, a sleeve head (Thimble) divided into 100 divisions called the Head scale, a plane surface at the end of the screw called the Spindle, and a stud (Anvil) attached to the other end of the frame.",
+   "ta": "இதன் U வடிவ உலோகச் சட்டகத்தில் ஒரு பொந்த உருளை, திருகு செல்லும் பள்ளங்கள், மில்லிமீட்டர் அளவுகோல், 100 பிரிவுகள் கொண்ட தலை அளவுகோல், தட்டையான முனையான ஸ்பிண்டில், மற்றும் எதிர்முனையில் உள்ள ஸ்டட் ஆகியவை உள்ளன.",
+   "probe_ta": "இந்தக் கருவியின் தலை அளவுகோலில் எத்தனை பிரிவுகள் உள்ளன?",
+   "terms": [
+    "U-shaped frame",
+    "Pitch Scale",
+    "Head scale",
+    "Spindle"
+   ],
+   "evidence": "The screw gauge consists of a U shaped metal frame.",
+   "chunk_id": "en-c9-1.7-01",
+   "page": 7,
+   "evidence_score": 97.0
+  },
+  {
+   "id": "c9-1.7-i3",
+   "en": "The screw gauge works on the principle that when a screw rotates in a nut, the distance moved by the tip of the screw is directly proportional to the number of rotations, and the pitch is the distance moved by the tip for one complete rotation, which is equal to 1 mm in typical screw gauges.",
+   "ta": "திருகு ஒரு நட்டில் சுழலும்போது, அதன் முனை நகரும் தூரம் சுழற்சிகளின் எண்ணிக்கைக்கு நேர்விகிதத்தில் இருக்கும்; ஒரு முழுச் சுழற்சிக்கு நகரும் தூரம் பிட்ச் எனப்படும், இது பொதுவாக 1 mm ஆக இருக்கும்.",
+   "probe_ta": "ஒரு முழுச் சுழற்சிக்கு முனையின் நகர்வு எவ்வளவு இருக்கும்?",
+   "terms": [
+    "pitch",
+    "rotation"
+   ],
+   "evidence": "The screw gauge works on the principal that when a screw rotates in a nut, the distance moved by the tip of the screw is directly proportional to the number",
+   "chunk_id": "en-c9-1.7-02",
+   "page": 7,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c9-1.7-i4",
+   "en": "The least count of the screw gauge is the distance moved by the tip for a rotation of one division on the head scale, calculated as the value of one smallest pitch scale reading divided by the total number of head scale divisions, giving 0.01 mm.",
+   "ta": "குறைந்தபட்ச அளவீடு (Least count) என்பது தலை அளவுகோலின் ஒரு பிரிவுக்கு முனை நகரும் தூரம்; இது பிட்ச் அளவுகோல் மதிப்பை 100 ஆல் வகுத்தால் 0.01 mm கிடைக்கும்.",
+   "probe_ta": "குறைந்தபட்ச அளவீட்டை எப்படி கணக்கிடுவோம்?",
+   "terms": [
+    "least count"
+   ],
+   "evidence": "a screw gauge The distance moved by the tip of the screw for a rotation of one division on the head scale is called the least count of the screw",
+   "chunk_id": "en-c9-1.7-02",
+   "page": 7,
+   "evidence_score": 79.9
+  },
+  {
+   "id": "c9-1.7-i5",
+   "en": "Zero error is positive when the zero of the head scale lies below the pitch scale axis upon contact of the studs, and it is negative when the zero lies above the pitch scale axis; the formulas are Z.E = + (n × LC) for positive and ZE = – (100 – n) × LC for negative.",
+   "ta": "ஸ்டட்கள் தொடும்போது தலை அளவுகோலின் பூஜ்ஜியம் பிட்ச் அச்சிற்கு கீழே இருந்தால் சுழிபிழை நேர்மறை; மேலே இருந்தால் எதிர்மறை. நேர்மறைக்கு Z.E = + (n × LC), எதிர்மறைக்கு ZE = – (100 – n) × LC.",
+   "probe_ta": "பூஜ்ஜியம் அச்சிற்கு கீழே இருந்தால் பிழை நேர்மறையா அல்லது எதிர்மறையா?",
+   "terms": [
+    "zero error",
+    "zero correction"
+   ],
+   "evidence": "Here, the 5th division of the head scale coincides with the pitch scale axis.",
+   "chunk_id": "en-c9-1.7-03",
+   "page": 7,
+   "evidence_score": 71.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "screw gauge",
+   "ta": "ஸ்க்ரூ காஜ்",
+   "source": "llm"
+  },
+  {
+   "en": "pitch",
+   "ta": "பிட்ச்",
+   "source": "llm"
+  },
+  {
+   "en": "least count",
+   "ta": "மீசசிற்றளவு",
+   "source": "glossary"
+  },
+  {
+   "en": "zero error",
+   "ta": "சுழிபிழை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.7-i1",
+   "ta": "ஸ்க்ரூ காஜ் எந்த அளவுக்குத் துல்லியமாக அளக்க முடியும்?"
+  },
+  {
+   "idea_id": "c9-1.7-i2",
+   "ta": "இந்தக் கருவியின் தலை அளவுகோலில் எத்தனை பிரிவுகள் உள்ளன?"
+  },
+  {
+   "idea_id": "c9-1.7-i3",
+   "ta": "ஒரு முழுச் சுழற்சிக்கு முனையின் நகர்வு எவ்வளவு இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-1.7-i4",
+   "ta": "குறைந்தபட்ச அளவீட்டை எப்படி கணக்கிடுவோம்?"
+  },
+  {
+   "idea_id": "c9-1.7-i5",
+   "ta": "பூஜ்ஜியம் அச்சிற்கு கீழே இருந்தால் பிழை நேர்மறையா அல்லது எதிர்மறையா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.7-01",
+   "en-c9-1.7-02",
+   "en-c9-1.7-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:33+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "623cc4ed2921fef2443c",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.6b",
+    "reason": "no sentence of this section supports the link (best 49 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

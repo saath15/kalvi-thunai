@@ -1,0 +1,122 @@
+{
+ "id": "c8-4.0",
+ "section_id": "c8-4.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Heat",
+ "section_no": "4.0",
+ "title_en": "Introduction",
+ "title_ta": "வெப்பம் அறிமுகம்",
+ "page": 35,
+ "pages": [
+  35
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-4.0-i1",
+   "en": "All substances in our surroundings are made up of atoms and molecules that are always in vibratory motion.",
+   "ta": "நம்மைச் சுற்றியுள்ள எல்லாப் பொருட்களும் அணுக்களாலும் மூலக்கூறுகளாலும் ஆனவை, அவை எப்போதும் அதிர்வு இயக்கத்தில் உள்ளன.",
+   "probe_ta": "ஆனா எல்லாப் பொருட்களும் அணுக்களாலயும் மூலக்கூறுகளாலயும் ஆனதா?",
+   "terms": [
+    "atoms",
+    "molecules",
+    "vibratory motion"
+   ],
+   "evidence": "All the substances in our surrounding are made up of atoms and molecules.",
+   "chunk_id": "en-c8-4.0-01",
+   "page": 35,
+   "evidence_score": 95.8
+  },
+  {
+   "id": "c8-4.0-i2",
+   "en": "Due to this motion, substances have an energy known as heat energy, which flows from hot substances to cold substances or from hot region to cold region.",
+   "ta": "இந்த இயக்கத்தால் பொருட்களுக்கு வெப்ப ஆற்றல் கிடைக்கிறது, இது சூடான பொருளிலிருந்து குளிர்ந்த பொருளுக்குப் பாயும்.",
+   "probe_ta": "இந்த வெப்ப ஆற்றல் சூட்டிலிருந்து குளிர்க்கு எப்படிப் பாயும்?",
+   "terms": [
+    "heat energy",
+    "flows"
+   ],
+   "evidence": "Due to this motion, substances have an energy known as heat energy.",
+   "chunk_id": "en-c8-4.0-01",
+   "page": 35,
+   "evidence_score": 99.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "heat energy",
+   "ta": "வெப்ப ஆற்றல்",
+   "source": "llm"
+  },
+  {
+   "en": "atoms",
+   "ta": "அணுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "molecules",
+   "ta": "மூலக்கூறுகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-4.0-i1",
+   "ta": "ஆனா எல்லாப் பொருட்களும் அணுக்களாலயும் மூலக்கூறுகளாலயும் ஆனதா?"
+  },
+  {
+   "idea_id": "c8-4.0-i2",
+   "ta": "இந்த வெப்ப ஆற்றல் சூட்டிலிருந்து குளிர்க்கு எப்படிப் பாயும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-4-q01",
+   "text": "Heat is a form of ________.",
+   "part": "Choose the best answer.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "electrical energy",
+    "gravitational energy",
+    "thermal energy",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-4-q13",
+   "text": "The applied heat energy can be realised as an increase in the average kinetic energy of the molecules.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-4.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "9deeefda9873ed02d911",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

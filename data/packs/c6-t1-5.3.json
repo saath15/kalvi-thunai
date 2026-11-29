@@ -1,0 +1,201 @@
+{
+ "id": "c6-t1-5.3",
+ "section_id": "c6-t1-5.3",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "The World of Animals",
+ "section_no": "5.3",
+ "title_en": "Adatptation in Animals",
+ "title_ta": "விலங்குகளில் தகவமைப்பு",
+ "page": 73,
+ "pages": [
+  73,
+  74,
+  75,
+  76
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-5.3-i1",
+   "en": "Adaptation is the presence of specific body features that enable a plant or animal to survive in a particular habitat.",
+   "ta": "தகவமைப்பு என்பது ஒரு குறிப்பிட்ட வாழ்விடத்தில் வாழ ஒரு தாவரம் அல்லது விலங்குக்கு உதவும் குறிப்பிட்ட உடல் அம்சங்களின் இருப்பாகும்.",
+   "probe_ta": "தகவமைப்பு என்றால் என்ன, அது ஏன் தேவைப்படுகிறது?",
+   "terms": [
+    "adaptation"
+   ],
+   "evidence": "The presence of specific body features for certain habitats which enable a plant or an animal to live in a particular habitat is called adaptation.",
+   "chunk_id": "en-c6-t1-5.3-01",
+   "page": 73,
+   "evidence_score": 78.0
+  },
+  {
+   "id": "c6-t1-5.3-i2",
+   "en": "Fishes have a streamlined body, gills for breathing underwater, slippery scales, fins for fast swimming, and a strong tail fin to act as a rudder for direction and balance.",
+   "ta": "மீன்களுக்கு streamlined உடல் வடிவம், தண்ணீரில் சுவாசிக்க gills, வழுக்கும் செதில்கள், வேகமாக நீந்த fins, மற்றும் திசை மற்றும் சமநிலையை மாற்ற rudder ஆக செயல்படும் வலுவான வால் துடுப்பு ஆகியவை உள்ளன.",
+   "probe_ta": "மீன் தண்ணீரில் எப்படி வேகமாக நீந்துகிறது?",
+   "terms": [
+    "streamlined",
+    "gills",
+    "fins"
+   ],
+   "evidence": "The fish has fins for fast swimming.",
+   "chunk_id": "en-c6-t1-5.3-01",
+   "page": 73,
+   "evidence_score": 77.8
+  },
+  {
+   "id": "c6-t1-5.3-i3",
+   "en": "Camels survive in hot deserts due to long legs, water storage capacity, dry dung, lack of sweating, fat stored in the hump, long eyelashes, and closable nostrils to avoid dust.",
+   "ta": "ஒட்டகங்கள் பாலைவனங்களில் நீண்ட கால்கள், உடலில் தண்ணீரை சேமித்து வைக்கும் திறன், உலர்ந்த சாணம், வியர்க்காமல் இருப்பது, திமில் பகுதியில் சேமிக்கப்பட்ட கொழுப்பு, நீண்ட கண் இமைகள் மற்றும் புழுதி தவிர்க்க மூக்கை மூடும் திறன் ஆகியவற்றால் வாழ்கின்றன.",
+   "probe_ta": "ஒட்டகத்தின் திமில் எதற்குப் பயன்படுகிறது?",
+   "terms": [
+    "adaptation",
+    "habitat"
+   ],
+   "evidence": "Camel lives in hot desert where water is scarce.",
+   "chunk_id": "en-c6-t1-5.3-05",
+   "page": 75,
+   "evidence_score": 65.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "adaptation",
+   "ta": "தகவமைப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "gills",
+   "ta": "செவுள்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "fins",
+   "ta": "துடுப்புகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-5.3-i1",
+   "ta": "தகவமைப்பு என்றால் என்ன, அது ஏன் தேவைப்படுகிறது?"
+  },
+  {
+   "idea_id": "c6-t1-5.3-i2",
+   "ta": "மீன் தண்ணீரில் எப்படி வேகமாக நீந்துகிறது?"
+  },
+  {
+   "idea_id": "c6-t1-5.3-i3",
+   "ta": "ஒட்டகத்தின் திமில் எதற்குப் பயன்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-5-q12",
+   "text": "Tail of a bird acts as a rudder which helps to",
+   "part": "Fill in the blanks.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q17",
+   "text": "Birds can see only one object at a time.",
+   "part": "\u0007State True or False. If false, write the correct statement.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q24",
+   "text": "How do birds catch their prey?",
+   "part": "Answer very briefly.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q25",
+   "text": "Where can we see camels in India?",
+   "part": "Answer very briefly.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q27",
+   "text": "What are the body parts of a snake?",
+   "part": "Answer very briefly.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q28",
+   "text": "Which structure helps the bird to change its direction while flying in air?",
+   "part": "Answer very briefly.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q30",
+   "text": "Write the adaptive features of polar bear and penguin.",
+   "part": "Answer briefly.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q31",
+   "text": "Mention the features that help a bird to fly is the air?",
+   "part": "Answer briefly.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q32",
+   "text": "What are the adaptations seen in different types of vertebrates?",
+   "part": "Answer briefly.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q33",
+   "text": "Describe the various features which help camel dwell well in the desert.",
+   "part": "Answer in detail.",
+   "printed_page": 78
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-5.3-01",
+   "en-c6-t1-5.3-02",
+   "en-c6-t1-5.3-03",
+   "en-c6-t1-5.3-04",
+   "en-c6-t1-5.3-05",
+   "en-c6-t1-5.3-06",
+   "en-c6-t1-5.3-07",
+   "en-c6-t1-5.3-08",
+   "en-c6-t1-5.3-09",
+   "en-c6-t1-5.3-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:45+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5b5ec683336a228fec4b",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-5.1",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-5.2",
+    "reason": "no sentence of this section supports the link (best 49 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-4.3",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

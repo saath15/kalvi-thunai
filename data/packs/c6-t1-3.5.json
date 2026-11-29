@@ -1,0 +1,211 @@
+{
+ "id": "c6-t1-3.5",
+ "section_id": "c6-t1-3.5",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Matter Around Us",
+ "section_no": "3.5",
+ "title_en": "Pure Substances and Mixtures",
+ "title_ta": "தூய பொருட்கள் மற்றும் கலவைகள்",
+ "page": 41,
+ "pages": [
+  41,
+  42
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-3.5-i1",
+   "en": "A pure substance is made up of only one kind of particles and may be an element or a compound, whereas a mixture is a physical combination of two or more substances.",
+   "ta": "தூய பொருள் என்பது ஒரே வகையான துகள்களால் ஆனது, இது தனிமம் அல்லது சேர்மமாக இருக்கலாம், ஆனால் கலவை என்பது இரண்டு அல்லது அதற்கு மேற்பட்ட பொருட்களின் இயற்பியல் சேர்க்கையாகும்.",
+   "probe_ta": "தூய பொருளுக்கும் கலவைக்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "pure substance",
+    "element",
+    "compound",
+    "mixture"
+   ],
+   "evidence": "A pure substance is made up of only one kind of particles.",
+   "chunk_id": "en-c6-t1-3.5-01",
+   "page": 41,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c6-t1-3.5-i2",
+   "en": "A mixture need not have a fixed proportion of components, and the components can be mixed in any proportion, such as in 22 carat gold or aerated drinks.",
+   "ta": "கலவையில் கூறுகளின் விகிதம் நிலையானது அல்ல, அவை எந்த விகிதத்திலும் கலக்கப்படலாம், எடுத்துக்காட்டாக 22 காரட் தங்கம் அல்லது ஏரேட்டட் பானங்களில் உள்ளது போல.",
+   "probe_ta": "தங்கக் கலவையில் விகிதம் எப்போதும் ஒரே மாதிரி இருக்குமா?",
+   "terms": [
+    "mixture",
+    "components",
+    "proportion"
+   ],
+   "evidence": "A mixture need not have a fixed proportion of components.",
+   "chunk_id": "en-c6-t1-3.5-03",
+   "page": 42,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c6-t1-3.5-i3",
+   "en": "Air and milk are mixtures because air contains oxygen, nitrogen, carbon dioxide, water vapour and other gases, while milk contains water, fat, and protein.",
+   "ta": "காற்றும் பாலும் கலவைகள் ஆகும், ஏனெனில் காற்றில் ஆக்சிஜன், நைட்ரஜன், கார்பன் டை ஆக்சைடு, நீராவி மற்றும் பிற வாயுக்கள் உள்ளன, பாலில் தண்ணீர், கொழுப்பு மற்றும் புரதம் உள்ளன.",
+   "probe_ta": "காற்றில் என்னென்ன வாயுக்கள் உள்ளன?",
+   "terms": [
+    "mixture",
+    "air",
+    "components"
+   ],
+   "evidence": "Air is a mixture because it contains oxygen, nitrogen, carbon dioxide, water vapour, noble gases and other gases.",
+   "chunk_id": "en-c6-t1-3.5-03",
+   "page": 42,
+   "evidence_score": 87.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "pure substance",
+   "ta": "தூய பொருள்",
+   "source": "llm"
+  },
+  {
+   "en": "element",
+   "ta": "தனிமம்",
+   "source": "glossary"
+  },
+  {
+   "en": "compound",
+   "ta": "க்சரமம்",
+   "source": "glossary"
+  },
+  {
+   "en": "mixture",
+   "ta": "கலழவ",
+   "source": "glossary"
+  },
+  {
+   "en": "components",
+   "ta": "பகுதிப்பொ ருட்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "proportion",
+   "ta": "விகிதம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-3.5-i1",
+   "ta": "தூய பொருளுக்கும் கலவைக்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c6-t1-3.5-i2",
+   "ta": "தங்கக் கலவையில் விகிதம் எப்போதும் ஒரே மாதிரி இருக்குமா?"
+  },
+  {
+   "idea_id": "c6-t1-3.5-i3",
+   "ta": "காற்றில் என்னென்ன வாயுக்கள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-3-q13",
+   "text": "\u0007Water obtained from tube wells is usually water.",
+   "part": "Fill in the blanks.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q21",
+   "text": "Air is a pure substance.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 3,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q32",
+   "text": "\u0007Give an example for mixture and justify your answer with reason.",
+   "part": "Answer very briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q34",
+   "text": "\u0007Give the main difference between a pure substance and an impure substance.",
+   "part": "Answer very briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q46",
+   "text": "\u0007In a glass containing some water, tamarind juice and sugar is added and stirred well. Is this a mixture? Can you tell why? Will this solution be sweet or sour or both sweet and sour?",
+   "part": "Higher Order Thinking Questions.",
+   "printed_page": 53,
+   "unit_no": 3,
+   "part_no": 8,
+   "q_no": 5,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-3.5-01",
+   "en-c6-t1-3.5-02",
+   "en-c6-t1-3.5-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "fc5dd0223e0365fe0e8b",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.0",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.1",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.2",
+    "reason": "no sentence of this section supports the link (best 46 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.3",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.4",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

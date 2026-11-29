@@ -1,0 +1,106 @@
+{
+ "id": "c8-22.3",
+ "section_id": "c8-22.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.3",
+ "title_en": "Reforestation",
+ "title_ta": "காடு மீள் வளர்ப்பு",
+ "page": 264,
+ "pages": [
+  264,
+  265
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.3-i1",
+   "en": "Reforestation is the natural or intentional replanting of existing forests that have been destroyed through deforestation in areas that originally had forest cover, unlike afforestation which grows forests in areas with no original tree cover.",
+   "ta": "காடு மீள் வளர்ப்பு என்பது காடு அழிப்பால் அழிந்த காடுகளை மீண்டும் நடுவது ஆகும்; இது காடுவளர்ப்பிலிருந்து வேறுபட்டது, ஏனெனில் காடுவளர்ப்பு என்பது மரங்கள் இல்லாத புதிய பகுதிகளில் காடு வளர்ப்பதாகும்.",
+   "probe_ta": "காடு மீள் வளர்ப்பும் காடுவளர்ப்பும் ஒன்றா?",
+   "terms": [
+    "reforestation",
+    "afforestation"
+   ],
+   "evidence": "Reforestation is the natural or intentional replanting of the existing forests that have been destroyed through deforestation.",
+   "chunk_id": "en-c8-22.3-01",
+   "page": 264,
+   "evidence_score": 98.0
+  },
+  {
+   "id": "c8-22.3-i2",
+   "en": "Reforestation is an effective strategy to fight global warming, helps protect important animal species, rebuilds habitat loss and degradation, improves air quality by reducing carbon dioxide, and restores the water cycle through transpiration.",
+   "ta": "காடு மீள் வளர்ப்பு உலக வெப்பமயமாதலை எதிர்த்துப் போராட உதவுகிறது, முக்கிய விலங்கினங்களைப் பாதுகாக்கிறது, வாழ்விட இழப்பை மீட்டுருவாக்குகிறது, கார்பன் டை ஆக்சைடை குறைத்து காற்றின் தரத்தை மேம்படுத்துகிறது, மற்றும் மரங்களின் நீராவிப்போக்கு மூலம் நீர் சுழற்சியை மீட்டெடுக்கிறது.",
+   "probe_ta": "மரங்களை மீண்டும் நடுவது உலக வெப்பமயமாதலை எப்படி குறைக்கிறது?",
+   "terms": [
+    "global warming",
+    "transpiration"
+   ],
+   "evidence": "Reforestation improves the quality of air we breathe by reducing carbon dioxide in it.",
+   "chunk_id": "en-c8-22.3-03",
+   "page": 264,
+   "evidence_score": 65.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Reforestation",
+   "ta": "காடு மீள் வளர்ப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "Global warming",
+   "ta": "உலக வெப்பமயமாதல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.3-i1",
+   "ta": "காடு மீள் வளர்ப்பும் காடுவளர்ப்பும் ஒன்றா?"
+  },
+  {
+   "idea_id": "c8-22.3-i2",
+   "ta": "மரங்களை மீண்டும் நடுவது உலக வெப்பமயமாதலை எப்படி குறைக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-22.3-01",
+   "en-c8-22.3-02",
+   "en-c8-22.3-03",
+   "en-c8-22.3-04",
+   "en-c8-22.3-05",
+   "en-c8-22.3-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:42:05+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ab91d6e1af6d28b7653e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-22.1",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-22.2",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

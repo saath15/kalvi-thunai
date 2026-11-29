@@ -1,0 +1,568 @@
+{
+ "id": "c8-10.2",
+ "section_id": "c8-10.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 10,
+ "chapter_title": "Changes around Us",
+ "section_no": "10.2",
+ "title_en": "Effects of Chemical changes",
+ "title_ta": "வேதியியல் மாற்றங்களின் விளைவுகள்",
+ "page": 107,
+ "pages": [
+  107,
+  108,
+  109
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-10.2-i1",
+   "en": "When chemical reactions take place there will be production of heat, light, sound, pressure etc. and also many other effects.",
+   "ta": "Chemical reactions நடக்கும்போது வெப்பம், ஒளி, ஒலி, அழுத்தம் போன்ற பல விளைவுகள் உண்டாகின்றன.",
+   "probe_ta": "Chemical reaction நடக்கும்போது ஒலி வருமா?",
+   "terms": [
+    "exothermic reactions",
+    "pollutants"
+   ],
+   "evidence": "When chemical reactions take place there will be production of heat, light, sound, pressure etc. and also many other effects. a.",
+   "chunk_id": "en-c8-10.2-01",
+   "page": 107,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-10.2-i2",
+   "en": "Food spoilage may be defined as any change that causes food unfit for human consumption.",
+   "ta": "உணவு கெட்டுப்போதல் என்பது மனிதர்கள் சாப்பிட தகுதியற்ற நிலைக்கு உணவு மாறுவதை குறிக்கிறது.",
+   "probe_ta": "கெட்டுப்போன முட்டையில் கெட்ட வாசனை ஏன் வருகிறது?",
+   "terms": [
+    "food spoilage"
+   ],
+   "evidence": "Spoilage of food and vegetables Food spoilage may be defined as any change that causes food unfit for human consumption.",
+   "chunk_id": "en-c8-10.2-01",
+   "page": 107,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-10.2-i3",
+   "en": "Shiny metal surfaces and other articles lose their shining appearance due to chemical reactions on the surface.",
+   "ta": "பளபளப்பான உலோகப் பொருட்கள் மேற்பரப்பில் நடக்கும் chemical reactions காரணமாக பளபளப்பை இழக்கின்றன.",
+   "probe_ta": "வெள்ளிப் பொருட்கள் ஏன் கருப்பாக மாறுகின்றன?",
+   "terms": [
+    "tarnishing"
+   ],
+   "evidence": "Tarnishing of metal articles Shiny metal surfaces and other articles lose their shining appearance due to chemical reactions on the surface.",
+   "chunk_id": "en-c8-10.2-04",
+   "page": 109,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-10.2-i4",
+   "en": "Some chemical reactions produce heat energy also. Such reactions are called exothermic reactions.",
+   "ta": "சில chemical reactions வெப்ப ஆற்றலை உருவாக்குகின்றன, அவற்றை exothermic reactions என்று அழைக்கிறோம்.",
+   "probe_ta": "Exothermic reaction என்றால் என்ன?",
+   "terms": [
+    "exothermic reactions"
+   ],
+   "evidence": "Such reactions are called exothermic reactions.",
+   "chunk_id": "en-c8-10.2-04",
+   "page": 109,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "pollution",
+   "ta": "மாசு",
+   "source": "llm"
+  },
+  {
+   "en": "pollutants",
+   "ta": "மாசுப்பொருட்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "exothermic reactions",
+   "ta": "வெப்ப உமிழ் வினைகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-10.2-i1",
+   "ta": "Chemical reaction நடக்கும்போது ஒலி வருமா?"
+  },
+  {
+   "idea_id": "c8-10.2-i2",
+   "ta": "கெட்டுப்போன முட்டையில் கெட்ட வாசனை ஏன் வருகிறது?"
+  },
+  {
+   "idea_id": "c8-10.2-i3",
+   "ta": "வெள்ளிப் பொருட்கள் ஏன் கருப்பாக மாறுகின்றன?"
+  },
+  {
+   "idea_id": "c8-10.2-i4",
+   "ta": "Exothermic reaction என்றால் என்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-10-q02",
+   "text": "Burning of matchstick is an example for chemical reaction caused by __________",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "contact in physical states",
+    "electricity",
+    "light",
+    "catalyst"
+   ]
+  },
+  {
+   "id": "c8-10-q03",
+   "text": "__________ undergoes rusting.",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "Tin",
+    "Sodium",
+    "Copper",
+    "Iron"
+   ]
+  },
+  {
+   "id": "c8-10-q04",
+   "text": "The pigment responsible for browning of apples is __________.",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "hydrated iron (II) oxide",
+    "melanin",
+    "starch",
+    "ozone"
+   ]
+  },
+  {
+   "id": "c8-10-q05",
+   "text": "Brine is a concentrated solution of __________.",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "sodium sulphate",
+    "sodium chloride",
+    "calcium chloride",
+    "sodium bromide"
+   ]
+  },
+  {
+   "id": "c8-10-q06",
+   "text": "Limestone contains __________ mainly.",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "calcium chloride",
+    "calcium carbonate",
+    "calcium nitrate",
+    "calcium sulphate"
+   ]
+  },
+  {
+   "id": "c8-10-q07",
+   "text": "Which of the following factor induces electrtolysis?",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "Heat",
+    "Light",
+    "Electricity",
+    "Catalysis"
+   ]
+  },
+  {
+   "id": "c8-10-q08",
+   "text": "In Haber’s process of producing ammonia __________ is used as a catalyst.",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 8,
+   "options": [
+    "nitrogen",
+    "hydrogen",
+    "iron",
+    "nickel"
+   ]
+  },
+  {
+   "id": "c8-10-q09",
+   "text": "Dissolved gases like sulphur dioxide and nitrogen oxides in rain water causes __________",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 9,
+   "options": [
+    "acid rain",
+    "base rain",
+    "heavy rain",
+    "neutral rain"
+   ]
+  },
+  {
+   "id": "c8-10-q10",
+   "text": "__________ is/are responsible for global warming.",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 10,
+   "options": [
+    "Carbon dioxide",
+    "Methane",
+    "Chlorofluorocarbons",
+    "\u0007Carbon dioxide, Methane, Chlorofluorocarbons"
+   ]
+  },
+  {
+   "id": "c8-10-q12",
+   "text": "Iron objects undergo rusting when exposed to __________ and __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-10-q13",
+   "text": "__________ is the basic material to manufacture urea.",
+   "part": "Fill in the blanks.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-10-q14",
+   "text": "Electrolysis of brine solution gives __________ gases.",
+   "part": "Fill in the blanks.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-10-q15",
+   "text": "__________ is a chemical substance which alters the speed of a chemical reaction.",
+   "part": "Fill in the blanks.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-10-q16",
+   "text": "__________ is the enzyme responsible for browning of vegetables and fruits.",
+   "part": "Fill in the blanks.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-10-q18",
+   "text": "Decomposition of lead nitrate is an example for a chemical reaction caused by light.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-10-q19",
+   "text": "Formation of slaked lime from quicklime is an endothermic reaction.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 111
+  },
+  {
+   "id": "c8-10-q20",
+   "text": "CFC is a pollutant.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-10-q21",
+   "text": "Light energy may come out due to chemical reactions.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-10-q23",
+   "text": "Mention the various conditions required for a chemical reaction to occur.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-10-q24",
+   "text": "Define catalysis.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-10-q25",
+   "text": "What happens when an iron nail is placed in copper sulphate solution?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-10-q26",
+   "text": "What is pollution?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-10-q27",
+   "text": "What is tarnishing? Give an example.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-10-q28",
+   "text": "What happens to the brine during electrolysis?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-10-q29",
+   "text": "On heating, calcium carbonate gives calcium oxide and oxygen. Is it an exothermic reaction or an endothermic reaction?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-10-q30",
+   "text": "What is the role of a catalyst in a chemical reaction?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 9,
+   "options": []
+  },
+  {
+   "id": "c8-10-q32",
+   "text": "Explain the environmental effects of chemical reactions?",
+   "part": "Answer in detail.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-10-q33",
+   "text": "Explain how food items are spoiled by chemical reactions?",
+   "part": "Answer in detail.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-10-q34",
+   "text": "Explain any three conditions that is required for a chemical reaction to take place. Give example.",
+   "part": "Answer in detail.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-10-q35",
+   "text": "Explain the role of yeast in making cakes and buns in a bakery?",
+   "part": "\u0007Higher order thinking questions.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-10-q36",
+   "text": "Burning of fossil fuels is responsible for global warming. Justify the statement.",
+   "part": "\u0007Higher order thinking questions.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-10-q37",
+   "text": "Discuss how acid rain occurs due to emission of smoke from vehicles and industries?",
+   "part": "\u0007Higher order thinking questions.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-10-q38",
+   "text": "Is rusting good for iron materials? Explain.",
+   "part": "\u0007Higher order thinking questions.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 7,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-10-q39",
+   "text": "Do all the fruits and vegetables undergo browning? Explain.",
+   "part": "\u0007Higher order thinking questions.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-10-q40",
+   "text": "Classify the following day to day activities based on chemical reactions by physical contact, solutions of reactants, heat, light, electricity and catalyst.",
+   "part": "\u0007Higher order thinking questions.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 7,
+   "q_no": 6,
+   "options": [
+    "Burning of crackers during festivals",
+    "\u0007Fading of coloured clothes on drying under sunlight.",
+    "\u0007Cooking of eggs.",
+    "\u0007Charging of batteries."
+   ]
+  },
+  {
+   "id": "c8-10-q41",
+   "text": "Kumar is going to build a house. To purchase the iron rods required for construction, he visited an iron and steel shop nearby. The seller showed him some iron rods which are fresh and good. He also showed him little older iron rods which are brownish in appearance. The price of fresh rods is more than the older ones. The seller also gave some offer to older ones. Kumar’s friend Ramesh advised him not to buy the cheaper rods.",
+   "part": "Value Based Questions.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 8,
+   "q_no": 1,
+   "options": [
+    "Is Ramesh right in his suggestion?",
+    "\u0007Could you explain the reason for his suggestion?",
+    "What are the values shown by Ramesh? Changes Around Us"
+   ]
+  },
+  {
+   "id": "c8-10-q42",
+   "text": "Palanikumar is a Lawyer. He lives in a luxurious flat. Due to high rent, he wants to shift his residence to a place where he has a chemical industry nearby. There the rent is very cheap and the area is less populated also. His son Rajasekar, studying VIII, does not like this and likes to go to some other place.",
+   "part": "Value Based Questions.",
+   "printed_page": 113,
+   "unit_no": 10,
+   "part_no": 8,
+   "q_no": 2,
+   "options": [
+    "Is Rajasekar right in his attitude?",
+    "Why did he refuse to go there?",
+    "What are the values shown by Rajasekar?"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-10.2-01",
+   "en-c8-10.2-02",
+   "en-c8-10.2-03",
+   "en-c8-10.2-04",
+   "en-c8-10.2-05",
+   "en-c8-10.2-06",
+   "en-c8-10.2-07",
+   "en-c8-10.2-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f3100f652367150165c0",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-10.1",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

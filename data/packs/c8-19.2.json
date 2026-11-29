@@ -1,0 +1,212 @@
+{
+ "id": "c8-19.2",
+ "section_id": "c8-19.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Movements in Animals",
+ "section_no": "19.2",
+ "title_en": "Movement in different Animals",
+ "title_ta": "பல்வேறு விலங்குகளில் இயக்கம்",
+ "page": 219,
+ "pages": [
+  219,
+  220,
+  221
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-19.2-i1",
+   "en": "Earthworms move by extending the front part, fixing it, releasing the rear, and shortening the body to pull forward using muscles and setae for grip.",
+   "ta": "பூமிப்புழு தனது உடலின் முன் பகுதியை நீட்டி, அதை நிலைநிறுத்தி, பின்புறத்தை விடுவித்து, தசைகள் மற்றும் செட்டேக்கள் மூலம் பிடியைப் பெற்று முன்னோக்கி இழுக்கிறது.",
+   "probe_ta": "பூமிப்புழு மண்ணில் நகர செட்டேக்கள் எப்படி உதவுகின்றன?",
+   "terms": [
+    "earthworm",
+    "setae",
+    "muscles"
+   ],
+   "evidence": "It then shortens the body and pulls the rear end forward.",
+   "chunk_id": "en-c8-19.2-03",
+   "page": 219,
+   "evidence_score": 64.9
+  },
+  {
+   "id": "c8-19.2-i2",
+   "en": "Cockroaches have three pairs of jointed legs and two pairs of wings for walking, running, climbing, and flying, with a body covered by chitin.",
+   "ta": "கெக்கோச்சிகளுக்கு நடக்கவும், ஓடவும், ஏறவும் மூன்று ஜோடி கால்களும், பறக்கவும் இரண்டு ஜோடி இறக்கைகளும் உள்ளன, மேலும் அதன் உடல் கைட்டினால் மூடப்பட்டுள்ளது.",
+   "probe_ta": "கெக்கோச்சியின் உடல் வளர கைட்டின் ஏன் உதிர்க்கப்படுகிறது?",
+   "terms": [
+    "cockroach",
+    "joints",
+    "chitin"
+   ],
+   "evidence": "It also has two pairs of wings for flying.",
+   "chunk_id": "en-c8-19.2-03",
+   "page": 219,
+   "evidence_score": 78.6
+  },
+  {
+   "id": "c8-19.2-i3",
+   "en": "Birds have lightweight hollow bones, streamlined bodies, claws for walking and perching, and modified breast bones with flight muscles to move wings.",
+   "ta": "பறவைகளுக்கு எடை குறைவான வெற்று எலும்புகள், நீரோட்ட உடல்கள், நடக்கவும் அமரவும் நகங்கள் உள்ளன, மேலும் இறக்கைகளை நகர்த்த மாற்றியமைக்கப்பட்ட மார்பு எலும்புகள் மற்றும் பறக்கும் தசைகள் உள்ளன.",
+   "probe_ta": "பறவைகளின் எலும்புகள் ஏன் வெற்றுவாகவும் வலுவாகவும் இருக்கின்றன?",
+   "terms": [
+    "birds",
+    "flight muscles",
+    "streamlined"
+   ],
+   "evidence": "A bird has streamlined body.",
+   "chunk_id": "en-c8-19.2-05",
+   "page": 220,
+   "evidence_score": 67.9
+  },
+  {
+   "id": "c8-19.2-i4",
+   "en": "Snakes move by making loops on their sides and pushing against the surface using muscles and scales, a movement called slithering, and they lack legs.",
+   "ta": "பாம்புகள் தங்கள் பக்கவாட்டில் பல சுழல்களை உருவாக்கி, மேற்பரப்பில் தள்ளுவதன் மூலம் தசைகள் மற்றும் செதில்களைப் பயன்படுத்தி முன்னோக்கி நகர்கின்றன, இது நழுவும் இயக்கம் எனப்படும், மேலும் அவற்றுக்கு கால்கள் இல்லை.",
+   "probe_ta": "பாம்புகளுக்கு கால்கள் இல்லாததால் அவை எப்படி முன்னோக்கி நகர்கின்றன?",
+   "terms": [
+    "snake",
+    "slithering",
+    "scales"
+   ],
+   "evidence": "When the snake moves, it makes many loops on its sides.",
+   "chunk_id": "en-c8-19.2-07",
+   "page": 220,
+   "evidence_score": 68.0
+  },
+  {
+   "id": "c8-19.2-i5",
+   "en": "Fish swim using fins, have streamlined bodies to reduce friction, and move by curving their front part to one side while the tail stays opposite, with the caudal fin helping to change direction.",
+   "ta": "மீன்கள் துடுப்புகளின் உதவியுடன் நீந்துகின்றன, உராய்வைக் குறைக்க நீரோட்ட உடலைக் கொண்டுள்ளன, மேலும் உடலின் முன் பகுதியை ஒரு பக்கமாக வளைத்து வாலை எதிர் திசையில் வைத்து நகர்கின்றன, வால் துடுப்பு திசையை மாற்ற உதவுகிறது.",
+   "probe_ta": "மீனின் நீரோட்ட உடல் வடிவம் தண்ணீரில் நகர எப்படி உதவுகிறது?",
+   "terms": [
+    "fish",
+    "fins",
+    "streamlined"
+   ],
+   "evidence": "The caudal or tail fin helps in changing direction.",
+   "chunk_id": "en-c8-19.2-07",
+   "page": 220,
+   "evidence_score": 80.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Earthworm",
+   "ta": "பூமிப்புழு",
+   "source": "llm"
+  },
+  {
+   "en": "Cockroach",
+   "ta": "கெக்கோச்சி",
+   "source": "llm"
+  },
+  {
+   "en": "Chitin",
+   "ta": "கைட்டின்",
+   "source": "llm"
+  },
+  {
+   "en": "Slithering",
+   "ta": "நழுவும் இயக்கம்",
+   "source": "llm"
+  },
+  {
+   "en": "Fins",
+   "ta": "துடுப்புகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Streamlined",
+   "ta": "நீரோட்ட",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-19.2-i1",
+   "ta": "பூமிப்புழு மண்ணில் நகர செட்டேக்கள் எப்படி உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c8-19.2-i2",
+   "ta": "கெக்கோச்சியின் உடல் வளர கைட்டின் ஏன் உதிர்க்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-19.2-i3",
+   "ta": "பறவைகளின் எலும்புகள் ஏன் வெற்றுவாகவும் வலுவாகவும் இருக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-19.2-i4",
+   "ta": "பாம்புகளுக்கு கால்கள் இல்லாததால் அவை எப்படி முன்னோக்கி நகர்கின்றன?"
+  },
+  {
+   "idea_id": "c8-19.2-i5",
+   "ta": "மீனின் நீரோட்ட உடல் வடிவம் தண்ணீரில் நகர எப்படி உதவுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-19-q05",
+   "text": "Cockroach moves with the help of its (a) leg (b) bone (c) muscular foot (d) whole body",
+   "part": "Choose the best answer.",
+   "printed_page": 230
+  },
+  {
+   "id": "c8-19-q30",
+   "text": "How is the skeleton of a bird well-suited for flying?",
+   "part": "Answer briefly.",
+   "printed_page": 231,
+   "unit_no": 19,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-19-q35",
+   "text": "What is a streamlined body? How does it help in the movement of animals that fly or swim in water?",
+   "part": "Answer briefly.",
+   "printed_page": 231
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-19.2-01",
+   "en-c8-19.2-02",
+   "en-c8-19.2-03",
+   "en-c8-19.2-04",
+   "en-c8-19.2-05",
+   "en-c8-19.2-06",
+   "en-c8-19.2-07",
+   "en-c8-19.2-08",
+   "en-c8-19.2-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "df8aa3693bc749886f79",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-19.1",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-19.0",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

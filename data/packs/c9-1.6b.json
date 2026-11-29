@@ -1,0 +1,164 @@
+{
+ "id": "c9-1.6b",
+ "section_id": "c9-1.6b",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.6",
+ "title_en": "Vernier Caliper and",
+ "title_ta": "வெர்னியர் காலிபர்",
+ "page": 5,
+ "pages": [
+  5,
+  6
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.6b-i1",
+   "en": "In daily life, a metre scale calibrated in cm and mm is used for measuring lengths, with the smallest measurable length called the least count, usually 1 mm.",
+   "ta": "அன்றாட வாழ்வில், செ.மீ மற்றும் மி.மீ இல் அளவீடு செய்யப்பட்ட மீட்டர் அளவுகோல் நீளங்களை அளக்க பயன்படுகிறது, இதில் அளவிடக்கூடிய மிகச்சிறிய நீளம் மீசசிற்றளவு எனப்படும், இது பொதுவாக 1 மி.மீ ஆகும்.",
+   "probe_ta": "மீட்டர் அளவுகோலால் அளக்கக்கூடிய மிகச்சிறிய நீளம் என்ன?",
+   "terms": [
+    "metre scale",
+    "least count"
+   ],
+   "evidence": "They are calibrated in cm and mm.",
+   "chunk_id": "en-c9-1.6b-01",
+   "page": 5,
+   "evidence_score": 87.9
+  },
+  {
+   "id": "c9-1.6b-i2",
+   "en": "Using a Vernier caliper, accuracy of 0.1 mm can be achieved, and it consists of a main scale with fixed and movable jaws, where lower jaws measure external dimensions and upper jaws measure internal dimensions.",
+   "ta": "வெர்னியர் காலிபரைப் பயன்படுத்தி 0.1 மி.மீ துல்லியத்தை அடையலாம், இது முக்கிய அளவுகோல் மற்றும் நிலையான, நகரும் தாடைகளைக் கொண்டுள்ளது, இதில் கீழ் தாடைகள் வெளிப்புற அளவுகளையும் மேல் தாடைகள் உள் அளவுகளையும் அளக்கின்றன.",
+   "probe_ta": "வெர்னியர் காலிபரின் எந்த தாடைகள் உள் அளவுகளை அளக்கின்றன?",
+   "terms": [
+    "Vernier caliper",
+    "main scale",
+    "external dimensions",
+    "internal dimensions"
+   ],
+   "evidence": "The lower jaws are used to measure the external dimensions and the upper jaws are used to measure the internal dimensions of the objects.",
+   "chunk_id": "en-c9-1.6b-01",
+   "page": 5,
+   "evidence_score": 76.0
+  },
+  {
+   "id": "c9-1.6b-i3",
+   "en": "The least count of a Vernier caliper is calculated as the value of one main scale division divided by the total number of vernier scale divisions, and zero error occurs when the zero markings of the main scale and vernier scale do not coincide.",
+   "ta": "வெர்னியர் காலிபரின் மீசசிற்றளவு என்பது ஒரு முக்கிய அளவுகோல் பிரிவின் மதிப்பை வெர்னியர் அளவுகோல் பிரிவுகளின் மொத்த எண்ணிக்கையால் வகுத்து கணக்கிடப்படுகிறது, மேலும் முக்கிய அளவுகோல் மற்றும் வெர்னியர் அளவுகோலின் பூஜ்ஜிய குறிகள் பொருந்தவில்லை என்றால் சுழிபபிழை ஏற்படுகிறது.",
+   "probe_ta": "வெர்னியர் காலிபரில் சுழிபபிழை எப்போது ஏற்படுகிறது?",
+   "terms": [
+    "least count",
+    "zero error"
+   ],
+   "evidence": "The value of the smallest main scale division is 1 mm.",
+   "chunk_id": "en-c9-1.6b-02",
+   "page": 5,
+   "evidence_score": 70.4
+  },
+  {
+   "id": "c9-1.6b-i4",
+   "en": "Positive zero error occurs when the zero of the vernier is shifted to the right of the main scale zero, requiring a negative zero correction, while negative zero error occurs when shifted to the left, requiring a positive zero correction.",
+   "ta": "வெர்னியரின் பூஜ்ஜியம் முக்கிய அளவுகோலின் பூஜ்ஜியத்திற்கு வலதுபுறம் நகர்ந்தால் நேர்மறை சுழிபபிழை ஏற்படுகிறது, இதற்கு எதிர்மறை சுழிதிருத்தம் தேவை, இடதுபுறம் நகர்ந்தால் எதிர்மறை சுழிபபிழை ஏற்பட்டு நேர்மறை சுழிதிருத்தம் தேவை.",
+   "probe_ta": "நேர்மறை சுழிபபிழைக்கு எப்படி திருத்தம் செய்ய வேண்டும்?",
+   "terms": [
+    "positive zero error",
+    "negative zero error",
+    "zero correction"
+   ],
+   "evidence": "From the figure you can see that zero of the vernier scale is shifted to the right of the zero of the main scale.",
+   "chunk_id": "en-c9-1.6b-03",
+   "page": 5,
+   "evidence_score": 72.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Least count",
+   "ta": "மீசசிற்றளவு",
+   "source": "glossary"
+  },
+  {
+   "en": "Zero error",
+   "ta": "சுழிபபிழை",
+   "source": "glossary"
+  },
+  {
+   "en": "Vernier caliper",
+   "ta": "வெர்னியர் காலிபர்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.6b-i1",
+   "ta": "மீட்டர் அளவுகோலால் அளக்கக்கூடிய மிகச்சிறிய நீளம் என்ன?"
+  },
+  {
+   "idea_id": "c9-1.6b-i2",
+   "ta": "வெர்னியர் காலிபரின் எந்த தாடைகள் உள் அளவுகளை அளக்கின்றன?"
+  },
+  {
+   "idea_id": "c9-1.6b-i3",
+   "ta": "வெர்னியர் காலிபரில் சுழிபபிழை எப்போது ஏற்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-1.6b-i4",
+   "ta": "நேர்மறை சுழிபபிழைக்கு எப்படி திருத்தம் செய்ய வேண்டும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.6b-01",
+   "en-c9-1.6b-02",
+   "en-c9-1.6b-03",
+   "en-c9-1.6b-04",
+   "en-c9-1.6b-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "729250d3313fd97dcd35",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.0",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.1",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.2",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.6",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.4",
+    "reason": "no sentence of this section supports the link (best 49 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

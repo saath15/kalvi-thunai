@@ -1,0 +1,314 @@
+{
+ "id": "c8-20.4",
+ "section_id": "c8-20.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.4",
+ "title_en": "Reproductive phase of life in Human",
+ "title_ta": "மனித வாழ்வின் இனப்பெருக்க கட்டம்",
+ "page": 236,
+ "pages": [
+  236
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.4-i1",
+   "en": "The phase in an individual’s life during which there is production of gametes is called reproductive phase, and it is more important for the continuation of the human race.",
+   "ta": "மனித இனத்தின் தொடர்ச்சிக்கு இனப்பெருக்கம் மிகவும் முக்கியமானது. ஒருவரின் வாழ்வில் கேமட்கள் உருவாகும் கட்டம் இனப்பெருக்க கட்டம் என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "மனித இனம் தொடர்ந்து வாழ இனப்பெருக்க கட்டம் ஏன் மிகவும் முக்கியமானது?",
+   "terms": [
+    "gametes",
+    "reproductive phase"
+   ],
+   "evidence": "The phase in an individual’s life during which there is production of gametes is called reproductive phase.",
+   "chunk_id": "en-c8-20.4-01",
+   "page": 236,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c8-20.4-i2",
+   "en": "In females, the reproductive phase begins at puberty (10 to 12 years) and lasts till approximately 45 to 50 years, while in males it is from age 13 to lifelong, though it may vary from person to person.",
+   "ta": "பெண்களில் இனப்பெருக்க கட்டம் பருவமடைதலில் (10 முதல் 12 வயது) தொடங்கி சுமார் 45 முதல் 50 வயது வரை இருக்கும்; ஆண்களில் இது 13 வயதில் தொடங்கி வாழ்நாள் முழுவதும் இருக்கும். இது நபருக்கு நபர் மாறுபடலாம்.",
+   "probe_ta": "ஆண்களுக்கும் பெண்களுக்கும் இனப்பெருக்க கட்டம் தொடங்கும் வயதில் வித்தியாசம் இருக்கிறதா?",
+   "terms": [
+    "reproductive phase"
+   ],
+   "evidence": "In females, the reproductive phase of life begins at puberty (10 to 12 years of age) and generally lasts till the age of approximately 45 to 50 years, and in",
+   "chunk_id": "en-c8-20.4-01",
+   "page": 236,
+   "evidence_score": 84.6
+  },
+  {
+   "id": "c8-20.4-i3",
+   "en": "The first menstrual flow begins at puberty and is termed menarche, and the ova begin to mature with the onset of puberty.",
+   "ta": "பருவமடைதலின் போது முதல் மாதவிடாய் ஆரம்பிப்பது மெனார்ச் என்று அழைக்கப்படுகிறது, மேலும் அண்டங்கள் பருவமடைதலுடன் முதிர்ச்சியடையத் தொடங்குகின்றன.",
+   "probe_ta": "பருவமடைதலின் போது முதல் மாதவிடாய் தொடங்கியதை என்னவென்று சொல்வார்கள்?",
+   "terms": [
+    "menarche",
+    "ova"
+   ],
+   "evidence": "The ova begin to mature with the onset of puberty.",
+   "chunk_id": "en-c8-20.4-01",
+   "page": 236,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.4-i4",
+   "en": "Ovulation occurs approximately 14 days before the next ovarian cycle commences, and one ovum matures and is released by one of the ovaries once in about 28 to 30 days.",
+   "ta": "அடுத்த கருப்பை சுழற்சி தொடங்குவதற்கு சுமார் 14 நாட்களுக்கு முன்பு அண்டம் விடுபடுதல் நிகழ்கிறது. சுமார் 28 முதல் 30 நாட்களுக்கு ஒருமுறை ஒரு அண்டம் முதிர்ச்சியடைந்து கருப்பைகளில் ஒன்றால் வெளியிடப்படுகிறது.",
+   "probe_ta": "ஒரு மாதவிடாய் சுழற்சியில் அண்டம் எப்போது வெளியேறும்?",
+   "terms": [
+    "ovulation",
+    "ovum"
+   ],
+   "evidence": "One ovum matures and is released by one of the ovaries once in about 28 to 30 days.",
+   "chunk_id": "en-c8-20.4-01",
+   "page": 236,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.4-i5",
+   "en": "If the ovum is not fertilized, the corpus luteum begins to degenerate, the production of hormones progesterone and estrogen ceases, and the unfertilized egg and thickened lining of the uterus along with its blood vessels are shed off, causing bleeding called menstruation.",
+   "ta": "அண்டம் கருத்தரிக்கவில்லை என்றால், கார்பஸ் லூடியம் சிதைவடையத் தொடங்கி, புரோஜெஸ்ட்டிரோன் மற்றும் ஈஸ்ட்ரோஜன் ஹார்மோன் உற்பத்தி நின்றுவிடும். கருத்தரிக்காத அண்டம் மற்றும் கருப்பையின் தடிமனான சுவர் அதன் இரத்த நாளங்களுடன் வெளியேறும்; இது மாதவிடாய் என்று அழைக்கப்படும் இரத்தப்போக்கை ஏற்படுத்துகிறது.",
+   "probe_ta": "அண்டம் கருத்தரிக்கவில்லை என்றால் கருப்பையின் சுவர் என்ன ஆகும்?",
+   "terms": [
+    "corpus luteum",
+    "progesterone",
+    "estrogen",
+    "menstruation"
+   ],
+   "evidence": "If the ovum is not fertilized, the corpus luteum begins to degenerate and the production of hormones progesterone and estrogen ceases.",
+   "chunk_id": "en-c8-20.4-02",
+   "page": 236,
+   "evidence_score": 97.7
+  },
+  {
+   "id": "c8-20.4-i6",
+   "en": "Menopause marks the end of the reproductive phase of a woman’s life, occurring at 45 to 50 years of age when the menstrual cycle stops, and it may be induced by surgical removal of the ovaries or pelvic irradiation at any age.",
+   "ta": "மாதவிடாய் சுழற்சி நிற்கும் 45 முதல் 50 வயதில் மாதவிடைவு ஏற்படுகிறது, இது ஒரு பெண்ணின் இனப்பெருக்க கட்டத்தின் முடிவைக் குறிக்கிறது. கருப்பையை அறுவை சிகிச்சை மூலம் அகற்றுவதன் மூலமோ அல்லது pelvic irradiation மூலமோ எந்த வயதிலும் இது தூண்டப்படலாம்.",
+   "probe_ta": "மாதவிடைவு எந்த வயதில் ஏற்படும், அது எதனால் தூண்டப்படலாம்?",
+   "terms": [
+    "menopause",
+    "menstruation"
+   ],
+   "evidence": "Menopause marks the end of the reproductive phase of a woman’s life.",
+   "chunk_id": "en-c8-20.4-02",
+   "page": 236,
+   "evidence_score": 99.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Menopause",
+   "ta": "மாதவிடைவு",
+   "source": "glossary"
+  },
+  {
+   "en": "Menstruation",
+   "ta": "மாதவிடாய்",
+   "source": "glossary"
+  },
+  {
+   "en": "Ovulation",
+   "ta": "அண்டம் விடுபடுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Pregnancy",
+   "ta": "கர்ப்பமடைதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Puberty",
+   "ta": "பருவமடைதல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.4-i1",
+   "ta": "மனித இனம் தொடர்ந்து வாழ இனப்பெருக்க கட்டம் ஏன் மிகவும் முக்கியமானது?"
+  },
+  {
+   "idea_id": "c8-20.4-i2",
+   "ta": "ஆண்களுக்கும் பெண்களுக்கும் இனப்பெருக்க கட்டம் தொடங்கும் வயதில் வித்தியாசம் இருக்கிறதா?"
+  },
+  {
+   "idea_id": "c8-20.4-i3",
+   "ta": "பருவமடைதலின் போது முதல் மாதவிடாய் தொடங்கியதை என்னவென்று சொல்வார்கள்?"
+  },
+  {
+   "idea_id": "c8-20.4-i4",
+   "ta": "ஒரு மாதவிடாய் சுழற்சியில் அண்டம் எப்போது வெளியேறும்?"
+  },
+  {
+   "idea_id": "c8-20.4-i5",
+   "ta": "அண்டம் கருத்தரிக்கவில்லை என்றால் கருப்பையின் சுவர் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c8-20.4-i6",
+   "ta": "மாதவிடைவு எந்த வயதில் ஏற்படும், அது எதனால் தூண்டப்படலாம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-20-q15",
+   "text": "The first menstrual flow begins at puberty and it is termed as ______________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-20-q22",
+   "text": "The release of ovum from the uterus is called ovulation.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-20-q23",
+   "text": "During pregnancy, the corpus luteum continues to grow and produces large amount of estrogen and progesterone.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-20-q30",
+   "text": "Explain menarche.",
+   "part": "Answer briefly.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-20-q31",
+   "text": "Explain the process of pregnancy.",
+   "part": "Answer briefly.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 5,
+   "q_no": 6,
+   "options": []
+  }
+ ],
+ "story_bank": [
+  {
+   "setting": "school garden",
+   "covers": [
+    "c8-20.4-i1",
+    "c8-20.4-i2",
+    "c8-20.4-i3"
+   ],
+   "sentences": [
+    {
+     "ta": "நமது school garden வகுப்பில் மனித இனப்பெருக்க கட்டம் பற்றி நான் இப்போது சொல்கிறேன்.",
+     "idea_ids": [
+      "c8-20.4-i1"
+     ]
+    },
+    {
+     "ta": "இந்த இனப்பெருக்க கட்டம் மனித இனத்தின் தொடர்ச்சிக்கு மிகவும் முக்கியமானது ஆகும்.",
+     "idea_ids": [
+      "c8-20.4-i1"
+     ]
+    },
+    {
+     "ta": "பெண்களில் இந்த கட்டம் puberty காலத்தில் அதாவது பத்து முதல் பன்னிரண்டு வயதில் தொடங்குகிறது.",
+     "idea_ids": [
+      "c8-20.4-i2"
+     ]
+    },
+    {
+     "ta": "பெண்களில் இது சுமார் நாற்பத்தைந்து முதல் ஐம்பது வயது வரை நீடிக்கும்.",
+     "idea_ids": [
+      "c8-20.4-i2"
+     ]
+    },
+    {
+     "ta": "ஆண்களில் இந்த இனப்பெருக்க கட்டம் பதின்மூன்று வயதில் தொடங்கி வாழ்நாள் முழுவதும் தொடரும்.",
+     "idea_ids": [
+      "c8-20.4-i2"
+     ]
+    },
+    {
+     "ta": "பருவமடைதலின் போது முதல் மாதவிடாய் ஆரம்பிப்பது மெனார்ச் என்று அழைக்கப்படுகிறது.",
+     "idea_ids": [
+      "c8-20.4-i3"
+     ]
+    },
+    {
+     "ta": "மேலும் அண்டங்கள் பருவமடைதலுடன் முதிர்ச்சியடையத் தொடங்குகின்றன என்பது உண்மையாகும்.",
+     "idea_ids": [
+      "c8-20.4-i3"
+     ]
+    },
+    {
+     "ta": "இதை நாம் biology பாடத்தில் கவனமாக கற்று புரிந்து கொள்ள வேண்டும் மாணவர்களே.",
+     "idea_ids": []
+    },
+    {
+     "ta": "இனப்பெருக்க கட்டம் பற்றி இந்த சுருக்கமான விளக்கம் உங்களுக்கு மிகவும் பயனுள்ளதாக இருக்கும்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "இந்த முக்கியமான கருத்தை நீங்கள் அனைவரும் உங்கள் தேர்வில் நன்றாக எழுத வேண்டும்.",
+     "idea_ids": []
+    }
+   ],
+   "word_count": 95,
+   "approved": false,
+   "approved_by": null,
+   "audio": null,
+   "id": "c8-20.4-s1",
+   "model": "sarvam-105b-conversations",
+   "provider": "sarvam",
+   "attempts": 1
+  }
+ ],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-20.4-01",
+   "en-c8-20.4-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:55+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "9348bbc8079f1c638138",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-20.1",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-20.3",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "story_attempts": []
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "id": "c8-2.4",
+ "section_id": "c8-2.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Pressure",
+ "section_no": "2.4",
+ "title_en": "Force and Pressure in Liquids",
+ "title_ta": "திரவங்களில் விசை மற்றும் அழுத்தம்",
+ "page": 14,
+ "pages": [
+  14,
+  15
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-2.4-i1",
+   "en": "An upward force exerted by a liquid on a floating or partly submerged body is called buoyant force, and this phenomenon is known as buoyancy.",
+   "ta": "ஒரு திரவம் மிதக்கும் அல்லது பகுதியளவு மூழ்கிய பொருளின் மீது செலுத்தும் மேல்நோக்கிய விசை buoyant force எனப்படும், இந்த நிகழ்வு buoyancy எனப்படும்.",
+   "probe_ta": "ஒரு பொருள் மிதக்குமா அல்லது மூழ்குமா என்பதை எது முடிவு செய்கிறது?",
+   "terms": [
+    "buoyant force",
+    "buoyancy"
+   ],
+   "evidence": "This phenomenon is known as buoyancy.",
+   "chunk_id": "en-c8-2.4-01",
+   "page": 14,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-2.4-i2",
+   "en": "The pressure exerted by a liquid depends on the depth of the point of observation in it, with greater pressure at greater depths.",
+   "ta": "ஒரு திரவம் செலுத்தும் அழுத்தம் அது கவனிக்கப்படும் புள்ளியின் ஆழத்தைப் பொறுத்தது, அதிக ஆழத்தில் அதிக அழுத்தம் இருக்கும்.",
+   "probe_ta": "பாட்டிலின் கீழ்ப்பகுதியில் உள்ள ஓட்டையில் இருந்து தண்ணீர் ஏன் வேகமாக வெளியேறுகிறது?",
+   "terms": [
+    "pressure",
+    "depth"
+   ],
+   "evidence": "The pressure exerted by a liquid depends on the depth of the point of observation considered in it.",
+   "chunk_id": "en-c8-2.4-01",
+   "page": 14,
+   "evidence_score": 93.5
+  },
+  {
+   "id": "c8-2.4-i3",
+   "en": "Liquids exert the same pressure in all directions at a given depth, and pressure applied on a liquid is equally transmitted in all directions according to Pascal's law.",
+   "ta": "ஒரு குறிப்பிட்ட ஆழத்தில் திரவங்கள் எல்லாத் திசைகளிலும் சம அழுத்தத்தைச் செலுத்துகின்றன, திரவத்தின் மீது செலுத்தப்படும் அழுத்தம் எல்லாத் திசைகளிலும் சமமாகப் பரவுகிறது என்பதை Pascal's law கூறுகிறது.",
+   "probe_ta": "ஒரு ரப்பர் பந்தில் எல்லா இடங்களிலும் ஓட்டை போட்டால் தண்ணீர் எல்லாத் திசைகளிலும் சமமாக வருமா?",
+   "terms": [
+    "Pascal's law",
+    "pressure"
+   ],
+   "evidence": "Thus, we can conclude that liquids exert the same pressure in all directions, at a given depth.",
+   "chunk_id": "en-c8-2.4-06",
+   "page": 15,
+   "evidence_score": 82.0
+  }
+ ],
+ "terms": [],
+ "probes": [
+  {
+   "idea_id": "c8-2.4-i1",
+   "ta": "ஒரு பொருள் மிதக்குமா அல்லது மூழ்குமா என்பதை எது முடிவு செய்கிறது?"
+  },
+  {
+   "idea_id": "c8-2.4-i2",
+   "ta": "பாட்டிலின் கீழ்ப்பகுதியில் உள்ள ஓட்டையில் இருந்து தண்ணீர் ஏன் வேகமாக வெளியேறுகிறது?"
+  },
+  {
+   "idea_id": "c8-2.4-i3",
+   "ta": "ஒரு ரப்பர் பந்தில் எல்லா இடங்களிலும் ஓட்டை போட்டால் தண்ணீர் எல்லாத் திசைகளிலும் சமமாக வருமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-2-q02",
+   "text": "Pressure exerted by a liquid is increased by",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "the density of the liquid",
+    "the height of the liquid column",
+    "Both a and b",
+    "None of the above"
+   ]
+  },
+  {
+   "id": "c8-2-q05",
+   "text": "Pascal’s law is used in",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "hydraulic lift",
+    "brake system",
+    "pressing heavy bundles",
+    "All the above"
+   ]
+  },
+  {
+   "id": "c8-2-q08",
+   "text": "The pressure of a liquid column __________ with the depth of the column.",
+   "part": "Fill in the blanks.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-2-q09",
+   "text": "Hydraulic lift works under the principle of __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-2-q14",
+   "text": "A body will sink if the weight of the body is greater than the buoyant force.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-2-q18",
+   "text": "Liquid pressure decreases with the decrease of depth.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 3,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-2-q37",
+   "text": "State Pascal’s law and mention its applications.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 9,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-2-q43",
+   "text": "Describe an experiment to prove that the pressure in a liquid increases with depth.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 10,
+   "q_no": 5,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-2.4-01",
+   "en-c8-2.4-02",
+   "en-c8-2.4-03",
+   "en-c8-2.4-04",
+   "en-c8-2.4-05",
+   "en-c8-2.4-06",
+   "en-c8-2.4-07",
+   "en-c8-2.4-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:33+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5826cfa36ab1d44403b6",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-2.2",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-2.4",
+    "reason": "not an earlier section"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

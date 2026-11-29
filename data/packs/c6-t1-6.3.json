@@ -1,0 +1,222 @@
+{
+ "id": "c6-t1-6.3",
+ "section_id": "c6-t1-6.3",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Health and Hygiene",
+ "section_no": "6.3",
+ "title_en": "Introduction to Microbes",
+ "title_ta": "நுண்ணுயிரிகளின் அறிமுகம்",
+ "page": 92,
+ "pages": [
+  92,
+  93
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-6.3-i1",
+   "en": "When you neglect personal hygiene, you increase the risk of falling sick, and neglecting it can cause conditions like diarrhoea, tooth decay, athlete’s foot, and dandruff.",
+   "ta": "தனிப்பட்ட சுகாதாரம் புறக்கணிக்கப்படும்போது, நோய் வரும் அபாயம் அதிகரிக்கிறது, மேலும் இது வயிற்றுப்போக்கு, பல் சிதைவு, தடகள கால் (athlete’s foot) மற்றும் பொடுகு போன்ற நிலைகளை ஏற்படுத்தலாம்.",
+   "probe_ta": "சுத்தம் செய்யாவிட்டால் என்னென்ன நோய்கள் வரும்?",
+   "terms": [
+    "personal hygiene",
+    "microorganisms"
+   ],
+   "evidence": "When you neglect personal hygiene, you are increasing the risk of falling sick.",
+   "chunk_id": "en-c6-t1-6.3-01",
+   "page": 92,
+   "evidence_score": 94.0
+  },
+  {
+   "id": "c6-t1-6.3-i2",
+   "en": "Most of the microbes belong to four major groups: Bacteria, Virus, Protozoa, and fungi.",
+   "ta": "பெரும்பாலான நுண்ணுயிரிகள் நான்கு முக்கிய குழுக்களைச் சேர்ந்தவை: பாக்டீரியா, வைரஸ், புரோட்டோசோவா மற்றும் பூஞ்சைகள்.",
+   "probe_ta": "நுண்ணுயிரிகள் எத்தனை முக்கிய குழுக்களாக பிரிக்கப்பட்டுள்ளன?",
+   "terms": [
+    "Bacteria",
+    "Virus",
+    "Protozoa",
+    "fungi"
+   ],
+   "evidence": "Most of the microbes belong to four major groups.",
+   "chunk_id": "en-c6-t1-6.3-01",
+   "page": 92,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c6-t1-6.3-i3",
+   "en": "Bacteria are very small prokaryotic microorganisms that do not have a nucleus and usually do not have membrane-bound organelles; they can exist as independent organisms or as parasites.",
+   "ta": "பாக்டீரியாக்கள் அணு உட்கரு இல்லாத மற்றும் பொதுவாக சவ்வு-கட்டுறு உறுப்புகள் இல்லாத மிகச்சிறிய புரோகாரியோடிக் நுண்ணுயிரிகள் ஆகும்; அவை சுதந்திர உயிரினங்களாகவோ அல்லது ஒட்டுண்ணிகளாகவோ இருக்கலாம்.",
+   "probe_ta": "பாக்டீரியாவுக்கு அணு உட்கரு இருக்கிறதா?",
+   "terms": [
+    "Bacteria",
+    "prokaryotic"
+   ],
+   "evidence": "Bacteria can exist either as independent organisms or as parasites.",
+   "chunk_id": "en-c6-t1-6.3-01",
+   "page": 92,
+   "evidence_score": 87.8
+  },
+  {
+   "id": "c6-t1-6.3-i4",
+   "en": "A virus is an infective agent consisting of a nucleic acid molecule in a protein coat that replicates only inside the cells of other living organisms.",
+   "ta": "வைரஸ் என்பது புரத உறையில் நியூக்ளிக் அமில மூலக்கூறைக் கொண்ட ஒரு தொற்று முகவர் ஆகும், இது மற்ற உயிரினங்களின் செல்களுக்குள் மட்டுமே பெருக்கமடையும்.",
+   "probe_ta": "வைரஸ் உயிருள்ளதா அல்லது உயிரற்றதா?",
+   "terms": [
+    "virus",
+    "nucleic acid"
+   ],
+   "evidence": "It replicates only inside the cells of other living organisms.",
+   "chunk_id": "en-c6-t1-6.3-04",
+   "page": 93,
+   "evidence_score": 99.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Disease",
+   "ta": "நோய்",
+   "source": "llm"
+  },
+  {
+   "en": "Disorder",
+   "ta": "குறைபாடு",
+   "source": "llm"
+  },
+  {
+   "en": "Vaccination",
+   "ta": "த்ௗடுப்பான்கள் / அம்ழம குத்துதல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-6.3-i1",
+   "ta": "சுத்தம் செய்யாவிட்டால் என்னென்ன நோய்கள் வரும்?"
+  },
+  {
+   "idea_id": "c6-t1-6.3-i2",
+   "ta": "நுண்ணுயிரிகள் எத்தனை முக்கிய குழுக்களாக பிரிக்கப்பட்டுள்ளன?"
+  },
+  {
+   "idea_id": "c6-t1-6.3-i3",
+   "ta": "பாக்டீரியாவுக்கு அணு உட்கரு இருக்கிறதா?"
+  },
+  {
+   "idea_id": "c6-t1-6.3-i4",
+   "ta": "வைரஸ் உயிருள்ளதா அல்லது உயிரற்றதா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-6-q04",
+   "text": "Bacteria are very small _______ microorganism.",
+   "part": "Choose the correct answer.",
+   "printed_page": 93,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "prokaryotic",
+    "eukaryotic",
+    "protozoa",
+    "acellular"
+   ]
+  },
+  {
+   "id": "c6-t1-6-q08",
+   "text": "All bacteria have flagella.",
+   "part": "State True or False. If false, write the correct statement.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q10",
+   "text": "Virus can grow and multiply outside host.",
+   "part": "State True or False. If false, write the correct statement.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q14",
+   "text": "Typhoid is transmitted due to contamination of _____ and water.",
+   "part": "Fill in the blanks.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q15",
+   "text": "Influenza is a ___________ disease.",
+   "part": "Fill in the blanks.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q29",
+   "text": "Mention any two viral diseases.",
+   "part": "Answer very briefly.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q30",
+   "text": "What are the main features of a microorganism?",
+   "part": "Answer very briefly.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 6,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-6.3-01",
+   "en-c6-t1-6.3-02",
+   "en-c6-t1-6.3-03",
+   "en-c6-t1-6.3-04",
+   "en-c6-t1-6.3-05",
+   "en-c6-t1-6.3-06",
+   "en-c6-t1-6.3-07",
+   "en-c6-t1-6.3-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "3be990ff1b66fc3ce218",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-6.2",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

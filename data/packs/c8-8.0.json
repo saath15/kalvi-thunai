@@ -1,0 +1,170 @@
+{
+ "id": "c8-8.0",
+ "section_id": "c8-8.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Universe and Space Science",
+ "section_no": "8.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 83,
+ "pages": [
+  83
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-8.0-i1",
+   "en": "Astronomy is the science that studies stars, planets, their motions, positions, and compositions.",
+   "ta": "நட்சத்திரங்கள், கோள்கள் மற்றும் அவற்றின் இயக்கங்கள், நிலைகள், கலவைகள் பற்றி படிக்கும் அறிவியல் வானியல் ஆகும்.",
+   "probe_ta": "நட்சத்திரங்கள் மற்றும் கோள்களைப் பற்றி படிக்க எந்த அறிவியல் பெயர் வைத்துள்ளார்கள்?",
+   "terms": [
+    "astronomy",
+    "celestial objects",
+    "solar system"
+   ],
+   "evidence": "The science, which deals with the study of stars, planets and their motions, their positions and compositions, is known as astronomy.",
+   "chunk_id": "en-c8-8.0-01",
+   "page": 83,
+   "evidence_score": 73.2
+  },
+  {
+   "id": "c8-8.0-i2",
+   "en": "A collection of billions of stars held together by mutual attraction is called a Galaxy, and our Sun belongs to the Milky Way galaxy.",
+   "ta": "பரஸ்பர ஈர்ப்பால் பிணைக்கப்பட்ட கோடிக்கணக்கான நட்சத்திரங்களின் தொகுப்பு விண்மீன்திரள் எனப்படும், நமது சூரியன் பால்வழி விண்மீன்திரளில் உள்ளது.",
+   "probe_ta": "நமது சூரியன் எந்த விண்மீன்திரளில் இருக்கிறது?",
+   "terms": [
+    "Galaxy",
+    "Milky Way"
+   ],
+   "evidence": "A collection of billions of stars, held together by mutual attraction, is called ‘Galaxy’.",
+   "chunk_id": "en-c8-8.0-01",
+   "page": 83,
+   "evidence_score": 96.0
+  },
+  {
+   "id": "c8-8.0-i3",
+   "en": "Billions of such galaxies form the universe, and the solar system, stars, and galaxies are its constituents.",
+   "ta": "இதுபோன்ற கோடிக்கணக்கான விண்மீன்திரள்கள் பேரண்டத்தை உருவாக்குகின்றன, மேலும் சூரிய குடும்பம், நட்சத்திரங்கள், விண்மீன்திரள்கள் அதன் கூறுகள் ஆகும்.",
+   "probe_ta": "பிரபஞ்சத்தை உருவாக்கும் முக்கிய கூறுகள் யாவை?",
+   "terms": [
+    "universe",
+    "constituents"
+   ],
+   "evidence": "Billions of such galaxies form the universe.",
+   "chunk_id": "en-c8-8.0-01",
+   "page": 83,
+   "evidence_score": 98.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "astronomy",
+   "ta": "வானியல்",
+   "source": "llm"
+  },
+  {
+   "en": "celestial objects",
+   "ta": "வானியல் பொருட்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "solar system",
+   "ta": "சூரிய குடும்பம்",
+   "source": "llm"
+  },
+  {
+   "en": "Galaxy",
+   "ta": "விண்மீன்திரள்",
+   "source": "glossary"
+  },
+  {
+   "en": "universe",
+   "ta": "பேரண்டம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-8.0-i1",
+   "ta": "நட்சத்திரங்கள் மற்றும் கோள்களைப் பற்றி படிக்க எந்த அறிவியல் பெயர் வைத்துள்ளார்கள்?"
+  },
+  {
+   "idea_id": "c8-8.0-i2",
+   "ta": "நமது சூரியன் எந்த விண்மீன்திரளில் இருக்கிறது?"
+  },
+  {
+   "idea_id": "c8-8.0-i3",
+   "ta": "பிரபஞ்சத்தை உருவாக்கும் முக்கிய கூறுகள் யாவை?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-8-q01",
+   "text": "Which of the following is a celestial body?",
+   "part": "Choose the best answer.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "Sun",
+    "Moon",
+    "Stars",
+    "All the above"
+   ]
+  },
+  {
+   "id": "c8-8-q08",
+   "text": "The study about stars and planets is known as __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-8-q13",
+   "text": "The Sun and the celestial bodies form the Solar system.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-8-q18",
+   "text": "What are celestial objects?",
+   "part": "Answer briefly.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-8.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5f36b9e21c601970d025",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

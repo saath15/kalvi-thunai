@@ -1,0 +1,115 @@
+{
+ "id": "c8-1.5",
+ "section_id": "c8-1.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.5",
+ "title_en": "Approximation",
+ "title_ta": "தோராயமாக்கல்",
+ "page": 7,
+ "pages": [
+  7,
+  8
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-1.5-i1",
+   "en": "Approximation is the process of finding a number, which is acceptably close to the exact value of the measurement of a physical quantity.",
+   "ta": "தோராயமாக்கல் என்பது ஒரு இயற்பியல் அளவின் சரியான மதிப்பிற்கு ஏற்றுக்கொள்ளக்கூடிய நெருக்கமான ஒரு எண்ணைக் கண்டறியும் செயல்முறையாகும்.",
+   "probe_ta": "தோராயமாக்கல் ஏன் தேவைப்படுகிறது?",
+   "terms": [
+    "approximation",
+    "exact value"
+   ],
+   "evidence": "Approximation is the process of finding a number, which is Poor accuracy Poor precision Figure 1.13 Accuracy and Precision acceptably close to the exact value of the measurement of a physical quantity.",
+   "chunk_id": "en-c8-1.5-01",
+   "page": 7,
+   "evidence_score": 76.9
+  },
+  {
+   "id": "c8-1.5-i2",
+   "en": "Approximation is an estimation of a number obtained by rounding off a number to its nearest place value.",
+   "ta": "தோராயமாக்கல் என்பது ஒரு எண்ணை அதன் அருகிலுள்ள இடமதிப்பிற்கு முழுமையாக்குவதன் மூலம் பெறப்படும் ஒரு மதிப்பீடாகும்.",
+   "probe_ta": "எண்ணை எப்படி தோராயமாக்குவது?",
+   "terms": [
+    "rounding off",
+    "place value"
+   ],
+   "evidence": "It is an estimation of a number obtained by rounding off a number to its nearest place value.",
+   "chunk_id": "en-c8-1.5-01",
+   "page": 7,
+   "evidence_score": 98.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "approximation",
+   "ta": "தோராயமாக்கல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-1.5-i1",
+   "ta": "தோராயமாக்கல் ஏன் தேவைப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-1.5-i2",
+   "ta": "எண்ணை எப்படி தோராயமாக்குவது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-1.4",
+   "reason": "This section builds on accuracy in measurements by introducing the concept of approximation when exact values are not possible.",
+   "evidence": "While we prepare a dish, we choose the ingredients approximately.",
+   "chunk_id": "en-c8-1.5-01",
+   "evidence_score": 100.0,
+   "title_en": "Accuracy in Measurements",
+   "class": 8,
+   "term": null,
+   "chapter": 1
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-1-q06",
+   "text": "Which one of the following statement is wrong?",
+   "part": "Choose the best answer.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "Approximation gives accurate value.",
+    "Approximation simplifies the calculation.",
+    "\u0007Approximation is very useful when little information is available.",
+    "\u0007Approximation gives the nearest value only."
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-1.5-01",
+   "en-c8-1.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a78d600e7a3db5a5d994",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

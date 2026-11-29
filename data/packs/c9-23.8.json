@@ -1,0 +1,119 @@
+{
+ "id": "c9-23.8",
+ "section_id": "c9-23.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.8",
+ "title_en": "Aquaponics",
+ "title_ta": "23.8 அக்வாபோனிக்ஸ்",
+ "page": 278,
+ "pages": [
+  278
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.8-i1",
+   "en": "Aquaponics combines conventional aquaculture with hydroponics in a symbiotic environment where plants are fed with aquatic animals' wastes.",
+   "ta": "அக்வாபோனிக்ஸ் என்பது வழக்கமான மீன் வளர்ப்பை ஹைட்ரோபோனிக்ஸுடன் ஒரு சிம்பயாடிக் சூழலில் இணைக்கிறது, இதில் செடிகளுக்கு நீர்வாழ் விலங்குகளின் கழிவுகள் உணவாக அளிக்கப்படுகின்றன.",
+   "probe_ta": "மீன் கழிவுகள் செடிகளுக்கு எப்படி உணவாக மாறுகிறது?",
+   "terms": [
+    "aquaponics",
+    "aquaculture",
+    "hydroponics"
+   ],
+   "evidence": "Aquaponics is a system of a combination of conventional aquaculture with hydroponics in a symbiotic environment, in which plants are fed with the aquatic animals’ excreta or wastes.",
+   "chunk_id": "en-c9-23.8-01",
+   "page": 278,
+   "evidence_score": 85.6
+  },
+  {
+   "id": "c9-23.8-i2",
+   "en": "Nitrifying bacteria break down the wastes into nitrites and then into nitrates, which plants use as nutrients, and the water is recirculated back to the aquaculture system.",
+   "ta": "நைட்ரிஃபையிங் பாக்டீரியாக்கள் கழிவுகளை நைட்ரைட்டுகளாகவும் பின்னர் நைட்ரேட்டுகளாகவும் உடைத்து, அவற்றை செடிகள் ஊட்டச்சத்தாகப் பயன்படுத்துகின்றன, பின்னர் நீர் மீண்டும் மீன் வளர்ப்பு அமைப்புக்குச் சுழற்சி செய்யப்படுகிறது.",
+   "probe_ta": "பாக்டீரியாக்கள் கழிவுகளை எதனால் மாற்றுகின்றன?",
+   "terms": [
+    "nitrifying bacteria",
+    "nitrates"
+   ],
+   "evidence": "Thus, the wastes are utilized and water is recirculated back to the aquaculture system.",
+   "chunk_id": "en-c9-23.8-01",
+   "page": 278,
+   "evidence_score": 83.1
+  },
+  {
+   "id": "c9-23.8-i3",
+   "en": "Aquaponics consists of two main parts: aquaculture for raising aquatic animals like fish, and hydroponics for raising plants.",
+   "ta": "அக்வாபோனிக்ஸ் இரண்டு முக்கிய பகுதிகளைக் கொண்டுள்ளது: மீன் போன்ற நீர்வாழ் விலங்குகளை வளர்க்கும் அக்வாகல்ச்சர் மற்றும் செடிகளை வளர்க்கும் ஹைட்ரோபோனிக்ஸ்.",
+   "probe_ta": "இந்த அமைப்பில் எந்த இரண்டு முக்கிய பகுதிகள் உள்ளன?",
+   "terms": [
+    "aquaculture",
+    "hydroponics"
+   ],
+   "evidence": "Aquaponics consists of two main parts, aquaculture- for raising aquatic animals like fish and hydroponics-for raising plants.",
+   "chunk_id": "en-c9-23.8-01",
+   "page": 278,
+   "evidence_score": 97.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "aquaponics",
+   "ta": "அக்வாபோனிக்ஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "aquaculture",
+   "ta": "அக்வாகல்ச்சர்",
+   "source": "llm"
+  },
+  {
+   "en": "hydroponics",
+   "ta": "ஹைட்ரோபோனிக்ஸ்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.8-i1",
+   "ta": "மீன் கழிவுகள் செடிகளுக்கு எப்படி உணவாக மாறுகிறது?"
+  },
+  {
+   "idea_id": "c9-23.8-i2",
+   "ta": "பாக்டீரியாக்கள் கழிவுகளை எதனால் மாற்றுகின்றன?"
+  },
+  {
+   "idea_id": "c9-23.8-i3",
+   "ta": "இந்த அமைப்பில் எந்த இரண்டு முக்கிய பகுதிகள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.8-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ff8818e31127d8d2e4bc",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-23.6",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

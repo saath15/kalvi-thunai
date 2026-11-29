@@ -1,0 +1,222 @@
+{
+ "id": "c8-7.7",
+ "section_id": "c8-7.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Magnetism",
+ "section_no": "7.7",
+ "title_en": "Uses of Magnets",
+ "title_ta": "காந்தத்தின் பயன்கள்",
+ "page": 79,
+ "pages": [
+  79
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-7.7-i1",
+   "en": "Ancient seamen used direction stones to find directions during voyages, and today magnets generate electricity in dynamos.",
+   "ta": "பழங்காலத்தில் மாலுமிகள் பயணத்தின் போது திசையைக் கண்டுபிடிக்க திசைகாட்டி கல்லைப் பயன்படுத்தினர், இப்போதெல்லாம் காந்தங்கள் டைனமோக்களில் மின்சாரம் தயாரிக்கப் பயன்படுகின்றன.",
+   "probe_ta": "பழங்கால மாலுமிகள் திசையைக் கண்டுபிடிக்க காந்தத்தை எப்படிப் பயன்படுத்தினார்கள்?",
+   "terms": [
+    "direction stone",
+    "dynamos"
+   ],
+   "evidence": "Nowadays, magnets are used to generate electricity in dynamos.",
+   "chunk_id": "en-c8-7.7-01",
+   "page": 79,
+   "evidence_score": 84.1
+  },
+  {
+   "id": "c8-7.7-i2",
+   "en": "Electromagnets are used in electric bells, motors, loudspeakers, and microphones in daily life.",
+   "ta": "மின்னாந்திகள் நமது அன்றாட வாழ்வில் மின் மணி, மின் மோட்டார்கள், ஒலிபெருக்கிகள் மற்றும் ஒலிவாங்கிகளில் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "மின்னாந்திகள் இல்லாமல் வீட்டில் உள்ள எந்தெந்த சாதனங்கள் இயங்காது?",
+   "terms": [
+    "electromagnets",
+    "electric motors"
+   ],
+   "evidence": "Electromagnets are used in our day to day life.",
+   "chunk_id": "en-c8-7.7-01",
+   "page": 79,
+   "evidence_score": 75.3
+  },
+  {
+   "id": "c8-7.7-i3",
+   "en": "Maglev trains float above tracks using strong computer-controlled electromagnets and attain speeds around 500 km/hr without wheels.",
+   "ta": "மேக்லெவ் ரயில்கள் கணினி கட்டுப்படுத்தப்பட்ட மின்னாந்திகளின் வலுவான காந்த விசையால் தண்டவாளத்திற்கு மேலே மிதக்கின்றன, சக்கரங்கள் இல்லாமல் மணிக்கு 500 கிமீ வேகத்தை அடைகின்றன.",
+   "probe_ta": "சக்கரங்கள் இல்லாத ரயில் எப்படி தண்டவாளத்திற்கு மேலே மிதக்கிறது?",
+   "terms": [
+    "Maglev train",
+    "electromagnets"
+   ],
+   "evidence": "It floats above its tracks due to strong magnetic forces applied by computer controlled electromagnets.",
+   "chunk_id": "en-c8-7.7-01",
+   "page": 79,
+   "evidence_score": 68.9
+  },
+  {
+   "id": "c8-7.7-i4",
+   "en": "Industries use magnetic conveyor belts to separate magnetic substances from non-magnetic scraps, and magnets store data in computer hard disks.",
+   "ta": "தொழிற்சாலைகளில் காந்தக் கன்வேயர் பெல்ட்டுகள் காந்தப் பொருட்களை காந்தம் அல்லாத கழிவுகளிலிருந்து பிரிக்கப் பயன்படுகின்றன, மேலும் கணினியின் ஹார்ட் டிஸ்க்குகளில் தரவுகளைச் சேமிக்க காந்தங்கள் பயன்படுகின்றன.",
+   "probe_ta": "கணினியின் ஹார்ட் டிஸ்க்கில் காந்தம் எப்படி தகவலைச் சேமிக்கிறது?",
+   "terms": [
+    "magnetic conveyor belts",
+    "hard disks"
+   ],
+   "evidence": "In industries, magnetic conveyor belts are used to sort out magnetic substances from scraps mixed with non-magnetic substances.",
+   "chunk_id": "en-c8-7.7-01",
+   "page": 79,
+   "evidence_score": 75.2
+  },
+  {
+   "id": "c8-7.7-i5",
+   "en": "Credit cards have magstripes made of tiny iron-based magnetic particles, bank cheques use MICR numbers read by magnets, magnetic screwdriver tips hold screws, and hospitals use MRI scanning with extremely powerful electromagnets.",
+   "ta": "கிரெடிட் கார்டுகளில் சிறிய இரும்பு அடிப்படையிலான காந்தத் துகள்களால் ஆன மேக்ஸ்ட்ரைப் பட்டை உள்ளது, வங்கிகளில் காந்தங்கள் மூலம் செக் எண்களை MICR முறையில் படிக்கிறார்கள், காந்த முனையம் கொண்ட ஸ்க்ரூ டிரைவர்கள் திருகுகளைப் பிடித்துக் கொள்கின்றன, மற்றும் மருத்துவமனைகளில் MRI ஸ்கேனிங்கில் மிகவும் சக்திவாய்ந்த மின்னாந்திகள் பயன்படுகின்றன.",
+   "probe_ta": "கிரெடிட் கார்டில் உள்ள காந்தப் பட்டை எப்படி வேலை செய்கிறது?",
+   "terms": [
+    "magstripe",
+    "MICR",
+    "MRI"
+   ],
+   "evidence": "The magstripe is made up of tiny iron-based magnetic particles in a thin plastic film.",
+   "chunk_id": "en-c8-7.7-01",
+   "page": 79,
+   "evidence_score": 76.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "computer",
+   "ta": "கணினி",
+   "source": "glossary"
+  },
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "glossary"
+  },
+  {
+   "en": "charge",
+   "ta": "மின்துகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "galaxy",
+   "ta": "விண்மீன்திரள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-7.7-i1",
+   "ta": "பழங்கால மாலுமிகள் திசையைக் கண்டுபிடிக்க காந்தத்தை எப்படிப் பயன்படுத்தினார்கள்?"
+  },
+  {
+   "idea_id": "c8-7.7-i2",
+   "ta": "மின்னாந்திகள் இல்லாமல் வீட்டில் உள்ள எந்தெந்த சாதனங்கள் இயங்காது?"
+  },
+  {
+   "idea_id": "c8-7.7-i3",
+   "ta": "சக்கரங்கள் இல்லாத ரயில் எப்படி தண்டவாளத்திற்கு மேலே மிதக்கிறது?"
+  },
+  {
+   "idea_id": "c8-7.7-i4",
+   "ta": "கணினியின் ஹார்ட் டிஸ்க்கில் காந்தம் எப்படி தகவலைச் சேமிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-7.7-i5",
+   "ta": "கிரெடிட் கார்டில் உள்ள காந்தப் பட்டை எப்படி வேலை செய்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-7-q05",
+   "text": "MRI stands for __________.",
+   "part": "Choose the best answer.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "Magnetic Resonance Imaging",
+    "Magnetic Running Image",
+    "Magnetic Radio Imaging",
+    "Magnetic Radar Imaging"
+   ]
+  },
+  {
+   "id": "c8-7-q06",
+   "text": "A compass is used for __________",
+   "part": "Choose the best answer.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "plotting magnetic lines",
+    "detection of magnetic field",
+    "navigation",
+    "All of these"
+   ]
+  },
+  {
+   "id": "c8-7-q09",
+   "text": "Magnets are used in __________ for generating electricity.",
+   "part": "Fill in the blanks.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-7-q10",
+   "text": "__________ are used to lift heavy iron pieces.",
+   "part": "Fill in the blanks.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-7-q19",
+   "text": "List out the uses of magnets.",
+   "part": "Answer in detail.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-7.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4240e6b6c7b4a2d791f7",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-7.6",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

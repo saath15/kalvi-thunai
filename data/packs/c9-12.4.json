@@ -1,0 +1,113 @@
+{
+ "id": "c9-12.4",
+ "section_id": "c9-12.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Periodic Classification of Elements",
+ "section_no": "12.4",
+ "title_en": "Alloys",
+ "title_ta": "உகலக் கலவைகள்",
+ "page": 144,
+ "pages": [
+  144,
+  145,
+  146
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-12.4-i1",
+   "en": "Alloys are mixtures of two or more metals formed by mixing molten metals thoroughly, and they generally have more useful properties than the original pure metals.",
+   "ta": "உகலக் கலவைகள் என்பவை உருக்கப்பட்ட உலோகங்களை ஒன்றாகக் கலந்து உருவாக்கப்படும் இரண்டு அல்லது அதற்கு மேற்பட்ட உலோகங்களின் கலவைகளாகும், இவை பொதுவாக அசல் தூய உலோகங்களை விட அதிக பயனுள்ள பண்புகளைக் கொண்டுள்ளன.",
+   "probe_ta": "உகலக் கலவைகள் எப்படி உருவாக்கப்படுகின்றன?",
+   "terms": [
+    "alloys"
+   ],
+   "evidence": "Alloys are mixtures of two or more metals and are formed by mixing molten metals thoroughly.",
+   "chunk_id": "en-c9-12.4-01",
+   "page": 144,
+   "evidence_score": 94.9
+  },
+  {
+   "id": "c9-12.4-i2",
+   "en": "Alloys are harder and stronger than pure metals, do not corrode easily, and have lower conductance than pure metals.",
+   "ta": "உகலக் கலவைகள் தூய உலோகங்களை விட கடினமானவை மற்றும் வலுவானவை, எளிதில் துருப்பிடிப்பதில்லை, மேலும் தூய உலோகங்களை விட குறைந்த கடத்துத்திறன் கொண்டவை.",
+   "probe_ta": "உகலக் கலவைகள் தூய உலோகங்களை விட என்னென்ன நன்மைகளைக் கொண்டுள்ளன?",
+   "terms": [
+    "alloys",
+    "conductance"
+   ],
+   "evidence": "They are harder and stronger than pure metals (Example: Gold is mixed with copper and it is harder than pure gold).",
+   "chunk_id": "en-c9-12.4-01",
+   "page": 144,
+   "evidence_score": 66.1
+  },
+  {
+   "id": "c9-12.4-i3",
+   "en": "When a metal is alloyed with mercury, it is called an amalgam.",
+   "ta": "ஒரு உலோகத்தை பாதரசத்துடன் கலக்கும்போது அது அமால்கம் (amalgam) என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "பாதரசத்துடன் உலோகத்தைக் கலந்தால் அது என்ன பெயர் பெறும்?",
+   "terms": [
+    "amalgam"
+   ],
+   "evidence": "When metal is alloyed with mercury, it is called amalgam.",
+   "chunk_id": "en-c9-12.4-01",
+   "page": 144,
+   "evidence_score": 93.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "alloys",
+   "ta": "உகலக் கலவைகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-12.4-i1",
+   "ta": "உகலக் கலவைகள் எப்படி உருவாக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-12.4-i2",
+   "ta": "உகலக் கலவைகள் தூய உலோகங்களை விட என்னென்ன நன்மைகளைக் கொண்டுள்ளன?"
+  },
+  {
+   "idea_id": "c9-12.4-i3",
+   "ta": "பாதரசத்துடன் உலோகத்தைக் கலந்தால் அது என்ன பெயர் பெறும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-12.4-01",
+   "en-c9-12.4-02",
+   "en-c9-12.4-03",
+   "en-c9-12.4-04",
+   "en-c9-12.4-05",
+   "en-c9-12.4-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:17+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4887db5f05f09d44350e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-12.3",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

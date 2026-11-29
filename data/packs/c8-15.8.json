@@ -1,0 +1,124 @@
+{
+ "id": "c8-15.8",
+ "section_id": "c8-15.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.8",
+ "title_en": "Solar Energy",
+ "title_ta": "சூரிய ஆற்றல்",
+ "page": 177,
+ "pages": [
+  177
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.8-i1",
+   "en": "The sun is the first and foremost energy source that makes life possible on earth, and solar energy is a free, renewable, non-depleting fuel source that can replace fossil fuels.",
+   "ta": "சூரியன் பூமியில் உயிரை உருவாக்கும் முதல் ஆற்றல் மூலமாகும்; சூரிய ஆற்றல் புதுப்பிக்கக்கூடியது, சுற்றுச்சூழலுக்கு ஆபத்து இல்லாதது, புதைபடிவ எரிபொருளை மாற்றக்கூடியது.",
+   "probe_ta": "சூரிய ஆற்றல் ஏன் புதைபடிவ எரிபொருளை மாற்றும்?",
+   "terms": [
+    "Solar energy"
+   ],
+   "evidence": "Sun is the first and foremost energy source that makes life possible on the earth.",
+   "chunk_id": "en-c8-15.8-01",
+   "page": 177,
+   "evidence_score": 94.5
+  },
+  {
+   "id": "c8-15.8-i2",
+   "en": "Solar energy is a clean energy that can harness maximum energy with minimum effort using various equipments, overcoming energy crisis and becoming more affordable with advancements in science and technology.",
+   "ta": "சூரிய ஆற்றல் சுத்தமான ஆற்றல்; குறைந்த முயற்சியில் அதிக ஆற்றலைப் பெறலாம். அறிவியல் தொழில்நுட்ப வளர்ச்சியால் இது மலிவானதாகி ஆற்றல் நெருக்கடியைத் தீர்க்கும்.",
+   "probe_ta": "சூரிய ஆற்றலைப் பயன்படுத்தி எப்படி அதிக ஆற்றலைப் பெறலாம்?",
+   "terms": [
+    "clean energy"
+   ],
+   "evidence": "Solar energy is a clean energy.",
+   "chunk_id": "en-c8-15.8-01",
+   "page": 177,
+   "evidence_score": 98.4
+  },
+  {
+   "id": "c8-15.8-i3",
+   "en": "Solar energy has wider applications including solar water heaters, drying agricultural and animal products, electric power generation, solar greenhouses, solar pumping, solar distillation, solar cooking and solar furnaces.",
+   "ta": "சூரிய ஆற்றல் பல துறைகளில் பயன்படுகிறது: சூரிய நீர் சூடேற்றி, விவசாய மற்றும் விலங்குப் பொருட்களை உலர்த்துதல், மின்சாரம் தயாரித்தல், சூரிய பசுமைக்குடில்கள், சூரிய பம்பிங், சூரிய காய்ச்சி வடித்தல், சூரிய சமையல், சூரிய உலைகள் போன்றவற்றில்.",
+   "probe_ta": "சூரிய ஆற்றல் எந்தெந்த துறைகளில் பயன்படுகிறது?",
+   "terms": [
+    "solar water heater"
+   ],
+   "evidence": "Solar energy has wider applications in various fields.",
+   "chunk_id": "en-c8-15.8-01",
+   "page": 177,
+   "evidence_score": 83.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Solar energy",
+   "ta": "சூரிய ஆறறல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Fuel",
+   "ta": "எரிபொருள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.8-i1",
+   "ta": "சூரிய ஆற்றல் ஏன் புதைபடிவ எரிபொருளை மாற்றும்?"
+  },
+  {
+   "idea_id": "c8-15.8-i2",
+   "ta": "சூரிய ஆற்றலைப் பயன்படுத்தி எப்படி அதிக ஆற்றலைப் பெறலாம்?"
+  },
+  {
+   "idea_id": "c8-15.8-i3",
+   "ta": "சூரிய ஆற்றல் எந்தெந்த துறைகளில் பயன்படுகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-15.7",
+   "reason": "This section builds on the discussion of alternative fuels by presenting solar energy as a replacement for fossil fuels.",
+   "evidence": "It is the potential source to replace the fossil fuel in order to meet the needs of the world.",
+   "chunk_id": "en-c8-15.8-01",
+   "evidence_score": 100.0,
+   "title_en": "Alternative Fuel",
+   "class": 8,
+   "term": null,
+   "chapter": 15
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-15-q18",
+   "text": "Solar energy is a non depleting energy. Justify.",
+   "part": "Answer briefly.",
+   "printed_page": 179
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-15.8-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0e72994ee70639a8d039",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

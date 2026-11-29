@@ -1,0 +1,102 @@
+{
+ "id": "c9-23.12",
+ "section_id": "c9-23.12",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.12",
+ "title_en": "Prawn Culture",
+ "title_ta": "23.12 இறால் வளர்ப்பு",
+ "page": 282,
+ "pages": [
+  282
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.12-i1",
+   "en": "Prawns are economically important shellfish resources in great demand locally and internationally due to their taste, and advanced technology is needed for their commercial culture.",
+   "ta": "இறால்கள் உள்ளூர் மற்றும் சர்வதேச சந்தைகளில் அதிக தேவை உள்ள முக்கியமான ஷெல்ஃபிஷ் வளங்களாகும், அவற்றின் சுவை காரணமாக வணிக ரீதியான வளர்ப்புக்கு மேம்பட்ட தொழில்நுட்பம் தேவைப்படுகிறது.",
+   "probe_ta": "இறால் வளர்ப்பில் ஏன் மேம்பட்ட தொழில்நுட்பம் தேவைப்படுகிறது?",
+   "terms": [
+    "shellfish",
+    "prawn culture"
+   ],
+   "evidence": "One of the most economically important shell fish resources of India are prawns.",
+   "chunk_id": "en-c9-23.12-01",
+   "page": 282,
+   "evidence_score": 75.2
+  },
+  {
+   "id": "c9-23.12-i2",
+   "en": "Marine prawn culture involves rearing Penaeus indicus and Penaeus monodon in marine water, while freshwater prawn culture involves rearing Macrobrachium rosenbergii and Macrobrachium malcomsonii in freshwater.",
+   "ta": "கடல்நீர் இறால் வளர்ப்பு என்பது பெனேயஸ் இண்டிகஸ் மற்றும் பெனேயஸ் மோனோடான் ஆகியவற்றை கடல் நீரில் வளர்ப்பது, நன்னீர் இறால் வளர்ப்பு என்பது மேக்ரோபிராக்கியம் ரோசன்பெர்கி மற்றும் மேக்ரோபிராக்கியம் மால்்கம்சோனி ஆகியவற்றை நன்னீரில் வளர்ப்பது.",
+   "probe_ta": "கடல்நீர் மற்றும் நன்னீர் இறால் வளர்ப்பில் எந்த இனங்கள் வளர்க்கப்படுகின்றன?",
+   "terms": [
+    "marine prawn culture",
+    "freshwater prawn culture"
+   ],
+   "evidence": "Macrobrachium rosenbergii and Macrobrachium malcomsonii are cultured in freshwater.",
+   "chunk_id": "en-c9-23.12-01",
+   "page": 282,
+   "evidence_score": 91.5
+  },
+  {
+   "id": "c9-23.12-i3",
+   "en": "The methods for prawn culture include seed collection and hatchery method, and paddy cum prawn culture method, where larvae and juveniles are reared from natural resources or hatcheries.",
+   "ta": "இறால் வளர்ப்பு முறைகளில் விதை சேகரிப்பு மற்றும் குஞ்சு பொரிப்பகம் முறை, மற்றும் நெல்-இறால் வளர்ப்பு முறை ஆகியவை அடங்கும், இதில் லார்வாக்கள் மற்றும் குஞ்சுகள் இயற்கை வளங்கள் அல்லது குஞ்சு பொரிப்பகங்களிலிருந்து வளர்க்கப்படுகின்றன.",
+   "probe_ta": "இறால் வளர்ப்பில் என்னென்ன முறைகள் உள்ளன?",
+   "terms": [
+    "hatchery method",
+    "paddy cum prawn culture"
+   ],
+   "evidence": "Seed collection and hatchery method b.",
+   "chunk_id": "en-c9-23.12-01",
+   "page": 282,
+   "evidence_score": 94.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "prawns",
+   "ta": "இறால்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.12-i1",
+   "ta": "இறால் வளர்ப்பில் ஏன் மேம்பட்ட தொழில்நுட்பம் தேவைப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-23.12-i2",
+   "ta": "கடல்நீர் மற்றும் நன்னீர் இறால் வளர்ப்பில் எந்த இனங்கள் வளர்க்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-23.12-i3",
+   "ta": "இறால் வளர்ப்பில் என்னென்ன முறைகள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.12-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e3583729e1fa0eda16a8",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

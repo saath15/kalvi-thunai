@@ -1,0 +1,89 @@
+{
+ "id": "c8-7.0",
+ "section_id": "c8-7.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Magnetism",
+ "section_no": "7.0",
+ "title_en": "Introduction",
+ "title_ta": "காந்தவியல் அறிமுகம்",
+ "page": 72,
+ "pages": [
+  72
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-7.0-i1",
+   "en": "Magnets are objects of stone, metal or other material which have the property of attracting metals like iron, cobalt and nickel.",
+   "ta": "கல், உலோகம் அல்லது பிற பொருட்களால் ஆன காந்தங்கள் இரும்பு, கோபால்ட் மற்றும் நிக்கல் போன்ற உலோகங்களை ஈர்க்கும் பண்பைக் கொண்டுள்ளன.",
+   "probe_ta": "ஆனா இந்த காந்தங்கள் எந்தெந்த பொருட்களை மட்டும் தான் ஈர்க்கும்?",
+   "terms": [
+    "magnetism",
+    "attracting property"
+   ],
+   "evidence": "Magnets are objects of stone, metal or other material which have the property of attracting metals like iron, cobalt and nickel.",
+   "chunk_id": "en-c8-7.0-01",
+   "page": 72,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-7.0-i2",
+   "en": "The earliest evidence for magnets are found in a region of Asia Minor called Magnesia.",
+   "ta": "காந்தங்களுக்கான ஆரம்பகால சான்றுகள் ஆசியா மைனர் பகுதியான மேக்னீசியாவில் காணப்படுகின்றன.",
+   "probe_ta": "இந்த மேக்னீசியா பகுதி இன்னைக்கு எந்த நாட்டுல இருக்கு?",
+   "terms": [
+    "Magnesia"
+   ],
+   "evidence": "The earliest evidence for magnets are found in a region of Asia Minor called Magnesia.",
+   "chunk_id": "en-c8-7.0-01",
+   "page": 72,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "magnetism",
+   "ta": "காந்தத்திறன்",
+   "source": "glossary"
+  },
+  {
+   "en": "natural or induced",
+   "ta": "இயற்கை அல்லது தூண்டப்பட்ட",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-7.0-i1",
+   "ta": "ஆனா இந்த காந்தங்கள் எந்தெந்த பொருட்களை மட்டும் தான் ஈர்க்கும்?"
+  },
+  {
+   "idea_id": "c8-7.0-i2",
+   "ta": "இந்த மேக்னீசியா பகுதி இன்னைக்கு எந்த நாட்டுல இருக்கு?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-7.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7ba4256b4f3c65b56b20",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

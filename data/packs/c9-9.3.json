@@ -1,0 +1,119 @@
+{
+ "id": "c9-9.3",
+ "section_id": "c9-9.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Universe",
+ "section_no": "9.3",
+ "title_en": "Orbital Velocity",
+ "title_ta": "சுற்றுப்பாதை திசைவேகம்",
+ "page": 107,
+ "pages": [
+  107
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-9.3-i1",
+   "en": "Artificial satellites are launched into Earth's orbit and must be given a high horizontal velocity to remain in a nearly circular orbit.",
+   "ta": "செயற்கை செயற்கைக்கோள்கள் பூமியின் ஆர்பிட்ல செலுத்தப்படுது, அது வட்ட ஆர்பிட்ல இருக்க அதிக கிடைமட்ட திசைவேகம் கொடுக்கப்படுது.",
+   "probe_ta": "செயற்கைக்கோள் ஏன் அதிக திசைவேகத்துல செலுத்தப்படுது?",
+   "terms": [
+    "artificial satellites",
+    "orbit"
+   ],
+   "evidence": "Nowadays many artificial satellites are launched into the Earth’s orbit.",
+   "chunk_id": "en-c9-9.3-01",
+   "page": 107,
+   "evidence_score": 84.8
+  },
+  {
+   "id": "c9-9.3-i2",
+   "en": "The horizontal velocity required for a satellite to make a circular orbit around a planet at a determined height is called orbital velocity.",
+   "ta": "ஒரு கிரகத்தை சுத்தி வட்ட ஆர்பிட்ல இருக்க தேவையான கிடைமட்ட திசைவேகத்துக்கு பேரு orbital velocity.",
+   "probe_ta": "orbital velocity அப்படின்னா என்ன?",
+   "terms": [
+    "orbital velocity"
+   ],
+   "evidence": "The horizontal velocity that has to be imparted to a satellite at the determined height so that it makes a circular orbit around the planet is called orbital velocity.",
+   "chunk_id": "en-c9-9.3-01",
+   "page": 107,
+   "evidence_score": 68.9
+  },
+  {
+   "id": "c9-9.3-i3",
+   "en": "At an altitude of 200 kilometers, the required orbital velocity is little more than 27,400 kph, allowing the satellite to stay over the same spot, which is called a geostationary orbit.",
+   "ta": "200 கிமீ உயரத்துல orbital velocity 27,400 kph-க்கும் கொஞ்சம் அதிகம், இது satellite-அ ஒரே இடத்துல இருக்க வைக்கும், இதுக்கு பேரு geostationary ஆர்பிட்.",
+   "probe_ta": "geostationary ஆர்பிட்ல இருக்குற satellite ஏன் ஒரே இடத்துல நிக்குது?",
+   "terms": [
+    "geostationary",
+    "altitude"
+   ],
+   "evidence": "At an altitude of 200 kilometres, the required orbital velocity is little more than 27,400 kph.",
+   "chunk_id": "en-c9-9.3-01",
+   "page": 107,
+   "evidence_score": 98.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "orbital velocity",
+   "ta": "சுற்றியக்கத் திசைவேகம்",
+   "source": "glossary"
+  },
+  {
+   "en": "artificial satellite",
+   "ta": "செயற்கை செயற்கைக்கோள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-9.3-i1",
+   "ta": "செயற்கைக்கோள் ஏன் அதிக திசைவேகத்துல செலுத்தப்படுது?"
+  },
+  {
+   "idea_id": "c9-9.3-i2",
+   "ta": "orbital velocity அப்படின்னா என்ன?"
+  },
+  {
+   "idea_id": "c9-9.3-i3",
+   "ta": "geostationary ஆர்பிட்ல இருக்குற satellite ஏன் ஒரே இடத்துல நிக்குது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-9.2",
+   "reason": "Relies on the concept of planets and natural satellites (moons) to introduce artificial satellites and orbits.",
+   "evidence": "Nowadays many artificial satellites are launched into the Earth’s orbit.",
+   "chunk_id": "en-c9-9.3-01",
+   "evidence_score": 63.2,
+   "title_en": "The Solar System",
+   "class": 9,
+   "term": null,
+   "chapter": 9
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-9.3-01",
+   "en-c9-9.3-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e02f9fb69c395a47789b",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

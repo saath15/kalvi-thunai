@@ -1,0 +1,159 @@
+{
+ "id": "c9-10.1",
+ "section_id": "c9-10.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 10,
+ "chapter_title": "Matter around Us",
+ "section_no": "10.1",
+ "title_en": "Classification of Matter",
+ "title_ta": "பொருட்களின் வகைப்பாடு",
+ "page": 113,
+ "pages": [
+  113,
+  114,
+  115,
+  116
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-10.1-i1",
+   "en": "Matter is broadly classified into pure substances and mixtures based on chemical composition.",
+   "ta": "Chemical composition அடிப்படையில் matter-ஐ pure substances, mixtures என்று இரண்டாகப் பிரிக்கலாம்.",
+   "probe_ta": "Pure substance-க்கும் mixture-க்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "pure substances",
+    "mixtures"
+   ],
+   "evidence": "Is air a pure substance or Mixture?",
+   "chunk_id": "en-c9-10.1-01",
+   "page": 113,
+   "evidence_score": 74.3
+  },
+  {
+   "id": "c9-10.1-i2",
+   "en": "Pure substances contain only one kind of particles, whereas mixtures contain more than one kind of particles.",
+   "ta": "Pure substances-ல் ஒரே வகையான துகள்கள் இருக்கும்; mixtures-ல் பல வகையான துகள்கள் இருக்கும்.",
+   "probe_ta": "Element-ல் எத்தனை வகையான atoms இருக்கும்?",
+   "terms": [
+    "pure substances",
+    "particles"
+   ],
+   "evidence": "From the point of view of chemistry, pure substances are those which contain only one kind of particles whereas impure substances (mixtures) contain more than one kind of particles.",
+   "chunk_id": "en-c9-10.1-01",
+   "page": 113,
+   "evidence_score": 81.7
+  },
+  {
+   "id": "c9-10.1-i3",
+   "en": "Elements are the building blocks of all materials on earth, and 118 elements are known in the modern periodic table.",
+   "ta": "பூமியில் உள்ள எல்லா பொருட்களுக்கும் elements தான் building blocks; modern periodic table-ல் 118 elements உள்ளன.",
+   "probe_ta": "இந்த 118 elements-ல் இயற்கையாகக் கிடைக்கிறது எத்தனை?",
+   "terms": [
+    "elements"
+   ],
+   "evidence": "Thus, elements are the building block of all materials.",
+   "chunk_id": "en-c9-10.1-02",
+   "page": 114,
+   "evidence_score": 92.3
+  },
+  {
+   "id": "c9-10.1-i4",
+   "en": "A compound is formed when two or more elements combine chemically to form a new substance with different properties.",
+   "ta": "இரண்டு அல்லது அதற்கு மேற்பட்ட elements chemically சேர்ந்து புதிய substance-ஐ உருவாக்கினால் அது compound எனப்படும்; அதன் properties வேறுபடும்.",
+   "probe_ta": "கரும்புச் சர்க்கரை எப்படி compound ஆச்சு?",
+   "terms": [
+    "compound"
+   ],
+   "evidence": "ELEMENT METAL METALLOID NON-METAL Copper, Boron, Carbon, Chromium, Silicon, Oxygen, Gold, Germanium, Neon, Mercury Arsenic Chlorine When two or more elements combine chemically to form a new substance, the new substance is called a compound.",
+   "chunk_id": "en-c9-10.1-03",
+   "page": 114,
+   "evidence_score": 75.0
+  },
+  {
+   "id": "c9-10.1-i5",
+   "en": "A mixture is an impure substance containing two or more elements or compounds physically mixed in any ratio, and its components can be separated by simple physical methods.",
+   "ta": "Mixture என்பது impure substance; இதில் பல elements அல்லது compounds எந்த விகிதத்திலும் கலந்திருக்கும், இவற்றை simple physical methods மூலம் பிரிக்கலாம்.",
+   "probe_ta": "Air ஒரு mixture-ஆ?",
+   "terms": [
+    "mixture",
+    "impure substance"
+   ],
+   "evidence": "A mixture is an impure substance.",
+   "chunk_id": "en-c9-10.1-04",
+   "page": 115,
+   "evidence_score": 98.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "compound",
+   "ta": "க்சரமம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-10.1-i1",
+   "ta": "Pure substance-க்கும் mixture-க்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c9-10.1-i2",
+   "ta": "Element-ல் எத்தனை வகையான atoms இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-10.1-i3",
+   "ta": "இந்த 118 elements-ல் இயற்கையாகக் கிடைக்கிறது எத்தனை?"
+  },
+  {
+   "idea_id": "c9-10.1-i4",
+   "ta": "கரும்புச் சர்க்கரை எப்படி compound ஆச்சு?"
+  },
+  {
+   "idea_id": "c9-10.1-i5",
+   "ta": "Air ஒரு mixture-ஆ?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-10.0",
+   "reason": "Uses the definition of matter and its properties like mass and space to classify substances.",
+   "evidence": "Water and oil 5.",
+   "chunk_id": "en-c9-10.1-09",
+   "evidence_score": 68.8,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 10
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-10.1-01",
+   "en-c9-10.1-02",
+   "en-c9-10.1-03",
+   "en-c9-10.1-04",
+   "en-c9-10.1-05",
+   "en-c9-10.1-06",
+   "en-c9-10.1-07",
+   "en-c9-10.1-08",
+   "en-c9-10.1-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:12+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "dd94162e392b203627d2",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalvi Thunai: pitch deck</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root { --green: #1f6b3a; --green-2: #2e7d4f; --soft: #e8f5ec; --line: #cfe6d7; --ink: #1d2b22; --muted: #4f6157; --warn: #fff4d6; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #dfe8e1; color: var(--ink);
+    font-family: "Noto Sans Tamil", "Noto Sans", "Nirmala UI", "Segoe UI", system-ui, sans-serif; }
+  .slide { width: 1280px; height: 720px; margin: 24px auto; background: #fff; position: relative;
+    padding: 64px 80px; overflow: hidden; page-break-after: always; break-after: page;
+    box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  @media print { html, body { background: #fff; } .slide { margin: 0; box-shadow: none; } }
+  .kicker { color: var(--green-2); font-weight: 700; letter-spacing: .08em; font-size: 22px; text-transform: uppercase; margin: 0 0 12px; }
+  h1 { font-size: 64px; line-height: 1.1; margin: 0 0 20px; color: var(--green); }
+  h2 { font-size: 48px; line-height: 1.15; margin: 0 0 28px; color: var(--green); }
+  p, li { font-size: 28px; line-height: 1.4; }
+  ul { margin: 0; padding-left: 34px; }
+  li { margin: 0 0 14px; }
+  .ta { color: var(--green-2); font-size: 34px; margin: 0 0 24px; }
+  .foot { position: absolute; left: 80px; right: 80px; bottom: 28px; display: flex; justify-content: space-between;
+    color: var(--muted); font-size: 18px; border-top: 2px solid var(--line); padding-top: 12px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+  .card { background: var(--soft); border: 2px solid var(--line); border-radius: 20px; padding: 22px 26px; }
+  .card b { display: block; font-size: 26px; color: var(--green); margin-bottom: 6px; }
+  .card span { font-size: 22px; line-height: 1.35; }
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 10px; }
+  .flow .card { padding: 16px; text-align: center; }
+  .flow .card b { font-size: 22px; }
+  .flow .card span { font-size: 18px; }
+  .shots { display: flex; gap: 20px; align-items: flex-start; margin-top: 18px; }
+  .shots img { height: 290px; border-radius: 16px; border: 2px solid var(--line); }
+  .shots img.wide { height: 250px; }
+  pre { font-size: 19px; line-height: 1.35; background: var(--soft); border: 2px solid var(--line); border-radius: 16px; padding: 18px 22px; margin: 0; white-space: pre; }
+  .note { background: var(--warn); border-radius: 14px; padding: 14px 18px; font-size: 22px; margin-top: 18px; }
+  .big { font-size: 34px; }
+  .dense h2 { font-size: 40px; margin-bottom: 16px; }
+  .dense .card { padding: 14px 20px; }
+  .dense .card b { font-size: 22px; }
+  .dense .card span { font-size: 18px; line-height: 1.3; }
+  .dense .cols { gap: 18px; }
+  .dense .note { font-size: 18px; padding: 10px 14px; margin-top: 14px; }
+  .dense .card .stat { font-size: 40px; }
+  .card .stat { font-size: 54px; font-weight: 800; color: var(--green); display: block; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <p class="kicker">India Runs on Voice</p>
+  <h1>Kalvi Thunai<br>கல்வி துணை</h1>
+  <p class="ta" lang="ta">நீ சொல்லிக் கொடு, நான் கேட்கிறேன்</p>
+  <p class="big">A Tamil voice study companion for Tamil Nadu State Board students, Classes 6 to 10.
+    Listen to the lesson as a story, then teach it back in your own words.</p>
+  <p class="note">Prototype on Gemini Live for adult evaluation (18+ gate). A version for children would use a
+    child-safe provider (for example Sarvam) with verified parent consent.</p>
+  <div class="foot"><span>Kalvi Thunai</span><span>1 / 10</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">The problem</p>
+  <h2>Reading the lesson is not the same as understanding it</h2>
+  <ul>
+    <li>Evening study happens on a shared family phone, often with nobody at home who can explain science.</li>
+    <li>Children think and speak in Tamil, English or a mix of both, while most study apps expect clean typed English.</li>
+    <li>Tuition is costly. Re-reading the textbook does not show which ideas did not land.</li>
+    <li>Generic chatbots answer confidently from outside the syllabus and do not cite the student's own book.</li>
+  </ul>
+  <div class="foot"><span>Kalvi Thunai</span><span>2 / 10</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">The solution</p>
+  <h2>Learn by teaching it back, by voice</h2>
+  <div class="cols">
+    <div class="card"><b>1. A story from the book</b><span>A short everyday story in Tamil covers every key idea of the section, with the printed page.</span></div>
+    <div class="card"><b>2. The student teaches</b><span>The roles flip: the student explains it back in Tamil, Tanglish or English.</span></div>
+    <div class="card"><b>3. Gaps found with evidence</b><span>Each key idea is marked covered, partly or missing, quoting the student's own words. Thunai then asks about what was missed.</span></div>
+    <div class="card"><b>4. Simpler, step by step</b><span>"Puriyala" moves one level down: book, everyday example, as to a child, then break it down to earlier-class basics.</span></div>
+  </div>
+  <p style="margin-top:22px">Plus doubts with page citations, revision on day 3, 7 and 21, history like chats, and reports for parents.</p>
+  <div class="foot"><span>Kalvi Thunai</span><span>3 / 10</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Demo flow</p>
+  <h2>What the evaluator sees</h2>
+  <div class="flow">
+    <div class="card"><b>18+ gate</b><span>Adults only, one tick</span></div>
+    <div class="card"><b>Demo family</b><span>Fictional Kavya and Arun, sample data</span></div>
+    <div class="card"><b>Talk</b><span>Voice or typing, Tamil or Tanglish</span></div>
+    <div class="card"><b>Doubt</b><span>Answer card with "See page" chip</span></div>
+    <div class="card"><b>Progress</b><span>Coach plan, history, reports</span></div>
+  </div>
+  <div class="shots">
+    <img src="../screenshots/phone-profiles.png" alt="Profile picker with the demo family">
+    <img src="../screenshots/phone-home.png" alt="Home screen of a fictional demo student">
+    <img class="wide" src="../screenshots/laptop-coach.png" alt="Study Coach week plan from sample data">
+  </div>
+  <div class="foot"><span>Kalvi Thunai</span><span>4 / 10</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">How it works</p>
+  <h2>Book-grounded voice loop</h2>
+<pre>
+ browser (React)                         server (FastAPI, SQLite)
+ mic -> local VAD -> 16 kHz audio --ws->  speech to text  (provider chosen per request)
+ captions, orb, answer cards  <--------   lesson brain: story -> teach back -> score ideas
+                                          explanation ladder + claim check against the book
+ REST /api (session cookie)   <------->   retrieval: BM25 + multilingual vectors over packs
+                                          progress, reports, history (search), to-dos, notes
+ packs: key ideas in our own words, probes, prerequisites, printed pages (from the textbooks)
+</pre>
+  <div class="cols" style="margin-top:20px">
+    <div class="card"><span class="stat">10 / 10</span><span>deep textbook questions answered from the page that holds the passage (live check, Class 9 Science)</span></div>
+    <div class="card"><span class="stat">~0.75 s</span><span>median time to first audio on the Gemini talk path</span></div>
+  </div>
+  <div class="foot"><span>Kalvi Thunai</span><span>5 / 10</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Trust and safety</p>
+  <h2>Honest answers, minimal data</h2>
+  <ul>
+    <li><b>Grounded:</b> every science sentence names its source text, and code checks it before it is spoken. Answers from beyond the book are labelled as such.</li>
+    <li><b>Prototype limit:</b> the hosted build runs on Gemini Live only behind an 18+ confirmation. Children would get a child-safe provider with verified parent consent.</li>
+    <li><b>Data:</b> the child's own voice is not stored, personal details are stripped from history, and families are isolated per browser.</li>
+    <li><b>Guards:</b> layered prompts, a leak check on every reply, daily cost caps, and distress words lead to the Tele-MANAS helpline 14416.</li>
+  </ul>
+  <div class="foot"><span>Kalvi Thunai</span><span>6 / 10</span></div>
+</section>
+
+<section class="slide dense">
+  <p class="kicker">Users and market</p>
+  <h2>Who it is for, and how many</h2>
+  <div class="cols">
+    <div class="card"><b>Who</b><span>Tamil Nadu State Board students in Classes 6 to 10 and their families, often on one shared phone, in Tamil or English medium.</span></div>
+    <div class="card"><span class="stat">1.25 crore</span><span>students in 57,935 Tamil Nadu schools (UDISE+ 2024-25, as tabulated by Prof. Arun C. Mehta, Feb 2026)</span></div>
+    <div class="card"><b>Where they study</b><span>Government 45.2%, private aided 24.5%, private unaided 16.1%, municipal and local bodies 14.1% of enrolment (same source, 2024-25).</span></div>
+    <div class="card"><b>Reach</b><span>Gross enrolment 97.6% in Classes 6 to 8 and 95.5% in Classes 9 to 10 (2024-25): almost every child of that age is enrolled, so the need is quality of learning, not access to a seat.</span></div>
+  </div>
+  <p class="note"><b>Classes 6 to 10: roughly 50 lakh students</b> (our estimate: 5 of 12 school grades, about 42% of 1.25 crore, assuming equal cohorts).
+    Why now: voice-first phones and Indian-language speech models make a listening study friend possible.</p>
+  <div class="foot"><span>Kalvi Thunai</span><span>7 / 10</span></div>
+</section>
+
+<section class="slide dense">
+  <p class="kicker">Costs</p>
+  <h2>What a student costs, and the limits</h2>
+  <div class="cols">
+    <div class="card"><b>Measured: Sarvam stack</b><span>About ₹3 to 4 per minute of live talking in our meter (voice ₹3 per 1,000 characters, listening ₹0.49 per minute, language model ₹10 in and ₹25 out per 1M tokens). At 20 minutes a day for 30 days (600 minutes) that is about ₹1,800 to 2,400 per student per month: too high to give away.</span></div>
+    <div class="card"><b>Gemini Live (this prototype)</b><span>Paid tier listed at about $0.005 per minute of audio in and $0.018 per minute out: up to about $14 per student per month at the same 600 minutes (an upper bound). A free tier exists with small daily limits. Source: aistudio.google.com/docs/pricing, 29 Nov 2026.</span></div>
+    <div class="card"><b>Limits and risks</b><span>Free quotas allow only a few text requests a day per model (we ran into them while testing); a paid project is needed for real use. We cap spend per student and per day, rotate models, and show "voice is resting" instead of failing.</span></div>
+    <div class="card"><b>How we bring it down</b><span>Cached answers and recorded fixed lines, answer keys built once offline, the textbook read from local data, daily minute caps per student, and school-level pricing instead of per-minute list prices. Sarvam prices: its pricing page, Nov 2026.</span></div>
+  </div>
+  <div class="foot"><span>Kalvi Thunai</span><span>8 / 10</span></div>
+</section>
+
+<section class="slide">
+  <p class="kicker">Dependencies and risks</p>
+  <h2>What this depends on</h2>
+  <div class="cols">
+    <div class="card"><b>Voice and language providers</b><span>Speech and language models from external providers. Outages fall back to captions and cached lines, and spend is capped per day.</span></div>
+    <div class="card"><b>Textbook content</b><span>Packs are derived from the State Board books for non-commercial education. Full text and PDFs are not redistributed.</span></div>
+    <div class="card"><b>Tamil quality</b><span>Model-drafted Tamil must be proofread by a Tamil teacher before classroom use.</span></div>
+    <div class="card"><b>Coverage</b><span>Science packs for Classes 6 (Term 1), 8 and 9. Maths, Social Science, English and Tamil books for Classes 6 to 10 are being imported; until then they answer from general knowledge.</span></div>
+  </div>
+  <div class="foot"><span>Kalvi Thunai</span><span>9 / 10</span></div>
+</section>
+
+<section class="slide dense">
+  <p class="kicker">Launch plan</p>
+  <h2>Pilot, schools, state</h2>
+  <div class="cols">
+    <div class="card"><b>1. Pilot (about 6 weeks)</b><span>A few families and one classroom with a teacher. Teacher proofreading of the Tamil, a child-safe voice provider and verified parent consent in place, and a before-and-after check of understanding.</span></div>
+    <div class="card"><b>2. Schools (next term)</b><span>A handful of schools through teachers and headmasters, one subject at a time, with parent-teacher meetings and a weekly report for families.</span></div>
+    <div class="card"><b>3. State (next academic year)</b><span>Government and aided schools first, via the education department, with low-bandwidth lessons for shared phones and an offline pack of cached lines.</span></div>
+    <div class="card"><b>Channels and measures</b><span>Teachers and school groups, not ads. We would measure ideas explained, return days and teacher-rated understanding, not time spent.</span></div>
+  </div>
+  <p class="ta" lang="ta" style="margin-top:22px">ஒவ்வொரு மாணவருக்கும் ஒரு கல்வித் துணை.</p>
+  <p class="note">These are plans, not results: nothing here has been piloted yet.</p>
+  <div class="foot"><span>Kalvi Thunai</span><span>10 / 10</span></div>
+</section>
+
+</body>
+</html>

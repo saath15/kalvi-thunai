@@ -1,0 +1,137 @@
+{
+ "id": "c9-23.4",
+ "section_id": "c9-23.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.4",
+ "title_en": "Medicinal Plants",
+ "title_ta": "மருத்துவத் தாவரங்கள்",
+ "page": 276,
+ "pages": [
+  276,
+  277
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.4-i1",
+   "en": "Most medicines are obtained directly or indirectly from plants, and major systems like Ayurveda, Yoga, Unani, Siddha, and Homeopathy use drugs from plants and animals.",
+   "ta": "பெரும்பாலான மருந்துகள் நேரடியாகவோ அல்லது மறைமுகமாகவோ தாவரங்களிலிருந்து பெறப்படுகின்றன, மேலும் ஆயுர்வேதம், யோகா, யுனானி, சித்தா, ஹோமியோபதி போன்ற முக்கிய மருத்துவ முறைகள் தாவரங்கள் மற்றும் விலங்குகளிலிருந்து பெறப்படும் மருந்துகளைப் பயன்படுத்துகின்றன.",
+   "probe_ta": "ஆயுஷ் மருத்துவ முறைகளில் தாவரங்களிலிருந்து கிடைக்கும் மருந்துகள் ஏன் முக்கியம்?",
+   "terms": [
+    "medicinal plants",
+    "secondary metabolites"
+   ],
+   "evidence": "Most medicines are obtained either directly or indirectly from plants.",
+   "chunk_id": "en-c9-23.4-01",
+   "page": 276,
+   "evidence_score": 93.9
+  },
+  {
+   "id": "c9-23.4-i2",
+   "en": "Plants produce primary metabolites for their own living and secondary metabolites for protection, competition, and species interaction.",
+   "ta": "தாவரங்கள் தங்களின் சொந்த வாழ்விற்காக முதன்மை வளர்சிதை மாற்றங்களையும், பாதுகாப்பு மற்றும் இன தொடர்புகளுக்காக இரண்டாம் நிலை வளர்சிதை மாற்றங்களையும் உருவாக்குகின்றன.",
+   "probe_ta": "தாவரங்கள் பாதுகாப்புக்காக என்னென்ன பொருட்களை உருவாக்குகின்றன?",
+   "terms": [
+    "primary metabolites",
+    "secondary metabolites"
+   ],
+   "evidence": "Plants produce primary metabolites for their own living e.g. carbohydrates, amino acids etc., and secondary metabolites for protection, competition and species interaction. e.g. alkaloids, terpenoids, flavonoids etc.",
+   "chunk_id": "en-c9-23.4-01",
+   "page": 276,
+   "evidence_score": 71.9
+  },
+  {
+   "id": "c9-23.4-i3",
+   "en": "Phytochemistry is the study of phytochemicals, which are chemical substances derived from various parts of the plant.",
+   "ta": "பைட்டோகெமிஸ்ட்ரி என்பது தாவரத்தின் பல்வேறு பகுதிகளிலிருந்து பெறப்படும் வேதியியல் பொருட்களைப் பற்றிய ஆய்வாகும்.",
+   "probe_ta": "பைட்டோகெமிஸ்ட்ரி என்றால் என்ன?",
+   "terms": [
+    "Phytochemistry",
+    "phytochemicals"
+   ],
+   "evidence": "Phytochemistry is the study of phytochemicals which are chemical substances derived from various parts of the plant.",
+   "chunk_id": "en-c9-23.4-01",
+   "page": 276,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-23.4-i4",
+   "en": "The CSIR, NBRI, and CIMAP jointly launched India’s first anti-diabetic Ayurvedic drug BGR-34 containing 34 identified active phytoconstituents from herbal resources.",
+   "ta": "CSIR, NBRI மற்றும் CIMAP ஆகியவை இணைந்து இந்தியாவின் முதல் நீரிழிவு எதிர்ப்பு ஆயுர்வேத மருந்தான BGR-34 ஐ அறிமுகப்படுத்தின, இதில் மூலிகை வளங்களிலிருந்து பெறப்பட்ட 34 செயல்படும் பைட்டோகான்ஸ்டிடியூயன்ட்கள் உள்ளன.",
+   "probe_ta": "BGR-34 மருந்து எப்படி வேலை செய்கிறது?",
+   "terms": [
+    "CSIR",
+    "NBRI",
+    "CIMAP",
+    "BGR-34"
+   ],
+   "evidence": "It contains 34 identified active phytoconstituents from herbal resources.",
+   "chunk_id": "en-c9-23.4-04",
+   "page": 277,
+   "evidence_score": 95.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Plants",
+   "ta": "தாவரங்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.4-i1",
+   "ta": "ஆயுஷ் மருத்துவ முறைகளில் தாவரங்களிலிருந்து கிடைக்கும் மருந்துகள் ஏன் முக்கியம்?"
+  },
+  {
+   "idea_id": "c9-23.4-i2",
+   "ta": "தாவரங்கள் பாதுகாப்புக்காக என்னென்ன பொருட்களை உருவாக்குகின்றன?"
+  },
+  {
+   "idea_id": "c9-23.4-i3",
+   "ta": "பைட்டோகெமிஸ்ட்ரி என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c9-23.4-i4",
+   "ta": "BGR-34 மருந்து எப்படி வேலை செய்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.4-01",
+   "en-c9-23.4-02",
+   "en-c9-23.4-03",
+   "en-c9-23.4-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "35bad7872da2f8afa47f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-23.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-23.3",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "id": "c8-11.0",
+ "section_id": "c8-11.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Air",
+ "section_no": "11.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 114,
+ "pages": [
+  114
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-11.0-i1",
+   "en": "Air is a mixture of gases that surrounds our planet earth and is essential for the survival of all the living things.",
+   "ta": "காற்று என்பது பூமியைச் சுற்றியுள்ள வாயுக்களின் கலவையாகும், இது அனைத்து உயிரினங்களின் உயிர்வாழ்விற்கும் அவசியமானது.",
+   "probe_ta": "பூமியைச் சுற்றி இருக்கும் இந்த காற்று கலவையில் என்னென்ன வாயுக்கள் உள்ளன?",
+   "terms": [
+    "mixture",
+    "gases"
+   ],
+   "evidence": "Air is a mixture of gases that surrounds our planet earth.",
+   "chunk_id": "en-c8-11.0-01",
+   "page": 114,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-11.0-i2",
+   "en": "Plants in turn use carbon dioxde for photosynthesis and release oxygen into the atmosphere.",
+   "ta": "தாவரங்கள் கார்பன் டை ஆக்சைடை ஒளிச்சேர்க்கைக்குப் பயன்படுத்தி வளிமண்டலத்தில் ஆக்சிஜனை வெளியிடுகின்றன.",
+   "probe_ta": "தாவரங்கள் கார்பன் டை ஆக்சைடைப் பயன்படுத்தி ஆக்சிஜனை வெளியிடுகின்றன, ஆனால் நாம் வெளியேற்றும் வாயுவை அவை எப்படிப் பயன்படுத்துகின்றன?",
+   "terms": [
+    "photosynthesis"
+   ],
+   "evidence": "Plants in turn use carbon dioxde for photosynthesis and release oxygen into the atmosphere.",
+   "chunk_id": "en-c8-11.0-01",
+   "page": 114,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-11.0-i3",
+   "en": "Industries and vehicles release gases like carbon monoxide and sulphur dioxide into the atmosphere.",
+   "ta": "தொழிற்சாலைகள் மற்றும் வாகனங்கள் கார்பன் மோனாக்சைடு மற்றும் சல்பர் டை ஆக்சைடு போன்ற வாயுக்களை வளிமண்டலத்தில் வெளியிடுகின்றன.",
+   "probe_ta": "தொழிற்சாலைகள் மற்றும் வாகனங்களால் வெளியிடப்படும் வாயுக்களால் என்னென்ன பாதிப்புகள் ஏற்படுகின்றன?",
+   "terms": [
+    "carbon monoxide",
+    "sulphur dioxide"
+   ],
+   "evidence": "Industries and vehicles release gases like carbon monoxide and sulphur dioxide into the atmosphere.",
+   "chunk_id": "en-c8-11.0-01",
+   "page": 114,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "mixture",
+   "ta": "கலவை",
+   "source": "llm"
+  },
+  {
+   "en": "gases",
+   "ta": "வாயுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "photosynthesis",
+   "ta": "ஒளிச்சேர்க்கை",
+   "source": "llm"
+  },
+  {
+   "en": "carbon monoxide",
+   "ta": "கார்பன் மோனாக்சைடு",
+   "source": "llm"
+  },
+  {
+   "en": "sulphur dioxide",
+   "ta": "சல்பர் டை ஆக்சைடு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-11.0-i1",
+   "ta": "பூமியைச் சுற்றி இருக்கும் இந்த காற்று கலவையில் என்னென்ன வாயுக்கள் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-11.0-i2",
+   "ta": "தாவரங்கள் கார்பன் டை ஆக்சைடைப் பயன்படுத்தி ஆக்சிஜனை வெளியிடுகின்றன, ஆனால் நாம் வெளியேற்றும் வாயுவை அவை எப்படிப் பயன்படுத்துகின்றன?"
+  },
+  {
+   "idea_id": "c8-11.0-i3",
+   "ta": "தொழிற்சாலைகள் மற்றும் வாகனங்களால் வெளியிடப்படும் வாயுக்களால் என்னென்ன பாதிப்புகள் ஏற்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-11-q21",
+   "text": "It is said that sleeping beneath the tree during night is not good for health. What is the reason?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 123,
+   "unit_no": 11,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-11.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ee4d5c4dac52f069615d",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

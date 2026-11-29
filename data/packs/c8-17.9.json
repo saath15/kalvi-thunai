@@ -1,0 +1,149 @@
+{
+ "id": "c8-17.9",
+ "section_id": "c8-17.9",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.9",
+ "title_en": "Uses of medicinal plants",
+ "title_ta": "மருத்துவத் தாவரங்களின் பயன்கள்",
+ "page": 200,
+ "pages": [
+  200
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.9-i1",
+   "en": "Some plants and their parts are used as medicines to cure various diseases.",
+   "ta": "சில தாவரங்களும் அவற்றின் பாகங்களும் மருந்துகளாகப் பயன்படுத்தப்பட்டு பல்வேறு நோய்களைக் குணப்படுத்துகின்றன.",
+   "probe_ta": "தாவரங்கள் மருந்தாக எப்படிப் பயன்படுகின்றன?",
+   "terms": [
+    "medicinal plants"
+   ],
+   "evidence": "Some plants along with their parts are used as medicines.",
+   "chunk_id": "en-c8-17.9-01",
+   "page": 200,
+   "evidence_score": 90.6
+  },
+  {
+   "id": "c8-17.9-i2",
+   "en": "The paste from Acalypha indica leaves cures skin burns, and its leaf juice mixed with lemon juice cures ringworm.",
+   "ta": "Acalypha indica இலைகளிலிருந்து கிடைக்கும் பசை சருமத்தில் ஏற்படும் தீக்காயங்களைக் குணப்படுத்துகிறது, மேலும் அதன் இலைச் சாறு எலுமிச்சைச் சாற்றுடன் கலக்கப்பட்டு வளையப்புழுவைக் குணப்படுத்துகிறது.",
+   "probe_ta": "Acalypha indica இலை பசை எதற்குப் பயன்படுகிறது?",
+   "terms": [
+    "Acalypha indica",
+    "ringworm"
+   ],
+   "evidence": "The juice of this plant leaves is mixed with lemon juice to cure ringworm.",
+   "chunk_id": "en-c8-17.9-01",
+   "page": 200,
+   "evidence_score": 75.0
+  },
+  {
+   "id": "c8-17.9-i3",
+   "en": "The unripe fruit of Aegle marmelos treats indigestion, chronic diarrhoea and dysentery.",
+   "ta": "Aegle marmelos மரத்தின் பழுக்காத பழம் அஜீரணம், நாள்பட்ட வயிற்றுப்போக்கு மற்றும் வயிற்றுப்போக்கு ஆகியவற்றைச் சிகிச்சையளிக்கப் பயன்படுகிறது.",
+   "probe_ta": "Aegle marmelos பழம் எந்த நோய்களைச் சிகிச்சையளிக்கிறது?",
+   "terms": [
+    "Aegle marmelos",
+    "indigestion"
+   ],
+   "evidence": "It is used to cure chronic diarrhoea and dysentery.",
+   "chunk_id": "en-c8-17.9-01",
+   "page": 200,
+   "evidence_score": 80.9
+  },
+  {
+   "id": "c8-17.9-i4",
+   "en": "Solanum trilobatum leaves and fruits cure cough and cold, and treat tuberculosis and bronchial asthma.",
+   "ta": "Solanum trilobatum தாவரத்தின் இலைகள் மற்றும் பழங்கள் இருமல் மற்றும் சளியைக் குணப்படுத்துகின்றன, மேலும் இது காசநோய் மற்றும் மூச்சுக்குழாய் ஆஸ்துமா சிகிச்சையிலும் பரவலாகப் பயன்படுத்தப்படுகிறது.",
+   "probe_ta": "Solanum trilobatum இலைகள் எந்த நோய்களைக் குணப்படுத்துகின்றன?",
+   "terms": [
+    "Solanum trilobatum",
+    "bronchial asthma"
+   ],
+   "evidence": "It is widely used in the treatment of tuberculosis and bronchial asthma.",
+   "chunk_id": "en-c8-17.9-01",
+   "page": 200,
+   "evidence_score": 75.0
+  },
+  {
+   "id": "c8-17.9-i5",
+   "en": "Phyllanthus amarus leaves cure piles and skin inflammations, and cure peptic ulcer.",
+   "ta": "Phyllanthus amarus இலைகள் மூல நோய் மற்றும் சரும அழற்சியைக் குணப்படுத்துகின்றன, மேலும் இது பெப்டிக் அல்சரையைக் குணப்படுத்துகிறது.",
+   "probe_ta": "Phyllanthus amarus இலைகள் எதற்குப் பயன்படுகின்றன?",
+   "terms": [
+    "Phyllanthus amarus",
+    "peptic ulcer"
+   ],
+   "evidence": "It cures peptic ulcer.",
+   "chunk_id": "en-c8-17.9-01",
+   "page": 200,
+   "evidence_score": 92.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "medicinal plants",
+   "ta": "மருத்துவத் தாவரங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.9-i1",
+   "ta": "தாவரங்கள் மருந்தாக எப்படிப் பயன்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-17.9-i2",
+   "ta": "Acalypha indica இலை பசை எதற்குப் பயன்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-17.9-i3",
+   "ta": "Aegle marmelos பழம் எந்த நோய்களைச் சிகிச்சையளிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-17.9-i4",
+   "ta": "Solanum trilobatum இலைகள் எந்த நோய்களைக் குணப்படுத்துகின்றன?"
+  },
+  {
+   "idea_id": "c8-17.9-i5",
+   "ta": "Phyllanthus amarus இலைகள் எதற்குப் பயன்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q44",
+   "text": "Write the names of medicinal plants and explain their uses.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-17.9-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7e4ea38501ef84d41999",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

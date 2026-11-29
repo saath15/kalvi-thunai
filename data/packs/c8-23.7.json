@@ -1,0 +1,108 @@
+{
+ "id": "c8-23.7",
+ "section_id": "c8-23.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Libre Office Calc",
+ "section_no": "23.7",
+ "title_en": "Sorting Data",
+ "title_ta": "தரவுகளை வரிசைப்படுத்துதல்",
+ "page": 281,
+ "pages": [
+  281
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-23.7-i1",
+   "en": "Sorting means arranging a given set of data in a particular order, either ascending or descending.",
+   "ta": "கொடுக்கப்பட்ட தரவுகளை ஒரு குறிப்பிட்ட வரிசையில, அதாவது ஏறுவரிசை அல்லது இறங்குவரிசையில அடுக்கி வைக்கிறதுக்கு பேருதான் sorting.",
+   "probe_ta": "ஏறுவரிசைக்கும் இறங்குவரிசைக்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "sorting",
+    "ascending",
+    "descending"
+   ],
+   "evidence": "Arranging a given set of data according to a particular order (ascending or descending) is called sorting.",
+   "chunk_id": "en-c8-23.7-01",
+   "page": 281,
+   "evidence_score": 81.5
+  },
+  {
+   "id": "c8-23.7-i2",
+   "en": "To sort data, you must first select the data you want to sort.",
+   "ta": "தரவுகளை sort பண்றதுக்கு முன்னாடி, எந்த தரவை sort பண்ணணுமோ அதை select பண்ணிக்கணும்.",
+   "probe_ta": "தேவை இல்லாத தரவையும் சேர்த்து select பண்ணிக்கலாமா?",
+   "terms": [
+    "sort"
+   ],
+   "evidence": "Select the data which you want to Sort",
+   "chunk_id": "en-c8-23.7-01",
+   "page": 281,
+   "evidence_score": 90.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "sorting",
+   "ta": "வரிசைப்படுத்துதல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-23.7-i1",
+   "ta": "ஏறுவரிசைக்கும் இறங்குவரிசைக்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c8-23.7-i2",
+   "ta": "தேவை இல்லாத தரவையும் சேர்த்து select பண்ணிக்கலாமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-23.6",
+   "reason": "This section builds on the prior section's discussion of operators and formulas in Libre Office Calc.",
+   "evidence": "Select the data which you want to Sort",
+   "chunk_id": "en-c8-23.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Operators in Libre Office Calc",
+   "class": 8,
+   "term": null,
+   "chapter": 23
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-23-q09",
+   "text": "What is the use of Sorting?",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 281,
+   "unit_no": 23,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-23.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "40e5604831b365834d7c",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

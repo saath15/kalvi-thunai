@@ -1,0 +1,118 @@
+{
+ "id": "c9-15.2",
+ "section_id": "c9-15.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.2",
+ "title_en": "Compounds of Carbon – Classification",
+ "title_ta": "கார்பனின் சேர்மங்கள் - வகைப்பாடு",
+ "page": 173,
+ "pages": [
+  173
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.2-i1",
+   "en": "Berzelius classified carbon compounds based on their source into organic compounds obtained from living organisms and inorganic compounds obtained from non-living matter.",
+   "ta": "பெர்சிலியஸ் கார்பன் சேர்மங்களை அவற்றின் மூலத்தின் அடிப்படையில் வகைப்படுத்தினார், அதாவது உயிருள்ள பொருட்களிலிருந்து கிடைக்கும் கரிம சேர்மங்கள் மற்றும் உயிரற்ற பொருட்களிலிருந்து கிடைக்கும் கனிம சேர்மங்கள் என பிரித்தார்.",
+   "probe_ta": "பெர்சிலியஸ் கார்பன் சேர்மங்களை எப்படி பிரித்தார்?",
+   "terms": [
+    "organic compounds",
+    "inorganic compounds"
+   ],
+   "evidence": "Thus, in the early 19th century, Berzelius classified carbon compounds based on their source as follows: compounds of carbon obtained from living organisms such as plants and animals. e.g.",
+   "chunk_id": "en-c9-15.2-01",
+   "page": 173,
+   "evidence_score": 74.5
+  },
+  {
+   "id": "c9-15.2-i2",
+   "en": "Organic carbon compounds contain carbon connected with other elements like hydrogen, oxygen, nitrogen, sulphur etc., and there are various classes such as hydrocarbons, alcohols, aldehydes and ketones, carboxylic acids, amino acids.",
+   "ta": "கரிம கார்பன் சேர்மங்களில் கார்பன் ஹைட்ரஜன், ஆக்ஸிஜன், நைட்ரஜன், சல்பர் போன்ற பிற தனிமங்களுடன் இணைக்கப்பட்டுள்ளது, மேலும் ஹைட்ரோகார்பன்கள், ஆல்கஹால்கள், ஆல்டிஹைடுகள் மற்றும் கீட்டோன்கள், கார்பாக்சிலிக் அமிலங்கள், அமினோ அமிலங்கள் போன்ற பல்வேறு வகுப்புகள் உள்ளன.",
+   "probe_ta": "கரிம சேர்மங்களில் கார்பனுடன் வேறு என்னென்ன தனிமங்கள் இணைகின்றன?",
+   "terms": [
+    "hydrocarbons",
+    "organic carbon compounds"
+   ],
+   "evidence": "Organic carbon compounds contain carbon connected with other elements like hydrogen, oxygen, nitrogen, sulphur etc.",
+   "chunk_id": "en-c9-15.2-01",
+   "page": 173,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-15.2-i3",
+   "en": "Among inorganic carbon compounds, oxides, carbides, sulphides, cyanides, carbonates and bicarbonates are the major classes.",
+   "ta": "கனிம கார்பன் சேர்மங்களில் ஆக்சைடுகள், கார்பைடுகள், சல்பைடுகள், சயனைடுகள், கார்பனேட்டுகள் மற்றும் பைகார்பனேட்டுகள் ஆகியவை முக்கிய வகுப்புகளாகும்.",
+   "probe_ta": "கனிம கார்பன் சேர்மங்களில் உள்ள முக்கிய வகுப்புகள் யாவை?",
+   "terms": [
+    "inorganic carbon compounds",
+    "carbonates"
+   ],
+   "evidence": "Among them oxides, carbides, sulphides, cyanides, carbonates and bicarbonates are the major classes of inorganic carbon compounds.",
+   "chunk_id": "en-c9-15.2-01",
+   "page": 173,
+   "evidence_score": 86.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "compounds",
+   "ta": "சேர்மம்",
+   "source": "glossary"
+  },
+  {
+   "en": "organic carbon compounds",
+   "ta": "கரிம கார்பன் சேர்மங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "inorganic carbon compounds",
+   "ta": "கனிம கார்பன் சேர்மங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.2-i1",
+   "ta": "பெர்சிலியஸ் கார்பன் சேர்மங்களை எப்படி பிரித்தார்?"
+  },
+  {
+   "idea_id": "c9-15.2-i2",
+   "ta": "கரிம சேர்மங்களில் கார்பனுடன் வேறு என்னென்ன தனிமங்கள் இணைகின்றன?"
+  },
+  {
+   "idea_id": "c9-15.2-i3",
+   "ta": "கனிம கார்பன் சேர்மங்களில் உள்ள முக்கிய வகுப்புகள் யாவை?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.2-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:26+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ad29234b3c07fe45a637",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-15.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

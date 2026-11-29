@@ -1,0 +1,164 @@
+{
+ "id": "c9-17.1",
+ "section_id": "c9-17.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Animal Kingdom",
+ "section_no": "17.1",
+ "title_en": "Classification of",
+ "title_ta": "வகைப்பாடு",
+ "page": 199,
+ "pages": [
+  199,
+  200,
+  201
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-17.1-i1",
+   "en": "The five kingdom classification includes Monera, Protista, Fungi, Plantae, and Animalia, which are formed based on cell structure, mode of nutrition, body organization, and reproduction.",
+   "ta": "ஐந்து உல்க வகைப்பாட்டில் Monera, Protista, Fungi, Plantae மற்றும் Animalia ஆகியவை அடங்கும், இவை செல் அமைப்பு, ஊட்ட முறை, உடல் அமைப்பு மற்றும் இனப்பெருக்கம் ஆகியவற்றின் அடிப்படையில் உருவாகின்றன.",
+   "probe_ta": "இந்த ஐந்து உல்களும் எதன் அடிப்படையில் பிரிக்கப்படுகின்றன?",
+   "terms": [
+    "five kingdom classification",
+    "cell structure"
+   ],
+   "evidence": "These groups are formed based on cell structure, mode of nutrition, body organization and reproduction.",
+   "chunk_id": "en-c9-17.1-01",
+   "page": 199,
+   "evidence_score": 93.9
+  },
+  {
+   "id": "c9-17.1-i2",
+   "en": "Species is the lowest taxonomic category, and genus is a group of closely related species; for example, the large Indian parakeet and the green parrot belong to different species but the same genus Canis.",
+   "ta": "Species என்பது மிகக் குறைந்த வகைப்பாட்டு வகை ஆகும், மேலும் genus என்பது நெருங்கிய தொடர்புடைய சிற்றினங்களின் குழுவாகும்; எடுத்துக்காட்டாக, பெரிய இந்திய கிளி மற்றும் பச்சை கிளி ஆகியவை வெவ்வேறு சிற்றினங்களைச் சேர்ந்தவை, ஆனால் ஒரே க்பரினம் Canis-ஐச் சேர்ந்தவை.",
+   "probe_ta": "species மற்றும் genus-க்கு என்ன வித்தியாசம்?",
+   "terms": [
+    "species",
+    "genus"
+   ],
+   "evidence": "Species: It is the lowest taxonomic category.",
+   "chunk_id": "en-c9-17.1-01",
+   "page": 199,
+   "evidence_score": 94.1
+  },
+  {
+   "id": "c9-17.1-i3",
+   "en": "The hierarchy of classification continues with family, order, class, and phylum, where related orders form a class and related classes constitute a phylum, such as Chordata which has a notochord or backbone.",
+   "ta": "வகைப்பாட்டின் படி family, order, class மற்றும் phylum எனத் தொடர்கிறது, இதில் தொடர்புடைய வரிசைகள் ஒரு class-ஐயும், தொடர்புடைய வகுப்புகள் ஒரு phylum-ஐயும் உருவாக்குகின்றன, எடுத்துக்காட்டாக முதுகு ோண் அல்லது முதுகெலும்பு கொண்ட Chordata.",
+   "probe_ta": "phylum என்றால் என்ன, அதற்கு உதாரணம் என்ன?",
+   "terms": [
+    "phylum",
+    "notochord"
+   ],
+   "evidence": "The classes of different animals like mammals, birds, reptiles, frogs and fishes constitute Phylum Chordata which have a notochord or back bone.",
+   "chunk_id": "en-c9-17.1-02",
+   "page": 199,
+   "evidence_score": 67.7
+  },
+  {
+   "id": "c9-17.1-i4",
+   "en": "Animals can be divided into Invertebrata and Chordata based on the presence or absence of a notochord, where animals without a notochord are invertebrates and those with a notochord or backbone are chordates.",
+   "ta": "விலங்குகளை notochord இருப்பதன் அல்லது இல்லாததன் அடிப்படையில் Invertebrata மற்றும் Chordata எனப் பிரிக்கலாம், notochord இல்லாதவை Invertebrates அல்லது Non-chordates எனவும், notochord அல்லது முதுகெலும்பு உள்ளவை Chordates எனவும் அழைக்கப்படுகின்றன.",
+   "probe_ta": "notochord இல்லாத விலங்குகள் என்னவென்று அழைக்கப்படுகின்றன?",
+   "terms": [
+    "Invertebrata",
+    "Chordata",
+    "notochord"
+   ],
+   "evidence": "Animals which possess notochord or backbone are called as Chordates.",
+   "chunk_id": "en-c9-17.1-04",
+   "page": 201,
+   "evidence_score": 75.4
+  },
+  {
+   "id": "c9-17.1-i5",
+   "en": "Binomial nomenclature is a method introduced by Carolus Linnaeus where organisms are named with two names, the first being the genus (capitalized) and the second being the species name (small letter).",
+   "ta": "Carolus Linnaeus அறிமுகப்படுத்திய binomial nomenclature முறையில் உயிரினங்களுக்கு இரண்டு பெயர்கள் வழங்கப்படுகின்றன, முதலாவது க்பரினம் (பெரிய எழுத்தில்), இரண்டாவது சிற்றினப் பெயர் (சிறிய எழுத்தில்).",
+   "probe_ta": "binomial nomenclature-ல் பெயரின் முதல் எழுத்து எப்படி இருக்கும்?",
+   "terms": [
+    "binomial nomenclature"
+   ],
+   "evidence": "The first name is called genus and the first letter of genus is denoted in capital and the second one is the species name denoted in small letter.",
+   "chunk_id": "en-c9-17.1-04",
+   "page": 201,
+   "evidence_score": 68.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Kingdom",
+   "ta": "உல்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Phylum",
+   "ta": "க்தாகுதி",
+   "source": "glossary"
+  },
+  {
+   "en": "Symmetry",
+   "ta": "சமசசீர",
+   "source": "llm"
+  },
+  {
+   "en": "Coelom",
+   "ta": "உடற்குழி",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-17.1-i1",
+   "ta": "இந்த ஐந்து உல்களும் எதன் அடிப்படையில் பிரிக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-17.1-i2",
+   "ta": "species மற்றும் genus-க்கு என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c9-17.1-i3",
+   "ta": "phylum என்றால் என்ன, அதற்கு உதாரணம் என்ன?"
+  },
+  {
+   "idea_id": "c9-17.1-i4",
+   "ta": "notochord இல்லாத விலங்குகள் என்னவென்று அழைக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-17.1-i5",
+   "ta": "binomial nomenclature-ல் பெயரின் முதல் எழுத்து எப்படி இருக்கும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-17.1-01",
+   "en-c9-17.1-02",
+   "en-c9-17.1-03",
+   "en-c9-17.1-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a28ee89bf6ea2b863012",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-17.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

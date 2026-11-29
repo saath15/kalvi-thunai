@@ -1,0 +1,355 @@
+{
+ "id": "c6-t1-4.1",
+ "section_id": "c6-t1-4.1",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "The World of Plants",
+ "section_no": "4.1",
+ "title_en": "Plant forms and functions",
+ "title_ta": "தாவர வடிவங்களும் செயல்பாடுகளும்",
+ "page": 56,
+ "pages": [
+  56,
+  57,
+  58,
+  59
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-4.1-i1",
+   "en": "A flowering plant consists of two main parts: the root system below the ground and the shoot system above the ground.",
+   "ta": "பூக்கும் செடிக்கு இரண்டு முக்கிய பகுதிகள் உள்ளன: மண்ணுக்கு அடியில் வேர் அமைப்பும், தரைக்கு மேலே தண்டு அமைப்பும் ஆகும்.",
+   "probe_ta": "செடியில தரைக்கு மேலேயும் கீழேயும் என்னென்ன பகுதிகள் இருக்கு?",
+   "terms": [
+    "root system",
+    "shoot system"
+   ],
+   "evidence": "As shown in the picture, a flowering plant consists of two main parts.",
+   "chunk_id": "en-c6-t1-4.1-01",
+   "page": 56,
+   "evidence_score": 77.2
+  },
+  {
+   "id": "c6-t1-4.1-i2",
+   "en": "The root is the underground part of the main axis, lies below the soil surface, has no nodes or internodes, and possesses a root cap and root hairs.",
+   "ta": "வேர் என்பது செடியின் முக்கிய அச்சின் நிலத்தடிப் பகுதியாகும், இது மண் மேற்பரப்புக்கு கீழே உள்ளது; இதில் இலைக் கணுக்களும் இடைக்கணுக்களும் இல்லை, நுனியில் வேர்க் கவசமும் வேர்க் கூந்தலும் உள்ளன.",
+   "probe_ta": "வேர்ல இலைக் கணுக்கள் இருக்குமா?",
+   "terms": [
+    "root",
+    "root cap",
+    "root hairs"
+   ],
+   "evidence": "Root has no nodes and internodes.",
+   "chunk_id": "en-c6-t1-4.1-01",
+   "page": 56,
+   "evidence_score": 78.8
+  },
+  {
+   "id": "c6-t1-4.1-i3",
+   "en": "The root system is classified into taproot system, found in dicotyledonous plants like bean and mango, and fibrous root system, found in monocotyledonous plants like grass and paddy.",
+   "ta": "வேர் அமைப்பு இரண்டு வகையாக பிரிக்கப்படுகிறது: தண்டு வேர் அமைப்பு (dicotyledonous) மற்றும் நார்குடை வேர் அமைப்பு (monocotyledonous).",
+   "probe_ta": "பருத்தி செடிக்கு எந்த வகையான வேர் இருக்கும்?",
+   "terms": [
+    "Taproot system",
+    "Fibrous root system"
+   ],
+   "evidence": "Fibrous root system a.",
+   "chunk_id": "en-c6-t1-4.1-01",
+   "page": 56,
+   "evidence_score": 90.9
+  },
+  {
+   "id": "c6-t1-4.1-i4",
+   "en": "The shoot system is the aerial part above the ground, its main axis is the stem, and it consists of stem, leaves, flowers, and fruits.",
+   "ta": "தண்டு அமைப்பு என்பது தரைக்கு மேலே உள்ள செடியின் பகுதியாகும், அதன் முக்கிய அச்சு தண்டு ஆகும்; இதில் தண்டு, இலைகள், பூக்கள் மற்றும் பழங்கள் உள்ளன.",
+   "probe_ta": "தண்டு அமைப்புல என்னென்ன இருக்கு?",
+   "terms": [
+    "shoot system",
+    "stem"
+   ],
+   "evidence": "The shoot system consists of stem, leaves, flowers and fruits.",
+   "chunk_id": "en-c6-t1-4.1-05",
+   "page": 57,
+   "evidence_score": 85.7
+  },
+  {
+   "id": "c6-t1-4.1-i5",
+   "en": "The stem supports branches, leaves, flowers, and fruits, transports water and minerals from roots to upper parts and prepared food from leaves to other parts, and can store food as in sugarcane.",
+   "ta": "தண்டு கிளைகள், இலைகள், பூக்கள் மற்றும் பழங்களை ஆதரிக்கிறது; வேரிலிருந்து மேல் பகுதிகளுக்கு நீர் மற்றும் தாதுக்களை கடத்துகிறது, இலைகளிலிருந்து தயாரிக்கப்பட்ட உணவை மற்ற பகுதிகளுக்கு கடத்துகிறது, மற்றும் கரும்பு போல உணவை சேமிக்கிறது.",
+   "probe_ta": "தண்டு எப்படி நீரை மேல கொண்டு போகுது?",
+   "terms": [
+    "conduction",
+    "transport"
+   ],
+   "evidence": "Supports the branches, leaves, flowers and fruits.",
+   "chunk_id": "en-c6-t1-4.1-07",
+   "page": 58,
+   "evidence_score": 90.0
+  },
+  {
+   "id": "c6-t1-4.1-i6",
+   "en": "The leaf is a green, flat, expanded structure borne on the stem at the node, with a stalk called petiole, a flat portion called leaf lamina or leaf blade, a main vein called midrib, and tiny pores on the lower side called stomata.",
+   "ta": "இலை என்பது தண்டுவின் இலைக் கணுவில் இருக்கும் பச்சை நிற, தட்டையான, விரிவான அமைப்பாகும்; இதற்கு காம்பு (petiole) உண்டு, தட்டையான பகுதி இலை மடல் (lamina) எனப்படும், நடு நரம்பு நடுநரம்பு (midrib) எனப்படும், கீழ் பக்கத்தில் சிறிய துளைகள் (stomata) உள்ளன.",
+   "probe_ta": "இலைல நடுநரம்பு எங்க இருக்கு?",
+   "terms": [
+    "leaf",
+    "petiole",
+    "lamina",
+    "stomata"
+   ],
+   "evidence": "The leaf is a green, flat expanded structure borne on the stem at the node.",
+   "chunk_id": "en-c6-t1-4.1-07",
+   "page": 58,
+   "evidence_score": 98.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Root system",
+   "ta": "வேர் அமைப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "Shoot system",
+   "ta": "தண்டு அமைப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "Nodes",
+   "ta": "இலைக் கணு",
+   "source": "glossary"
+  },
+  {
+   "en": "Tendril",
+   "ta": "பற்றுக்கம்பி",
+   "source": "glossary"
+  },
+  {
+   "en": "Twiners",
+   "ta": "தழுவுகொடி",
+   "source": "glossary"
+  },
+  {
+   "en": "Thorns",
+   "ta": "முள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Adaptation",
+   "ta": "தகவமைப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Base",
+   "ta": "காரம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Conduction",
+   "ta": "கடத்துதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Absorption",
+   "ta": "உட்கவர்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Photosynthesis",
+   "ta": "ஒளிச்சேர்க்கை",
+   "source": "glossary"
+  },
+  {
+   "en": "Stomata",
+   "ta": "இழலத்துழள",
+   "source": "glossary"
+  },
+  {
+   "en": "Transpiration",
+   "ta": "நீராவிபக்பாககு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-4.1-i1",
+   "ta": "செடியில தரைக்கு மேலேயும் கீழேயும் என்னென்ன பகுதிகள் இருக்கு?"
+  },
+  {
+   "idea_id": "c6-t1-4.1-i2",
+   "ta": "வேர்ல இலைக் கணுக்கள் இருக்குமா?"
+  },
+  {
+   "idea_id": "c6-t1-4.1-i3",
+   "ta": "பருத்தி செடிக்கு எந்த வகையான வேர் இருக்கும்?"
+  },
+  {
+   "idea_id": "c6-t1-4.1-i4",
+   "ta": "தண்டு அமைப்புல என்னென்ன இருக்கு?"
+  },
+  {
+   "idea_id": "c6-t1-4.1-i5",
+   "ta": "தண்டு எப்படி நீரை மேல கொண்டு போகுது?"
+  },
+  {
+   "idea_id": "c6-t1-4.1-i6",
+   "ta": "இலைல நடுநரம்பு எங்க இருக்கு?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-4-q02",
+   "text": "The important function of stomata is ____________.",
+   "part": "Choose the correct answer.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "conduction",
+    "transpiration",
+    "photosynthesis",
+    "absorption"
+   ]
+  },
+  {
+   "id": "c6-t1-4-q03",
+   "text": "Organ of absorption is ____________",
+   "part": "Choose the correct answer.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "root",
+    "stem",
+    "leaf",
+    "flower"
+   ]
+  },
+  {
+   "id": "c6-t1-4-q05",
+   "text": "Photosynthesis",
+   "part": "Choose the correct answer.",
+   "printed_page": 65
+  },
+  {
+   "id": "c6-t1-4-q06",
+   "text": "Respiration",
+   "part": "Choose the correct answer.",
+   "printed_page": 65
+  },
+  {
+   "id": "c6-t1-4-q07",
+   "text": "Transpiration  The surroundings where plants live are called their habitat  The two major habitats are:",
+   "part": "Choose the correct answer.",
+   "printed_page": 65
+  },
+  {
+   "id": "c6-t1-4-q12",
+   "text": "Fixation and absorption are the main functions of ____________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q13",
+   "text": "Primary organs of photosynthesis are ____________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q14",
+   "text": "Taproot system is present in ____________ plants.",
+   "part": "Fill in the blanks.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q16",
+   "text": "All plants have chlorophyll.",
+   "part": "State True or False. If false, correct the statement.",
+   "printed_page": 65
+  },
+  {
+   "id": "c6-t1-4-q17",
+   "text": "Plants have three parts: the root, the stem and leaves.",
+   "part": "State True or False. If false, correct the statement.",
+   "printed_page": 66
+  },
+  {
+   "id": "c6-t1-4-q20",
+   "text": "Green plants need sunlight.",
+   "part": "State True or False. If false, correct the statement.",
+   "printed_page": 66,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q31",
+   "text": "Relate the terms leaves and photosynthesis.",
+   "part": "Answer very briefly.",
+   "printed_page": 66
+  },
+  {
+   "id": "c6-t1-4-q33",
+   "text": "Compare the taproot and fibrous root systems.",
+   "part": "Answer briefly.",
+   "printed_page": 66
+  },
+  {
+   "id": "c6-t1-4-q36",
+   "text": "Make a list of the functions of root and stem.",
+   "part": "Answer in detail.",
+   "printed_page": 66
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-4.1-01",
+   "en-c6-t1-4.1-02",
+   "en-c6-t1-4.1-03",
+   "en-c6-t1-4.1-04",
+   "en-c6-t1-4.1-05",
+   "en-c6-t1-4.1-06",
+   "en-c6-t1-4.1-07",
+   "en-c6-t1-4.1-08",
+   "en-c6-t1-4.1-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0d6e49c2b03fcd0c0f01",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-4.0",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

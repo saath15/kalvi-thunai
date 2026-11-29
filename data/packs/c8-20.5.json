@@ -1,0 +1,173 @@
+{
+ "id": "c8-20.5",
+ "section_id": "c8-20.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.5",
+ "title_en": "Menstrual Cycle",
+ "title_ta": "மாதவிடாய் சுழற்சி",
+ "page": 237,
+ "pages": [
+  237
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.5-i1",
+   "en": "The beginning of the menstrual cycle marks the onset of puberty in human females.",
+   "ta": "மாதவிடாய் சுழற்சியின் தொடக்கம் மனித பெண்களில் பருவமடைதலின் தொடக்கத்தைக் குறிக்கிறது.",
+   "probe_ta": "மாதவிடாய் சுழற்சி தொடக்கம் எதைக் குறிக்கிறது?",
+   "terms": [
+    "menstrual cycle",
+    "puberty"
+   ],
+   "evidence": "The beginning of the menstrual cycle marks the onset of puberty in human females.",
+   "chunk_id": "en-c8-20.5-01",
+   "page": 237,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.5-i2",
+   "en": "Menstruation occurs if an ovum released by the ovary of a woman is not fertilized during ovulation.",
+   "ta": "பெண்ணின் கருப்பையிலிருந்து வெளியேறும் அண்டம் கருத்தரிக்கப்படாவிட்டால் மாதவிடாய் ஏற்படுகிறது.",
+   "probe_ta": "அண்டம் கருத்தரிக்கப்படாவிட்டால் என்ன நடக்கும்?",
+   "terms": [
+    "ovulation",
+    "menstruation"
+   ],
+   "evidence": "Menstruation occurs if an ovum released by the ovary of a woman is not fertilized during ovulation.",
+   "chunk_id": "en-c8-20.5-01",
+   "page": 237,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.5-i3",
+   "en": "If the ovum does not get fertilized even now, then menstruation takes place again.",
+   "ta": "அண்டம் இன்னும் கருத்தரிக்கப்படாவிட்டால், மீண்டும் மாதவிடாய் ஏற்படுகிறது.",
+   "probe_ta": "அண்டம் கருத்தரிக்கப்படாவிட்டால் என்ன நடக்கும்?",
+   "terms": [
+    "ovum",
+    "menstruation"
+   ],
+   "evidence": "If the ovum does not get fertilized even now, then menstruation takes place again.",
+   "chunk_id": "en-c8-20.5-02",
+   "page": 237,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.5-i4",
+   "en": "Menstruation restarts after the birth of the baby.",
+   "ta": "குழந்தை பிறந்த பிறகு மாதவிடாய் மீண்டும் தொடங்குகிறது.",
+   "probe_ta": "குழந்தை பிறந்த பிறகு மாதவிடாய் என்ன ஆகும்?",
+   "terms": [
+    "menstruation"
+   ],
+   "evidence": "Menstruation restarts after the birth of the baby.",
+   "chunk_id": "en-c8-20.5-02",
+   "page": 237,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "menstrual cycle",
+   "ta": "மாதவிடாய் சுழற்சி",
+   "source": "glossary"
+  },
+  {
+   "en": "ovulation",
+   "ta": "அண்டம் விடுபடுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "pregnancy",
+   "ta": "கர்ப்பமடைதல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.5-i1",
+   "ta": "மாதவிடாய் சுழற்சி தொடக்கம் எதைக் குறிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-20.5-i2",
+   "ta": "அண்டம் கருத்தரிக்கப்படாவிட்டால் என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c8-20.5-i3",
+   "ta": "அண்டம் கருத்தரிக்கப்படாவிட்டால் என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c8-20.5-i4",
+   "ta": "குழந்தை பிறந்த பிறகு மாதவிடாய் என்ன ஆகும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-20-q09",
+   "text": "During menstruation, the progesterone level is ___________.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 9,
+   "options": [
+    "decreased",
+    "increased",
+    "ceased",
+    "normal"
+   ]
+  },
+  {
+   "id": "c8-20-q16",
+   "text": "_____________ usually occurs 14 days after ovulation.",
+   "part": "Fill in the blanks.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-20-q36",
+   "text": "Briefly describe the menstrual cycle.",
+   "part": "Answer in detail.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-20.5-01",
+   "en-c8-20.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1f9e310d16eca19c67d7",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-20.4",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

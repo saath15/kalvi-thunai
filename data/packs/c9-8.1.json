@@ -1,0 +1,95 @@
+{
+ "id": "c9-8.1",
+ "section_id": "c9-8.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.1",
+ "title_en": "Production of Sound",
+ "title_ta": "ஒலியின் உற்பத்தி",
+ "page": 91,
+ "pages": [
+  91
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.1-i1",
+   "en": "When a tuning fork is struck on a rubber pad, it starts vibrating, and these vibrations cause nearby molecules to vibrate, thus producing sound.",
+   "ta": "ஒரு டியூனிங் ஃபோர்க்கை ரப்பர் பேடில் அடிக்கும்போது, அது அதிர்வுறத் தொடங்குகிறது, இந்த அதிர்வுகள் அருகிலுள்ள மூலக்கூறுகளை அதிர்வுறச் செய்து ஒலியை உருவாக்குகின்றன.",
+   "probe_ta": "டியூனிங் ஃபோர்க்கை அடிக்கும்போது ஏன் சத்தம் வருது?",
+   "terms": [
+    "tuning fork",
+    "vibrations"
+   ],
+   "evidence": "These vibrations cause the nearby molecules to vibrate.",
+   "chunk_id": "en-c9-8.1-01",
+   "page": 91,
+   "evidence_score": 90.9
+  },
+  {
+   "id": "c9-8.1-i2",
+   "en": "The vibrating particles do not travel all the way from the vibrating object to the ear; instead, they only undergo small to and fro motion.",
+   "ta": "அதிர்வுறும் துகள்கள் அதிர்வுறும் பொருளிலிருந்து காது வரை முழுமையாகப் பயணிப்பதில்லை; அதற்குப் பதிலாக அவை சிறிய முன்னும் பின்னுமான இயக்கத்தை மட்டுமே செய்கின்றன.",
+   "probe_ta": "துகள்கள் காது வரை போகுமா?",
+   "terms": [
+    "vibrations"
+   ],
+   "evidence": "Thus, vibrations produce sound.",
+   "chunk_id": "en-c9-8.1-01",
+   "page": 91,
+   "evidence_score": 64.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "tuning fork",
+   "ta": "டியூனிங் ஃபோர்க்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.1-i1",
+   "ta": "டியூனிங் ஃபோர்க்கை அடிக்கும்போது ஏன் சத்தம் வருது?"
+  },
+  {
+   "idea_id": "c9-8.1-i2",
+   "ta": "துகள்கள் காது வரை போகுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-8.0",
+   "reason": "Builds on the concept that sound is produced by vibrations of substances.",
+   "evidence": "Do you feel vibrations?",
+   "chunk_id": "en-c9-8.1-01",
+   "evidence_score": 65.2,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 8
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:01+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "14b93ad981e9defea5b8",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,1706 @@
+{
+ "c6-t1-1-q01": {
+  "section": "c6-t1-1.1",
+  "question": "The height of a tree can be measured by",
+  "options": [
+   "a) metre scale",
+   "c) plastic ruler",
+   "b) metre rod",
+   "d) measuring tape"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 1,
+  "printed_page": 10,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q02": {
+  "section": "c6-t1-1.1",
+  "question": "Conversion of 7 m into cm gives _____",
+  "options": [
+   "a) 70 cm",
+   "c) 700 cm",
+   "b) 7 cm",
+   "d) 7000 cm"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 1,
+  "printed_page": 10,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q03": {
+  "section": "c6-t1-1.1",
+  "question": "Quantity that can be measured is called ____",
+  "options": [
+   "a) physical quantity",
+   "c) unit",
+   "b) measurement",
+   "d) motion"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 1,
+  "printed_page": 10,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q04": {
+  "section": "c6-t1-1.1",
+  "question": "Choose the correct one",
+  "options": [
+   "a) km > mm > cm > m",
+   "b) km > mm > m > cm",
+   "c) km > m > cm > mm",
+   "d) km > cm > m > mm"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q05": {
+  "section": "c6-t1-1.1",
+  "question": "While measuring the length of an object using a ruler, the position of your eye should be",
+  "options": [
+   "a) left side of the point.",
+   "b) vertically above the point where the measurement is to be taken.",
+   "c) right side of the point",
+   "d) any where according to one’s convenience."
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q06": {
+  "section": "c6-t1-1.1",
+  "question": "SI Unit of length is \b .",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q07": {
+  "section": "c6-t1-1.2",
+  "question": "500 gm = kilogram.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q08": {
+  "section": "c6-t1-1.1",
+  "question": "The distance between Delhi and Chennai can be measured in .",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q09": {
+  "section": "c6-t1-1.1",
+  "question": "1 m = cm.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q10": {
+  "section": "c6-t1-1.1",
+  "question": "5 km = m.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q11": {
+  "section": "c6-t1-1.2",
+  "question": "We can say that mass of an object is 126 kg.",
+  "options": [],
+  "part": "\u0007 State True or False. If false, correct the statement.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q12": {
+  "section": "c6-t1-1.1",
+  "question": "Length of one’s chest can be measured using metre scale.",
+  "options": [],
+  "part": "\u0007 State True or False. If false, correct the statement.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q13": {
+  "section": "c6-t1-1.1",
+  "question": "Ten millimetre makes one centimetre.",
+  "options": [],
+  "part": "\u0007 State True or False. If false, correct the statement.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q14": {
+  "section": "c6-t1-1.1",
+  "question": "A hand span is a reliable measure of length.",
+  "options": [],
+  "part": "\u0007 State True or False. If false, correct the statement.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q15": {
+  "section": "c6-t1-1.1",
+  "question": "The SI system of units is accepted everywhere in the world.",
+  "options": [],
+  "part": "\u0007 State True or False. If false, correct the statement.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q24": {
+  "section": "c6-t1-1.1",
+  "question": "What is the full form of SI system?",
+  "options": [],
+  "part": "Answer in a word or two.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q25": {
+  "section": "c6-t1-1.2",
+  "question": "Name any one instrument used for measuring mass.",
+  "options": [],
+  "part": "Answer in a word or two.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q26": {
+  "section": "c6-t1-1.1",
+  "question": "Find the odd one out. kilogram, millimetre, centimetre, nanometre",
+  "options": [],
+  "part": "Answer in a word or two.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q27": {
+  "section": "c6-t1-1.2",
+  "question": "What is the SI Unit of mass?",
+  "options": [],
+  "part": "Answer in a word or two.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q28": {
+  "section": "c6-t1-1.1",
+  "question": "What are the two parts present in a measurement?",
+  "options": [],
+  "part": "Answer in a word or two.",
+  "unit": 1,
+  "printed_page": 11,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q39": {
+  "section": "c6-t1-1.1",
+  "question": "Define measurement.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 1,
+  "printed_page": 12,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q40": {
+  "section": "c6-t1-1.2",
+  "question": "Define mass.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 1,
+  "printed_page": 12,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q41": {
+  "section": "c6-t1-1.1",
+  "question": "The distance between two places is",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 1,
+  "printed_page": 12,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q42": {
+  "section": "c6-t1-1.1",
+  "question": "65 km. Convert it into metre and cm.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 1,
+  "printed_page": 12,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q43": {
+  "section": "c6-t1-1.1",
+  "question": "What are the rules to be followed to make accurate measurement with scale?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 1,
+  "printed_page": 12,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q44": {
+  "section": "c6-t1-1.1",
+  "question": "The distance between your school and your house is 2250 m. Express this distance in kilometre.",
+  "options": [],
+  "part": "Solve the following.",
+  "unit": 1,
+  "printed_page": 12,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q45": {
+  "section": "c6-t1-1.1",
+  "question": "While measuring the length of a sharpened pencil, reading of the scale at one end is 2.0 cm and at the other end is 12.1 cm. What is the length of the pencil?",
+  "options": [],
+  "part": "Solve the following.",
+  "unit": 1,
+  "printed_page": 12,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q46": {
+  "section": "c6-t1-1.1",
+  "question": "Explain two methods that you can use to measure the length of a curved line.",
+  "options": [],
+  "part": "Answer in detail.",
+  "unit": 1,
+  "printed_page": 12,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-1-q47": {
+  "section": "c6-t1-1.1",
+  "question": "Fill in the following chart. Basic Unit Property Definition Length Mass Volume Time Instrument used for measuring AREA & PERIMETER",
+  "options": [],
+  "part": "Answer in detail.",
+  "unit": 1,
+  "printed_page": 13,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q01": {
+  "section": "c6-t1-2.2",
+  "question": "Unit of speed is",
+  "options": [
+   "a. m b. s c. kg d. m/s"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q02": {
+  "section": "c6-t1-2.2",
+  "question": "Which among the following is an oscillatory motion?",
+  "options": [
+   "a. Rotation of the earth about its axis.",
+   "b. Revolution of the moon about the earth.",
+   "c. To and fro movement of a vibrating string.",
+   "d. All of these."
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q03": {
+  "section": "c6-t1-2.2",
+  "question": "The correct relation among the following is",
+  "options": [
+   "a. Speed = Distance × Time",
+   "b. Speed = Distance / Time",
+   "c. Speed = Time / Distance",
+   "d. Speed = 1 / (Distance × Time)"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q04": {
+  "section": "c6-t1-2.2",
+  "question": "Gita travels with her father in a bike to her uncle’s house which is 40 km away from her home. She takes 40 minutes to reach there. Statement 1 : She travels at a speed of 1 km / minute. Statement 2 : She travels at a speed of 1 km/hour.",
+  "options": [
+   "a. Statement 1 alone is correct.",
+   "b. Statement 2 alone is correct.",
+   "c. Both statements are correct.",
+   "d. Neither statement 1 nor statement 2 is correct."
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q05": {
+  "section": "c6-t1-2.2",
+  "question": "A bike moving on a straight road is an example for motion.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q06": {
+  "section": "c6-t1-2.1",
+  "question": "Gravitational force is a force.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q07": {
+  "section": "c6-t1-2.2",
+  "question": "Motion of a potter’s wheel is an example for motion.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q08": {
+  "section": "c6-t1-2.2",
+  "question": "When an object covers equal distances in equal interval of time, it is said to be in motion.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q09": {
+  "section": "c6-t1-2.2",
+  "question": "\u0007To and fro motion is called oscillatory motion.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q10": {
+  "section": "c6-t1-2.2",
+  "question": "\u0007Vibratory motion and rotatory motion are periodic motions.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q11": {
+  "section": "c6-t1-2.2",
+  "question": "Vehicles moving with varying speeds are said to be in uniform motion.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q12": {
+  "section": "c6-t1-2.3",
+  "question": "Robots will replace human in future.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 2,
+  "printed_page": 31,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q17": {
+  "section": "c6-t1-2.1",
+  "question": "The force which acts on an object without physical contact.",
+  "options": [],
+  "part": "\u0007Answer in a word or two.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q18": {
+  "section": "c6-t1-2.1",
+  "question": "A change in the position of an object with time.",
+  "options": [],
+  "part": "\u0007Answer in a word or two.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q19": {
+  "section": "c6-t1-2.2",
+  "question": "The motion which repeats itself after a fixed interval of time.",
+  "options": [],
+  "part": "\u0007Answer in a word or two.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q20": {
+  "section": "c6-t1-2.2",
+  "question": "The motion of an object which covers equal distances in equal intervals of time.",
+  "options": [],
+  "part": "\u0007Answer in a word or two.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q21": {
+  "section": "c6-t1-2.3",
+  "question": "A machine capable of carrying out a complex series of actions automatically.",
+  "options": [],
+  "part": "\u0007Answer in a word or two.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q22": {
+  "section": "c6-t1-2.1",
+  "question": "Define force.",
+  "options": [],
+  "part": "\u0007Answer briefly.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q23": {
+  "section": "c6-t1-2.2",
+  "question": "Name different types of motion based on the path.",
+  "options": [],
+  "part": "\u0007Answer briefly.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q24": {
+  "section": "c6-t1-2.1",
+  "question": "If you are sitting in a moving car, will you be at rest or motion with respect your friend sitting next to you?",
+  "options": [],
+  "part": "\u0007Answer briefly.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q25": {
+  "section": "c6-t1-2.2",
+  "question": "Rotation of the earth is a periodic motion. Justify.",
+  "options": [],
+  "part": "\u0007Answer briefly.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q26": {
+  "section": "c6-t1-2.2",
+  "question": "Differentiate between rotational and curvilinear motion",
+  "options": [],
+  "part": "\u0007Answer briefly.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q27": {
+  "section": "c6-t1-2.2",
+  "question": "What is motion? Classify different types of motion with examples.",
+  "options": [],
+  "part": "Answer in detail.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-2-q28": {
+  "section": "c6-t1-2.2",
+  "question": "A vehicle covers a distance of 400km in 5 hour. Calculate its speed.",
+  "options": [],
+  "part": "Problems.",
+  "unit": 2,
+  "printed_page": 32,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q08": {
+  "section": "c6-t1-3.0",
+  "question": "Matter is made up of",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 3,
+  "printed_page": 50,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q09": {
+  "section": "c6-t1-3.2",
+  "question": "\u0007In solids, the space between the particles is less than in .",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 3,
+  "printed_page": 50,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q10": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007Grains can be separated from their stalks by",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q11": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007Chillies are removed from ‘Upma’ by method.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q12": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007The method employed to separate clay particles from water is",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q13": {
+  "section": "c6-t1-3.5",
+  "question": "\u0007Water obtained from tube wells is usually water.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q14": {
+  "section": "c6-t1-3.6",
+  "question": "Which among the following will get attracted to by magnet? (safety pins, pencil and rubber band)",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q15": {
+  "section": "c6-t1-3.4",
+  "question": "Air is not compressible.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q16": {
+  "section": "c6-t1-3.2",
+  "question": "Liquids have no fixed volume but have fixed shape.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q17": {
+  "section": "c6-t1-3.2",
+  "question": "Particles in solids are free to move.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q18": {
+  "section": "c6-t1-3.6",
+  "question": "When pulses are washed with water before cooking, water is separated from them by filtration.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q19": {
+  "section": "c6-t1-3.6",
+  "question": "Strainer is a kind of sieve which is used to separate a liquid from solid.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q20": {
+  "section": "c6-t1-3.6",
+  "question": "Grain and husk can be separated by winnowing. b)",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q21": {
+  "section": "c6-t1-3.5",
+  "question": "Air is a pure substance.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q22": {
+  "section": "c6-t1-3.6",
+  "question": "Butter from curd is separated by sedimentation.",
+  "options": [],
+  "part": "\u0007State True or False. If false, correct the statement.",
+  "unit": 3,
+  "printed_page": 51,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q29": {
+  "section": "c6-t1-3.0",
+  "question": "Define the term matter.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q30": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007How can husk or fine dust particles be separated from rice before cooking?",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q31": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007Why do we separate mixtures?",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q32": {
+  "section": "c6-t1-3.5",
+  "question": "\u0007Give an example for mixture and justify your answer with reason.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q33": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007Define - Sedimentation.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q34": {
+  "section": "c6-t1-3.5",
+  "question": "\u0007Give the main difference between a pure substance and an impure substance.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q35": {
+  "section": "c6-t1-3.2",
+  "question": "A rubber ball changes its shape on pressing. Can it be called a solid?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q36": {
+  "section": "c6-t1-3.2",
+  "question": "\u0007Why do gases not have fixed shape?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q37": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007What method will you employ to separate cheese (paneer) from milk? Explain.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q38": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007Look at the picture given below and explain the method of separation illustrated.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q39": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007How can you separate a large quantity of tiny bits of paper mixed with pulses / dal?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q40": {
+  "section": "c6-t1-3.7",
+  "question": "\u0007What is meant by food adulteration?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q41": {
+  "section": "c6-t1-3.6",
+  "question": "Mr. Raghu returns home on a hot summer day and wants to have buttermilk. Mrs. Raghu has only curd. What can she do to get buttermilk? Explain",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q42": {
+  "section": "c6-t1-3.2",
+  "question": "Distinguish the properties of solid, liquid and gas. Draw a suitable diagram.",
+  "options": [],
+  "part": "Higher Order Thinking Questions.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q43": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007Using suitable apparatus from your laboratory separate the mixture of chalk powder, mustard oil, water and coins. Draw a flow chart to show the separation process.",
+  "options": [],
+  "part": "Higher Order Thinking Questions.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q44": {
+  "section": "c6-t1-3.2",
+  "question": "Justify your answer. Figure 1 Figure 2 Figure 3 Arrangement of particles in three different phases of matter is shown above.",
+  "options": [
+   "a) Which state is represented by Fig. 1?",
+   "b) In which state will the inter particle attraction be maximum?",
+   "c) Which one of them cannot be contained in an open vessel?",
+   "d) Which one can take the shape of its container?"
+  ],
+  "part": "Higher Order Thinking Questions.",
+  "unit": 3,
+  "printed_page": 52,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q45": {
+  "section": "c6-t1-3.6",
+  "question": "\u0007Malar’s mother was preparing to cook dinner. She accidentally mixed ground nuts with urad-dhal. Suggest a suitable method to separate the two substances so that Malar can have ground nuts to eat.",
+  "options": [],
+  "part": "Higher Order Thinking Questions.",
+  "unit": 3,
+  "printed_page": 53,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-3-q46": {
+  "section": "c6-t1-3.5",
+  "question": "\u0007In a glass containing some water, tamarind juice and sugar is added and stirred well. Is this a mixture? Can you tell why? Will this solution be sweet or sour or both sweet and sour?",
+  "options": [],
+  "part": "Higher Order Thinking Questions.",
+  "unit": 3,
+  "printed_page": 53,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q01": {
+  "section": "c6-t1-4.2",
+  "question": "Pond is an example of ____________ ecosystem.",
+  "options": [
+   "a) marine",
+   "b) freshwater",
+   "c) deserts",
+   "d) mountain"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q02": {
+  "section": "c6-t1-4.1",
+  "question": "The important function of stomata is ____________.",
+  "options": [
+   "a) conduction",
+   "b) transpiration",
+   "c) photosynthesis",
+   "d) absorption"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q03": {
+  "section": "c6-t1-4.1",
+  "question": "Organ of absorption is ____________",
+  "options": [
+   "a) root",
+   "b) stem",
+   "c) leaf",
+   "d) flower"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q04": {
+  "section": "c6-t1-4.2",
+  "question": "The habitat of water hyacinth is",
+  "options": [
+   "a) aquatic",
+   "b) terrestrial",
+   "c) desert",
+   "d) mountain  Leaves perform three major functions such as"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q05": {
+  "section": "c6-t1-4.1",
+  "question": "Photosynthesis",
+  "options": [],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q06": {
+  "section": "c6-t1-4.1",
+  "question": "Respiration",
+  "options": [],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q07": {
+  "section": "c6-t1-4.1",
+  "question": "Transpiration  The surroundings where plants live are called their habitat  The two major habitats are:",
+  "options": [],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q08": {
+  "section": "c6-t1-4.2",
+  "question": "Aquatic habitat",
+  "options": [],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q09": {
+  "section": "c6-t1-4.2",
+  "question": "Terrestrial habitat  Adaptations are special features in plants which help them to survive in their habitat.  Tendril is a climbing organ of some weak stemmed plants.  Twiners have weak stem and they can not stand straight on their own.",
+  "options": [],
+  "part": "Choose the correct answer.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q10": {
+  "section": "c6-t1-4.2",
+  "question": "Earth's surface is covered by ____________ % of water.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q11": {
+  "section": "c6-t1-4.2",
+  "question": "The driest places on the Earth are ____________.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q12": {
+  "section": "c6-t1-4.1",
+  "question": "Fixation and absorption are the main functions of ____________.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q13": {
+  "section": "c6-t1-4.1",
+  "question": "Primary organs of photosynthesis are ____________.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q14": {
+  "section": "c6-t1-4.1",
+  "question": "Taproot system is present in ____________ plants.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q15": {
+  "section": "c6-t1-4.2",
+  "question": "Plants can live without water.",
+  "options": [],
+  "part": "State True or False. If false, correct the statement.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q16": {
+  "section": "c6-t1-4.1",
+  "question": "All plants have chlorophyll.",
+  "options": [],
+  "part": "State True or False. If false, correct the statement.",
+  "unit": 4,
+  "printed_page": 65,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q17": {
+  "section": "c6-t1-4.1",
+  "question": "Plants have three parts: the root, the stem and leaves.",
+  "options": [],
+  "part": "State True or False. If false, correct the statement.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q18": {
+  "section": "c6-t1-4.2",
+  "question": "Mountain is an example for freshwater habitat.",
+  "options": [],
+  "part": "State True or False. If false, correct the statement.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q19": {
+  "section": "c6-t1-4.3",
+  "question": "Root is modified into spines.",
+  "options": [],
+  "part": "State True or False. If false, correct the statement.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q20": {
+  "section": "c6-t1-4.1",
+  "question": "Green plants need sunlight.",
+  "options": [],
+  "part": "State True or False. If false, correct the statement.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q28": {
+  "section": "c6-t1-4.2",
+  "question": "Classify the plants on the basis of their habitats.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q29": {
+  "section": "c6-t1-4.2",
+  "question": "Mention few desert plants.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q30": {
+  "section": "c6-t1-4.2",
+  "question": "Define the term habitat.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q31": {
+  "section": "c6-t1-4.1",
+  "question": "Relate the terms leaves and photosynthesis.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q32": {
+  "section": "c6-t1-4.3",
+  "question": "Why do we call jasmine plant, a twiner?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q33": {
+  "section": "c6-t1-4.1",
+  "question": "Compare the taproot and fibrous root systems.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q34": {
+  "section": "c6-t1-4.2",
+  "question": "Distinguish between terrestrial and aquatic habitats.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q35": {
+  "section": null,
+  "question": "List out the plants present in your school garden.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q36": {
+  "section": "c6-t1-4.1",
+  "question": "Make a list of the functions of root and stem.",
+  "options": [],
+  "part": "Answer in detail.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-4-q37": {
+  "section": "c6-t1-4.2",
+  "question": "Complete the map by filling the blanks. Habitat Terrestrial Grass land",
+  "options": [],
+  "part": "Answer in detail.",
+  "unit": 4,
+  "printed_page": 66,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q10": {
+  "section": "c6-t1-5.1",
+  "question": "Water bodies, deserts, mountains are called .",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 5,
+  "printed_page": 77,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q11": {
+  "section": "c6-t1-5.2",
+  "question": "Based on the number of cells present animals are classified into and",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 5,
+  "printed_page": 77,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q12": {
+  "section": "c6-t1-5.3",
+  "question": "Tail of a bird acts as a rudder which helps to",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q13": {
+  "section": "c6-t1-5.2",
+  "question": "Amoeba moves with the help of",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q14": {
+  "section": "c6-t1-5.1",
+  "question": "Habitat is a living or dwelling place of an organism.",
+  "options": [],
+  "part": "\u0007State True or False. If false, write the correct statement.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q15": {
+  "section": "c6-t1-5.1",
+  "question": "The geographical features and environmental conditions on earth remain same from one place to other.",
+  "options": [],
+  "part": "\u0007State True or False. If false, write the correct statement.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q16": {
+  "section": "c6-t1-5.2",
+  "question": "Amoeba is a unicellular organism and it moves with pseudopodia.",
+  "options": [],
+  "part": "\u0007State True or False. If false, write the correct statement.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q17": {
+  "section": "c6-t1-5.3",
+  "question": "Birds can see only one object at a time.",
+  "options": [],
+  "part": "\u0007State True or False. If false, write the correct statement.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q18": {
+  "section": "c6-t1-5.2",
+  "question": "Paramecium is a multicelluar organism.",
+  "options": [],
+  "part": "\u0007State True or False. If false, write the correct statement.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q24": {
+  "section": "c6-t1-5.3",
+  "question": "How do birds catch their prey?",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q25": {
+  "section": "c6-t1-5.3",
+  "question": "Where can we see camels in India?",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q26": {
+  "section": "c6-t1-5.2",
+  "question": "Name the locomotory organ of Amoeba.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q27": {
+  "section": "c6-t1-5.3",
+  "question": "What are the body parts of a snake?",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q28": {
+  "section": "c6-t1-5.3",
+  "question": "Which structure helps the bird to change its direction while flying in air?",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q29": {
+  "section": "c6-t1-5.2",
+  "question": "Differentiate between unicellular and multicellular organisms.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q30": {
+  "section": "c6-t1-5.3",
+  "question": "Write the adaptive features of polar bear and penguin.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q31": {
+  "section": "c6-t1-5.3",
+  "question": "Mention the features that help a bird to fly is the air?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q32": {
+  "section": "c6-t1-5.3",
+  "question": "What are the adaptations seen in different types of vertebrates?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-5-q33": {
+  "section": "c6-t1-5.3",
+  "question": "Describe the various features which help camel dwell well in the desert.",
+  "options": [],
+  "part": "Answer in detail.",
+  "unit": 5,
+  "printed_page": 78,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q01": {
+  "section": "c6-t1-6.1",
+  "question": "Our body needs ______ for muscle building.",
+  "options": [
+   "a) carbohydrate",
+   "b) fat",
+   "c) protein",
+   "d) water"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 6,
+  "printed_page": 93,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q02": {
+  "section": "c6-t1-6.1",
+  "question": "Scurvy is caused due to the deficiency of________.",
+  "options": [
+   "a) Vitamin A",
+   "b) Vitamin B",
+   "d) Vitamin D",
+   "c) Vitamin C"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 6,
+  "printed_page": 93,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q03": {
+  "section": "c6-t1-6.1",
+  "question": "Calcium is an example for",
+  "options": [
+   "a) carbohydrate",
+   "b) fat",
+   "c) protein",
+   "d) minerals"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 6,
+  "printed_page": 93,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q04": {
+  "section": "c6-t1-6.3",
+  "question": "Bacteria are very small _______ microorganism.",
+  "options": [
+   "a) prokaryotic",
+   "b) eukaryotic",
+   "c) protozoa",
+   "d) acellular"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 6,
+  "printed_page": 93,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q05": {
+  "section": "c6-t1-6.1",
+  "question": "We should include fruits and vegetables in our diet, because_______.",
+  "options": [
+   "a) they are the best source of carbohydrates",
+   "b) they are the best source of proteins",
+   "c) they are rich in minerals and Vitamins",
+   "d) they have high water content"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q06": {
+  "section": "c6-t1-6.1",
+  "question": "There are three main nutrients present in food.",
+  "options": [],
+  "part": "State True or False. If false, write the correct statement.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q07": {
+  "section": "c6-t1-6.1",
+  "question": "Fats are stored as energy by our body.",
+  "options": [],
+  "part": "State True or False. If false, write the correct statement.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q08": {
+  "section": "c6-t1-6.3",
+  "question": "All bacteria have flagella.",
+  "options": [],
+  "part": "State True or False. If false, write the correct statement.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q09": {
+  "section": "c6-t1-6.1",
+  "question": "Iron helps in the formation of haemoglobin.",
+  "options": [],
+  "part": "State True or False. If false, write the correct statement.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q10": {
+  "section": "c6-t1-6.3",
+  "question": "Virus can grow and multiply outside host.",
+  "options": [],
+  "part": "State True or False. If false, write the correct statement.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q11": {
+  "section": "c6-t1-6.2",
+  "question": "Malnutrition leads to _________.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q12": {
+  "section": "c6-t1-6.2",
+  "question": "Iodine deficiency leads to ______ in adults.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q13": {
+  "section": "c6-t1-6.1",
+  "question": "Vitamin D deficiency causes _______.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q14": {
+  "section": "c6-t1-6.3",
+  "question": "Typhoid is transmitted due to contamination of _____ and water.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q15": {
+  "section": "c6-t1-6.3",
+  "question": "Influenza is a ___________ disease.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q25": {
+  "section": "c6-t1-6.1",
+  "question": "Write two examples for each of the following.",
+  "options": [
+   "a) Food items rich in fat.",
+   "b) Vitamin deficiency diseases."
+  ],
+  "part": "Answer very briefly.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q26": {
+  "section": "c6-t1-6.1",
+  "question": "Differentiate between carbohydrate and protein.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q27": {
+  "section": "c6-t1-6.2",
+  "question": "Define balanced diet.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q28": {
+  "section": "c6-t1-6.1",
+  "question": "Why should fruits and vegetables not be washed after cutting?",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q29": {
+  "section": "c6-t1-6.3",
+  "question": "Mention any two viral diseases.",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q30": {
+  "section": "c6-t1-6.3",
+  "question": "What are the main features of a microorganism?",
+  "options": [],
+  "part": "Answer very briefly.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-6-q31": {
+  "section": "c6-t1-6.1",
+  "question": "Tabulate the vitamins and their corresponding deficiency diseases.",
+  "options": [],
+  "part": "Answer in details.",
+  "unit": 6,
+  "printed_page": 94,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q01": {
+  "section": "c6-t1-7.0",
+  "question": "Who is the father of computer?",
+  "options": [
+   "a. Martin Luther King",
+   "b. Graham Bell",
+   "c. Charlie Chaplin",
+   "d. Charles Babbage"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q02": {
+  "section": "c6-t1-7.0",
+  "question": "Which of the following is another form of computer?",
+  "options": [
+   "a. Blackboard",
+   "b. Mobile",
+   "c. Radio",
+   "d. Book"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q03": {
+  "section": "c6-t1-7.0",
+  "question": "When was the first computer introduced?",
+  "options": [
+   "a. 1980",
+   "b. 1947",
+   "c. 1946",
+   "d. 1985"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q04": {
+  "section": "c6-t1-7.0",
+  "question": "Who is the computer’s first programmer?",
+  "options": [
+   "a. Lady Wellington",
+   "b. Augusta ado Lovelace",
+   "c. Mary Curie",
+   "d. Mary Comb"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q05": {
+  "section": "c6-t1-7.0",
+  "question": "Pick out the odd one.",
+  "options": [
+   "a. Calculator",
+   "b. Abacus",
+   "c. Flash card",
+   "d. Laptop"
+  ],
+  "part": "Choose the correct answer.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q06": {
+  "section": "c6-t1-7.0",
+  "question": "Data is information.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q07": {
+  "section": "c6-t1-7.0",
+  "question": "World’s first general purpose computer is",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q08": {
+  "section": "c6-t1-7.0",
+  "question": "Information is data.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q09": {
+  "section": "c6-t1-7.0",
+  "question": "Fifth generation computer has intelligence",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q10": {
+  "section": "c6-t1-7.0",
+  "question": "is the device that uses Index number.",
+  "options": [],
+  "part": "Fill in the blanks.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q11": {
+  "section": "c6-t1-7.0",
+  "question": "Computer is an electronic device.",
+  "options": [],
+  "part": "State True or False.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q12": {
+  "section": "c6-t1-7.0",
+  "question": "Sir Isaac Newton invented computer.",
+  "options": [],
+  "part": "State True or False.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q13": {
+  "section": "c6-t1-7.0",
+  "question": "Computer can do calculations fast.",
+  "options": [],
+  "part": "State True or False.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q14": {
+  "section": "c6-t1-7.0",
+  "question": "What is a computer?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q15": {
+  "section": "c6-t1-7.0",
+  "question": "Who are the pioneers / forerunners of computer?",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q16": {
+  "section": "c6-t1-7.0",
+  "question": "Write a short note on Data.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q17": {
+  "section": "c6-t1-7.0",
+  "question": "Name any four input devices.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q18": {
+  "section": "c6-t1-7.0",
+  "question": "Differentiate hardware and software.",
+  "options": [],
+  "part": "Answer briefly.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ },
+ "c6-t1-7-q19": {
+  "section": "c6-t1-7.0",
+  "question": "Explain in detail above the applications of computer.",
+  "options": [],
+  "part": "Answer in detail.",
+  "unit": 7,
+  "printed_page": 100,
+  "labelled_by": "gemini-3.5-flash"
+ }
+}

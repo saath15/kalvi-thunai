@@ -1,0 +1,120 @@
+{
+ "id": "c9-14.2",
+ "section_id": "c9-14.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids, Bases and Salts",
+ "section_no": "14.2",
+ "title_en": "Bases",
+ "title_ta": "காரங்கள்",
+ "page": 165,
+ "pages": [
+  165,
+  166
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-14.2-i1",
+   "en": "According to Arrhenius theory, bases are substances that ionise in water to form hydroxyl ions (OH–).",
+   "ta": "அர்ஹெனியஸ் கோட்பாட்டின்படி, நீர்க் கரைசலில் ஹைட்ராக்சில் அயனிகளை (OH–) உருவாக்கும் பொருட்கள் காரங்கள் ஆகும்.",
+   "probe_ta": "தண்ணீரில் கரையும்போது காரங்கள் என்ன அயனிகளை உருவாக்குகின்றன?",
+   "terms": [
+    "bases",
+    "hydroxyl ions"
+   ],
+   "evidence": "According to Arrhenius theory, bases are substances that ionise in water to form hydroxyl ions (OH–).",
+   "chunk_id": "en-c9-14.2-01",
+   "page": 165,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-14.2-i2",
+   "en": "Bases that are soluble in water are called alkalis, and all alkalis are bases but not all bases are alkalis.",
+   "ta": "தண்ணீரில் கரையக்கூடிய காரங்கள் ஆல்கலிகள் எனப்படும், எல்லா ஆல்கலிகளும் காரங்கள் தான் ஆனால் எல்லா காரங்களும் ஆல்கலிகள் அல்ல.",
+   "probe_ta": "தண்ணீரில் கரையும் எல்லா காரங்களையும் ஆல்கலிகள் என்று சொல்லலாமா?",
+   "terms": [
+    "alkalis",
+    "bases"
+   ],
+   "evidence": "All alkalis are bases but not all bases are alkalis.",
+   "chunk_id": "en-c9-14.2-01",
+   "page": 165,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-14.2-i3",
+   "en": "Bases are classified based on acidity, which means the number of replaceable hydroxyl groups present in one molecule of a base, into monoacidic, diacidic, and triacidic bases.",
+   "ta": "ஒரு கார மூலக்கூறில் உள்ள மாற்று ஹைட்ராக்சில் தொகுதிகளின் எண்ணிக்கையைக் குறிக்கும் அமிலத்தன்மையின் அடிப்படையில், காரங்கள் மோனோஅசிடிக், டைஅசிடிக், ட்ரைஅசிடிக் என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "ஒரு காரத்தில் எத்தனை ஹைட்ராக்சில் தொகுதிகளை மாற்ற முடியும் என்பதை வைத்து எப்படிப் பிரிக்கிறார்கள்?",
+   "terms": [
+    "acidity",
+    "monoacidic base",
+    "diacidic base",
+    "triacidic base"
+   ],
+   "evidence": "Example: NH4OH, Ca(OH)2 The term acidity is used for base, which means the number of replaceable hydroxyl groups present in one molecule of a base. a) They have bitter taste.",
+   "chunk_id": "en-c9-14.2-03",
+   "page": 166,
+   "evidence_score": 71.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "bases",
+   "ta": "காரங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "alkalis",
+   "ta": "எரி்காரங்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-14.2-i1",
+   "ta": "தண்ணீரில் கரையும்போது காரங்கள் என்ன அயனிகளை உருவாக்குகின்றன?"
+  },
+  {
+   "idea_id": "c9-14.2-i2",
+   "ta": "தண்ணீரில் கரையும் எல்லா காரங்களையும் ஆல்கலிகள் என்று சொல்லலாமா?"
+  },
+  {
+   "idea_id": "c9-14.2-i3",
+   "ta": "ஒரு காரத்தில் எத்தனை ஹைட்ராக்சில் தொகுதிகளை மாற்ற முடியும் என்பதை வைத்து எப்படிப் பிரிக்கிறார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-14.2-01",
+   "en-c9-14.2-02",
+   "en-c9-14.2-03",
+   "en-c9-14.2-04",
+   "en-c9-14.2-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d9390b09dd6fa4447d3f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-14.0",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

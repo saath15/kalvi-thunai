@@ -1,0 +1,138 @@
+{
+ "id": "c8-12.5",
+ "section_id": "c8-12.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.5",
+ "title_en": "Ions",
+ "title_ta": "அயனிகள்",
+ "page": 130,
+ "pages": [
+  130,
+  131
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.5-i1",
+   "en": "During chemical reactions, atoms gain or lose electrons to attain a stable electronic configuration, and atoms that carry positive or negative charges due to this are called ions.",
+   "ta": "வேதிவினைகளின் போது, அணுக்கள் நிலையான எலக்ட்ரானிக் அமைப்பைப் பெற எலக்ட்ரான்களைப் பெறுகின்றன அல்லது இழக்கின்றன, மேலும் நேர்மின்சுமை அல்லது எதிர்மின்சுமை கொண்ட இந்த அணுக்கள் அயனிகள் எனப்படும்.",
+   "probe_ta": "அயனிகள் எப்படி உருவாகின்றன?",
+   "terms": [
+    "ions"
+   ],
+   "evidence": "These atoms which carry positive or negative charges are called ions.",
+   "chunk_id": "en-c8-12.5-01",
+   "page": 130,
+   "evidence_score": 81.8
+  },
+  {
+   "id": "c8-12.5-i2",
+   "en": "Atoms that lose one or more electrons are called cations or positive radicals, while atoms that gain one or more electrons are called anions or negative radicals.",
+   "ta": "ஒன்று அல்லது அதற்கு மேற்பட்ட எலக்ட்ரான்களை இழக்கும் அணுக்கள் நேர்மின் அயனிகள் (cations) எனப்படும், ஒன்று அல்லது அதற்கு மேற்பட்ட எலக்ட்ரான்களைப் பெறும் அணுக்கள் எதிர்மின் அயனிகள் (anions) எனப்படும்.",
+   "probe_ta": "நேர்மின் அயனிகள் எதனால் உருவாகின்றன?",
+   "terms": [
+    "cations",
+    "anions"
+   ],
+   "evidence": "These are called cations (or) positive radicals.",
+   "chunk_id": "en-c8-12.5-01",
+   "page": 130,
+   "evidence_score": 87.5
+  },
+  {
+   "id": "c8-12.5-i3",
+   "en": "Ions or radicals are classified as monovalent, divalent, trivalent, or tetravalent based on whether the number of charges over them is 1, 2, 3, or 4 respectively.",
+   "ta": "அயனிகள் அல்லது ரேடிக்கல்கள் அவற்றின் மீதான மின்னூட்டங்களின் எண்ணிக்கை 1, 2, 3 அல்லது 4 ஆக இருப்பதன் அடிப்படையில் மோனோவேலன்ட், டைவேலன்ட், ட்ரைவேலன்ட் அல்லது டெட்ராவேலன்ட் என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "அயனிகளை எத்தனை வகையாகப் பிரிக்கலாம்?",
+   "terms": [
+    "monovalent",
+    "divalent",
+    "trivalent"
+   ],
+   "evidence": "An ion or radical is classified as monovalent, divalent, trivalent or tetravalent when the number of charges over it is 1,2,3 or 4 respectively.",
+   "chunk_id": "en-c8-12.5-02",
+   "page": 130,
+   "evidence_score": 85.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "ions",
+   "ta": "அயனிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "cations",
+   "ta": "நேர்மின் அயனிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "anions",
+   "ta": "எதிர்மின் அயனிகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.5-i1",
+   "ta": "அயனிகள் எப்படி உருவாகின்றன?"
+  },
+  {
+   "idea_id": "c8-12.5-i2",
+   "ta": "நேர்மின் அயனிகள் எதனால் உருவாகின்றன?"
+  },
+  {
+   "idea_id": "c8-12.5-i3",
+   "ta": "அயனிகளை எத்தனை வகையாகப் பிரிக்கலாம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-12-q04",
+   "text": "A negatively charged ion is called ____________, while positively charged ion is called ____________",
+   "part": "Fill in the blanks.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q11",
+   "text": "Define the term ions or radicals.",
+   "part": "Answer briefly.",
+   "printed_page": 137
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-12.5-01",
+   "en-c8-12.5-02",
+   "en-c8-12.5-03",
+   "en-c8-12.5-04",
+   "en-c8-12.5-05",
+   "en-c8-12.5-06",
+   "en-c8-12.5-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:44+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "9bee5868b08f65ba6860",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-12.4",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

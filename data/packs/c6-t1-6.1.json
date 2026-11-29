@@ -1,0 +1,379 @@
+{
+ "id": "c6-t1-6.1",
+ "section_id": "c6-t1-6.1",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Health and Hygiene",
+ "section_no": "6.1",
+ "title_en": "Components of Food",
+ "title_ta": "உணவின் கூறுகள்",
+ "page": 81,
+ "pages": [
+  81,
+  82,
+  84,
+  85,
+  87,
+  88
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-6.1-i1",
+   "en": "The chemical constituents of food which give us energy, help to build our body and protect us from diseases are called nutrients.",
+   "ta": "உணவில் உள்ள வேதியியல் கூறுகள் நமக்கு ஆற்றலைத் தருகின்றன, உடலை வளர்க்கின்றன மற்றும் நோய்களிலிருந்து பாதுகாக்கின்றன; இவை ஊட்டச்சத்துக்கள் (nutrients) என்று அழைக்கப்படுகின்றன.",
+   "probe_ta": "ஊட்டச்சத்துக்கள் என்றால் என்ன, அவை என்ன செய்யும்?",
+   "terms": [
+    "nutrients",
+    "chemical constituents"
+   ],
+   "evidence": "The chemical constituents of food which give us energy, help to build our body and protect us from diseases are called nutrients.",
+   "chunk_id": "en-c6-t1-6.1-05",
+   "page": 82,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c6-t1-6.1-i2",
+   "en": "The important nutrients are Carbohydrate, Proteins, Fats, Vitamins, Minerals, and Water.",
+   "ta": "முக்கிய ஊட்டச்சத்துக்கள் கார்போஹைட்ரேட், புரதங்கள், கொழுப்புகள், வைட்டமின்கள், தாதுக்கள் மற்றும் நீர் ஆகும்.",
+   "probe_ta": "உணவில் உள்ள ஆறு முக்கிய ஊட்டச்சத்துக்களைப் பெயரிட முடியுமா?",
+   "terms": [
+    "Carbohydrate",
+    "Proteins",
+    "Fats",
+    "Vitamins"
+   ],
+   "evidence": "The important nutrients are: 1.",
+   "chunk_id": "en-c6-t1-6.1-05",
+   "page": 82,
+   "evidence_score": 94.9
+  },
+  {
+   "id": "c6-t1-6.1-i3",
+   "en": "Carbohydrates are the energy-giving component of the food, and they can be obtained in the form of sugar, starch, and dietary fibres.",
+   "ta": "கார்போஹைட்ரேட்டுகள் உணவின் ஆற்றல் தரும் கூறு ஆகும், இவற்றை சர்க்கரை, ஸ்டார்ச் மற்றும் உணவு நார்கள் வடிவில் பெறலாம்.",
+   "probe_ta": "ஸ்டார்ச் உள்ள உணவை எப்படி கண்டுபிடிக்கலாம்?",
+   "terms": [
+    "Carbohydrates",
+    "starch",
+    "dietary fibres"
+   ],
+   "evidence": "Carbohydrates are energy giving component of the food.",
+   "chunk_id": "en-c6-t1-6.1-07",
+   "page": 82,
+   "evidence_score": 90.7
+  },
+  {
+   "id": "c6-t1-6.1-i4",
+   "en": "Fats provide more energy than carbohydrates and insulate our body and protect the cells apart from giving energy.",
+   "ta": "கொழுப்புகள் கார்போஹைட்ரேட்டுகளை விட அதிக ஆற்றலைத் தருகின்றன, மேலும் அவை உடலை காத்து செல்களைப் பாதுகாக்கின்றன.",
+   "probe_ta": "கொழுப்புகள் ஆற்றல் தவிர வேறு என்ன செய்கின்றன?",
+   "terms": [
+    "Fats",
+    "energy"
+   ],
+   "evidence": "Apart from giving energy, they insulate our body and protect the cells.",
+   "chunk_id": "en-c6-t1-6.1-11",
+   "page": 84,
+   "evidence_score": 71.8
+  },
+  {
+   "id": "c6-t1-6.1-i5",
+   "en": "Proteins are necessary for our growth and for regulating various body functions such as digestion, and they are body building foods.",
+   "ta": "புரதங்கள் நமது வளர்ச்சிக்கும் செரிமானம் போன்ற உடல் செயல்பாடுகளை ஒழுங்குபடுத்தவும் அவசியம், இவை உடலை வளர்க்கும் உணவுகள் ஆகும்.",
+   "probe_ta": "புரதங்கள் இல்லாத உணவை சாப்பிட்டால் என்ன ஆகும்?",
+   "terms": [
+    "Proteins",
+    "digestion"
+   ],
+   "evidence": "Proteins are necessary for our growth as well as for regulating various body functions such as digestion.",
+   "chunk_id": "en-c6-t1-6.1-13",
+   "page": 85,
+   "evidence_score": 94.1
+  },
+  {
+   "id": "c6-t1-6.1-i6",
+   "en": "Vitamins are required for carrying out various biochemical reactions in our body, and they are called protective food.",
+   "ta": "வைட்டமின்கள் உடலில் பல்வேறு உயிர்வேதியியல் வினைகளைச் செய்யத் தேவைப்படுகின்றன, இவை பாதுகாப்பு உணவுகள் என்று அழைக்கப்படுகின்றன.",
+   "probe_ta": "வைட்டமின்கள் ஏன் பாதுகாப்பு உணவுகள் என்று அழைக்கப்படுகின்றன?",
+   "terms": [
+    "Vitamins",
+    "biochemical reactions"
+   ],
+   "evidence": "Vitamins are required for carrying out various biochemical reactions in our body.",
+   "chunk_id": "en-c6-t1-6.1-16",
+   "page": 85,
+   "evidence_score": 99.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "nutrients",
+   "ta": "ஊட்டச்சத்துக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Carbohydrate",
+   "ta": "கார்போஹைட்ரேட்",
+   "source": "llm"
+  },
+  {
+   "en": "Proteins",
+   "ta": "புரதங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Vitamins",
+   "ta": "வைட்டமின்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Minerals",
+   "ta": "தாதுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Balanced diet",
+   "ta": "சரிவிகித உணவு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-6.1-i1",
+   "ta": "ஊட்டச்சத்துக்கள் என்றால் என்ன, அவை என்ன செய்யும்?"
+  },
+  {
+   "idea_id": "c6-t1-6.1-i2",
+   "ta": "உணவில் உள்ள ஆறு முக்கிய ஊட்டச்சத்துக்களைப் பெயரிட முடியுமா?"
+  },
+  {
+   "idea_id": "c6-t1-6.1-i3",
+   "ta": "ஸ்டார்ச் உள்ள உணவை எப்படி கண்டுபிடிக்கலாம்?"
+  },
+  {
+   "idea_id": "c6-t1-6.1-i4",
+   "ta": "கொழுப்புகள் ஆற்றல் தவிர வேறு என்ன செய்கின்றன?"
+  },
+  {
+   "idea_id": "c6-t1-6.1-i5",
+   "ta": "புரதங்கள் இல்லாத உணவை சாப்பிட்டால் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c6-t1-6.1-i6",
+   "ta": "வைட்டமின்கள் ஏன் பாதுகாப்பு உணவுகள் என்று அழைக்கப்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-6.0",
+   "reason": "Uses the definition of health and hygiene introduced in the previous section to explain why nutrients are needed.",
+   "evidence": "The important nutrients are: 1.",
+   "chunk_id": "en-c6-t1-6.1-05",
+   "evidence_score": 64.5,
+   "title_en": "Introduction",
+   "class": 6,
+   "term": 1,
+   "chapter": 6
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-6-q01",
+   "text": "Our body needs ______ for muscle building.",
+   "part": "Choose the correct answer.",
+   "printed_page": 93,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "carbohydrate",
+    "fat",
+    "protein",
+    "water"
+   ]
+  },
+  {
+   "id": "c6-t1-6-q02",
+   "text": "Scurvy is caused due to the deficiency of________.",
+   "part": "Choose the correct answer.",
+   "printed_page": 93,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Vitamin A",
+    "Vitamin B",
+    "Vitamin C",
+    "Vitamin D"
+   ]
+  },
+  {
+   "id": "c6-t1-6-q03",
+   "text": "Calcium is an example for",
+   "part": "Choose the correct answer.",
+   "printed_page": 93,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "carbohydrate",
+    "fat",
+    "protein",
+    "minerals"
+   ]
+  },
+  {
+   "id": "c6-t1-6-q05",
+   "text": "We should include fruits and vegetables in our diet, because_______.",
+   "part": "Choose the correct answer.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "\u0007they are the best source of carbohydrates",
+    "\u0007they are the best source of proteins",
+    "\u0007they are rich in minerals and Vitamins",
+    "they have high water content"
+   ]
+  },
+  {
+   "id": "c6-t1-6-q06",
+   "text": "There are three main nutrients present in food.",
+   "part": "State True or False. If false, write the correct statement.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q07",
+   "text": "Fats are stored as energy by our body.",
+   "part": "State True or False. If false, write the correct statement.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q09",
+   "text": "Iron helps in the formation of haemoglobin.",
+   "part": "State True or False. If false, write the correct statement.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q13",
+   "text": "Vitamin D deficiency causes _______.",
+   "part": "Fill in the blanks.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q25",
+   "text": "Write two examples for each of the following.",
+   "part": "Answer very briefly.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 1,
+   "options": [
+    "Food items rich in fat.",
+    "Vitamin deficiency diseases."
+   ]
+  },
+  {
+   "id": "c6-t1-6-q26",
+   "text": "Differentiate between carbohydrate and protein.",
+   "part": "Answer very briefly.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q28",
+   "text": "Why should fruits and vegetables not be washed after cutting?",
+   "part": "Answer very briefly.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q31",
+   "text": "Tabulate the vitamins and their corresponding deficiency diseases.",
+   "part": "Answer in details.",
+   "printed_page": 94
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-6.1-01",
+   "en-c6-t1-6.1-02",
+   "en-c6-t1-6.1-03",
+   "en-c6-t1-6.1-04",
+   "en-c6-t1-6.1-05",
+   "en-c6-t1-6.1-06",
+   "en-c6-t1-6.1-07",
+   "en-c6-t1-6.1-08",
+   "en-c6-t1-6.1-09",
+   "en-c6-t1-6.1-10",
+   "en-c6-t1-6.1-11",
+   "en-c6-t1-6.1-12",
+   "en-c6-t1-6.1-13",
+   "en-c6-t1-6.1-14",
+   "en-c6-t1-6.1-15",
+   "en-c6-t1-6.1-16",
+   "en-c6-t1-6.1-17",
+   "en-c6-t1-6.1-18",
+   "en-c6-t1-6.1-19",
+   "en-c6-t1-6.1-20",
+   "en-c6-t1-6.1-21",
+   "en-c6-t1-6.1-22",
+   "en-c6-t1-6.1-23",
+   "en-c6-t1-6.1-24",
+   "en-c6-t1-6.1-25",
+   "en-c6-t1-6.1-26",
+   "en-c6-t1-6.1-27",
+   "en-c6-t1-6.1-28"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6037ccd8e2426081527d",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Minerals are required for growth and for the regulation of normal body function, and green leafy vegetables, pulses, eggs, milk, fish and fruits are important sources of minerals.",
+    "reason": "more than 6 ideas"
+   },
+   {
+    "what": "key_idea",
+    "en": "Our body needs an adequate supply of water in order to maintain good health, and any human being should take minimum eight tumblers (2 Litres) of water every day.",
+    "reason": "more than 6 ideas"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

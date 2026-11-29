@@ -1,0 +1,176 @@
+{
+ "id": "c9-10.4",
+ "section_id": "c9-10.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 10,
+ "chapter_title": "Matter around Us",
+ "section_no": "10.4",
+ "title_en": "Solutions",
+ "title_ta": "",
+ "page": 119,
+ "pages": [
+  119,
+  120,
+  121,
+  122,
+  123
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-10.4-i1",
+   "en": "A solution is a homogeneous mixture of two or more substances where the component in lesser amount is the solute and the component in larger amount is the solvent.",
+   "ta": "Solution என்பது homogeneous mixture; இதில் குறைவான அளவுள்ளதை solute என்றும், அதிகமான அளவுள்ளதை solvent என்றும் சொல்வோம்.",
+   "probe_ta": "உப்புத் தண்ணீரில உப்பு எது, தண்ணீர் எது?",
+   "terms": [
+    "solution",
+    "solute",
+    "solvent"
+   ],
+   "evidence": "A solution is a homogeneous mixture of two or more substances.",
+   "chunk_id": "en-c9-10.4-01",
+   "page": 119,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c9-10.4-i2",
+   "en": "True solutions, colloidal solutions, and suspensions are distinguished by the particle size of the solute, with true solutions having particles that never settle down.",
+   "ta": "True solution, colloid, suspension என்று மூன்றாகப் பிரிக்கலாம்; solute-ன் துகள் அளவைப் பொறுத்து இது மாறும், true solution-ல் துகள்கள் கீழே தங்குவதில்லை.",
+   "probe_ta": "மாவு கலந்த தண்ணீரில ஏன் துகள்கள் கீழே தங்கும்?",
+   "terms": [
+    "true solution",
+    "colloidal solution",
+    "suspension"
+   ],
+   "evidence": "The major difference is the particle size of the solute.",
+   "chunk_id": "en-c9-10.4-01",
+   "page": 119,
+   "evidence_score": 73.2
+  },
+  {
+   "id": "c9-10.4-i3",
+   "en": "An emulsion is a colloid of two or more immiscible liquids where one liquid is dispersed in another, such as milk or butter.",
+   "ta": "Emulsion என்பது இரண்டு immiscible liquids கலந்து உருவாகும் colloid; உதாரணம் பால், வெண்ணெய்.",
+   "probe_ta": "தண்ணீரும் எண்ணெயும் சேர்ந்து emulsion ஆகுமா?",
+   "terms": [
+    "emulsion"
+   ],
+   "evidence": "Why sun looks yellow when it is really not? kind of colloids An emulsion is a colloid of two or more immiscible liquids where one liquid is dispersed in another liquid.",
+   "chunk_id": "en-c9-10.4-04",
+   "page": 120,
+   "evidence_score": 89.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "solution",
+   "ta": "கழசல்",
+   "source": "llm"
+  },
+  {
+   "en": "solute",
+   "ta": "கரைபொருள்",
+   "source": "llm"
+  },
+  {
+   "en": "solvent",
+   "ta": "கரைப்பான்",
+   "source": "llm"
+  },
+  {
+   "en": "colloidal solution",
+   "ta": "கூழம கழசல்",
+   "source": "glossary"
+  },
+  {
+   "en": "suspension",
+   "ta": "தொங்கல்",
+   "source": "llm"
+  },
+  {
+   "en": "Tyndall effect",
+   "ta": "டைண்டல் விளைவு",
+   "source": "llm"
+  },
+  {
+   "en": "emulsion",
+   "ta": "எமல்ஷன்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-10.4-i1",
+   "ta": "உப்புத் தண்ணீரில உப்பு எது, தண்ணீர் எது?"
+  },
+  {
+   "idea_id": "c9-10.4-i2",
+   "ta": "மாவு கலந்த தண்ணீரில ஏன் துகள்கள் கீழே தங்கும்?"
+  },
+  {
+   "idea_id": "c9-10.4-i3",
+   "ta": "தண்ணீரும் எண்ணெயும் சேர்ந்து emulsion ஆகுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-10.1",
+   "reason": "Uses the definitions of pure substances, mixtures, elements, and compounds to explain solutions and colloids.",
+   "evidence": "Is it an element or compound?",
+   "chunk_id": "en-c9-10.4-09",
+   "evidence_score": 65.5,
+   "title_en": "Classification of Matter",
+   "class": 9,
+   "term": null,
+   "chapter": 10
+  },
+  {
+   "section_id": "c9-10.2",
+   "reason": "Builds on the classification of homogeneous and heterogeneous mixtures to define solutions, colloids, and suspensions.",
+   "evidence": "What are the differences among True solutions, colloids and suspensions?",
+   "chunk_id": "en-c9-10.4-01",
+   "evidence_score": 73.6,
+   "title_en": "Types of Mixtures",
+   "class": 9,
+   "term": null,
+   "chapter": 10
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-10.4-01",
+   "en-c9-10.4-02",
+   "en-c9-10.4-03",
+   "en-c9-10.4-04",
+   "en-c9-10.4-05",
+   "en-c9-10.4-06",
+   "en-c9-10.4-07",
+   "en-c9-10.4-08",
+   "en-c9-10.4-09",
+   "en-c9-10.4-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:12+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "79e9158136578e65240b",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "The Tyndall effect is the phenomenon where a strong beam of light becomes visible when passed through a colloidal solution, due to scattering by colloidal particles.",
+    "reason": "no book sentence matches the idea (best partial_ratio 56 < 60)",
+    "chunk_id": "en-c9-10.4-02"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

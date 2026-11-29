@@ -1,0 +1,138 @@
+{
+ "id": "c9-8.9",
+ "section_id": "c9-8.9",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.9",
+ "title_en": "Ultrasonic Sound or Ultrasound",
+ "title_ta": "அல்ட்ராசோனிக் ஒலி அல்லது அல்ட்ராசவுண்ட்",
+ "page": 97,
+ "pages": [
+  97
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.9-i1",
+   "en": "Ultrasonic sound refers to sound waves with frequencies greater than 20,000 Hz, which cannot be heard by the human ear but can be heard by other animals like dogs.",
+   "ta": "அல்ட்ராசோனிக் ஒலி என்பது 20,000 Hz க்கும் அதிகமான அதிரகவண் கொண்ட ஒலி அலைகளைக் குறிக்கிறது, இவற்றை மனிதக் காது கேட்க முடியாது, ஆனால் நாய்கள் போன்ற பிற விலங்குகளால் கேட்க முடியும்.",
+   "probe_ta": "மனிதர்களால் அல்ட்ராசோனிக் ஒலியை ஏன் கேட்க முடிவதில்லை?",
+   "terms": [
+    "frequency",
+    "ultrasonic sound"
+   ],
+   "evidence": "Ultrasonic sound is the term used for sound waves with frequencies greater than 20,000 Hz.",
+   "chunk_id": "en-c9-8.9-01",
+   "page": 97,
+   "evidence_score": 89.3
+  },
+  {
+   "id": "c9-8.9-i2",
+   "en": "An important use of ultrasound is in examining inner parts of the body, where ultrasonic waves allow different tissues such as organs and bones to be distinguished by bouncing off the objects examined.",
+   "ta": "உடலின் உள் பகுதிகளை பரிசோதிக்க அல்ட்ராசவுண்ட் ஒரு முக்கியமான பயன்பாடாகும், இதில் அல்ட்ராசோனிக் அலைகள் பரிசோதிக்கப்படும் உறுப்புகள் மற்றும் எலும்புகள் போன்ற வெவ்வேறு திசுக்களை பொருட்களில் இருந்து எதிரொலிப்பதன் மூலம் வேறுபடுத்திக் காட்டுகின்றன.",
+   "probe_ta": "உடலின் உள்ளே உள்ள உறுப்புகளை பார்க்க அல்ட்ராசவுண்ட் எப்படி உதவுகிறது?",
+   "terms": [
+    "ultrasonic waves"
+   ],
+   "evidence": "An important use of ultrasound is in examining inner parts of the body.",
+   "chunk_id": "en-c9-8.9-01",
+   "page": 97,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c9-8.9-i3",
+   "en": "An echogram is an image obtained by the use of reflected ultrasonic waves and is used as a medical diagnostic tool.",
+   "ta": "எக்கோகிராம் என்பது எதிரொலிக்கும் அல்ட்ராசோனிக் அலைகளைப் பயன்படுத்தி பெறப்படும் ஒரு படமாகும், இது ஒரு மருத்துவ நோயறிதல் கருவியாகப் பயன்படுத்தப்படுகிறது.",
+   "probe_ta": "எக்கோகிராம் என்றால் என்ன?",
+   "terms": [
+    "echogram"
+   ],
+   "evidence": "An echogram is an image obtained by the use of reflected ultrasonic waves.",
+   "chunk_id": "en-c9-8.9-01",
+   "page": 97,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c9-8.9-i4",
+   "en": "Animals such as bats, dolphins, rats, whales, and oil birds use echolocation, an ultrasound technique that uses echoes to identify and locate objects, allowing bats to navigate dark caves and find insects.",
+   "ta": "பறவைகள், வௌவால்கள், டால்பின்கள், எலிகள், திமிங்கலங்கள் மற்றும் ஆயில் பறவைகள் எதிரொலிப்பு எனப்படும் அல்ட்ராசவுண்ட் நுட்பத்தைப் பயன்படுத்தி பொருட்களை அடையாளம் கண்டு கண்டுபிடிக்கின்றன, இது வௌவால்களை இருண்ட குகைகளில் செல்லவும் உணவிற்கான பூச்சிகளைக் கண்டுபிடிக்கவும் அனுமதிக்கிறது.",
+   "probe_ta": "வௌவால்கள் இருட்டில் எப்படி வழி கண்டுபிடிக்கின்றன?",
+   "terms": [
+    "echolocation"
+   ],
+   "evidence": "Animals, such as bats, dolphins, rats, whales and oil birds, use echolation, an ultrasound technique that uses echoes to identify and locate objects.",
+   "chunk_id": "en-c9-8.9-01",
+   "page": 97,
+   "evidence_score": 98.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Frequency",
+   "ta": "அதிரகவண்",
+   "source": "glossary"
+  },
+  {
+   "en": "Ultrasonic sound",
+   "ta": "அல்ட்ராசோனிக் ஒலி",
+   "source": "llm"
+  },
+  {
+   "en": "Animals",
+   "ta": "விலங்கு்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.9-i1",
+   "ta": "மனிதர்களால் அல்ட்ராசோனிக் ஒலியை ஏன் கேட்க முடிவதில்லை?"
+  },
+  {
+   "idea_id": "c9-8.9-i2",
+   "ta": "உடலின் உள்ளே உள்ள உறுப்புகளை பார்க்க அல்ட்ராசவுண்ட் எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-8.9-i3",
+   "ta": "எக்கோகிராம் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c9-8.9-i4",
+   "ta": "வௌவால்கள் இருட்டில் எப்படி வழி கண்டுபிடிக்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.9-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:07+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1bdabafb17f764a477d4",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.6",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.7",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

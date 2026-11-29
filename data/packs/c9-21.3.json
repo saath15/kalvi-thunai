@@ -1,0 +1,107 @@
+{
+ "id": "c9-21.3",
+ "section_id": "c9-21.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Nutrition and Health",
+ "section_no": "21.3",
+ "title_en": "Food Hygiene",
+ "title_ta": "உணவு சுகாதாரம்",
+ "page": 250,
+ "pages": [
+  250
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-21.3-i1",
+   "en": "Food spoilage is an undesirable change in the normal state of food making it unsuitable for human consumption, and poor personal hygiene may allow pathogenic microorganisms to cause it.",
+   "ta": "உணவு கெட்டுப்போதல் என்பது உணவின் சாதாரண நிலையில் ஏற்படும் தேவையற்ற மாற்றமாகும், இதனால் அது மனித நுகர்வுக்கு தகுதியற்றதாகிறது; மோசமான தனிப்பட்ட சுகாதாரம் நோய்க்கிருமி நுண்ணுயிரிகளை அனுமதித்து இதை ஏற்படுத்தலாம்.",
+   "probe_ta": "தனிப்பட்ட சுகாதாரம் மோசமாக இருந்தால் உணவு எப்படி கெட்டுப்போகிறது?",
+   "terms": [
+    "food spoilage",
+    "pathogenic microorganisms"
+   ],
+   "evidence": "Food spoilage is an undesirable change in the normal state of food and is not suitable for human consumption.",
+   "chunk_id": "en-c9-21.3-01",
+   "page": 250,
+   "evidence_score": 94.5
+  },
+  {
+   "id": "c9-21.3-i2",
+   "en": "Signs of food spoilage include changes in appearance, colour, texture, odour and taste.",
+   "ta": "உணவு கெட்டுப்போவதற்கான அறிகுறிகள் தோற்றம், நிறம், அமைப்பு, வாசனை மற்றும் சுவையில் ஏற்படும் மாற்றங்களை உள்ளடக்கியது.",
+   "probe_ta": "உணவு கெட்டுப்போனதற்கான அறிகுறிகள் என்னென்ன?",
+   "terms": [
+    "food spoilage"
+   ],
+   "evidence": "Signs of food spoilage include a changes in appearance, colour, texture, odour and taste.",
+   "chunk_id": "en-c9-21.3-01",
+   "page": 250,
+   "evidence_score": 97.7
+  },
+  {
+   "id": "c9-21.3-i3",
+   "en": "Internal factors of food spoilage include enzymatic activities and moisture content, while external factors include adulterants, contaminated utensils, unhygienic cooking areas and lack of storage facilities.",
+   "ta": "உணவு கெட்டுப்போவதற்கான உள் காரணிகள் நொதி செயல்பாடுகள் மற்றும் ஈரப்பதம் ஆகியவற்றை உள்ளடக்கியது; வெளி காரணிகள் கலப்படம், மாசுபட்ட பாத்திரங்கள், சுகாதாரமற்ற சமையலறை மற்றும் சேமிப்பு வசதிகள் இல்லாமை ஆகியவற்றை உள்ளடக்கியது.",
+   "probe_ta": "உணவு கெட்டுப்போவதற்கு உள் மற்றும் வெளி காரணிகள் யாவை?",
+   "terms": [
+    "enzymatic activities",
+    "moisture content"
+   ],
+   "evidence": "External factors: It includes adulterants in food, contaminated utensils and equipment, unhygienic cooking area and lack of storage facilities.",
+   "chunk_id": "en-c9-21.3-01",
+   "page": 250,
+   "evidence_score": 89.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Food spoilage",
+   "ta": "உணவு கெட்டுப்போதல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-21.3-i1",
+   "ta": "தனிப்பட்ட சுகாதாரம் மோசமாக இருந்தால் உணவு எப்படி கெட்டுப்போகிறது?"
+  },
+  {
+   "idea_id": "c9-21.3-i2",
+   "ta": "உணவு கெட்டுப்போனதற்கான அறிகுறிகள் என்னென்ன?"
+  },
+  {
+   "idea_id": "c9-21.3-i3",
+   "ta": "உணவு கெட்டுப்போவதற்கு உள் மற்றும் வெளி காரணிகள் யாவை?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-21.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4e073f246e8f95106c7c",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-21.1",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

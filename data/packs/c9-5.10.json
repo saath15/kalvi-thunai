@@ -1,0 +1,142 @@
+{
+ "id": "c9-5.10",
+ "section_id": "c9-5.10",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.10",
+ "title_en": "Applications of",
+ "title_ta": "பயன்பாடுகள்",
+ "page": 62,
+ "pages": [
+  62,
+  63,
+  65
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.10-i1",
+   "en": "Inside a speaker, an electromagnet is placed in front of a permanent magnet; as electricity pulses pass through the electromagnet's coil, its magnetic field rapidly changes, causing it to vibrate back and forth and amplify sound waves via a flexible cone.",
+   "ta": "ஸ்பீக்கருக்குள், நிரந்தர காந்தத்தின் முன் ஒரு மின்காந்தம் வைக்கப்பட்டுள்ளது; மின்காந்தத்தின் சுருள் வழியாக மின் துடிப்புகள் பாயும்போது, அதன் காந்தப்புலம் வேகமாக மாறுகிறது, இதனால் அது முன்னும் பின்னும் அதிர்ந்து நெகிழ்வான கூம்பு வழியாக ஒலி அலைகளைப் பெருக்குகிறது.",
+   "probe_ta": "ஸ்பீக்கரில் உள்ள மின்காந்தம் எப்படி ஒலியை உருவாக்குகிறது?",
+   "terms": [
+    "electromagnet",
+    "permanent magnet",
+    "sound waves"
+   ],
+   "evidence": "Inside the speaker, an electromagnet is placed in front of a permanent magnet.",
+   "chunk_id": "en-c9-5.10-01",
+   "page": 62,
+   "evidence_score": 96.7
+  },
+  {
+   "id": "c9-5.10-i2",
+   "en": "Magnetic levitation (Maglev) trains use two sets of magnets, one set to repel and push the train up off the track and another set to move the floating train ahead at great speed without friction.",
+   "ta": "காந்த மிதப்பு (Maglev) ரயில்களில் இரண்டு காந்தத் தொகுப்புகள் பயன்படுத்தப்படுகின்றன, ஒன்று ரயிலை தண்டவாளத்திலிருந்து மேல்நோக்கித் தள்ளுகிறது, மற்றொன்று உராய்வின்றி அதிக வேகத்தில் ரயிலை நகர்த்துகிறது.",
+   "probe_ta": "Maglev ரயிலில் உராய்வு இல்லாமல் எப்படி நகர்கிறது?",
+   "terms": [
+    "magnetic levitation",
+    "Maglev",
+    "friction"
+   ],
+   "evidence": "In maglev trains two sets of magnets are used, one set to repel and push the train up off the track, then another set to move the floating train ahead at great speed without friction.",
+   "chunk_id": "en-c9-5.10-01",
+   "page": 62,
+   "evidence_score": 93.9
+  },
+  {
+   "id": "c9-5.10-i3",
+   "en": "Electromagnetic fields play a key role in advanced medical equipment such as hyperthermia treatments for cancer, implants, and magnetic resonance imaging (MRI).",
+   "ta": "மின்காந்த புலங்கள் புற்றுநோய்க்கான ஹைபர்தெர்மியா சிகிச்சைகள், பொருத்தங்கள் மற்றும் காந்த ஒத்ததிர்வு உருவரைவு (MRI) போன்ற மேம்பட்ட மருத்துவ உபகரணங்களில் முக்கிய பங்கு வகிக்கின்றன.",
+   "probe_ta": "MRI இயந்திரத்தில் மின்காந்த புலம் எப்படி பயன்படுகிறது?",
+   "terms": [
+    "electromagnetic fields",
+    "MRI",
+    "hyperthermia"
+   ],
+   "evidence": "Figure 5.21 Magnetic Levitation Trains Nowadays electromagnetic fields play a key role in advanced medical equipments such as hyperthermia treatments for cancer, implants and magnetic resonance imaging (MRI).",
+   "chunk_id": "en-c9-5.10-02",
+   "page": 62,
+   "evidence_score": 99.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "electromagnetism",
+   "ta": "மின்காந்தவியல்",
+   "source": "llm"
+  },
+  {
+   "en": "magnetic levitation",
+   "ta": "காந்த மிதப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "MRI",
+   "ta": "காந்த ஒத்ததிர்வு உருவரைவு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.10-i1",
+   "ta": "ஸ்பீக்கரில் உள்ள மின்காந்தம் எப்படி ஒலியை உருவாக்குகிறது?"
+  },
+  {
+   "idea_id": "c9-5.10-i2",
+   "ta": "Maglev ரயிலில் உராய்வு இல்லாமல் எப்படி நகர்கிறது?"
+  },
+  {
+   "idea_id": "c9-5.10-i3",
+   "ta": "MRI இயந்திரத்தில் மின்காந்த புலம் எப்படி பயன்படுகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-5.9",
+   "reason": "Uses transformer principles to explain advanced medical equipment functioning.",
+   "evidence": "Figure 5.21 Magnetic Levitation Trains Nowadays electromagnetic fields play a key role in advanced medical equipments such as hyperthermia treatments for cancer, implants and magnetic resonance imaging (MRI).",
+   "chunk_id": "en-c9-5.10-02",
+   "evidence_score": 61.5,
+   "title_en": "Transformer",
+   "class": 9,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.10-01",
+   "en-c9-5.10-02",
+   "en-c9-5.10-03",
+   "en-c9-5.10-04",
+   "en-c9-5.10-05",
+   "en-c9-5.10-06",
+   "en-c9-5.10-07",
+   "en-c9-5.10-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c9d56360d82f7566f5cb",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-5.6",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

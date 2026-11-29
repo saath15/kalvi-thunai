@@ -1,0 +1,173 @@
+{
+ "id": "c8-7.5",
+ "section_id": "c8-7.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Magnetism",
+ "section_no": "7.5",
+ "title_en": "Artificial Magnets",
+ "title_ta": "செயற் கைக் காந்தங்கள்",
+ "page": 77,
+ "pages": [
+  77
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-7.5-i1",
+   "en": "Artificial magnets are produced from magnetic materials by magnetising iron or steel alloys electrically, or by striking a magnetic material with magnetite.",
+   "ta": "செயற்கைக் காந்தங்கள் காந்தப் பொருட்களிலிருந்து உருவாக்கப்படுகின்றன; இவை இரும்பு அல்லது எஃகு உலோகக் கலவைகளை மின்சாரம் மூலம் காந்தமாக்குவதன் மூலமோ அல்லது மேக்னடைட்டால் அடிப்பதன் மூலமோ உருவாக்கப்படுகின்றன.",
+   "probe_ta": "செயற்கைக் காந்தங்களை எப்படி உருவாக்குகிறார்கள்?",
+   "terms": [
+    "artificial magnets",
+    "alloys"
+   ],
+   "evidence": "Artificial magnets are produced from magnetic materials.",
+   "chunk_id": "en-c8-7.5-01",
+   "page": 77,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-7.5-i2",
+   "en": "Depending on their ability to retain magnetic property, artificial magnets are classified as permanent magnets or temporary magnets.",
+   "ta": "காந்தத்திறனைத் தக்கவைக்கும் திறனைப் பொறுத்து, செயற்கைக் காந்தங்கள் நிரந்தரக் காந்தங்கள் அல்லது தற்காலிகக் காந்தங்கள் எனப் பிரிக்கப்படுகின்றன.",
+   "probe_ta": "செயற்கைக் காந்தங்களில் எத்தனை வகைகள் உள்ளன?",
+   "terms": [
+    "permanent magnets",
+    "temporary magnets"
+   ],
+   "evidence": "Depending on their ability to retain their magnetic property, artificial magnets are classified as permanent magnets or temporary magnets.",
+   "chunk_id": "en-c8-7.5-01",
+   "page": 77,
+   "evidence_score": 95.5
+  },
+  {
+   "id": "c8-7.5-i3",
+   "en": "Temporary magnets are made from soft iron and lose their magnetic property as soon as the external magnetic field or current is removed, and they are used in electric bells and cranes.",
+   "ta": "தற்காலிகக் காந்தங்கள் மென்மையான இரும்பால் செய்யப்படுகின்றன; வெளிப்புறக் காந்தப்புலம் அல்லது மின்னோட்டம் அகற்றப்பட்டவுடன் இவை காந்தத்திறனை இழக்கின்றன, இவை மின் மணிகள் மற்றும் கிரேன்களில் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "தற்காலிகக் காந்தங்களுக்கு உதாரணம் என்ன?",
+   "terms": [
+    "temporary magnets",
+    "soft iron"
+   ],
+   "evidence": "They lose their magnetic property as soon as the external magnetic field is removed.",
+   "chunk_id": "en-c8-7.5-01",
+   "page": 77,
+   "evidence_score": 86.9
+  },
+  {
+   "id": "c8-7.5-i4",
+   "en": "Permanent magnets retain their magnetic property even in the absence of an external magnetic field and are commonly made of hardened steel or ALNICO alloys, used in refrigerators, speakers and magnetic compasses.",
+   "ta": "நிரந்தரக் காந்தங்கள் வெளிப்புறக் காந்தப்புலம் இல்லாமலும் காந்தத்திறனைத் தக்கவைத்துக் கொள்கின்றன; இவை கடினப்படுத்தப்பட்ட எஃகு அல்லது ALNICO உலோகக் கலவைகளால் செய்யப்படுகின்றன, இவை குளிர்சாதனப் பெட்டி, ஒலிபெருக்கிகள் மற்றும் காந்தத் திசைகாட்டியில பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "நிரந்தரக் காந்தங்கள் எங்கே பயன்படுத்தப்படுகின்றன?",
+   "terms": [
+    "permanent magnets",
+    "ALNICO"
+   ],
+   "evidence": "Permanent magnets are artificial magnets that retain their magnetic property even in the absence of an external magnetic field.",
+   "chunk_id": "en-c8-7.5-03",
+   "page": 77,
+   "evidence_score": 87.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "artificial magnets",
+   "ta": "செயற்கைக் காந்தங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "permanent magnets",
+   "ta": "நிரந்தரக் காந்தங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "temporary magnets",
+   "ta": "தற்காலிகக் காந்தங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "alloys",
+   "ta": "உலோகக் கலவைகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-7.5-i1",
+   "ta": "செயற்கைக் காந்தங்களை எப்படி உருவாக்குகிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-7.5-i2",
+   "ta": "செயற்கைக் காந்தங்களில் எத்தனை வகைகள் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-7.5-i3",
+   "ta": "தற்காலிகக் காந்தங்களுக்கு உதாரணம் என்ன?"
+  },
+  {
+   "idea_id": "c8-7.5-i4",
+   "ta": "நிரந்தரக் காந்தங்கள் எங்கே பயன்படுத்தப்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-7-q02",
+   "text": "One of the following is an example for a permanent magnet.",
+   "part": "Choose the best answer.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Electromagnet",
+    "Mumetal",
+    "Soft iron",
+    "Neodymium"
+   ]
+  },
+  {
+   "id": "c8-7-q20",
+   "text": "How will you convert a ‘nail’ into a temporary magnet?",
+   "part": "Answer in detail.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-7-q23",
+   "text": "Why it is not advisable to slide a magnet on an iron bar back and forth during magnetising it?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-7.5-01",
+   "en-c8-7.5-02",
+   "en-c8-7.5-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "3af7e13f4458590df211",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

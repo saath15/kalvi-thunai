@@ -1,0 +1,193 @@
+{
+ "id": "c9-1.6",
+ "section_id": "c9-1.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.6",
+ "title_en": "Fundamental",
+ "title_ta": "அடிப்படை அளவைகள்",
+ "page": 2,
+ "pages": [
+  2,
+  3,
+  4
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.6-i1",
+   "en": "Length is the extent of something between two points, and its SI unit is the metre, defined as the distance travelled by light through vacuum in 1/299,792,458 second.",
+   "ta": "நீளம் என்பது இரண்டு புள்ளிகளுக்கு இடையிலான ஏதோ ஒன்றின் விரிவு, இதன் SI அலகு மீட்டர் ஆகும், இது வெற்றிடத்தில் ஒளி பயணிக்கும் தூரமாக 1/299,792,458 வினாடியில் வரையறுக்கப்படுகிறது.",
+   "probe_ta": "மீட்டர் அலகு எப்படி வரையறுக்கப்படுகிறது?",
+   "terms": [
+    "length",
+    "metre",
+    "vacuum"
+   ],
+   "evidence": "Length is the extent of something between two points.",
+   "chunk_id": "en-c9-1.6-01",
+   "page": 2,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c9-1.6-i2",
+   "en": "To measure very large distances such as astronomical objects, units like astronomical unit, light year, and parsec are used, where 1 parsec equals 3.26 light years.",
+   "ta": "வானியல் பொருட்கள் போன்ற மிகப் பெரிய தூரங்களை அளவிட வானியல் அலகு, ஒளி ஆண்டு மற்றும் பார்செக் போன்ற அலகுகள் பயன்படுத்தப்படுகின்றன, இதில் 1 பார்செக் என்பது 3.26 ஒளி ஆண்டுகளுக்கு சமம்.",
+   "probe_ta": "சூரியனுக்கு அப்பால் உள்ள நட்சத்திரங்களின் தூரத்தை அளக்க எந்த அலகு பயன்படுகிறது?",
+   "terms": [
+    "astronomical unit",
+    "light year",
+    "parsec"
+   ],
+   "evidence": "1 Parsec = 3.26 light year.",
+   "chunk_id": "en-c9-1.6-03",
+   "page": 3,
+   "evidence_score": 79.2
+  },
+  {
+   "id": "c9-1.6-i3",
+   "en": "Mass is the quantity of matter contained in a body, with the SI unit being the kilogram, defined as the mass of a particular international prototype cylinder of platinum-iridium alloy kept at Sevres, France.",
+   "ta": "நிறை என்பது ஒரு பொருளில் உள்ள பருப்பொருளின் அளவு, இதன் SI அலகு கிலோகிராம் ஆகும், இது பிரான்சின் செவ்ரெஸில் உள்ள பிளாட்டினம்-இரிடியம் கலவையால் செய்யப்பட்ட ஒரு குறிப்பிட்ட சர்வதேச முன்மாதிரி உருளையின் நிறை என வரையறுக்கப்படுகிறது.",
+   "probe_ta": "கிலோகிராம் அலகு எப்படி வரையறுக்கப்படுகிறது?",
+   "terms": [
+    "mass",
+    "kilogram",
+    "platinum-iridium alloy"
+   ],
+   "evidence": "Mass is the quantity of matter contained in a body.",
+   "chunk_id": "en-c9-1.6-05",
+   "page": 3,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c9-1.6-i4",
+   "en": "Time is a measure of duration of events, with the SI unit being the second, defined as the time required for light to propagate 299,792,458 metres through vacuum or 1/86,400th part of a mean solar day.",
+   "ta": "நேரம் என்பது நிகழ்வுகளின் கால அளவீடு, இதன் SI அலகு வினாடி ஆகும், இது வெற்றிடத்தில் ஒளி 299,792,458 மீட்டர் பயணிக்கும் நேரமாகவோ அல்லது ஒரு சராசரி சூரிய நாளின் 1/86,400 பகுதியாகவோ வரையறுக்கப்படுகிறது.",
+   "probe_ta": "வினாடி அலகு எப்படி வரையறுக்கப்படுகிறது?",
+   "terms": [
+    "time",
+    "second",
+    "vacuum"
+   ],
+   "evidence": "One second is the time required for the light to propagate 29,97,92,458 metres through vacuum.",
+   "chunk_id": "en-c9-1.6-05",
+   "page": 3,
+   "evidence_score": 89.4
+  },
+  {
+   "id": "c9-1.6-i5",
+   "en": "Temperature is the measure of hotness or coldness of a body, with the SI unit being the kelvin, defined as 1/273.16 of the thermodynamic temperature of the triple point of water, where zero kelvin is absolute zero.",
+   "ta": "வெப்பநிலை என்பது ஒரு பொருளின் சூடு அல்லது குளிர்ச்சியின் அளவீடு, இதன் SI அலகு கெல்வின் ஆகும், இது நீரின் முப்பரிமாண புள்ளியின் வெப்ப இயக்கவியல் வெப்பநிலையில் 1/273.16 என வரையறுக்கப்படுகிறது, இதில் பூஜ்ஜிய கெல்வின் என்பது முழுமையான பூஜ்ஜியம் ஆகும்.",
+   "probe_ta": "கெல்வின் அலகு எப்படி வரையறுக்கப்படுகிறது?",
+   "terms": [
+    "temperature",
+    "kelvin",
+    "triple point"
+   ],
+   "evidence": "Temperature is the measure of hotness or coldness of a body.",
+   "chunk_id": "en-c9-1.6-06",
+   "page": 4,
+   "evidence_score": 99.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Length",
+   "ta": "நீளம்",
+   "source": "llm"
+  },
+  {
+   "en": "Mass",
+   "ta": "நிறை",
+   "source": "llm"
+  },
+  {
+   "en": "Time",
+   "ta": "நேரம்",
+   "source": "llm"
+  },
+  {
+   "en": "Temperature",
+   "ta": "வெப்பநிலை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.6-i1",
+   "ta": "மீட்டர் அலகு எப்படி வரையறுக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-1.6-i2",
+   "ta": "சூரியனுக்கு அப்பால் உள்ள நட்சத்திரங்களின் தூரத்தை அளக்க எந்த அலகு பயன்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-1.6-i3",
+   "ta": "கிலோகிராம் அலகு எப்படி வரையறுக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-1.6-i4",
+   "ta": "வினாடி அலகு எப்படி வரையறுக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-1.6-i5",
+   "ta": "கெல்வின் அலகு எப்படி வரையறுக்கப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-1.4",
+   "reason": "Builds on unit prefixes for expressing very large and small quantities.",
+   "evidence": "Table 1.5 Smaller units",
+   "chunk_id": "en-c9-1.6-03",
+   "evidence_score": 60.9,
+   "title_en": "Unit Prefixes",
+   "class": 9,
+   "term": null,
+   "chapter": 1
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.6-01",
+   "en-c9-1.6-02",
+   "en-c9-1.6-03",
+   "en-c9-1.6-04",
+   "en-c9-1.6-05",
+   "en-c9-1.6-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "8e689fc652dd6e8e3ea6",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.0",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.1",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.2",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

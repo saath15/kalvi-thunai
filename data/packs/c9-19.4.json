@@ -1,0 +1,126 @@
+{
+ "id": "c9-19.4",
+ "section_id": "c9-19.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Plant Physiology",
+ "section_no": "19.4",
+ "title_en": "Transpiration",
+ "title_ta": "நீராவிப்போக்கு",
+ "page": 229,
+ "pages": [
+  229,
+  230,
+  231
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-19.4-i1",
+   "en": "The loss of water in the form of water vapour from the leaf of the plant body is called transpiration, and water evaporates through tiny microscopic pores called stomata.",
+   "ta": "தாவர உடலின் இலையிலிருந்து நீர் ஆவியாக வெளியேறுவது நீராவிப்போக்கு எனப்படும், மேலும் இந்த நீர் இழப்பு stomata எனப்படும் சிறிய நுண்ணிய துளைகள் வழியாக ஆவியாகிறது.",
+   "probe_ta": "இலையில் உள்ள துளைகள் வழியாக தண்ணீர் எப்படி வெளியேறுகிறது?",
+   "terms": [
+    "transpiration",
+    "stomata"
+   ],
+   "evidence": "The loss of water in the form of water vapour from the leaf of the plant body is called as transpiration.",
+   "chunk_id": "en-c9-19.4-01",
+   "page": 229,
+   "evidence_score": 98.1
+  },
+  {
+   "id": "c9-19.4-i2",
+   "en": "Guard cells surround each stomata and help regulate the rate of transpiration by opening and closing the stomata.",
+   "ta": "ஒவ்வொரு stomata-வையும் சுற்றியுள்ள guard cells, stomata-வை திறந்து மூடுவதன் மூலம் நீராவிப்போக்கின் வீதத்தைக் கட்டுப்படுத்த உதவுகின்றன.",
+   "probe_ta": "இலைகளில் உள்ள துளைகளை எது கட்டுப்படுத்துகிறது?",
+   "terms": [
+    "guard cells",
+    "stomata"
+   ],
+   "evidence": "These guard cells help in regulating the rate of transpiration by opening and closing of stomata.",
+   "chunk_id": "en-c9-19.4-01",
+   "page": 229,
+   "evidence_score": 84.9
+  },
+  {
+   "id": "c9-19.4-i3",
+   "en": "Transpiration is necessary because it creates a pull in the leaf and stem, creates an absorption force in roots, is necessary for the continuous supply of minerals, and regulates the temperature of the plant.",
+   "ta": "நீராவிப்போக்கு அவசியமானது, ஏனெனில் இது இலை மற்றும் தண்டுப் பகுதியில் இழுவிசையை உருவாக்குகிறது, வேர்களில் உறிஞ்சும் விசையை உருவாக்குகிறது, தாதுக்களின் தொடர்ச்சியான விநியோகத்திற்கு அவசியமானது, மற்றும் தாவரத்தின் வெப்பநிலையை ஒழுங்குபடுத்துகிறது.",
+   "probe_ta": "தாவரத்திற்கு நீராவிப்போக்கு ஏன் மிகவும் முக்கியமானது?",
+   "terms": [
+    "minerals",
+    "temperature"
+   ],
+   "evidence": "It regulates the temperature of the plant.",
+   "chunk_id": "en-c9-19.4-01",
+   "page": 229,
+   "evidence_score": 97.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Transpiration",
+   "ta": "நீராவிப்போக்கு",
+   "source": "glossary"
+  },
+  {
+   "en": "Stomata",
+   "ta": "இழலத்துழள",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-19.4-i1",
+   "ta": "இலையில் உள்ள துளைகள் வழியாக தண்ணீர் எப்படி வெளியேறுகிறது?"
+  },
+  {
+   "idea_id": "c9-19.4-i2",
+   "ta": "இலைகளில் உள்ள துளைகளை எது கட்டுப்படுத்துகிறது?"
+  },
+  {
+   "idea_id": "c9-19.4-i3",
+   "ta": "தாவரத்திற்கு நீராவிப்போக்கு ஏன் மிகவும் முக்கியமானது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-19.4-01",
+   "en-c9-19.4-02",
+   "en-c9-19.4-03",
+   "en-c9-19.4-04",
+   "en-c9-19.4-05",
+   "en-c9-19.4-06",
+   "en-c9-19.4-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f539a1a4cab3a49f6846",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-19.0",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-19.3",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

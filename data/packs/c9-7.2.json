@@ -1,0 +1,129 @@
+{
+ "id": "c9-7.2",
+ "section_id": "c9-7.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Heat",
+ "section_no": "7.2",
+ "title_en": "Transfer of Heat",
+ "title_ta": "வெப்பப் பரிமாற்றம்",
+ "page": 81,
+ "pages": [
+  81,
+  82,
+  83
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-7.2-i1",
+   "en": "Heat transfers from a higher temperature object to a lower temperature object until their temperatures become equal.",
+   "ta": "சூடான பொருளிலிருந்து குளிர்ச்சியான பொருளுக்கு heat பரிமாறப்படும், இரண்டுக்கும் ஒரே வெப்பநிலை வரும் வரை.",
+   "probe_ta": "சூடான தண்ணியில ஐஸ் போட்டா ஏன் சீக்கிரம் உருகும்?",
+   "terms": [
+    "heat transfer"
+   ],
+   "evidence": "Heat is transferred from one place to another till their temperatures become equal.",
+   "chunk_id": "en-c9-7.2-01",
+   "page": 81,
+   "evidence_score": 70.6
+  },
+  {
+   "id": "c9-7.2-i2",
+   "en": "Conduction is the transfer of heat in solids from a higher temperature region to a lower temperature region without the actual movement of molecules.",
+   "ta": "Conduction-ல solids-ல molecules நகராமல், சூடான பகுதியிலிருந்து குளிர்ச்சியான பகுதிக்கு heat கடத்தப்படுகிறது.",
+   "probe_ta": "உலோக பாத்திரத்துல ஏன் சீக்கிரம் சூடாகும்?",
+   "terms": [
+    "conduction"
+   ],
+   "evidence": "The process of transfer of heat in solids from a region of higher temperature to a region of lower temperature without the actual movement of molecules is called conduction.",
+   "chunk_id": "en-c9-7.2-02",
+   "page": 81,
+   "evidence_score": 83.9
+  },
+  {
+   "id": "c9-7.2-i3",
+   "en": "Convection is the flow of heat through a fluid from higher temperature places to lower temperature places by the movement of the fluid itself, such as warm air rising and cold air descending.",
+   "ta": "Convection-ல fluid (காற்று அல்லது நீர்) நகர்வதன் மூலம் அதிக சூட்டிலிருந்து குறைந்த சூட்டுக்கு heat பாயும், சூடான காற்று மேலே செல்லும், குளிர்ந்த காற்று கீழே வரும்.",
+   "probe_ta": "கடல் காற்று பகல்ல எப்படி வருது?",
+   "terms": [
+    "convection"
+   ],
+   "evidence": "heated by the ground Figure 7.3 Convection in air Convection is the flow of heat through a fluid from places of higher temperature to places of lower temperature by movement",
+   "chunk_id": "en-c9-7.2-03",
+   "page": 82,
+   "evidence_score": 74.1
+  },
+  {
+   "id": "c9-7.2-i4",
+   "en": "Radiation is heat transfer in the form of electromagnetic waves from hot objects in all directions, which can occur even in a vacuum.",
+   "ta": "Radiation-ல heat electromagnetic waves-ஆல் எல்லா திசைகளிலும் கடத்தப்படும், இது vacuum-ல கூட நடக்கும்.",
+   "probe_ta": "வெயில் காத்துல இல்லாமலும் நம்ம கை ஏன் சூடாகுது?",
+   "terms": [
+    "radiation",
+    "electromagnetic waves"
+   ],
+   "evidence": "In this method, heat is transferred in the form of waves from hot objects in all direction.",
+   "chunk_id": "en-c9-7.2-04",
+   "page": 82,
+   "evidence_score": 81.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "radiation",
+   "ta": "்கதிரியக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-7.2-i1",
+   "ta": "சூடான தண்ணியில ஐஸ் போட்டா ஏன் சீக்கிரம் உருகும்?"
+  },
+  {
+   "idea_id": "c9-7.2-i2",
+   "ta": "உலோக பாத்திரத்துல ஏன் சீக்கிரம் சூடாகும்?"
+  },
+  {
+   "idea_id": "c9-7.2-i3",
+   "ta": "கடல் காற்று பகல்ல எப்படி வருது?"
+  },
+  {
+   "idea_id": "c9-7.2-i4",
+   "ta": "வெயில் காத்துல இல்லாமலும் நம்ம கை ஏன் சூடாகுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-7.2-01",
+   "en-c9-7.2-02",
+   "en-c9-7.2-03",
+   "en-c9-7.2-04",
+   "en-c9-7.2-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0ce69b13c082004c6eba",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-7.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

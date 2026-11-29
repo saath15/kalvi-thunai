@@ -1,0 +1,138 @@
+{
+ "id": "c9-2.10",
+ "section_id": "c9-2.10",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.10",
+ "title_en": "Centrifugal Force",
+ "title_ta": "மையவிலக்கு விசை",
+ "page": 22,
+ "pages": [
+  22,
+  23,
+  24,
+  25
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.10-i1",
+   "en": "When a stone tied to a rope is rotated in a circular path, a pulling force acting away from the centre is experienced in the hand, called centrifugal force.",
+   "ta": "ஒரு கல்லுடன் கயிறு கட்டப்பட்டு வட்டப் பாதையில் சுற்றப்படும் போது, மையத்திலிருந்து விலகி செயல்படும் ஒரு இழுக்கும் விசை கையில் உணரப்படுகிறது, இது மையவிலக்கு விசை எனப்படும்.",
+   "probe_ta": "கயிறு சுத்துறப்போ கைக்கு ஏன் இழுக்குது?",
+   "terms": [
+    "centrifugal force",
+    "circular path"
+   ],
+   "evidence": "This is called as centrifugal force.",
+   "chunk_id": "en-c9-2.10-01",
+   "page": 22,
+   "evidence_score": 83.9
+  },
+  {
+   "id": "c9-2.10-i2",
+   "en": "Centrifugal force acts in a direction opposite to the direction of centripetal force, and its magnitude is the same as that of centripetal force.",
+   "ta": "மையவிலக்கு விசை மையநோக்கு விசைக்கு எதிரான திசையில் செயல்படுகிறது, மேலும் அதன் அளவும் மையநோக்கு விசையின் அளவுக்கு சமமாக இருக்கும்.",
+   "probe_ta": "மையவிலக்கு விசையும் மையநோக்கு விசையும் ஒரே திசையிலயா?",
+   "terms": [
+    "centrifugal force",
+    "centripetal force"
+   ],
+   "evidence": "Its magnitude is same as that of centripetal force.",
+   "chunk_id": "en-c9-2.10-01",
+   "page": 22,
+   "evidence_score": 92.2
+  },
+  {
+   "id": "c9-2.10-i3",
+   "en": "An object under uniform circular motion experiences centripetal force, and centrifugal force acts in a direction which is opposite to the direction of centripetal force.",
+   "ta": "சீரான வட்ட இயக்கத்தில் உள்ள ஒரு பொருள் மையநோக்கு விசையை அனுபவிக்கிறது, மேலும் மையவிலக்கு விசை மையநோக்கு விசையின் திசைக்கு எதிரான திசையில் செயல்படுகிறது.",
+   "probe_ta": "சீரான வட்ட இயக்கத்துல எந்த விசை செயல்படும்?",
+   "terms": [
+    "uniform circular motion",
+    "centripetal force"
+   ],
+   "evidence": "Thus, centrifugal force acts in a direction which is opposite to the direction of centripetal force.",
+   "chunk_id": "en-c9-2.10-01",
+   "page": 22,
+   "evidence_score": 97.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Centrifugal force",
+   "ta": "ழமய விலககு விழ்ச",
+   "source": "glossary"
+  },
+  {
+   "en": "Centripetal force",
+   "ta": "ழமயகோகு விழ்ச",
+   "source": "glossary"
+  },
+  {
+   "en": "Force",
+   "ta": "விழும்",
+   "source": "glossary"
+  },
+  {
+   "en": "Motion",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.10-i1",
+   "ta": "கயிறு சுத்துறப்போ கைக்கு ஏன் இழுக்குது?"
+  },
+  {
+   "idea_id": "c9-2.10-i2",
+   "ta": "மையவிலக்கு விசையும் மையநோக்கு விசையும் ஒரே திசையிலயா?"
+  },
+  {
+   "idea_id": "c9-2.10-i3",
+   "ta": "சீரான வட்ட இயக்கத்துல எந்த விசை செயல்படும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-2.9",
+   "reason": "Directly compares and contrasts centrifugal force with the centripetal force defined in the previous section.",
+   "evidence": "This is called as centrifugal force.",
+   "chunk_id": "en-c9-2.10-01",
+   "evidence_score": 69.4,
+   "title_en": "Centripetal Acceleration",
+   "class": 9,
+   "term": null,
+   "chapter": 2
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.10-01",
+   "en-c9-2.10-02",
+   "en-c9-2.10-03",
+   "en-c9-2.10-04",
+   "en-c9-2.10-05",
+   "en-c9-2.10-06",
+   "en-c9-2.10-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f92b6bcb5a9920cda1ca",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

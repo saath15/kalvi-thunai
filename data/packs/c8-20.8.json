@@ -1,0 +1,163 @@
+{
+ "id": "c8-20.8",
+ "section_id": "c8-20.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.8",
+ "title_en": "Personal hygiene for Adolescence",
+ "title_ta": "வளரிளம் பருவத்தினருக்கான",
+ "page": 239,
+ "pages": [
+  239,
+  240
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.8-i1",
+   "en": "Personal hygiene starts from the hair tip and ends down at the toes and is a clear indicator of personality.",
+   "ta": "தன் சுத்தம் தலை முனையிலிருந்து கால் விரல் வரை தொடங்குது மற்றும் அது ஒருவரின் ஆளுமையின் தெளிவான நிறங்காட்டி.",
+   "probe_ta": "தன் சுத்தம் தலைல இருந்து கால் வரை எப்படி பரவியிருக்கு?",
+   "terms": [
+    "personal hygiene",
+    "indicator"
+   ],
+   "evidence": "Personal hygiene starts from the hair tip and ends down at the toes.",
+   "chunk_id": "en-c8-20.8-01",
+   "page": 239,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c8-20.8-i2",
+   "en": "One should shower or bath daily, always wash hands before and after meals, keep fingernails clean and avoid nail polish.",
+   "ta": "தினமும் குளிக்கணும், சாப்பிடுறதுக்கு முன்னாடியும் பின்னாடியும் கைகழுவணும், நகங்களைச் சுத்தமா வெச்சுக்கிட்டு நெயில் பாலிஷ் தவிர்க்கணும்.",
+   "probe_ta": "கை கழுவுறது ஏன் ஒவ்வொரு வேளை சாப்பாட்டுக்கும் முன்னாடியும் பின்னாடியும் அவசியம்?",
+   "terms": [
+    "personal hygiene",
+    "hygiene"
+   ],
+   "evidence": "Keep finger nails clean and avoid nail polish.",
+   "chunk_id": "en-c8-20.8-01",
+   "page": 239,
+   "evidence_score": 98.9
+  },
+  {
+   "id": "c8-20.8-i3",
+   "en": "One should wash teeth and mouth before and after each meal, avoid touching face or mouth while preparing food, and avoid coughing or sneezing around food using a handkerchief in public places.",
+   "ta": "ஒவ்வொரு வேளை சாப்பாட்டுக்கும் முன்னாடியும் பின்னாடியும் பல் மற்றும் வாயைக் கழுவணும், சமைக்கும்போது முகம் அல்லது வாயைத் தொடக்கூடாது, பொது இடங்கள்ல இருமும்போது கைக்குட்டை வெச்சு வாயை மூடணும்.",
+   "probe_ta": "உணவுக்குப் பக்கத்துல இருமல் வந்தா என்ன பண்ணனும்?",
+   "terms": [
+    "personal hygiene",
+    "hygiene"
+   ],
+   "evidence": "Avoid coughing or sneezing around food.",
+   "chunk_id": "en-c8-20.8-01",
+   "page": 239,
+   "evidence_score": 97.4
+  },
+  {
+   "id": "c8-20.8-i4",
+   "en": "Clothes should be changed regularly and washed cleanly, especially undergarments, and one should use clean toilets for defecation and avoid self-medication when unwell.",
+   "ta": "உடைகளை அடிக்கடி மாத்தி சுத்தமா கழுவணும், குறிப்பா உள்ளாடைகளை, திறந்த வெளியில மலம் கழிக்கக்கூடாது, சுத்தமான கழிப்பறையைப் பயன்படுத்தணும், உடம்பு சரியில்லனா சுய மருத்துவம் செஞ்சிடக்கூடாது.",
+   "probe_ta": "உள்ளாடைகளை ஏன் தினமும் மாத்தி கழுவணும்?",
+   "terms": [
+    "personal hygiene",
+    "hygiene"
+   ],
+   "evidence": "Use clean toilets for defecation.",
+   "chunk_id": "en-c8-20.8-01",
+   "page": 239,
+   "evidence_score": 97.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Personal Hygiene",
+   "ta": "தன் சுத்தம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Hygiene",
+   "ta": "சுகாதாரம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.8-i1",
+   "ta": "தன் சுத்தம் தலைல இருந்து கால் வரை எப்படி பரவியிருக்கு?"
+  },
+  {
+   "idea_id": "c8-20.8-i2",
+   "ta": "கை கழுவுறது ஏன் ஒவ்வொரு வேளை சாப்பாட்டுக்கும் முன்னாடியும் பின்னாடியும் அவசியம்?"
+  },
+  {
+   "idea_id": "c8-20.8-i3",
+   "ta": "உணவுக்குப் பக்கத்துல இருமல் வந்தா என்ன பண்ணனும்?"
+  },
+  {
+   "idea_id": "c8-20.8-i4",
+   "ta": "உள்ளாடைகளை ஏன் தினமும் மாத்தி கழுவணும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-20.6",
+   "reason": "This section builds on reproductive health measures to expand into general personal hygiene habits for adolescence.",
+   "evidence": "During adolescence, growing children need special attention towards diet, exercise and personal hygiene.",
+   "chunk_id": "en-c8-20.8-01",
+   "evidence_score": 100.0,
+   "title_en": "Reproductive Health",
+   "class": 8,
+   "term": null,
+   "chapter": 20
+  },
+  {
+   "section_id": "c8-16.9",
+   "reason": "This section builds on harmful microorganisms to explain why avoiding open defecation and covering coughs is important.",
+   "evidence": "Do not defecate in open field.",
+   "chunk_id": "en-c8-20.8-01",
+   "evidence_score": 100.0,
+   "title_en": "Harmful Microorganisms",
+   "class": 8,
+   "term": null,
+   "chapter": 16
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-20-q38",
+   "text": "What can you suggest to your classmates to keep himself / herself clean and healthy?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-20.8-01",
+   "en-c8-20.8-02",
+   "en-c8-20.8-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "aa2c5fa7b247cb3d4418",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "id": "c8-14.1",
+ "section_id": "c8-14.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids and Bases",
+ "section_no": "14.1",
+ "title_en": "Acids",
+ "title_ta": "அமிலங்கள்",
+ "page": 155,
+ "pages": [
+  155,
+  156,
+  157
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-14.1-i1",
+   "en": "Acids are chemical compounds that generally have a sour taste because the term is derived from the Latin word 'acidus' which means sour.",
+   "ta": "அமிலம் என்ற சொல் லத்தீன் மொழியிலிருந்து வந்தது, அதற்கு புளிப்புச் சுவை என்று பொருள்.",
+   "probe_ta": "அமிலங்களுக்கு ஏன் புளிப்புச் சுவை இருக்கு?",
+   "terms": [
+    "acid",
+    "sour taste"
+   ],
+   "evidence": "The term acid is derived from the Latin word ‘acidus’ which means sour.",
+   "chunk_id": "en-c8-14.1-01",
+   "page": 155,
+   "evidence_score": 96.4
+  },
+  {
+   "id": "c8-14.1-i2",
+   "en": "According to Svante Arrhenius, an acid is a substance which furnishes H+ ions or H3O+ ions in aqueous solution.",
+   "ta": "ஆர்ஹெனியஸ் கூற்றுப்படி, ஒரு அமிலம் நீரிய கரைசலில் H+ அல்லது H3O+ அயனிகளைத் தருகிறது.",
+   "probe_ta": "அமிலம் தண்ணியில கரைஞ்சா என்ன ஆகும்?",
+   "terms": [
+    "acid",
+    "aqueous solution"
+   ],
+   "evidence": "According to him, an acid is a substance which furnishes H+ ions or H3O+ ions in aqueous solution.",
+   "chunk_id": "en-c8-14.1-01",
+   "page": 155,
+   "evidence_score": 91.3
+  },
+  {
+   "id": "c8-14.1-i3",
+   "en": "Acids are classified into organic acids and inorganic acids depending on the sources, where organic acids occur naturally in fruits and vegetables.",
+   "ta": "ஆதாரத்தைப் பொறுத்து அமிலங்கள் கரிம அமிலங்கள் மற்றும் கனிம அமிலங்கள் என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "பழங்கள்ல இருக்குற அமிலம் எது?",
+   "terms": [
+    "organic acid",
+    "inorganic acid",
+    "acid"
+   ],
+   "evidence": "Acids can be classified into organic acids and inorganic acids depending on the sources.",
+   "chunk_id": "en-c8-14.1-01",
+   "page": 155,
+   "evidence_score": 96.5
+  },
+  {
+   "id": "c8-14.1-i4",
+   "en": "Acids are sour in taste, corrosive in nature, and can change the colour of indicators such as blue litmus turning red.",
+   "ta": "அமிலங்கள் புளிப்புச் சுவை கொண்டவை, அரிக்கும் தன்மை கொண்டவை, மற்றும் நிறங்காட்டியின் நிறத்தை மாற்றும் தன்மை கொண்டவை.",
+   "probe_ta": "அமிலம் நீல லிட்மஸ் பேப்பரை என்ன நிறமாக்கும்?",
+   "terms": [
+    "acid",
+    "indicator",
+    "corrosive"
+   ],
+   "evidence": "Acids change the colour of the indicators.",
+   "chunk_id": "en-c8-14.1-03",
+   "page": 156,
+   "evidence_score": 81.0
+  },
+  {
+   "id": "c8-14.1-i5",
+   "en": "Metals like zinc and magnesium react with acids like hydrochloric acid to form metal salts and release hydrogen gas.",
+   "ta": "துத்தநாகம் போன்ற உலோகங்கள் ஹைட்ரோகுளோரிக் அமிலத்துடன் வினைபுரிந்து உலோக உப்புகளை உருவாக்கி ஹைட்ரஜன் வாயுவைத் தருகின்றன.",
+   "probe_ta": "அமிலமும் உலோகமும் சேர்ந்தா என்ன வாயு வரும்?",
+   "terms": [
+    "metal",
+    "acid",
+    "hydrogen gas"
+   ],
+   "evidence": "Reaction with metals Metals like zinc, magnesium, aluminum, iron etc., react with acids like hydrochloric acid, sulphuric acid to form metal salts and release hydrogen gas.",
+   "chunk_id": "en-c8-14.1-03",
+   "page": 156,
+   "evidence_score": 79.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "acid",
+   "ta": "அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "organic acid",
+   "ta": "கரிம அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "inorganic acid",
+   "ta": "கனிம அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "indicator",
+   "ta": "நிறங்காட்டி",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-14.1-i1",
+   "ta": "அமிலங்களுக்கு ஏன் புளிப்புச் சுவை இருக்கு?"
+  },
+  {
+   "idea_id": "c8-14.1-i2",
+   "ta": "அமிலம் தண்ணியில கரைஞ்சா என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c8-14.1-i3",
+   "ta": "பழங்கள்ல இருக்குற அமிலம் எது?"
+  },
+  {
+   "idea_id": "c8-14.1-i4",
+   "ta": "அமிலம் நீல லிட்மஸ் பேப்பரை என்ன நிறமாக்கும்?"
+  },
+  {
+   "idea_id": "c8-14.1-i5",
+   "ta": "அமிலமும் உலோகமும் சேர்ந்தா என்ன வாயு வரும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-12.5",
+   "reason": "Uses the concept of ions defined in the earlier section to explain how acids release H+ ions in water.",
+   "evidence": "All acids contain one or more replaceable hydrogen atoms in their molecules and when dissolved in water they release H+ ions.",
+   "chunk_id": "en-c8-14.1-01",
+   "evidence_score": 100.0,
+   "title_en": "Ions",
+   "class": 8,
+   "term": null,
+   "chapter": 12
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-14-q01",
+   "text": "Acids are ________ in taste.",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "sour",
+    "sweet",
+    "bitter",
+    "salty"
+   ]
+  },
+  {
+   "id": "c8-14-q02",
+   "text": "Aqueous solutions of _________ conduct electricity.",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "acid",
+    "base",
+    "salt",
+    "All of these"
+   ]
+  },
+  {
+   "id": "c8-14-q06",
+   "text": "Red ant sting contains __________",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "acetic acid",
+    "sulphuric acid",
+    "oxalic acid",
+    "formic acid"
+   ]
+  },
+  {
+   "id": "c8-14-q11",
+   "text": "Benzoic acids are used for ___________",
+   "part": "Fill in the blanks.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-14-q12",
+   "text": "The word sour refers to __________ in Latin.",
+   "part": "Fill in the blanks.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-14-q18",
+   "text": "Most of the acids are not soluble in water.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-14-q19",
+   "text": "Acids are bitter in taste.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-14-q21",
+   "text": "Acids are corrosive in nature.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-14-q24",
+   "text": "Acid - Define.",
+   "part": "Answer briefly.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 4,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-14-q25",
+   "text": "Write any four physical properties of acids.",
+   "part": "Answer briefly.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 4,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-14-q31",
+   "text": "What are the uses of acids?",
+   "part": "Answer in detail",
+   "printed_page": 165,
+   "unit_no": 14,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-14-q35",
+   "text": "Vinu and Priyan take their lunch at school. Vinu eats lemon rice and Priyan eats curd rice. Both lemon rice and curd rice are sour in taste. What is the reason?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 165,
+   "unit_no": 14,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-14.1-01",
+   "en-c8-14.1-02",
+   "en-c8-14.1-03",
+   "en-c8-14.1-04",
+   "en-c8-14.1-05",
+   "en-c8-14.1-06",
+   "en-c8-14.1-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "822d3a779b7fb9ddc75b",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

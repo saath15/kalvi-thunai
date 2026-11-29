@@ -1,0 +1,196 @@
+{
+ "id": "c8-12.2",
+ "section_id": "c8-12.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.2",
+ "title_en": "Fundamental Particles",
+ "title_ta": "அடிப்படைத் துகள்கள்",
+ "page": 125,
+ "pages": [
+  125,
+  126,
+  127,
+  128
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.2-i1",
+   "en": "In 1878, Sir William Crookes found visible rays travelling between two metal electrodes in a discharge tube, known as Crookes’ Rays or Cathode Rays.",
+   "ta": "1878 ஆம் ஆண்டில், சர் வில்லியம் குரூக்ஸ் ஒரு மின்னிறக்கக்குழாயில் இரண்டு உலோக மின்வாய்களுக்கு இடையே பயணிக்கும் சில காணக்கூடிய கதிர்களைக் கண்டுபிடித்தார், அவை குரூக்ஸ் கதிர்கள் அல்லது எதிர்மினக் கதிர்கள் என்று அழைக்கப்படுகின்றன.",
+   "probe_ta": "குரூக்ஸ் கதிர்களைக் கண்டுபிடித்தவர் யார்?",
+   "terms": [
+    "Cathode Rays"
+   ],
+   "evidence": "These rays are known as Crookes’ Rays or Cathode Rays.",
+   "chunk_id": "en-c8-12.2-01",
+   "page": 125,
+   "evidence_score": 85.4
+  },
+  {
+   "id": "c8-12.2-i2",
+   "en": "Cathode rays travel in straight lines from cathode towards anode, are made up of material particles having mass and kinetic energy, and are negatively charged particles deflected by electric and magnetic fields.",
+   "ta": "எதிர்மினக் கதிர்கள் எதிர்மினவாயிலிருந்து நேர்மினவாயை நோக்கி நேர்கோட்டில் பயணிக்கின்றன, அவை நிறை மற்றும் இயக்க ஆற்றல் கொண்ட பருப்பொருள் துகள்களால் ஆனவை, மேலும் அவை எதிர்மின் சுமை கொண்ட துகள்கள் என்பதால் மின் மற்றும் காந்தப் புலங்களால் விலக்கப்படுகின்றன.",
+   "probe_ta": "கேத்தோடு கதிர்கள் எந்தத் திசையில் பயணிக்கின்றன?",
+   "terms": [
+    "cathode rays",
+    "electric and magnetic fields"
+   ],
+   "evidence": "Cathode rays travel in straight line from cathode towards anode.",
+   "chunk_id": "en-c8-12.2-02",
+   "page": 126,
+   "evidence_score": 98.4
+  },
+  {
+   "id": "c8-12.2-i3",
+   "en": "Goldstein observed a faint red glow behind the perforated cathode and called the rays anode rays or canal rays or positive rays, which are a stream of positively charged particles whose properties depend on the gas inside the tube.",
+   "ta": "கோல்ட்ஸ்டீன் துளையிடப்பட்ட எதிர்மினவாய்க்குப் பின்னால் ஒரு மங்கலான சிவப்பு ஒளியைக் கவனித்தார், மேலும் அந்தக் கதிர்களை நேர்மினக் கதிர்கள் அல்லது கால்வாய் கதிர்கள் அல்லது நேர்மறை கதிர்கள் என்று அழைத்தார், அவை நேர்மின் சுமை கொண்ட துகள்களின் ஓட்டமாகும், அவற்றின் பண்புகள் குழாயின் உள்ளே உள்ள வாயுவைப் பொறுத்தது.",
+   "probe_ta": "கோல்ட்ஸ்டீன் கண்டுபிடித்த நேர்மின் கதிர்களுக்கு வேறு என்ன பெயர்கள் உள்ளன?",
+   "terms": [
+    "anode rays",
+    "canal rays",
+    "protons"
+   ],
+   "evidence": "Anode rays were found as a stream of positively charged particles.",
+   "chunk_id": "en-c8-12.2-04",
+   "page": 126,
+   "evidence_score": 78.8
+  },
+  {
+   "id": "c8-12.2-i4",
+   "en": "In 1932, James Chadwick discovered another fundamental particle called neutron, which carries no charge, is a neutral particle, and has mass equal to that of a proton.",
+   "ta": "1932 ஆம் ஆண்டில், ஜேம்ஸ் சாட்விக் புரோட்டானுக்குச் சமமான நிறை கொண்ட, மின்னூட்டம் இல்லாத, நடுநிலைத் துகள் எனப்படும் மற்றொரு அடிப்படைத் துகளைக் கண்டுபிடித்தார், அது நியூட்ரான் என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "நியூட்ரான் துகளுக்கு மின்னூட்டம் உள்ளதா?",
+   "terms": [
+    "neutron",
+    "proton"
+   ],
+   "evidence": "In the year 1932, James Chadwick discovered another fundamental particle, called neutron.",
+   "chunk_id": "en-c8-12.2-05",
+   "page": 127,
+   "evidence_score": 93.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Cathode Rays",
+   "ta": "எதிர்மினக் கதிர்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Anode",
+   "ta": "நேர்மினவாய்",
+   "source": "glossary"
+  },
+  {
+   "en": "Discharge tube",
+   "ta": "மின்னிறக்கக்குழாய்",
+   "source": "glossary"
+  },
+  {
+   "en": "Electrical discharge",
+   "ta": "மின்னிறக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.2-i1",
+   "ta": "குரூக்ஸ் கதிர்களைக் கண்டுபிடித்தவர் யார்?"
+  },
+  {
+   "idea_id": "c8-12.2-i2",
+   "ta": "கேத்தோடு கதிர்கள் எந்தத் திசையில் பயணிக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-12.2-i3",
+   "ta": "கோல்ட்ஸ்டீன் கண்டுபிடித்த நேர்மின் கதிர்களுக்கு வேறு என்ன பெயர்கள் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-12.2-i4",
+   "ta": "நியூட்ரான் துகளுக்கு மின்னூட்டம் உள்ளதா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-12.0",
+   "reason": "This section uses the concept of atoms introduced in the introduction.",
+   "evidence": "Anode rays are made up of material particles.",
+   "chunk_id": "en-c8-12.2-04",
+   "evidence_score": 64.4,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 12
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-12-q03",
+   "text": "An atom is made up of ____________, ____________ and ____________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q05",
+   "text": "____________ is a negatively charged particle (Electron/Proton).",
+   "part": "Fill in the blanks.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q06",
+   "text": "Proton is deflected towards the _________ charged plate (positively, negatively).",
+   "part": "Fill in the blanks.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q09",
+   "text": "Write the properties of anode rays.",
+   "part": "Answer briefly.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q18",
+   "text": "Why does a light paddle wheel placed in the path of cathode rays begin to rotate, when cathode rays fall on it?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q19",
+   "text": "How can we prove that the electrons carry negative charge?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 137
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-12.2-01",
+   "en-c8-12.2-02",
+   "en-c8-12.2-03",
+   "en-c8-12.2-04",
+   "en-c8-12.2-05",
+   "en-c8-12.2-06",
+   "en-c8-12.2-07",
+   "en-c8-12.2-08",
+   "en-c8-12.2-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "36428374c4baa5880e93",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

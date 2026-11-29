@@ -1,0 +1,118 @@
+{
+ "id": "c9-11.8",
+ "section_id": "c9-11.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Atomic Structure",
+ "section_no": "11.8",
+ "title_en": "Quantum Numbers",
+ "title_ta": "11.8 குவாண்டம் எண்கள்",
+ "page": 134,
+ "pages": [
+  134,
+  135,
+  136,
+  137
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-11.8-i1",
+   "en": "Just as a building's location is defined by country, state, city, and street, an electron's properties are defined by four quantum numbers.",
+   "ta": "ஒரு கட்டிடத்தின் இருப்பிடத்தை நாடு, மாநிலம், நகரம், தெரு முகவரி என நான்கு வழிகளில் சொல்வது போல, எலக்ட்ரானின் பண்புகளை நான்கு குவாண்டம் எண்கள் மூலம் வரையறுக்கலாம்.",
+   "probe_ta": "எலக்ட்ரானின் பண்புகளை அளக்க எத்தனை குவாண்டம் எண்கள் தேவைப்படும்?",
+   "terms": [
+    "quantum numbers"
+   ],
+   "evidence": "of a building (country, state, city, and street address), we have four ways of defining the properties of an electron, i.e.four quantum numbers. and distinguish various atomic orbitals and electrons",
+   "chunk_id": "en-c9-11.8-01",
+   "page": 134,
+   "evidence_score": 62.6
+  },
+  {
+   "id": "c9-11.8-i2",
+   "en": "The four types of quantum numbers are the principal quantum number (n), azimuthal quantum number (l), magnetic quantum number (m), and spin quantum number (s).",
+   "ta": "நான்கு வகையான குவாண்டம் எண்கள்: பிரின்சிபல் குவாண்டம் எண் (n), அசிமுத்தல் குவாண்டம் எண் (l), மேக்னடிக் குவாண்டம் எண் (m), மற்றும் ஸ்பின் குவாண்டம் எண் (s).",
+   "probe_ta": "இந்த நான்கு குவாண்டம் எண்களின் குறியீடுகள் என்னென்ன?",
+   "terms": [
+    "principal quantum number",
+    "azimuthal quantum number",
+    "magnetic quantum number",
+    "spin quantum number"
+   ],
+   "evidence": "Quantum Number: Azimuthal quantum number; Symbol: l.",
+   "chunk_id": "en-c9-11.8-02",
+   "page": 134,
+   "evidence_score": 80.8
+  },
+  {
+   "id": "c9-11.8-i3",
+   "en": "Quantum numbers designate and distinguish various atomic orbitals and electrons present in an atom.",
+   "ta": "அணுவில் உள்ள பல்வேறு அட்டாமிக் ஆர்பிட்டால்கள் மற்றும் எலக்ட்ரான்களை வேறுபடுத்திக் காட்ட குவாண்டம் எண்கள் பயன்படுகின்றன.",
+   "probe_ta": "அணுவில் உள்ள எலக்ட்ரான்களை வேறுபடுத்த குவாண்டம் எண்கள் எப்படி உதவுகின்றன?",
+   "terms": [
+    "atomic orbitals"
+   ],
+   "evidence": "Quantum numbers The numbers which designate and distinguish various atomic orbitals and electrons present in an atom.",
+   "chunk_id": "en-c9-11.8-04",
+   "page": 135,
+   "evidence_score": 93.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "quantum numbers",
+   "ta": "குவாண்டம் எண்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "atomic orbitals",
+   "ta": "அட்டாமிக் ஆர்பிட்டால்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-11.8-i1",
+   "ta": "எலக்ட்ரானின் பண்புகளை அளக்க எத்தனை குவாண்டம் எண்கள் தேவைப்படும்?"
+  },
+  {
+   "idea_id": "c9-11.8-i2",
+   "ta": "இந்த நான்கு குவாண்டம் எண்களின் குறியீடுகள் என்னென்ன?"
+  },
+  {
+   "idea_id": "c9-11.8-i3",
+   "ta": "அணுவில் உள்ள எலக்ட்ரான்களை வேறுபடுத்த குவாண்டம் எண்கள் எப்படி உதவுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-11.8-01",
+   "en-c9-11.8-02",
+   "en-c9-11.8-03",
+   "en-c9-11.8-04",
+   "en-c9-11.8-05",
+   "en-c9-11.8-06",
+   "en-c9-11.8-07",
+   "en-c9-11.8-08",
+   "en-c9-11.8-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:11+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "16735899a38b0053fd19",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

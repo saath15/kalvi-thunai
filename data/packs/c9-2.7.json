@@ -1,0 +1,161 @@
+{
+ "id": "c9-2.7",
+ "section_id": "c9-2.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.7",
+ "title_en": "Motion of freely falling body",
+ "title_ta": "சுதந்திரமாக விழும் பொருளின் இயக்கம்",
+ "page": 20,
+ "pages": [
+  20
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.7-i1",
+   "en": "When a stone and a small eraser are dropped simultaneously from the same height, they reach the earth's surface at almost the same time.",
+   "ta": "ஒரு பெரிய கல்லையும் சிறிய ரப்பரையும் ஒரே உயரத்திலிருந்து ஒரே நேரத்தில் கீழே போட்டால், அவை பூமியின் மேற்பரப்பை ஏறக்குறைய ஒரே நேரத்தில் அடைகின்றன.",
+   "probe_ta": "ஆனா ரப்பரும் கல்லும் ஒரே நேரத்துல தான் விழுகுதா?",
+   "terms": [
+    "air resistance",
+    "gravitational pull"
+   ],
+   "evidence": "Drop them simultaneously from the same height.",
+   "chunk_id": "en-c9-2.7-01",
+   "page": 20,
+   "evidence_score": 89.1
+  },
+  {
+   "id": "c9-2.7-i2",
+   "en": "In air medium, air offers resistance to the motion of freely falling objects, and the magnitude of this air resistance depends on the area of objects exposed to air.",
+   "ta": "காற்று ஊடகம் (air medium) இல், சுதந்திரமாக விழும் பொருட்களின் இயக்கத்திற்கு காற்று சில எதிர்ப்பை அளிக்கிறது, மேலும் இந்த காற்று எதிர்ப்பின் அளவு காற்றில் வெளிப்படும் பொருட்களின் பரப்பளவைப் பொறுத்தது.",
+   "probe_ta": "காகிதத்தை உருட்டிப் போட்டா அது சீக்கிரமா விழும், ஏன்?",
+   "terms": [
+    "air resistance",
+    "area"
+   ],
+   "evidence": "In air medium, air offers some resistance to the motion of freely falling objects.",
+   "chunk_id": "en-c9-2.7-01",
+   "page": 20,
+   "evidence_score": 96.2
+  },
+  {
+   "id": "c9-2.7-i3",
+   "en": "In the absence of air medium (vacuum), all objects dropped would reach the ground at the same time.",
+   "ta": "காற்று ஊடகம் இல்லாத (vacuum) நிலையில், கீழே போடப்படும் அனைத்து பொருட்களும் ஒரே நேரத்தில் தரையை அடையும்.",
+   "probe_ta": "வெற்றிடம்ல எல்லா பொருளும் ஒரே நேரத்துல தான் விழும்?",
+   "terms": [
+    "vacuum"
+   ],
+   "evidence": "When all these objects are dropped in the absence of air medium (vacuum), all would have reached the ground at the same time.",
+   "chunk_id": "en-c9-2.7-01",
+   "page": 20,
+   "evidence_score": 87.8
+  },
+  {
+   "id": "c9-2.7-i4",
+   "en": "The acceleration experienced by an object during free fall is independent of its mass, meaning all objects should fall at the same rate.",
+   "ta": "சுதந்திரமாக விழும் போது ஒரு பொருள் அனுபவிக்கும் முடுக்கம் அதன் நிறையைப் பொறுத்தது அல்ல, அதனால் அனைத்து பொருட்களும் ஒரே விகிதத்தில் விழ வேண்டும்.",
+   "probe_ta": "சின்ன பொருளும் பெரிய பொருளும் ஒரே வேகத்துல தான் விழும்?",
+   "terms": [
+    "acceleration",
+    "mass",
+    "free fall"
+   ],
+   "evidence": "This acceleration experienced by an object is independent of mass.",
+   "chunk_id": "en-c9-2.7-02",
+   "page": 20,
+   "evidence_score": 78.7
+  },
+  {
+   "id": "c9-2.7-i5",
+   "en": "For a freely falling body initially at rest, the equations of motion are v = gt, s = ½ gt², and v² = 2gh, where g is the acceleration due to gravity.",
+   "ta": "ஆரம்பத்தில் ஓய்வில் உள்ள சுதந்திரமாக விழும் பொருளுக்கு, இயக்கச் சமன்பாடுகள் v = gt, s = ½ gt², மற்றும் v² = 2gh ஆகும், இதில் g என்பது ஈர்ப்பு விசையால் ஏற்படும் முடுக்கம்.",
+   "probe_ta": "சுதந்திரமாக விழும் பொருளுக்கான சமன்பாடுகள் என்ன?",
+   "terms": [
+    "equations of motion",
+    "acceleration due to gravity"
+   ],
+   "evidence": "For a freely falling body which is initially at rest, u = 0.",
+   "chunk_id": "en-c9-2.7-02",
+   "page": 20,
+   "evidence_score": 85.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Acceleration",
+   "ta": "முடுக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Force",
+   "ta": "விழும்",
+   "source": "glossary"
+  },
+  {
+   "en": "Motion",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.7-i1",
+   "ta": "ஆனா ரப்பரும் கல்லும் ஒரே நேரத்துல தான் விழுகுதா?"
+  },
+  {
+   "idea_id": "c9-2.7-i2",
+   "ta": "காகிதத்தை உருட்டிப் போட்டா அது சீக்கிரமா விழும், ஏன்?"
+  },
+  {
+   "idea_id": "c9-2.7-i3",
+   "ta": "வெற்றிடம்ல எல்லா பொருளும் ஒரே நேரத்துல தான் விழும்?"
+  },
+  {
+   "idea_id": "c9-2.7-i4",
+   "ta": "சின்ன பொருளும் பெரிய பொருளும் ஒரே வேகத்துல தான் விழும்?"
+  },
+  {
+   "idea_id": "c9-2.7-i5",
+   "ta": "சுதந்திரமாக விழும் பொருளுக்கான சமன்பாடுகள் என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-2.6",
+   "reason": "Uses the equations of motion where 'a' is replaced by 'g' for free fall.",
+   "evidence": "The equation of motion for a freely falling body can be obtained by replacing ‘a’ in equations with g, the acceleration due to gravity.",
+   "chunk_id": "en-c9-2.7-02",
+   "evidence_score": 64.3,
+   "title_en": "Equations of Motion",
+   "class": 9,
+   "term": null,
+   "chapter": 2
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.7-01",
+   "en-c9-2.7-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "fefe3525f4d1d6a67ad0",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

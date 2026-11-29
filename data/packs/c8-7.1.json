@@ -1,0 +1,161 @@
+{
+ "id": "c8-7.1",
+ "section_id": "c8-7.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Magnetism",
+ "section_no": "7.1",
+ "title_en": "Classification of Magnets",
+ "title_ta": "காந்தங்களின் வகைகள்",
+ "page": 72,
+ "pages": [
+  72,
+  73
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-7.1-i1",
+   "en": "Magnets are classified into two types: natural magnets and artificial magnets.",
+   "ta": "காந்தங்கள் இயற்கைக் காந்தங்கள், செயற்கைக் காந்தங்கள் என இரண்டு வகைகளாகப் பிரிக்கப்படுகின்றன.",
+   "probe_ta": "இயற்கைக் காந்தங்களுக்கும் செயற்கைக் காந்தங்களுக்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "natural magnets",
+    "artificial magnets"
+   ],
+   "evidence": "Magnets are classified into two types.",
+   "chunk_id": "en-c8-7.1-01",
+   "page": 72,
+   "evidence_score": 98.7
+  },
+  {
+   "id": "c8-7.1-i2",
+   "en": "Natural magnets are permanent magnets found in nature, such as lodestone called magnetite, and they never lose their magnetic power.",
+   "ta": "இயற்கையில் கிடைக்கும் காந்தங்கள் நிரந்தரக் காந்தங்கள்; இவை பூமியின் மணல் படிவுகளில் காணப்படுகின்றன, மேலும் இவற்றின் காந்தத்திறன் ஒருபோதும் குறையாது.",
+   "probe_ta": "லோட்ஸ்டோன் அல்லது மேக்னடைட் எங்கே கிடைக்கும்?",
+   "terms": [
+    "lodestone",
+    "magnetite",
+    "magnetic power"
+   ],
+   "evidence": "They are permanent magnets i.e., they will never lose their magnetic power.",
+   "chunk_id": "en-c8-7.1-01",
+   "page": 72,
+   "evidence_score": 76.5
+  },
+  {
+   "id": "c8-7.1-i3",
+   "en": "Artificial magnets are man-made magnets produced in laboratories or factories, and they are stronger than natural magnets.",
+   "ta": "செயற்கைக் காந்தங்கள் ஆய்வகத்திலோ தொழிற்சாலையிலோ மனிதர்களால் உருவாக்கப்படுகின்றன, மேலும் இவை இயற்கைக் காந்தங்களை விட வலிமையானவை.",
+   "probe_ta": "செயற்கைக் காந்தங்களை எதைக் கொண்டு தயாரிக்கிறார்கள்?",
+   "terms": [
+    "artificial magnets",
+    "man-made magnets"
+   ],
+   "evidence": "They are natural magnets and artificial magnets.",
+   "chunk_id": "en-c8-7.1-01",
+   "page": 72,
+   "evidence_score": 69.0
+  },
+  {
+   "id": "c8-7.1-i4",
+   "en": "Artificial magnets can be made in various shapes and dimensions, including bar magnets, U-shaped magnets, horseshoe magnets, cylindrical magnets, disc magnets, ring magnets, and electromagnets.",
+   "ta": "செயற்கைக் காந்தங்களை பல்வேறு வடிவங்களிலும் பரிமாணங்களிலும் உருவாக்கலாம்; உதாரணமாக பார்காந்தம், U-வடிவக் காந்தம், குதிரைலாடக் காந்தம், உருளைக் காந்தம், வட்டுக் காந்தம், வளையக் காந்தம் மற்றும் மின் காந்தங்கள்.",
+   "probe_ta": "செயற்கைக் காந்தங்களை எத்தனை வடிவங்களில் செய்யலாம்?",
+   "terms": [
+    "bar magnets",
+    "electromagnets",
+    "dimensions"
+   ],
+   "evidence": "Artificial magnets can be made in various shapes and dimensions.",
+   "chunk_id": "en-c8-7.1-01",
+   "page": 72,
+   "evidence_score": 99.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "natural magnets",
+   "ta": "இயற்கைக் காந்தங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "artificial magnets",
+   "ta": "செயற்கைக் காந்தங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "magnetic power",
+   "ta": "காந்தத்திறன்",
+   "source": "glossary"
+  },
+  {
+   "en": "dimensions",
+   "ta": "பரிமாணங்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-7.1-i1",
+   "ta": "இயற்கைக் காந்தங்களுக்கும் செயற்கைக் காந்தங்களுக்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c8-7.1-i2",
+   "ta": "லோட்ஸ்டோன் அல்லது மேக்னடைட் எங்கே கிடைக்கும்?"
+  },
+  {
+   "idea_id": "c8-7.1-i3",
+   "ta": "செயற்கைக் காந்தங்களை எதைக் கொண்டு தயாரிக்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-7.1-i4",
+   "ta": "செயற்கைக் காந்தங்களை எத்தனை வடிவங்களில் செய்யலாம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-7-q15",
+   "text": "What is artificial magnet? Give examples.",
+   "part": "Answer briefly.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-7-q16",
+   "text": "Distinguish between natural and artificial magnets?",
+   "part": "Answer briefly.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-7.1-01",
+   "en-c8-7.1-02",
+   "en-c8-7.1-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "99bc4e6698b6b42cbd5f",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

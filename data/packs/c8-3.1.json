@@ -1,0 +1,190 @@
+{
+ "id": "c8-3.1",
+ "section_id": "c8-3.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.1",
+ "title_en": "Mirrors",
+ "title_ta": "ஆடிகள்",
+ "page": 22,
+ "pages": [
+  22,
+  23
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.1-i1",
+   "en": "Mirrors are optical devices with polished surfaces that reflect light, and they can have plane or curved surfaces such as spherical, cylindrical, parabolic, and ellipsoid shapes.",
+   "ta": "ஆடிகள் என்பது ஒளியைப் பிரதிபலிக்கும் பளபளப்பான பரப்பைக் கொண்ட ஒளியியல் கருவிகள்; இவை தட்டையான அல்லது வளைந்த பரப்புகளைக் கொண்டிருக்கலாம்.",
+   "probe_ta": "ஆடிகள் ஏன் ஒளியைப் பிரதிபலிக்கின்றன?",
+   "terms": [
+    "optical device",
+    "polished surface",
+    "curved surface"
+   ],
+   "evidence": "The mirror is an optical device with a polished surface that reflects the light falling on it.",
+   "chunk_id": "en-c8-3.1-01",
+   "page": 22,
+   "evidence_score": 82.4
+  },
+  {
+   "id": "c8-3.1-i2",
+   "en": "Plane mirrors form a perfect image of an object, whereas curved mirrors produce images that are either enlarged or diminished.",
+   "ta": "தட்டையான ஆடிகள் ஒரு பொருளின் சரியான பிம்பத்தை உருவாக்குகின்றன, ஆனால் வளைந்த ஆடிகள் பிம்பத்தை பெரிதாக்கியோ அல்லது சிறிதாக்கியோ உருவாக்குகின்றன.",
+   "probe_ta": "வளைந்த ஆடிகள் பிம்பத்தை ஏன் பெரிதாக்குகின்றன?",
+   "terms": [
+    "plane mirror",
+    "curved mirror",
+    "image"
+   ],
+   "evidence": "Whereas, curved mirrors produce images that are either enlarged or diminished.",
+   "chunk_id": "en-c8-3.1-01",
+   "page": 22,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c8-3.1-i3",
+   "en": "A spherical mirror that reflects light at its concave surface is called a concave mirror, which magnifies objects placed close to it, such as a make-up mirror.",
+   "ta": "குழிவான பரப்பில் ஒளியைப் பிரதிபலிக்கும் கோள வடிவ ஆடியை குழி ஆடல் என்கிறோம்; இது பொருளுக்கு அருகில் வைத்தால் பெரிதாக்கும்.",
+   "probe_ta": "குழி ஆடல் ஏன் பொருளைப் பெரிதாக்குகிறது?",
+   "terms": [
+    "concave mirror",
+    "magnify"
+   ],
+   "evidence": "These mirrors magnify the object placed close to them.",
+   "chunk_id": "en-c8-3.1-02",
+   "page": 23,
+   "evidence_score": 75.9
+  },
+  {
+   "id": "c8-3.1-i4",
+   "en": "A convex mirror, which reflects light at its convex surface, forms an image smaller than the object and is commonly used as a rear-view mirror in vehicles.",
+   "ta": "குவி ஆடல் என்பது குவிந்த பரப்பில் ஒளியைப் பிரதிபலிக்கும் ஆடியாகும்; இது பொருளை விடச் சிறிய பிம்பத்தை உருவாக்கும், மேலும் வாகனங்களில் பின்னோக்கிப் பார்க்கப் பயன்படுகிறது.",
+   "probe_ta": "வாகனங்களில் குவி ஆடல் ஏன் பயன்படுகிறது?",
+   "terms": [
+    "convex mirror",
+    "rear-view mirror"
+   ],
+   "evidence": "Most common convex mirrors are rear viewing mirrors used in vehicles.",
+   "chunk_id": "en-c8-3.1-02",
+   "page": 23,
+   "evidence_score": 72.3
+  },
+  {
+   "id": "c8-3.1-i5",
+   "en": "A parabolic mirror has a concave reflecting surface that directs an incident beam of light to converge at its focal point, and light rays from the focal point are diverged parallel to the principal axis.",
+   "ta": "பரவளைய ஆடல் என்பது குழிவான பிரதிபலிப்புப் பரப்பைக் கொண்டது; இது விழும் ஒளிக்கதிர்களை அதன் குவியப் புள்ளியில் குவிக்கும், மேலும் குவியப் புள்ளியிலிருந்து வரும் கதிர்கள் முதன்மை அச்சுக்கு இணையாக விலகும்.",
+   "probe_ta": "பரவளைய ஆடல் ஏன் ஒளியைக் குவியச் செய்கிறது?",
+   "terms": [
+    "parabolic mirror",
+    "focal point",
+    "principal axis"
+   ],
+   "evidence": "It has a concave reflecting surface and this surface directs the entire incident beam of light to converge at its focal point.",
+   "chunk_id": "en-c8-3.1-02",
+   "page": 23,
+   "evidence_score": 82.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "mirror",
+   "ta": "ஆடி",
+   "source": "llm"
+  },
+  {
+   "en": "concave mirror",
+   "ta": "குழி ஆடல்",
+   "source": "llm"
+  },
+  {
+   "en": "convex mirror",
+   "ta": "குவி ஆடல்",
+   "source": "llm"
+  },
+  {
+   "en": "parabolic mirror",
+   "ta": "பரவளைய ஆடல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.1-i1",
+   "ta": "ஆடிகள் ஏன் ஒளியைப் பிரதிபலிக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-3.1-i2",
+   "ta": "வளைந்த ஆடிகள் பிம்பத்தை ஏன் பெரிதாக்குகின்றன?"
+  },
+  {
+   "idea_id": "c8-3.1-i3",
+   "ta": "குழி ஆடல் ஏன் பொருளைப் பெரிதாக்குகிறது?"
+  },
+  {
+   "idea_id": "c8-3.1-i4",
+   "ta": "வாகனங்களில் குவி ஆடல் ஏன் பயன்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-3.1-i5",
+   "ta": "பரவளைய ஆடல் ஏன் ஒளியைக் குவியச் செய்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-3-q01",
+   "text": "Which of the following has curved reflecting surface?",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "plane mirrors",
+    "spherical mirrors",
+    "simple mirrors",
+    "None of the above"
+   ]
+  },
+  {
+   "id": "c8-3-q02",
+   "text": "The spherical mirror with a reflecting surface curved inward is called",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "convex mirror",
+    "concave mirror",
+    "curved mirror",
+    "None of the above"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-3.1-01",
+   "en-c8-3.1-02",
+   "en-c8-3.1-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:34+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b119d6a9d8ef71f124df",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "id": "c6-t1-3.3",
+ "section_id": "c6-t1-3.3",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Matter Around Us",
+ "section_no": "3.3",
+ "title_en": "Diffusion",
+ "title_ta": "பரவுதல்",
+ "page": 38,
+ "pages": [
+  38,
+  39
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-3.3-i1",
+   "en": "The tendency of particles of gases and liquids to spread out and occupy available space is called diffusion, whereas solids do not diffuse because their particles are tightly packed.",
+   "ta": "வாயு மற்றும் திரவங்களின் துகள்கள் பரவி இருக்கும் இடத்தை அடைக்கும் தன்மை விரவுதல் எனப்படும், ஆனால் திடப்பொருள்களின் துகள்கள் நெருக்கமாக அடைபட்டு இருப்பதால் அவை விரவுவதில்லை.",
+   "probe_ta": "புத்தகத்தில் மை பரவுமா?",
+   "terms": [
+    "diffusion",
+    "particles"
+   ],
+   "evidence": "This tendency of particles to spread out in order to occupy the available space is called diffusion.",
+   "chunk_id": "en-c6-t1-3.3-01",
+   "page": 38,
+   "evidence_score": 78.0
+  },
+  {
+   "id": "c6-t1-3.3-i2",
+   "en": "A liquid needs a container and takes the shape of the container because its particles slide over one another and keep moving.",
+   "ta": "திரவத்திற்கு ஒரு கொள்கலன் தேவைப்படுகிறது, மேலும் அதன் துகள்கள் ஒன்றின் மீது ஒன்றாகச் சறுக்கி நகர்வதால் அது கொள்கலனின் வடிவத்தைப் பெறுகிறது.",
+   "probe_ta": "தண்ணீரைச் சிறிய கிளாஸிலும் பெரிய பாத்திரத்திலும் ஊற்றினால் வடிவம் மாறுமா?",
+   "terms": [
+    "liquid",
+    "container"
+   ],
+   "evidence": "Yes / No A liquid needs a container and it takes the shape of a container because the particles slide over one another and keep moving.",
+   "chunk_id": "en-c6-t1-3.3-03",
+   "page": 39,
+   "evidence_score": 95.2
+  },
+  {
+   "id": "c6-t1-3.3-i3",
+   "en": "Air is also a matter because though it cannot be seen, it occupies space and has mass.",
+   "ta": "காற்றையும் ஒரு பொருளாகக் கருதலாம், ஏனெனில் அதைப் பார்க்க முடியாவிட்டாலும் அது இடத்தை அடைத்துக்கொண்டு நிறையைக் கொண்டுள்ளது.",
+   "probe_ta": "காற்றை எடை போட முடியுமா?",
+   "terms": [
+    "air",
+    "mass"
+   ],
+   "evidence": "Though we cannot see it, it occupies space and also has mass.",
+   "chunk_id": "en-c6-t1-3.3-05",
+   "page": 39,
+   "evidence_score": 86.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "diffusion",
+   "ta": "விரவுதல், பரவுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "liquid",
+   "ta": "திரவ",
+   "source": "llm"
+  },
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-3.3-i1",
+   "ta": "புத்தகத்தில் மை பரவுமா?"
+  },
+  {
+   "idea_id": "c6-t1-3.3-i2",
+   "ta": "தண்ணீரைச் சிறிய கிளாஸிலும் பெரிய பாத்திரத்திலும் ஊற்றினால் வடிவம் மாறுமா?"
+  },
+  {
+   "idea_id": "c6-t1-3.3-i3",
+   "ta": "காற்றை எடை போட முடியுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-3.0",
+   "reason": "Uses the definition of matter as occupying space and having mass",
+   "evidence": "Though we cannot see it, it occupies space and also has mass.",
+   "chunk_id": "en-c6-t1-3.3-05",
+   "evidence_score": 60.6,
+   "title_en": "Introduction",
+   "class": 6,
+   "term": 1,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-3.3-01",
+   "en-c6-t1-3.3-02",
+   "en-c6-t1-3.3-03",
+   "en-c6-t1-3.3-04",
+   "en-c6-t1-3.3-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "75d9531abf6dd3be5a08",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.1",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.2",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

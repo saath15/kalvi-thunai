@@ -1,0 +1,198 @@
+{
+ "id": "c8-2.2",
+ "section_id": "c8-2.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Pressure",
+ "section_no": "2.2",
+ "title_en": "Pressure",
+ "title_ta": "அழுத்தம்",
+ "page": 13,
+ "pages": [
+  13
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-2.2-i1",
+   "en": "Pressure is the amount of force or thrust acting perpendicularly on a surface area of one square meter of a body, and its SI unit is pascal.",
+   "ta": "அழுத்தம் என்பது ஒரு பொருளின் ஒரு சதுர மீட்டர் பரப்பளவின் மீது செங்குத்தாகச் செயல்படும் விசை அல்லது thrust ஆகும், இதன் SI அலகு pascal ஆகும்.",
+   "probe_ta": "அழுத்தத்தைக் கணக்கிடும் போது எந்த இரண்டு அளவுகள் தேவை?",
+   "terms": [
+    "pressure",
+    "pascal"
+   ],
+   "evidence": "It can be defined as the amount of force or thrust acting perpendicularly on a surface of area of one square meter of a body.",
+   "chunk_id": "en-c8-2.2-01",
+   "page": 13,
+   "evidence_score": 88.6
+  },
+  {
+   "id": "c8-2.2-i2",
+   "en": "Pressure exerted by a force depends on the magnitude of the force and the area of contact, and it can be increased by increasing thrust or decreasing surface area.",
+   "ta": "அழுத்தம் விசையின் அளவு மற்றும் தொடர்புப் பரப்பளவைப் பொறுத்தது; thrust-ஐ அதிகரிப்பதன் மூலமோ அல்லது பரப்பளவைக் குறைப்பதன் மூலமோ இதை அதிகரிக்கலாம்.",
+   "probe_ta": "கத்தியின் முனை கூர்மையாக இருப்பது ஏன் அதிக அழுத்தத்தைத் தருகிறது?",
+   "terms": [
+    "pressure",
+    "thrust",
+    "surface area"
+   ],
+   "evidence": "1 pascal = 1 Nm–2 Pressure exerted by a force depends on the magnitude of the force and the area of contact.",
+   "chunk_id": "en-c8-2.2-01",
+   "page": 13,
+   "evidence_score": 90.4
+  },
+  {
+   "id": "c8-2.2-i3",
+   "en": "Heavy vehicles use more wheels and backpacks use broader straps to decrease pressure by increasing the area of contact.",
+   "ta": "கனமான வாகனங்கள் அதிக சக்கரங்களைப் பயன்படுத்துகின்றன, முதுகுப்பைகள் அகலமான பட்டைகளைக் கொண்டுள்ளன, இவை தொடர்புப் பரப்பளவை அதிகரித்து அழுத்தத்தைக் குறைக்கின்றன.",
+   "probe_ta": "ஒட்டகங்களால் மணலில் எளிதாக நடக்கக் காரணம் என்ன?",
+   "terms": [
+    "pressure",
+    "area of contact"
+   ],
+   "evidence": "More number of wheels are provided for a heavy goods-carrier for decreasing the pressure thereby increasing the area of contact on the road.",
+   "chunk_id": "en-c8-2.2-02",
+   "page": 13,
+   "evidence_score": 63.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Pressure",
+   "ta": "அழுத்தம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-2.2-i1",
+   "ta": "அழுத்தத்தைக் கணக்கிடும் போது எந்த இரண்டு அளவுகள் தேவை?"
+  },
+  {
+   "idea_id": "c8-2.2-i2",
+   "ta": "கத்தியின் முனை கூர்மையாக இருப்பது ஏன் அதிக அழுத்தத்தைத் தருகிறது?"
+  },
+  {
+   "idea_id": "c8-2.2-i3",
+   "ta": "ஒட்டகங்களால் மணலில் எளிதாக நடக்கக் காரணம் என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-2.1",
+   "reason": "Builds on the definition of force and thrust to define pressure.",
+   "evidence": "It can be defined as the amount of force or thrust acting perpendicularly on a surface of area of one square meter of a body.",
+   "chunk_id": "en-c8-2.2-01",
+   "evidence_score": 63.0,
+   "title_en": "Force",
+   "class": 8,
+   "term": null,
+   "chapter": 2
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-2-q03",
+   "text": "Unit of pressure is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "Pascal",
+    "Nm–2",
+    "Poise",
+    "Both a and b"
+   ]
+  },
+  {
+   "id": "c8-2-q12",
+   "text": "Force acting on a given area is called pressure.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-2-q22",
+   "text": "A stone weighs 500 N. Calculate the pressure exerted by it, if it makes contact with a surface of area 25 cm2.",
+   "part": "Numerical Problem.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-2-q23",
+   "text": "\u0007Assertion: Sharp knives are used to cut the vegetables. Reason: Sharp edges exert more pressure.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 7,
+   "q_no": 1,
+   "options": [
+    "\u0007Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "\u0007Both assertion and reason are true, but reason is not the correct explanation of assertion.",
+    "\u0007Assertion is true, but reason is false.",
+    "\u0007Both assertion and reason are false."
+   ]
+  },
+  {
+   "id": "c8-2-q24",
+   "text": "\u0007Assertion: Broad straps are used in bags. Reason: Broad straps last for long.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 7,
+   "q_no": 2,
+   "options": [
+    "\u0007Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "\u0007Both assertion and reason are true, but reason is not the correct explanation of assertion.",
+    "\u0007Assertion is true, but reason is false.",
+    "\u0007Both assertion and reason are false."
+   ]
+  },
+  {
+   "id": "c8-2-q32",
+   "text": "Why are heavy bags provided with broad straps?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 7,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-2.2-01",
+   "en-c8-2.2-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:33+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "18bb674af7de42d601f9",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-1.2",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

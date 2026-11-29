@@ -1,0 +1,125 @@
+{
+ "id": "c9-4.3",
+ "section_id": "c9-4.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Electric Charge and Electric Current",
+ "section_no": "4.3",
+ "title_en": "Electric circuit diagram",
+ "title_ta": "4.3 மின்சுற்று வரைபடம்",
+ "page": 44,
+ "pages": [
+  44
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-4.3-i1",
+   "en": "Circuit diagrams use a uniform system of symbols to represent components like cells, wires, switches, and resistors or loads.",
+   "ta": "மின்சுற்று வரைபடங்களில் மின்கலம், இணைப்புக் கம்பி, சுவிட்ச் மற்றும் மின்தடையம் அல்லது சுமை போன்ற கூறுகளைக் குறிக்க சீரான குறியீட்டு முறை பயன்படுத்தப்படுகிறது.",
+   "probe_ta": "மின்கலத்தை வரைபடத்தில் எப்படி குறிப்பார்கள்?",
+   "terms": [
+    "circuit diagram",
+    "cell"
+   ],
+   "evidence": "A uniform system of symbols has been evolved to describe them.",
+   "chunk_id": "en-c9-4.3-01",
+   "page": 44,
+   "evidence_score": 66.1
+  },
+  {
+   "id": "c9-4.3-i2",
+   "en": "In a series circuit, components are connected one after another in a single loop with only one pathway for charge flow, so the current is the same at every point.",
+   "ta": "தொடர் மின்கலத்தில் கூறுகள் ஒன்றன்பின் ஒன்றாக ஒற்றைச் சுற்றில் இணைக்கப்பட்டு, மின்சுமை பாய ஒரே ஒரு பாதை மட்டுமே இருக்கும்; எனவே மின்கோட்டம் சுற்றின் ஒவ்வொரு புள்ளியிலும் சமமாக இருக்கும்.",
+   "probe_ta": "தொடர் மின்கலத்தில் மின்கோட்டம் எல்லா இடத்திலும் சமமாக இருக்குமா?",
+   "terms": [
+    "series circuit",
+    "current"
+   ],
+   "evidence": "In a series circuit the components are connected one after another in a single loop.",
+   "chunk_id": "en-c9-4.3-03",
+   "page": 44,
+   "evidence_score": 96.3
+  },
+  {
+   "id": "c9-4.3-i3",
+   "en": "In a parallel circuit, components are connected in two or more loops, providing more than one path for charge flow, the sum of individual branch currents equals the main current, and the potential difference across branches is the same.",
+   "ta": "இணை மின்கலத்தில் கூறுகள் இரண்டு அல்லது அதற்கு மேற்பட்ட சுற்றுகளில் இணைக்கப்பட்டு, மின்சுமை பாய ஒன்றுக்கு மேற்பட்ட பாதைகள் இருக்கும்; ஒவ்வொரு இணைப்புக் கிளையிலும் உள்ள மின்கோட்டத்தின் கூடுதல் பிரதான மின்கோட்டத்திற்குச் சமம், மேலும் தனித்தனி இணைப்புக் கிளைகளில் உள்ள மின்னழுத்த வேறுபாடு சமமாக இருக்கும்.",
+   "probe_ta": "இணை மின்கலத்தில் மின்னழுத்த வேறுபாடு எல்லா கிளைகளிலும் சமமாக இருக்குமா?",
+   "terms": [
+    "parallel circuit",
+    "potential difference"
+   ],
+   "evidence": "In parallel circuits, the components are connected to the e.m.f source in two or more loops.",
+   "chunk_id": "en-c9-4.3-03",
+   "page": 44,
+   "evidence_score": 82.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "electric circuit",
+   "ta": "மினசுற்று",
+   "source": "glossary"
+  },
+  {
+   "en": "cell",
+   "ta": "மின்கலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "resistor",
+   "ta": "மின்தழடயம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-4.3-i1",
+   "ta": "மின்கலத்தை வரைபடத்தில் எப்படி குறிப்பார்கள்?"
+  },
+  {
+   "idea_id": "c9-4.3-i2",
+   "ta": "தொடர் மின்கலத்தில் மின்கோட்டம் எல்லா இடத்திலும் சமமாக இருக்குமா?"
+  },
+  {
+   "idea_id": "c9-4.3-i3",
+   "ta": "இணை மின்கலத்தில் மின்னழுத்த வேறுபாடு எல்லா கிளைகளிலும் சமமாக இருக்குமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-4.3-01",
+   "en-c9-4.3-02",
+   "en-c9-4.3-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d5922322ef66940e23b1",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.1",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

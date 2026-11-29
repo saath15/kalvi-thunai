@@ -1,0 +1,97 @@
+{
+ "id": "c9-2.2",
+ "section_id": "c9-2.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.2",
+ "title_en": "Types of Motion",
+ "title_ta": "இயக்கத்தின் வகைகள்",
+ "page": 15,
+ "pages": [
+  15
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.2-i1",
+   "en": "Linear motion is motion along a straight line, circular motion is along a circular path, oscillatory motion is repetitive to and fro motion at regular intervals, and random motion does not fall in any of these categories.",
+   "ta": "நேர்கோட்டு இயக்கம் என்பது நேர்கோட்டில் நகர்வது, வட்ட இயக்கம் என்பது வட்டப் பாதையில் நகர்வது, அலைவு இயக்கம் என்பது சீரான இடைவெளியில் முன்னும் பின்னுமாக நகர்வது, மற்றும் சீரற்ற இயக்கம் இந்த வகைகளில் வராதது.",
+   "probe_ta": "சுவரில் உள்ள விசிறி சுழல்வதும், ஊஞ்சல் முன்னும் பின்னுமாக ஆடுவதும் எந்த வகை இயக்கத்தில் அடங்கும்?",
+   "terms": [
+    "linear motion",
+    "circular motion",
+    "oscillatory motion",
+    "random motion"
+   ],
+   "evidence": "Linear motion: Motion along a straight line.",
+   "chunk_id": "en-c9-2.2-01",
+   "page": 15,
+   "evidence_score": 93.2
+  },
+  {
+   "id": "c9-2.2-i2",
+   "en": "Uniform motion occurs when an object covers equal distances in equal intervals of time, while non-uniform motion occurs when it covers unequal distances in equal intervals of time.",
+   "ta": "சீரான இயக்கத்தில் பொருள் சம இடைவெளியில் சம தூரத்தை கடக்கிறது, சீரற்ற இயக்கத்தில் சம இடைவெளியில் சமமற்ற தூரத்தை கடக்கிறது.",
+   "probe_ta": "போக்குவரத்து நெரிசலில் செல்லும் பேருந்தின் இயக்கமும், சீராக செல்லும் ரயிலின் இயக்கமும் ஏன் வேறுபடுகின்றன?",
+   "terms": [
+    "uniform motion",
+    "non-uniform motion"
+   ],
+   "evidence": "The car covers equal distance at equal interval of time.",
+   "chunk_id": "en-c9-2.2-01",
+   "page": 15,
+   "evidence_score": 87.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Uniform motion",
+   "ta": "சீரான இயக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.2-i1",
+   "ta": "சுவரில் உள்ள விசிறி சுழல்வதும், ஊஞ்சல் முன்னும் பின்னுமாக ஆடுவதும் எந்த வகை இயக்கத்தில் அடங்கும்?"
+  },
+  {
+   "idea_id": "c9-2.2-i2",
+   "ta": "போக்குவரத்து நெரிசலில் செல்லும் பேருந்தின் இயக்கமும், சீராக செல்லும் ரயிலின் இயக்கமும் ஏன் வேறுபடுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.2-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:31+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f3da982cca12485a0bac",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-2.0",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-2.1",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

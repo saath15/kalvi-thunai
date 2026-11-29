@@ -1,0 +1,197 @@
+{
+ "id": "c8-20.2",
+ "section_id": "c8-20.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.2",
+ "title_en": "Secondary Sex Characteristics",
+ "title_ta": "இரண்டாம்நிலை பால் பண்புகள்",
+ "page": 234,
+ "pages": [
+  234,
+  235
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.2-i1",
+   "en": "Secondary sex characteristics are the physical features which distinguish male from female.",
+   "ta": "இரண்டாம்நிலை பால் பண்புகள் என்பவை ஆண் மற்றும் பெண்ணை வேறுபடுத்தும் உடல் அம்சங்கள் ஆகும்.",
+   "probe_ta": "ஆண் மற்றும் பெண்ணை வேறுபடுத்தும் அம்சங்கள் எவை?",
+   "terms": [
+    "secondary sex characteristics"
+   ],
+   "evidence": "Secondary sex characteristics are the physical features which distinguish male from female.",
+   "chunk_id": "en-c8-20.2-01",
+   "page": 234,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.2-i2",
+   "en": "The secondary sex characters are regulated by the hormones the testosterone or androgen secreted by the testes of the males and estrogen secreted by the ovaries of the females.",
+   "ta": "இரண்டாம்நிலை பால் பண்புகள் ஆண்களின் விந்தகங்களால் சுரக்கப்படும் டெஸ்டோஸ்டிரோன் அல்லது ஆண்ட்ரோஜன் மற்றும் பெண்களின் கருப்பைகளால் சுரக்கப்படும் ஈஸ்ட்ரோஜன் ஆகிய ஹார்மோன்களால் கட்டுப்படுத்தப்படுகின்றன.",
+   "probe_ta": "இந்த பண்புகளை கட்டுப்படுத்தும் ஹார்மோன்கள் யாவை?",
+   "terms": [
+    "testosterone",
+    "estrogen",
+    "hormones"
+   ],
+   "evidence": "The secondary sex characters are regulated by the hormones the testosterone or androgen secreted by the testes of the males and estrogen secreted by the ovaries of the females.",
+   "chunk_id": "en-c8-20.2-01",
+   "page": 234,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.2-i3",
+   "en": "The growing voice box in boys can be seen as a protruding part of the throat called Adam’s apple, so that the voice becomes deep and harsh.",
+   "ta": "ஆண்களில் வளரும் குரல் வளை தொண்டையின் ஒரு நீட்சியாக ஆடம்ஸ் ஆப்பிள் என காணப்படுகிறது, இதனால் குரல் ஆழமாகவும் கடினமாகவும் மாறுகிறது.",
+   "probe_ta": "ஆண்களின் குரல் ஏன் ஆழமாக மாறுகிறது?",
+   "terms": [
+    "larynx"
+   ],
+   "evidence": "The growing voice box in boys can be seen as a protruding part of the throat called Adam’s apple, so that the voice becomes deep and harsh.",
+   "chunk_id": "en-c8-20.2-02",
+   "page": 234,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.2-i4",
+   "en": "Due to the enlargement of the pelvic bone and the development of subcutaneous fat, the hip becomes wider and rounder.",
+   "ta": "இடுப்பு எலும்பின் விரிவாக்கம் மற்றும் அடிவயிற்று கொழுப்பின் வளர்ச்சியால், இடுப்பு அகலமாகவும் வட்டமாகவும் மாறுகிறது.",
+   "probe_ta": "பெண்களின் இடுப்பு ஏன் அகலமாக மாறுகிறது?",
+   "terms": [
+    "hip",
+    "subcutaneous fat"
+   ],
+   "evidence": "Hips Due to the enlargement of the pelvic bone and the development of subcutaneous fat, the hip becomes wider and rounder. b.",
+   "chunk_id": "en-c8-20.2-02",
+   "page": 234,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "secondary sex",
+   "ta": "இரண்டாம்நிலை",
+   "source": "glossary"
+  },
+  {
+   "en": "characters",
+   "ta": "பால் பண்புகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "larynx",
+   "ta": "குரல் வளை",
+   "source": "glossary"
+  },
+  {
+   "en": "menopause",
+   "ta": "மாதவிடைவு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.2-i1",
+   "ta": "ஆண் மற்றும் பெண்ணை வேறுபடுத்தும் அம்சங்கள் எவை?"
+  },
+  {
+   "idea_id": "c8-20.2-i2",
+   "ta": "இந்த பண்புகளை கட்டுப்படுத்தும் ஹார்மோன்கள் யாவை?"
+  },
+  {
+   "idea_id": "c8-20.2-i3",
+   "ta": "ஆண்களின் குரல் ஏன் ஆழமாக மாறுகிறது?"
+  },
+  {
+   "idea_id": "c8-20.2-i4",
+   "ta": "பெண்களின் இடுப்பு ஏன் அகலமாக மாறுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-20-q04",
+   "text": "Adam’s apple is the growth of the _______.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "pharynx",
+    "thyroid",
+    "larynx",
+    "parathyroid"
+   ]
+  },
+  {
+   "id": "c8-20-q06",
+   "text": "The sperm is produced by ___________.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "penis",
+    "ovary",
+    "uterus",
+    "testes"
+   ]
+  },
+  {
+   "id": "c8-20-q11",
+   "text": "____________ is secreted by the ovaries of female.",
+   "part": "Fill in the blanks.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-20-q28",
+   "text": "What do you mean by secondary sex characteristics?",
+   "part": "Answer briefly.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-20.2-01",
+   "en-c8-20.2-02",
+   "en-c8-20.2-03",
+   "en-c8-20.2-04",
+   "en-c8-20.2-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c2cd69496ecf22b22b54",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-20.1",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

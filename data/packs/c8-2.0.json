@@ -1,0 +1,91 @@
+{
+ "id": "c8-2.0",
+ "section_id": "c8-2.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Pressure",
+ "section_no": "2.0",
+ "title_en": "Introduction",
+ "title_ta": "விசை மற்றும் அழுத்தம் அறிமுகம்",
+ "page": 12,
+ "pages": [
+  12
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-2.0-i1",
+   "en": "A push or pull on an object at rest makes it move, and this action is called force.",
+   "ta": "ஓய்வில் உள்ள பொருளைத் தள்ளுதல் அல்லது இழுத்தல் மூலம் இயக்கலாம், இந்தச் செயலே விசை எனப்படும்.",
+   "probe_ta": "விசை என்றால் என்ன, அதை எப்படிப் பயன்படுத்துகிறோம்?",
+   "terms": [
+    "force",
+    "push",
+    "pull"
+   ],
+   "evidence": "This push or pull is called force.",
+   "chunk_id": "en-c8-2.0-01",
+   "page": 12,
+   "evidence_score": 74.2
+  },
+  {
+   "id": "c8-2.0-i2",
+   "en": "A force acting on a particular area produces pressure, which is also exerted by gases and liquids.",
+   "ta": "ஒரு குறிப்பிட்ட பரப்பளவில் செயல்படும் விசை அழுத்தம் உருவாக்குகிறது; திரவங்களும் வாயுக்களும் கூட அழுத்தம் செலுத்துகின்றன.",
+   "probe_ta": "அழுத்தம் திரவங்களாலும் வாயுக்களாலும் உருவாகுமா?",
+   "terms": [
+    "pressure",
+    "force"
+   ],
+   "evidence": "A force acting in a particular area, produces pressure.",
+   "chunk_id": "en-c8-2.0-01",
+   "page": 12,
+   "evidence_score": 96.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "force",
+   "ta": "விசை",
+   "source": "llm"
+  },
+  {
+   "en": "pressure",
+   "ta": "அழுத்தம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-2.0-i1",
+   "ta": "விசை என்றால் என்ன, அதை எப்படிப் பயன்படுத்துகிறோம்?"
+  },
+  {
+   "idea_id": "c8-2.0-i2",
+   "ta": "அழுத்தம் திரவங்களாலும் வாயுக்களாலும் உருவாகுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-2.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0a55b7fbd64cc7c09e61",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

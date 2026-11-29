@@ -1,0 +1,138 @@
+{
+ "id": "c8-1.4",
+ "section_id": "c8-1.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.4",
+ "title_en": "Accuracy in Measurements",
+ "title_ta": "அளவிடுதலில் துல்லியத்தன்மை",
+ "page": 7,
+ "pages": [
+  7
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-1.4-i1",
+   "en": "Error is defined as the difference between the real value and the observed value, and these uncertainties are called errors.",
+   "ta": "பிழை என்பது உண்மையான மதிப்புக்கும் காணப்பட்ட மதிப்புக்கும் இடையிலான வேறுபாடாக வரையறுக்கப்படுகிறது, மேலும் இந்த நிச்சயமற்ற தன்மைகள் பிழைகள் என அழைக்கப்படுகின்றன.",
+   "probe_ta": "அளவீட்டில் பிழை எப்படி ஏற்படுகிறது?",
+   "terms": [
+    "error",
+    "observed value"
+   ],
+   "evidence": "Error is defined as the difference between the real value and the observed value.",
+   "chunk_id": "en-c8-1.4-01",
+   "page": 7,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c8-1.4-i2",
+   "en": "Accuracy is the closeness of a measured value to the actual value or true value, while precision is the closeness of two or more measurements to each other.",
+   "ta": "துல்லியம் என்பது அளவிடப்பட்ட மதிப்பு உண்மையான மதிப்புக்கு நெருக்கமாக இருப்பது, அதேசமயம் துல்லியத்தன்மை என்பது இரண்டு அல்லது அதற்கு மேற்பட்ட அளவீடுகள் ஒன்றுக்கொன்று நெருக்கமாக இருப்பது.",
+   "probe_ta": "துல்லியமும் துல்லியத்தன்மையும் ஒன்றா?",
+   "terms": [
+    "accuracy",
+    "precision"
+   ],
+   "evidence": "Precision is the closeness of two or more measurements to each other.",
+   "chunk_id": "en-c8-1.4-01",
+   "page": 7,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "accuracy",
+   "ta": "துல்லியம்",
+   "source": "llm"
+  },
+  {
+   "en": "precision",
+   "ta": "துல்லியத்தன்மை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-1.4-i1",
+   "ta": "அளவீட்டில் பிழை எப்படி ஏற்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-1.4-i2",
+   "ta": "துல்லியமும் துல்லியத்தன்மையும் ஒன்றா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-1.0",
+   "reason": "This section builds on the introduction to measurement by discussing the quality of measurements.",
+   "evidence": "We have seen that measurement is the base of all experiments in science and technology.",
+   "chunk_id": "en-c8-1.4-01",
+   "evidence_score": 70.0,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 1
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-1-q05",
+   "text": "Closeness of two or more measured values is called as ______",
+   "part": "Choose the best answer.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "accuracy",
+    "precision",
+    "error",
+    "approximation"
+   ]
+  },
+  {
+   "id": "c8-1-q11",
+   "text": "The uncertainty in measurement is called as _______.",
+   "part": "Fill in the blanks.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-1-q12",
+   "text": "The closeness of the measured value to the original value is _______.",
+   "part": "Fill in the blanks.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-1.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a273c2ff28c7e5609cc2",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

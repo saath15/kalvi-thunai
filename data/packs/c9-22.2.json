@@ -1,0 +1,170 @@
+{
+ "id": "c9-22.2",
+ "section_id": "c9-22.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.2",
+ "title_en": "Applications of Microbes",
+ "title_ta": "நுண்ணுயிரிகளின் பயன்கள்",
+ "page": 261,
+ "pages": [
+  261,
+  262
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.2-i1",
+   "en": "Microbes act as biofertilizers that enrich soil with nutrients like nitrogen by converting atmospheric nitrogen into available forms, either freely or symbiotically with plants.",
+   "ta": "நுண்ணுயிரிகள் மண்ணை வளப்படுத்தும் பயோ-உரங்களாக செயல்படுகின்றன; வளிமண்டல நைட்ரஜனை தாவரங்களுக்குப் பயன்படும் வடிவமாக மாற்றுகின்றன.",
+   "probe_ta": "பருப்பு வகை தாவரங்களுக்கு நைட்ரஜன் எப்படி கிடைக்கிறது?",
+   "terms": [
+    "biofertilizers",
+    "symbiotic"
+   ],
+   "evidence": "Atmospheric nitrogen has to be converted to available form of nitrogen.",
+   "chunk_id": "en-c9-22.2-01",
+   "page": 261,
+   "evidence_score": 62.0
+  },
+  {
+   "id": "c9-22.2-i2",
+   "en": "Biocontrol agents like Bacillus thuringiensis produce a 'cry' protein toxic to insect larvae, and their spores are sprayed on plants to control pests.",
+   "ta": "பயோகண்ட்ரோல் முகவர்களாக Bacillus thuringiensis என்ற பாக்டீரியா பூச்சி லார்வாக்களைக் கொல்லும் 'cry' புரதத்தை உருவாக்குகிறது; இதன் ஸ்போர்கள் தண்ணீரில் கலந்து செடிகளில் தெளிக்கப்படுகின்றன.",
+   "probe_ta": "பூச்சிகளைக் கொல்லும் புரதம் எது?",
+   "terms": [
+    "biocontrol agents",
+    "cry protein"
+   ],
+   "evidence": "This protein is toxic to the insect larva and kills them.",
+   "chunk_id": "en-c9-22.2-01",
+   "page": 261,
+   "evidence_score": 68.4
+  },
+  {
+   "id": "c9-22.2-i3",
+   "en": "Microorganisms produce valuable products such as wine through fermentation by Saccharomyces cerevisiae, and enzymes like lipases and proteases are derived from microbes.",
+   "ta": "நுண்ணுயிரிகள் Saccharomyces cerevisiae மூலம் திராட்சை நொதித்தல் செய்து ஒயின் போன்ற பொருட்களையும், lipases, proteases போன்ற நொதிகளையும் உருவாக்குகின்றன.",
+   "probe_ta": "ஒயின் எப்படி தயாரிக்கப்படுகிறது?",
+   "terms": [
+    "fermentation",
+    "enzymes"
+   ],
+   "evidence": "Enzymes like lipases, invertase, proteases, and glucose oxidase are derived from microbes.",
+   "chunk_id": "en-c9-22.2-02",
+   "page": 261,
+   "evidence_score": 78.1
+  },
+  {
+   "id": "c9-22.2-i4",
+   "en": "Antibiotics are metabolic products of microorganisms used in low concentrations to control infectious diseases; penicillin was the first antibiotic produced by Alexander Fleming in 1929.",
+   "ta": "நுண்ணுயிரிகளின் வளர்சிதை மாற்றப் பொருட்களான ஆன்டிபயாடிக்குகள் குறைந்த அளவில் மற்ற நுண்ணுயிரிகளைத் தடுக்கின்றன; பென்சிலின் முதல் ஆன்டிபயாடிக் ஆகும், இதை 1929 இல் அலெக்சாண்டர் பிளெமிங் உருவாக்கினார்.",
+   "probe_ta": "முதல் ஆன்டிபயாடிக் எது?",
+   "terms": [
+    "antibiotics"
+   ],
+   "evidence": "Antibiotics: These are metabolic products of microorganisms, which in very low concentration are inhibitory or detrimental to other microbes.",
+   "chunk_id": "en-c9-22.2-02",
+   "page": 261,
+   "evidence_score": 72.2
+  },
+  {
+   "id": "c9-22.2-i5",
+   "en": "Vaccines are prepared by killing or attenuating microbes so they cannot cause disease but stimulate the body to produce antibodies against the microbial antigen.",
+   "ta": "நுண்ணுயிரிகளை கொல்வதன் மூலமோ அல்லது செயலிழக்கச் செய்வதன் மூலமோ தடுப்பூசிகள் தயாரிக்கப்படுகின்றன; இவை நோயை உண்டாக்காமல் உடலின் எதிர்ப்பு சக்தியைத் தூண்டுகின்றன.",
+   "probe_ta": "தடுப்பூசி எப்படி வேலை செய்கிறது?",
+   "terms": [
+    "vaccines",
+    "antibodies"
+   ],
+   "evidence": "These inactive microbes are unable to cause disease, but stimulate the body to produce antibodies against the antigen in the microbes.",
+   "chunk_id": "en-c9-22.2-04",
+   "page": 261,
+   "evidence_score": 77.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Biofertilizers",
+   "ta": "பயோ-உரங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Biocontrol agents",
+   "ta": "பயோகண்ட்ரோல் முகவர்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Antibiotics",
+   "ta": "ஆன்டிபயாடிக்குகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Vaccines",
+   "ta": "தடுப்பூசிகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.2-i1",
+   "ta": "பருப்பு வகை தாவரங்களுக்கு நைட்ரஜன் எப்படி கிடைக்கிறது?"
+  },
+  {
+   "idea_id": "c9-22.2-i2",
+   "ta": "பூச்சிகளைக் கொல்லும் புரதம் எது?"
+  },
+  {
+   "idea_id": "c9-22.2-i3",
+   "ta": "ஒயின் எப்படி தயாரிக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-22.2-i4",
+   "ta": "முதல் ஆன்டிபயாடிக் எது?"
+  },
+  {
+   "idea_id": "c9-22.2-i5",
+   "ta": "தடுப்பூசி எப்படி வேலை செய்கிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-22.1",
+   "reason": "Uses the definitions of bacteria and other microbes to explain biofertilizers and biocontrol agents",
+   "evidence": "Bacteria, cyanobacteria and fungi are the main sources of biofertilizers.",
+   "chunk_id": "en-c9-22.2-01",
+   "evidence_score": 60.3,
+   "title_en": "Microbes and their Types",
+   "class": 9,
+   "term": null,
+   "chapter": 22
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.2-01",
+   "en-c9-22.2-02",
+   "en-c9-22.2-03",
+   "en-c9-22.2-04",
+   "en-c9-22.2-05",
+   "en-c9-22.2-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c3b04becc266c1ad03a8",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

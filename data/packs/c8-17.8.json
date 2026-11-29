@@ -1,0 +1,188 @@
+{
+ "id": "c8-17.8",
+ "section_id": "c8-17.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.8",
+ "title_en": "Binomial Nomenclature",
+ "title_ta": "இருசொற் பெயரிடுதல்",
+ "page": 199,
+ "pages": [
+  199,
+  200
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.8-i1",
+   "en": "Naming an organism with two words is known as Binomial Nomenclature, where the first word is the genus and the second is the species.",
+   "ta": "ஒரு உயிரினத்திற்கு இரண்டு வார்த்தைகளில் பெயரிடுவது இருசொற் பெயரிடுதல் என்று அழைக்கப்படுகிறது, இதில் முதல் சொல் பேரினத்தையும் இரண்டாவது சொல் சிற்றினத்தையும் குறிக்கிறது.",
+   "probe_ta": "இருசொற் பெயரிடலில் முதல் சொல் எது?",
+   "terms": [
+    "Binomial Nomenclature",
+    "genus",
+    "species"
+   ],
+   "evidence": "The naming of an organisms with two words is known as Binomial Nomenclature.",
+   "chunk_id": "en-c8-17.8-01",
+   "page": 199,
+   "evidence_score": 93.7
+  },
+  {
+   "id": "c8-17.8-i2",
+   "en": "Binomial name was first introduced by Gaspard Bauhin in 1623 and later implemented by Linnaeus in Species Plantarum.",
+   "ta": "இருசொற் பெயர் முதன்முதலில் 1623-ஆம் ஆண்டில் Gaspard Bauhin என்பவரால் அறிமுகப்படுத்தப்பட்டது, பின்னர் Linnaeus தனது Species Plantarum புத்தகத்தில் இருசொற் முறையைச் செயல்படுத்தினார்.",
+   "probe_ta": "இருசொற் பெயர் முறையை முதலில் யார் அறிமுகப்படுத்தினார்கள்?",
+   "terms": [
+    "Binomial name",
+    "Species Plantarum"
+   ],
+   "evidence": "Binomial name was first introduced by Gaspard Bauhin in the year of 1623.",
+   "chunk_id": "en-c8-17.8-01",
+   "page": 199,
+   "evidence_score": 90.2
+  },
+  {
+   "id": "c8-17.8-i3",
+   "en": "The rules for binomial nomenclature are found in ICBN, now known as ICN.",
+   "ta": "இருசொற் பெயரிடுதலுக்கான விதிகளும் பரிந்துரைகளும் ICBN-ல் காணப்படுகின்றன, இப்போது அது ICN என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "இருசொற் பெயரிடல் விதிகள் எதில் உள்ளன?",
+   "terms": [
+    "ICBN",
+    "ICN"
+   ],
+   "evidence": "Thalamiflorae Disciflorae Caliciflorae The rules and recommendations regarding binomial nomenclature were found in ICBN (International Code of Botanical Nomenclature).",
+   "chunk_id": "en-c8-17.8-01",
+   "page": 199,
+   "evidence_score": 70.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Binomial Nomenclature",
+   "ta": "இருசொற் பெயரிடுதல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.8-i1",
+   "ta": "இருசொற் பெயரிடலில் முதல் சொல் எது?"
+  },
+  {
+   "idea_id": "c8-17.8-i2",
+   "ta": "இருசொற் பெயர் முறையை முதலில் யார் அறிமுகப்படுத்தினார்கள்?"
+  },
+  {
+   "idea_id": "c8-17.8-i3",
+   "ta": "இருசொற் பெயரிடல் விதிகள் எதில் உள்ளன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q01",
+   "text": "Solanum trilobatum is the binomial name of Thoothuvalai. The word ‘Solanum’ refers to",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "Species",
+    "Genus",
+    "Class",
+    "Orders"
+   ]
+  },
+  {
+   "id": "c8-17-q08",
+   "text": "Binominal Nomenclature was first introduced in the year",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 8,
+   "options": [
+    "1970",
+    "1975",
+    "1978",
+    "1623"
+   ]
+  },
+  {
+   "id": "c8-17-q11",
+   "text": "Binomial nomenclature was first introduced by ____________",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-17-q20",
+   "text": "In polypetalae, the petals are free.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-17-q21",
+   "text": "Binomial name should contain more than two words.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-17-q31",
+   "text": "What is meant by binomial nomenclature? Give example.",
+   "part": "�Answer very briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-17-q40",
+   "text": "Draw the outline of Bentham and Hooker's system of classification.",
+   "part": "\u0007Answer in detail.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-17.8-01",
+   "en-c8-17.8-02",
+   "en-c8-17.8-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "df9a77947f5fd0fdb270",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

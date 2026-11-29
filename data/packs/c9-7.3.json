@@ -1,0 +1,112 @@
+{
+ "id": "c9-7.3",
+ "section_id": "c9-7.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Heat",
+ "section_no": "7.3",
+ "title_en": "Concept of Temperature",
+ "title_ta": "வெப்பநிலை பற்றிய கருத்து",
+ "page": 83,
+ "pages": [
+  83,
+  84
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-7.3-i1",
+   "en": "Temperature is the degree of hotness or coolness of a body, measured in Kelvin (K) as the SI unit or Celsius (°C) for daily use.",
+   "ta": "வெப்பநிலை என்பது ஒரு பொருளின் சூடு அல்லது குளிர்ச்சியின் அளவு, இதை SI unit Kelvin (K) அல்லது அன்றாட பயன்பாட்டுக்கு Celsius (°C)-ல அளப்பார்கள்.",
+   "probe_ta": "வெப்பநிலையை அளக்க thermometer ஏன் பயன்படுது?",
+   "terms": [
+    "temperature",
+    "Kelvin",
+    "Celsius"
+   ],
+   "evidence": "Temperature is the degree of hotness or coolness of a body.",
+   "chunk_id": "en-c9-7.3-01",
+   "page": 83,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-7.3-i2",
+   "en": "The Fahrenheit, Celsius, and Kelvin scales define freezing and boiling points of water differently, with 0 K representing absolute zero where molecular energy is at its lowest.",
+   "ta": "Fahrenheit, Celsius, Kelvin ஆகிய மூன்று அளவுகோல்களும் தண்ணீரின் உறைநிலை மற்றும் கொதிநிலையை வெவ்வேறு மதிப்புகளில் குறிக்கின்றன, 0 K என்பது molecules-க்கு இருக்கக்கூடிய மிகக் குறைந்த energy உள்ள absolute zero ஆகும்.",
+   "probe_ta": "0 K-ல molecules என்ன பண்ணும்?",
+   "terms": [
+    "absolute zero",
+    "temperature scales"
+   ],
+   "evidence": "The formula for converting a Celsius scale to Kelvin scale is: K = C 1 273.15 Temperature Scales Fahrenheit Celsius Kelvin Boiling Point of Water Freezing Point of Water Absolute Zero Figure 7.6 Types of temperature scales",
+   "chunk_id": "en-c9-7.3-01",
+   "page": 83,
+   "evidence_score": 60.5
+  },
+  {
+   "id": "c9-7.3-i3",
+   "en": "Temperature conversions between Celsius, Fahrenheit, and Kelvin use the formulas K = C + 273.15, F = 1.8C + 32, and C = (F - 32)/1.8.",
+   "ta": "Celsius-லிருந்து Kelvin-க்கு K = C + 273.15, Fahrenheit-க்கு F = 1.8C + 32, மற்றும் Fahrenheit-லிருந்து Celsius-க்கு C = (F - 32)/1.8 என்ற சூத்திரங்கள் மூலம் மாற்றலாம்.",
+   "probe_ta": "25 °C-ஐ Kelvin-ஆ மாத்தினா என்ன வரும்?",
+   "terms": [
+    "temperature conversion"
+   ],
+   "evidence": "TK = 25 + 273.15 = 298.15 K ii.",
+   "chunk_id": "en-c9-7.3-04",
+   "page": 84,
+   "evidence_score": 61.3
+  }
+ ],
+ "terms": [],
+ "probes": [
+  {
+   "idea_id": "c9-7.3-i1",
+   "ta": "வெப்பநிலையை அளக்க thermometer ஏன் பயன்படுது?"
+  },
+  {
+   "idea_id": "c9-7.3-i2",
+   "ta": "0 K-ல molecules என்ன பண்ணும்?"
+  },
+  {
+   "idea_id": "c9-7.3-i3",
+   "ta": "25 °C-ஐ Kelvin-ஆ மாத்தினா என்ன வரும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-7.0",
+   "reason": "Uses the definition of temperature as hotness/coolness introduced in the introduction",
+   "evidence": "The SI unit of temperature is kelvin (K).",
+   "chunk_id": "en-c9-7.3-01",
+   "evidence_score": 65.9,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 7
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-7.3-01",
+   "en-c9-7.3-02",
+   "en-c9-7.3-03",
+   "en-c9-7.3-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d09564b3c1e55acdaa01",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

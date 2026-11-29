@@ -1,0 +1,224 @@
+{
+ "id": "c8-7.6",
+ "section_id": "c8-7.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Magnetism",
+ "section_no": "7.6",
+ "title_en": "Earth’s Magnetism",
+ "title_ta": "புவிக் காந்தம்",
+ "page": 78,
+ "pages": [
+  78,
+  79
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-7.6-i1",
+   "en": "Scientists assume Earth is a huge magnetic dipole with magnetic poles located near the geographic poles.",
+   "ta": "பூமி ஒரு பெரிய காந்த இருமுனையாகக் கருதப்படுகின்றது, அதன் காந்த வட துருவம் புவி வடமுனைக்கு அருகிலும் தெற்கு துருவம் புவி தென்குறிக்கு அருகிலும் அமைந்துள்ளது.",
+   "probe_ta": "பூமிக்குள்ளே இருக்கும் கற்பனை காந்தத்தின் துருவங்கள் புவியின் உண்மையான துருவங்களுக்குப் பக்கத்தில் ஏன் இருக்கின்றன?",
+   "terms": [
+    "magnetic dipole",
+    "magnetic poles",
+    "geographic poles"
+   ],
+   "evidence": "The south pole of the imaginary magnet inside the Earth is located near the geographic north pole and the north pole of the earth’s magnet is located near the geographic south pole.",
+   "chunk_id": "en-c8-7.6-01",
+   "page": 78,
+   "evidence_score": 65.0
+  },
+  {
+   "id": "c8-7.6-i2",
+   "en": "The magnetic axis joining the poles intersects the geographic poles at the north and south geomagnetic poles.",
+   "ta": "காந்த அச்சானது புவி வடமுனை மற்றும் தென்குறிப் புள்ளிகளில் முறையே வட புவி காந்த முனை மற்றும் தென் புவி காந்த முனை என அழைக்கப்படும் புள்ளிகளில் வெட்டுகிறது.",
+   "probe_ta": "காந்த அச்சு புவியின் சுழற்சி அச்சுடன் ஒரே நேர்கோட்டில் இருக்கிறதா?",
+   "terms": [
+    "magnetic axis",
+    "geomagnetic pole"
+   ],
+   "evidence": "The magnetic axis intersects the geographic north pole at a point called the north geomagnetic pole or northern magnetic pole.",
+   "chunk_id": "en-c8-7.6-01",
+   "page": 78,
+   "evidence_score": 76.0
+  },
+  {
+   "id": "c8-7.6-i3",
+   "en": "The magnetic axis is inclined at about 10° to 15° to the geographical axis and they do not coincide.",
+   "ta": "காந்த அச்சும் புவியின் சுழற்சி அச்சும் ஒன்றோடு ஒன்று பொருந்தாமல் சுமார் 10° முதல் 15° வரையிலான கோணத்தில் சாய்ந்துள்ளன.",
+   "probe_ta": "இந்த இரண்டு அச்சுகளும் ஏன் ஒரே நேர்கோட்டில் இல்லை?",
+   "terms": [
+    "magnetic axis",
+    "geographical axis"
+   ],
+   "evidence": "The magnetic axis of the Earth is inclined at an angle of about 10° to 15° with the geographical axis.",
+   "chunk_id": "en-c8-7.6-01",
+   "page": 78,
+   "evidence_score": 72.0
+  },
+  {
+   "id": "c8-7.6-i4",
+   "en": "The exact cause of Earth's magnetism is unknown, though factors like magnetic substances, solar radiation, and the Moon's action are considered, and the field is believed due to molten charged metallic fluid in the core.",
+   "ta": "பூமியின் காந்தத்தன்மைக்கான சரியான காரணம் இன்றுவரை அறியப்படவில்லை, ஆனால் காந்தப் பொருட்களின் நிறை, சூரியனின் வெப்பக்கதிர்வீச்சு, சந்திரனின் செயல்பாடு ஆகியவை காரணங்களாகக் கருதப்படுகின்றன, மேலும் பூமியின் மேற்பரப்புக்குள் இருக்கும் உருகிய மின்னூட்ட உலோகப் பாய்வினால் இது ஏற்படுகிறது என நம்பப்படுகிறது.",
+   "probe_ta": "பூமிக்குள்ளே இருக்கும் திரவ உலோகம்தான் காந்தப்புலத்தை உருவாக்குகிறது என்று எப்படி முடிவு செய்தார்கள்?",
+   "terms": [
+    "molten charged metallic fluid",
+    "magnetic field"
+   ],
+   "evidence": "Sun Action of the Moon However, it is believed that the Earth’s magnetic field is due to the molten charged metallic fluid inside the Earth’s surface with a core of",
+   "chunk_id": "en-c8-7.6-02",
+   "page": 78,
+   "evidence_score": 62.1
+  },
+  {
+   "id": "c8-7.6-i5",
+   "en": "Pigeons use magnetite in their beaks for magneto-reception to navigate, and a freely suspended magnetic needle aligns approximately along the geographic north-south direction.",
+   "ta": "புறாக்கள் தங்கள் அலகுகளில் உள்ள காந்தite மூலம் பூமியின் காந்தப்புலத்தை உணர்ந்து வழியைக் கண்டுபிடிக்கின்றன, மேலும் சுதந்திரமாகத் தொங்கவிடப்பட்ட காந்த ஊசி புவி வட தென் திசையை நோக்கி நிற்கிறது.",
+   "probe_ta": "புறாக்கள் தாங்கள் போகாத இடத்திற்குச் செல்லும்போது காந்தப்புலத்தை எப்படிப் பயன்படுத்துகின்றன?",
+   "terms": [
+    "magneto-reception",
+    "magnetic needle"
+   ],
+   "evidence": "A freely suspended magnetic needle at a point on the Earth comes to rest approximately along the geographical north south direction.",
+   "chunk_id": "en-c8-7.6-02",
+   "page": 78,
+   "evidence_score": 83.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "magnetic field",
+   "ta": "காந்தப்புலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "geographic north",
+   "ta": "புவி வடமுனை",
+   "source": "glossary"
+  },
+  {
+   "en": "radiation",
+   "ta": "வெப்பக்கதிர்வீச்சு",
+   "source": "glossary"
+  },
+  {
+   "en": "suspended",
+   "ta": "தொங்கவிடப்பட்ட",
+   "source": "glossary"
+  },
+  {
+   "en": "universe",
+   "ta": "பேரண்டம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-7.6-i1",
+   "ta": "பூமிக்குள்ளே இருக்கும் கற்பனை காந்தத்தின் துருவங்கள் புவியின் உண்மையான துருவங்களுக்குப் பக்கத்தில் ஏன் இருக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-7.6-i2",
+   "ta": "காந்த அச்சு புவியின் சுழற்சி அச்சுடன் ஒரே நேர்கோட்டில் இருக்கிறதா?"
+  },
+  {
+   "idea_id": "c8-7.6-i3",
+   "ta": "இந்த இரண்டு அச்சுகளும் ஏன் ஒரே நேர்கோட்டில் இல்லை?"
+  },
+  {
+   "idea_id": "c8-7.6-i4",
+   "ta": "பூமிக்குள்ளே இருக்கும் திரவ உலோகம்தான் காந்தப்புலத்தை உருவாக்குகிறது என்று எப்படி முடிவு செய்தார்கள்?"
+  },
+  {
+   "idea_id": "c8-7.6-i5",
+   "ta": "புறாக்கள் தாங்கள் போகாத இடத்திற்குச் செல்லும்போது காந்தப்புலத்தை எப்படிப் பயன்படுத்துகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-7-q04",
+   "text": "The shape of the Earth’s magnetic field resembles that of an imaginary __________.",
+   "part": "Choose the best answer.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "U-shaped magnet",
+    "straight conductor carrying current",
+    "solenoid coil",
+    "bar magnet"
+   ]
+  },
+  {
+   "id": "c8-7-q13",
+   "text": "Assertion: The Earth’s magnetic field is due to iron present in its core. Reason: At a high temperature a magnet loses its magnetic property or magnetism.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 4,
+   "q_no": 2,
+   "options": [
+    "Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "Both assertion and reason are true, but reason is not the correct explanation of assertion.",
+    "Assertion is true, but reason is false.",
+    "Assertion is false, but reason is true."
+   ]
+  },
+  {
+   "id": "c8-7-q17",
+   "text": "Earth acts as a huge bar magnet. Why? Give reasons.",
+   "part": "Answer briefly.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-7-q21",
+   "text": "Write a note on Earth’s magnetism.",
+   "part": "Answer in detail.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-7-q22",
+   "text": "Though Earth is acting as a huge bar magnet it is not attracting other ferromagnetic materials. Why? Give reasons.",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-7.6-01",
+   "en-c8-7.6-02",
+   "en-c8-7.6-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a9bd0726f94a5c8ca7de",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

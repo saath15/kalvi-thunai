@@ -1,0 +1,118 @@
+{
+ "id": "c8-7.3",
+ "section_id": "c8-7.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Magnetism",
+ "section_no": "7.3",
+ "title_en": "Magnetic Field",
+ "title_ta": "காந்தப் புலம்",
+ "page": 75,
+ "pages": [
+  75
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-7.3-i1",
+   "en": "The space around a bar magnet where its magnetic effect or influence is observed is called the magnetic field.",
+   "ta": "ஒரு பார்காந்தத்தைச் சுற்றியுள்ள இடத்தில் அதன் காந்த விளைவு காணப்பட்டால், அது காந்தப்புலம் எனப்படும்.",
+   "probe_ta": "காந்தப்புலம் என்றால் என்ன?",
+   "terms": [
+    "magnetic field"
+   ],
+   "evidence": "It is called the magnetic field.",
+   "chunk_id": "en-c8-7.3-02",
+   "page": 75,
+   "evidence_score": 96.8
+  },
+  {
+   "id": "c8-7.3-i2",
+   "en": "The magnetic field can be traced with the help of a compass needle, and the curved lines drawn around the magnet represent the magnetic field.",
+   "ta": "காந்தப்புலத்தை ஒரு திசைகாட்டி ஊசியின் உதவியால் அறியலாம்; காந்தத்தைச் சுற்றி வரையப்படும் வளைந்த கோடுகள் காந்தப்புலத்தைக் குறிக்கின்றன.",
+   "probe_ta": "காந்தப்புலத்தை எப்படி வரைவது?",
+   "terms": [
+    "magnetic field",
+    "compass needle"
+   ],
+   "evidence": "It is called the magnetic field.",
+   "chunk_id": "en-c8-7.3-02",
+   "page": 75,
+   "evidence_score": 79.2
+  },
+  {
+   "id": "c8-7.3-i3",
+   "en": "The compass needle gets deflected to a large extent when it is closer to the magnet, and the deflection decreases as the distance increases.",
+   "ta": "திசைகாட்டி ஊசி காந்தத்திற்கு அருகில் இருக்கும்போது அதிகமாக விலகும்; தூரம் அதிகரிக்கும்போது விலகல் குறையும்.",
+   "probe_ta": "திசைகாட்டி ஊசி காந்தத்திற்கு அருகில் இருந்தால் என்ன நடக்கும்?",
+   "terms": [
+    "deflection"
+   ],
+   "evidence": "Figure 7.4 Magnetic Field We can observe here that the compass needle gets deflected to a large extent, when it is closer to the magnet.",
+   "chunk_id": "en-c8-7.3-03",
+   "page": 75,
+   "evidence_score": 75.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "magnetic field",
+   "ta": "காந்தப்புலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "compass needle",
+   "ta": "திசைகாட்டி ஊசி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-7.3-i1",
+   "ta": "காந்தப்புலம் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-7.3-i2",
+   "ta": "காந்தப்புலத்தை எப்படி வரைவது?"
+  },
+  {
+   "idea_id": "c8-7.3-i3",
+   "ta": "திசைகாட்டி ஊசி காந்தத்திற்கு அருகில் இருந்தால் என்ன நடக்கும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-7-q14",
+   "text": "Define magnetic field.",
+   "part": "Answer briefly.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-7.3-01",
+   "en-c8-7.3-02",
+   "en-c8-7.3-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6d2ec332b12470e07058",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

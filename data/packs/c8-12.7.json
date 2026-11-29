@@ -1,0 +1,136 @@
+{
+ "id": "c8-12.7",
+ "section_id": "c8-12.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.7",
+ "title_en": "Naming chemical compounds",
+ "title_ta": "வேதிச் சேர்மங்களின் பெயரிடல்",
+ "page": 132,
+ "pages": [
+  132
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.7-i1",
+   "en": "A chemical compound is a substance formed out of more than one element joined together by chemical bond and has unique properties.",
+   "ta": "ஒன்றுக்கு மேற்பட்ட தனிமங்கள் வேதிப் பிணைப்பால் இணைந்து உருவாகும் பொருள் ஒரு வேதிச் சேர்மம் ஆகும்; அது தனித்துவமான பண்புகளைக் கொண்டிருக்கும்.",
+   "probe_ta": "உலோகமும் உலோகமற்றதும் சேர்ந்த சேர்மத்துக்குப் பெயர் வைக்க என்ன பின்னொட்டு சேர்க்கணும்?",
+   "terms": [
+    "chemical compound",
+    "chemical bond",
+    "elements"
+   ],
+   "evidence": "A chemical compound is a substance formed out of more than one element joined together by chemical bond.",
+   "chunk_id": "en-c8-12.7-01",
+   "page": 132,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c8-12.7-i2",
+   "en": "When naming a compound containing a metal and a non-metal, the metal name is written first and the non-metal name is written next after adding the suffix ‘ide’.",
+   "ta": "உலோகமும் உலோகமற்றதும் சேர்ந்த சேர்மத்தின் பெயரில், உலோகத்தின் பெயர் முதலில் எழுதப்பட்டு, உலோகமற்றதன் பெயருடன் ‘ide’ என்ற பின்னொட்டு சேர்க்கப்பட்டு எழுதப்படும்.",
+   "probe_ta": "சோடியம் குளோரைடுக்கு இந்த விதிப்படி எப்படி பெயர் வைப்போம்?",
+   "terms": [
+    "suffix",
+    "non-metal"
+   ],
+   "evidence": "In naming a compound containing a metal and a non-metal, the name of the metal is written first and the name of the non-metal is written next after adding the suffix-‘ide’ to its name.",
+   "chunk_id": "en-c8-12.7-01",
+   "page": 132,
+   "evidence_score": 85.6
+  },
+  {
+   "id": "c8-12.7-i3",
+   "en": "When naming a compound containing two non-metals only, prefixes mono, di, tri, tetra, penta etc. are written before the name of non-metals.",
+   "ta": "இரண்டு உலோகமற்ற தனிமங்கள் மட்டும் சேர்ந்த சேர்மத்தின் பெயரில், உலோகமற்றவற்றின் பெயருக்கு முன் mono, di, tri, tetra, penta போன்ற முன்னொட்டுகள் எழுதப்படும்.",
+   "probe_ta": "சல்பர் டை ஆக்சைடுக்கு எந்த முன்னொட்டு பயன்படுத்துறோம்?",
+   "terms": [
+    "prefix",
+    "non-metals"
+   ],
+   "evidence": "In naming a compound containing two non-metals only, the prefix mono, di, tri, tetra, penta etc. is written before the name of non- metals.",
+   "chunk_id": "en-c8-12.7-01",
+   "page": 132,
+   "evidence_score": 95.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "chemical compound",
+   "ta": "வேதிச் சேர்மம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.7-i1",
+   "ta": "உலோகமும் உலோகமற்றதும் சேர்ந்த சேர்மத்துக்குப் பெயர் வைக்க என்ன பின்னொட்டு சேர்க்கணும்?"
+  },
+  {
+   "idea_id": "c8-12.7-i2",
+   "ta": "சோடியம் குளோரைடுக்கு இந்த விதிப்படி எப்படி பெயர் வைப்போம்?"
+  },
+  {
+   "idea_id": "c8-12.7-i3",
+   "ta": "சல்பர் டை ஆக்சைடுக்கு எந்த முன்னொட்டு பயன்படுத்துறோம்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-12.6",
+   "reason": "This section builds on chemical formulas to name compounds containing specific elements.",
+   "evidence": "NaCl Sodium chloride Ag Br Silver bromide 2.",
+   "chunk_id": "en-c8-12.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Chemical formula or Molecular formula",
+   "class": 8,
+   "term": null,
+   "chapter": 12
+  },
+  {
+   "section_id": "c8-9.2",
+   "reason": "This section uses the distinction between metals and non-metals to apply naming rules.",
+   "evidence": "In naming a compound containing a metal and a non-metal, the name of the metal is written first and the name of the non-metal is written next after adding the suffix-‘ide’ to its name.",
+   "chunk_id": "en-c8-12.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Metals and Non-metals",
+   "class": 8,
+   "term": null,
+   "chapter": 9
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-12-q13",
+   "text": "Write the names of the following compounds.",
+   "part": "Answer briefly.",
+   "printed_page": 137
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-12.7-01",
+   "en-c8-12.7-02",
+   "en-c8-12.7-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "501e48189de42598ba39",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

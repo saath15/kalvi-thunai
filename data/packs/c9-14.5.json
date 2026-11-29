@@ -1,0 +1,134 @@
+{
+ "id": "c9-14.5",
+ "section_id": "c9-14.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids, Bases and Salts",
+ "section_no": "14.5",
+ "title_en": "Salts",
+ "title_ta": "உப்புகள்",
+ "page": 168,
+ "pages": [
+  168,
+  169,
+  170,
+  171
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-14.5-i1",
+   "en": "Salts are the products of the reaction between acids and bases, and they produce positive and negative ions when dissolved in water.",
+   "ta": "உப்புகள் அமிலமும் காரமும் வினைபுரிந்து கிடைக்கும் பொருட்கள் ஆகும், அவை தண்ணீரில் கரையும்போது நேர்மின் அயனிகளையும் எதிர்மின் அயனிகளையும் உருவாக்குகின்றன.",
+   "probe_ta": "உப்புகள் எப்படி உருவாகின்றன, அவை தண்ணீரில் கரையும்போது என்ன நடக்கும்?",
+   "terms": [
+    "salts",
+    "ions"
+   ],
+   "evidence": "Salts are the products of the reaction between acids and bases.",
+   "chunk_id": "en-c9-14.5-01",
+   "page": 168,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c9-14.5-i2",
+   "en": "Normal salts are obtained by complete neutralization of an acid by a base, acid salts by partial replacement of hydrogen ions, basic salts by partial replacement of hydroxide ions, and double salts by combination of two simple salts in equimolar ratio followed by crystallization.",
+   "ta": "முழுமையான நடுநிலையாக்கத்தின் மூலம் சாதாரண உப்புகள் கிடைக்கின்றன, ஹைட்ரஜன் அயனிகளின் பகுதி மாற்றத்தால் அமில உப்புகள், ஹைட்ராக்சில் அயனிகளின் பகுதி மாற்றத்தால் கார உப்புகள், இரண்டு எளிய உப்புகளின் சமஅளவுக் கலவை மற்றும் படிகமாக்கலால் இரட்டை உப்புகள் கிடைக்கின்றன.",
+   "probe_ta": "உப்புகளில் சாதாரண உப்பு, அமில உப்பு, கார உப்பு, இரட்டை உப்பு என எப்படிப் பிரித்தறியலாம்?",
+   "terms": [
+    "normal salts",
+    "acid salts",
+    "basic salts",
+    "double salts"
+   ],
+   "evidence": "Pb(OH)2 + HCl → Pb(OH)Cl + H2O Double Salts: Double salts are formed by the combination of the saturated solution of two simple salts in equimolar ratio followed by crystallization.",
+   "chunk_id": "en-c9-14.5-01",
+   "page": 168,
+   "evidence_score": 70.7
+  },
+  {
+   "id": "c9-14.5-i3",
+   "en": "Salts that contain water of crystallisation are called hydrated salts, and those that do not contain water of crystallisation are called anhydrous salts.",
+   "ta": "படிகமாக்கலில் நீர் மூலக்கூறுகளைக் கொண்ட உப்புகள் நீரேறிய உப்புகள் எனப்படும், நீர் மூலக்கூறுகள் இல்லாத உப்புகள் நீரற்ற உப்புகள் எனப்படும்.",
+   "probe_ta": "நீரேறிய உப்புகளுக்கும் நீரற்ற உப்புகளுக்கும் உள்ள வேறுபாடு என்ன?",
+   "terms": [
+    "water of crystallisation",
+    "hydrated salts",
+    "anhydrous salts"
+   ],
+   "evidence": "Salts that contain water of crystallisation are called hydrated salts.",
+   "chunk_id": "en-c9-14.5-02",
+   "page": 168,
+   "evidence_score": 99.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Salts",
+   "ta": "உப்புகள்",
+   "source": "llm"
+  },
+  {
+   "en": "crystallization",
+   "ta": "படிகமாதல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-14.5-i1",
+   "ta": "உப்புகள் எப்படி உருவாகின்றன, அவை தண்ணீரில் கரையும்போது என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c9-14.5-i2",
+   "ta": "உப்புகளில் சாதாரண உப்பு, அமில உப்பு, கார உப்பு, இரட்டை உப்பு என எப்படிப் பிரித்தறியலாம்?"
+  },
+  {
+   "idea_id": "c9-14.5-i3",
+   "ta": "நீரேறிய உப்புகளுக்கும் நீரற்ற உப்புகளுக்கும் உள்ள வேறுபாடு என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-14.0",
+   "reason": "Uses the definition of salt as a product of acid and base reaction",
+   "evidence": "Salts are the products of the reaction between acids and bases.",
+   "chunk_id": "en-c9-14.5-01",
+   "evidence_score": 60.4,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 14
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-14.5-01",
+   "en-c9-14.5-02",
+   "en-c9-14.5-03",
+   "en-c9-14.5-04",
+   "en-c9-14.5-05",
+   "en-c9-14.5-06",
+   "en-c9-14.5-07",
+   "en-c9-14.5-08",
+   "en-c9-14.5-09",
+   "en-c9-14.5-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e69d0a901f19c5c6b461",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

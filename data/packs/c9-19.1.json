@@ -1,0 +1,129 @@
+{
+ "id": "c9-19.1",
+ "section_id": "c9-19.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Plant Physiology",
+ "section_no": "19.1",
+ "title_en": "Tropism in Plants",
+ "title_ta": "தாவரங்களில் ட்ராபிசம்",
+ "page": 226,
+ "pages": [
+  226
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-19.1-i1",
+   "en": "Tropism is a unidirectional movement of a whole or part of a plant towards the direction of stimuli.",
+   "ta": "ட்ராபிசம் என்பது தாவரத்தின் முழு அல்லது பகுதியின் ஒரு திசை அசைவாகும், இது stimuli-இன் திசையை நோக்கி நிகழ்கிறது.",
+   "probe_ta": "ஒளியை நோக்கி இலைகள் வளையும் போது அதற்கு என்ன பெயர்?",
+   "terms": [
+    "Tropism",
+    "unidirectional"
+   ],
+   "evidence": "Tropism is a unidirectional movement of a whole or part of a plant towards the direction of stimuli.",
+   "chunk_id": "en-c9-19.1-01",
+   "page": 226,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-19.1-i2",
+   "en": "Phototropism is the movement of a plant part towards light, such as the shoot of a plant.",
+   "ta": "ஒளிவேர்வை என்பது தாவரத்தின் ஒரு பகுதி ஒளியை நோக்கி நகர்வதாகும், உதாரணமாக தாவரத்தின் தண்டுப் பகுதி.",
+   "probe_ta": "தண்டுப் பகுதி மட்டும் ஏன் ஒளியை நோக்கி வளர்கிறது?",
+   "terms": [
+    "Phototropism"
+   ],
+   "evidence": "Phototropism: Movement of a plant part towards light. e.g. shoot of a plant.",
+   "chunk_id": "en-c9-19.1-01",
+   "page": 226,
+   "evidence_score": 81.1
+  },
+  {
+   "id": "c9-19.1-i3",
+   "en": "Geotropism is the movement of a plant in response to gravity, such as the root of a plant.",
+   "ta": "புவியீர்ப்பு வேர்வை என்பது ஈர்ப்பு விசைக்கு பதிலளிக்கும் விதமாக தாவரத்தின் ஒரு பகுதி நகர்வதாகும், உதாரணமாக தாவரத்தின் வேர்.",
+   "probe_ta": "வேர் ஏன் மண்ணுக்குள் நேராக வளர்கிறது?",
+   "terms": [
+    "Geotropism"
+   ],
+   "evidence": "Geotropism: Movement of a plant in response to gravity. e.g. root of a plant.",
+   "chunk_id": "en-c9-19.1-01",
+   "page": 226,
+   "evidence_score": 83.4
+  },
+  {
+   "id": "c9-19.1-i4",
+   "en": "Tropism is termed positive if growth is towards the signal and negative if it is away from the signal.",
+   "ta": "வளர்ச்சி சமிக்ஞையை நோக்கி இருந்தால் ட்ராபிசம் நேர்மறை எனவும், சமிக்ஞையிலிருந்து விலகி இருந்தால் எதிர்மறை எனவும் அழைக்கப்படுகிறது.",
+   "probe_ta": "தண்டுப் பகுதி ஒளியை நோக்கி வளர்வது நேர்மறை ட்ராபிசமா?",
+   "terms": [
+    "positive",
+    "negative"
+   ],
+   "evidence": "Tropism is generally termed positive if growth is towards the signal and negative if it is away from the signal.",
+   "chunk_id": "en-c9-19.1-01",
+   "page": 226,
+   "evidence_score": 94.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Geotropism",
+   "ta": "புவியீர்ப்பு வேர்வை",
+   "source": "glossary"
+  },
+  {
+   "en": "Phototropism",
+   "ta": "ஒளிவேர்வை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-19.1-i1",
+   "ta": "ஒளியை நோக்கி இலைகள் வளையும் போது அதற்கு என்ன பெயர்?"
+  },
+  {
+   "idea_id": "c9-19.1-i2",
+   "ta": "தண்டுப் பகுதி மட்டும் ஏன் ஒளியை நோக்கி வளர்கிறது?"
+  },
+  {
+   "idea_id": "c9-19.1-i3",
+   "ta": "வேர் ஏன் மண்ணுக்குள் நேராக வளர்கிறது?"
+  },
+  {
+   "idea_id": "c9-19.1-i4",
+   "ta": "தண்டுப் பகுதி ஒளியை நோக்கி வளர்வது நேர்மறை ட்ராபிசமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-19.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b70dc46a65c209d302be",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-19.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

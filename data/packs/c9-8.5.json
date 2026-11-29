@@ -1,0 +1,112 @@
+{
+ "id": "c9-8.5",
+ "section_id": "c9-8.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.5",
+ "title_en": "Speed of Sound",
+ "title_ta": "ஒலியின் திசைவேகம்",
+ "page": 94,
+ "pages": [
+  94,
+  95
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.5-i1",
+   "en": "The speed of sound is defined as the distance traveled by a sound wave per unit time through an elastic medium, and it can be calculated as velocity equals wavelength multiplied by frequency.",
+   "ta": "ஒலியின் திசைவேகம் என்பது ஒரு மீள் ஊடகத்தின் வழியாக ஒலி அலை ஒரு அலகு நேரத்தில் கடக்கும் தூரம் என வரையறுக்கப்படுகிறது, மேலும் இது திசைவேகம் சமம் அலைநீளம் பெருக்கல் அதிர்வெண் என கணக்கிடலாம்.",
+   "probe_ta": "ஒலியோட வேகத்தை எப்படி கணக்கிடுறது?",
+   "terms": [
+    "velocity",
+    "wavelength",
+    "frequency"
+   ],
+   "evidence": "The speed of sound is defined as the distance travelled by a sound wave per unit time as it propagates through an elastic medium.",
+   "chunk_id": "en-c9-8.5-01",
+   "page": 94,
+   "evidence_score": 92.1
+  },
+  {
+   "id": "c9-8.5-i2",
+   "en": "The speed of sound depends on the properties of the medium and increases with temperature; it is less in gaseous media compared to solid media.",
+   "ta": "ஒலியின் திசைவேகம் ஊடகத்தின் பண்புகளைப் பொறுத்தது மற்றும் வெப்பநிலையுடன் அதிகரிக்கிறது; வாயு ஊடகங்களில் திசைவேகம் திட ஊடகங்களை விடக் குறைவு.",
+   "probe_ta": "வெப்பநிலை அதிகமானா ஒலியோட வேகம் கூடுமா?",
+   "terms": [
+    "medium"
+   ],
+   "evidence": "The speed of sound depends on the properties of the medium through which it travels.",
+   "chunk_id": "en-c9-8.5-02",
+   "page": 95,
+   "evidence_score": 84.6
+  },
+  {
+   "id": "c9-8.5-i3",
+   "en": "When an object travels faster than the speed of sound in air, it produces shock waves that create a very sharp and loud sound called a sonic boom.",
+   "ta": "காற்றில் ஒலியின் திசைவேகத்தை விட வேகமாக ஒரு பொருள் பயணிக்கும்போது, அது அதிர்ச்சி அலைகளை உருவாக்கி மிகக் கூர்மையான மற்றும் உரத்த சத்தத்தை உருவாக்குகிறது, இது சோனிக் பூம் எனப்படுகிறது.",
+   "probe_ta": "விமானம் வேகமா பறக்கும்போது ஏன் பெரிய சத்தம் வருது?",
+   "terms": [
+    "sonic boom",
+    "shock waves"
+   ],
+   "evidence": "When an object travels at a speed higher than that of sound in air, it produces shock waves.",
+   "chunk_id": "en-c9-8.5-04",
+   "page": 95,
+   "evidence_score": 85.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "velocity",
+   "ta": "திழ்சகவ்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.5-i1",
+   "ta": "ஒலியோட வேகத்தை எப்படி கணக்கிடுறது?"
+  },
+  {
+   "idea_id": "c9-8.5-i2",
+   "ta": "வெப்பநிலை அதிகமானா ஒலியோட வேகம் கூடுமா?"
+  },
+  {
+   "idea_id": "c9-8.5-i3",
+   "ta": "விமானம் வேகமா பறக்கும்போது ஏன் பெரிய சத்தம் வருது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.5-01",
+   "en-c9-8.5-02",
+   "en-c9-8.5-03",
+   "en-c9-8.5-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:01+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "16821311dc01cf2813f6",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.3",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

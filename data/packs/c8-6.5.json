@@ -1,0 +1,155 @@
+{
+ "id": "c8-6.5",
+ "section_id": "c8-6.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.5",
+ "title_en": "Musical Instruments",
+ "title_ta": "இசைக் கருவிகள்",
+ "page": 65,
+ "pages": [
+  65
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.5-i1",
+   "en": "Wind instruments produce sound by the vibration of air in a hollow tube, with frequency varied by changing the length of the vibrating air column.",
+   "ta": "காற்று கருவிகள் வெற்றிடக் குழாயில் காற்றின் அதிர்வு மூலம் ஒலியை உருவாக்குகின்றன, அதிர்வுறும் காற்றுத் தூணின் நீளத்தை மாற்றுவதன் மூலம் அதிர்வெண் மாறுபடுகிறது.",
+   "probe_ta": "புல்லாங்குழலில் துவாரங்களை மூடினால் ஒலி ஏன் மாறுகிறது?",
+   "terms": [
+    "wind instruments"
+   ],
+   "evidence": "The frequency is varied by changing the length of the vibrating air column.",
+   "chunk_id": "en-c8-6.5-01",
+   "page": 65,
+   "evidence_score": 97.3
+  },
+  {
+   "id": "c8-6.5-i2",
+   "en": "Stringed instruments produce sound using a string or wire, with hollow boxes to amplify the sound, and the natural frequency depends on tension, linear density, and length of the string.",
+   "ta": "தந்தி கருவிகள் ஒரு கம்பி அல்லது தந்தி மூலம் ஒலியை உருவாக்குகின்றன, உருவாகும் ஒலியைப் பெரிதாக்க வெற்றிடப் பெட்டிகள் உள்ளன, இயற்கையான அதிர்வெண் கயிற்றின் இறுக்கம், நேரியல் அடர்த்தி மற்றும் நீளத்தைப் பொறுத்தது.",
+   "probe_ta": "கயிற்றை இறுக்கமாக இழுத்தால் அதன் அதிர்வெண் அதிகரிக்குமா?",
+   "terms": [
+    "stringed instruments",
+    "natural frequency"
+   ],
+   "evidence": "The natural frequency, at which an object vibrates, depends upon the tension of the string, the linear density of the string and the length of the string.",
+   "chunk_id": "en-c8-6.5-01",
+   "page": 65,
+   "evidence_score": 69.2
+  },
+  {
+   "id": "c8-6.5-i3",
+   "en": "Percussion instruments produce a specific sound when struck, scrapped or clashed together, consisting of a leather membrane stretched across a hollow box called a resonator.",
+   "ta": "தாள் கருவிகள் அடிக்கும்போது, உரசும்போது அல்லது மோதும் போது ஒரு குறிப்பிட்ட ஒலியை உருவாக்குகின்றன, இவை தோல் சவ்வை ஒரு வெற்றிடப் பெட்டியான அதிர்வுப்பெட்டி மீது இழுத்து வைத்துள்ளன.",
+   "probe_ta": "தபலா போன்ற தாள் கருவிகளில் தோல் சவ்வு ஏன் முக்கியமானது?",
+   "terms": [
+    "percussion instruments",
+    "resonator"
+   ],
+   "evidence": "Percussion instruments like the drum and tabla consist of a leather membrane, which is stretched across a hollow box called the resonator.",
+   "chunk_id": "en-c8-6.5-02",
+   "page": 65,
+   "evidence_score": 74.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Wind instrument",
+   "ta": "காற்று கருவி",
+   "source": "llm"
+  },
+  {
+   "en": "Stringed instrument",
+   "ta": "தந்தி கருவி",
+   "source": "llm"
+  },
+  {
+   "en": "Percussion instrument",
+   "ta": "தாள் கருவி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.5-i1",
+   "ta": "புல்லாங்குழலில் துவாரங்களை மூடினால் ஒலி ஏன் மாறுகிறது?"
+  },
+  {
+   "idea_id": "c8-6.5-i2",
+   "ta": "கயிற்றை இறுக்கமாக இழுத்தால் அதன் அதிர்வெண் அதிகரிக்குமா?"
+  },
+  {
+   "idea_id": "c8-6.5-i3",
+   "ta": "தபலா போன்ற தாள் கருவிகளில் தோல் சவ்வு ஏன் முக்கியமானது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-6.1",
+   "reason": "Uses the concept of vibration to explain how musical instruments produce sound",
+   "evidence": "Air, which is blown through the instrument, causes the reed to vibrate, which in turn produces the specific sound.",
+   "chunk_id": "en-c8-6.5-01",
+   "evidence_score": 60.3,
+   "title_en": "Production of Sound",
+   "class": 8,
+   "term": null,
+   "chapter": 6
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-6-q04",
+   "text": "What kind of musical instrument is a sitar?",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "String instrument",
+    "Percussion instrument",
+    "Wind instrument",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-6-q05",
+   "text": "Find the odd one out.",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "Harmonium",
+    "Flute",
+    "Nadaswaram",
+    "Violin"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-6.5-01",
+   "en-c8-6.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a63c0cb88cb9012fb78d",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

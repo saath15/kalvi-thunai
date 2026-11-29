@@ -1,0 +1,163 @@
+{
+ "id": "c8-23.6",
+ "section_id": "c8-23.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Libre Office Calc",
+ "section_no": "23.6",
+ "title_en": "Operators in Libre Office Calc",
+ "title_ta": "லிப்ரே ஆபீஸ் கால்க் ஆபரேட்டர்கள்",
+ "page": 280,
+ "pages": [
+  280
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-23.6-i1",
+   "en": "Libre Office Calc has three types of operators: Arithmetic, Relational, and Logical.",
+   "ta": "லிப்ரே ஆபீஸ் கால்க்ல அரித்மெட்டிக், ரிலேஷனல், லாஜிக்கல் அப்படின்னு மூணு வகையான ஆபரேட்டர்கள் இருக்கு.",
+   "probe_ta": "ஆனா இந்த ஆபரேட்டர்களை வெச்சு நாம என்ன கணக்கு பண்ண முடியும்?",
+   "terms": [
+    "Arithmetic operators",
+    "Relational operators",
+    "Logical operators"
+   ],
+   "evidence": "Some of the operators in Libre Office Cal care: Arithmetic, Relational and Logical.",
+   "chunk_id": "en-c8-23.6-01",
+   "page": 280,
+   "evidence_score": 75.6
+  },
+  {
+   "id": "c8-23.6-i2",
+   "en": "Arithmetic operators perform calculations with numeric values and cannot be used with strings.",
+   "ta": "அரித்மெட்டிக் ஆபரேட்டர்கள் எண்களை வெச்சு கணக்கு போடுறதுக்கு பயன்படுது, strings கூட பயன்படுத்த முடியாது.",
+   "probe_ta": "அப்போ எழுத்துக்களை வெச்சு கணக்கு போட முடியாதா?",
+   "terms": [
+    "Arithmetic operators",
+    "numeric values"
+   ],
+   "evidence": "They cannot be used with strings.",
+   "chunk_id": "en-c8-23.6-01",
+   "page": 280,
+   "evidence_score": 93.5
+  },
+  {
+   "id": "c8-23.6-i3",
+   "en": "Relational operators compare two values and always yield a single result of True or False.",
+   "ta": "ரிலேஷனல் ஆபரேட்டர்கள் ரெண்டு மதிப்புகளை ஒப்பிட்டு, எப்பவும் True அல்லது False அப்படின்னு ஒரு முடிவை மட்டும் கொடுக்கும்.",
+   "probe_ta": "அப்போ ரெண்டு எண்களை ஒப்பிடும்போது எப்பவும் ஒரே ஒரு பதிலை மட்டும் கொடுக்குமா?",
+   "terms": [
+    "Relational operators",
+    "relational expressions"
+   ],
+   "evidence": "Relational operators are used to compare two values.",
+   "chunk_id": "en-c8-23.6-03",
+   "page": 280,
+   "evidence_score": 85.7
+  },
+  {
+   "id": "c8-23.6-i4",
+   "en": "Logical operators compare two or more relational expressions and also always give a single result of True or False.",
+   "ta": "லாஜிக்கல் ஆபரேட்டர்கள் ரெண்டு அல்லது அதுக்கு மேற்பட்ட ரிலேஷனல் எக்ஸ்பிரஷன்களை ஒப்பிட்டு, எப்பவும் True அல்லது False முடிவை மட்டும் கொடுக்கும்.",
+   "probe_ta": "ரிலேஷனல் எக்ஸ்பிரஷன்களை ஒப்பிடும்போது லாஜிக்கல் ஆபரேட்டர்கள் எப்படி வேலை செய்யும்?",
+   "terms": [
+    "Logical operators"
+   ],
+   "evidence": "Logical Operators are used to compare two or more relational expressions.",
+   "chunk_id": "en-c8-23.6-05",
+   "page": 280,
+   "evidence_score": 90.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Arithmetic operators",
+   "ta": "அரித்மெட்டிக் ஆபரேட்டர்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Relational operators",
+   "ta": "ரிலேஷனல் ஆபரேட்டர்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Logical operators",
+   "ta": "லாஜிக்கல் ஆபரேட்டர்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-23.6-i1",
+   "ta": "ஆனா இந்த ஆபரேட்டர்களை வெச்சு நாம என்ன கணக்கு பண்ண முடியும்?"
+  },
+  {
+   "idea_id": "c8-23.6-i2",
+   "ta": "அப்போ எழுத்துக்களை வெச்சு கணக்கு போட முடியாதா?"
+  },
+  {
+   "idea_id": "c8-23.6-i3",
+   "ta": "அப்போ ரெண்டு எண்களை ஒப்பிடும்போது எப்பவும் ஒரே ஒரு பதிலை மட்டும் கொடுக்குமா?"
+  },
+  {
+   "idea_id": "c8-23.6-i4",
+   "ta": "ரிலேஷனல் எக்ஸ்பிரஷன்களை ஒப்பிடும்போது லாஜிக்கல் ஆபரேட்டர்கள் எப்படி வேலை செய்யும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-23.5",
+   "reason": "This section builds on the concept of formulas which are introduced in the Functions section.",
+   "evidence": "Type the formula = C3* D3in Cell E3.",
+   "chunk_id": "en-c8-23.6-05",
+   "evidence_score": 100.0,
+   "title_en": "Functions",
+   "class": 8,
+   "term": null,
+   "chapter": 23
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-23-q04",
+   "text": "Which of the following is a relational operator?",
+   "part": "Choose the best answer.",
+   "printed_page": 281,
+   "unit_no": 23,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "+",
+    ">",
+    "-",
+    "NOT"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-23.6-01",
+   "en-c8-23.6-02",
+   "en-c8-23.6-03",
+   "en-c8-23.6-04",
+   "en-c8-23.6-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c861500755a989699c7c",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

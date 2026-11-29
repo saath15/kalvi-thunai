@@ -1,0 +1,119 @@
+{
+  "_about": "Curated text for report tips and labels. Each tip is chosen by a rule in app/reports/build.py from the student's own data and always names a specific idea or topic. Placeholders: {idea}, {topic}, {page}, {prereq}, {prereq_class}, {days}. Keep it encouraging: no 'failed', no comparison with anyone else.",
+  "labels": {
+    "strong": {
+      "en": "Strong",
+      "ta": "நன்றாகத் தெரியும்"
+    },
+    "growing": {
+      "en": "Getting there",
+      "ta": "நன்றாக வளர்கிறது"
+    },
+    "needs_practice": {
+      "en": "Needs a little more practice",
+      "ta": "இன்னும் கொஞ்சம் பயிற்சி தேவை"
+    },
+    "not_tried": {
+      "en": "Not tried yet",
+      "ta": "இன்னும் முயற்சிக்கவில்லை"
+    },
+    "ladder": {
+      "1": {
+        "en": "Book explanation",
+        "ta": "புத்தக விளக்கம்"
+      },
+      "2": {
+        "en": "Everyday examples",
+        "ta": "அன்றாட உதாரணங்கள்"
+      },
+      "3": {
+        "en": "Small simple steps",
+        "ta": "சின்னச் சின்ன படிகள்"
+      },
+      "4": {
+        "en": "Starting from the basics",
+        "ta": "அடிப்படையிலிருந்து"
+      }
+    }
+  },
+  "tips": {
+    "weak_idea": {
+      "en": "\"{idea}\" needs a little more practice. Read page {page} again, then explain it aloud in your own words, like teaching a friend.",
+      "ta": "\"{idea}\" இன்னும் கொஞ்சம் பயிற்சி தேவை. பக்கம் {page}-ஐ மீண்டும் படித்து, நண்பருக்குச் சொல்லிக் கொடுப்பது போல உங்கள் சொந்த வார்த்தைகளில் சத்தமாகச் சொல்லுங்கள்."
+    },
+    "weak_idea_nopage": {
+      "en": "\"{idea}\" needs a little more practice. Explain it aloud once more in your own words, like teaching a friend.",
+      "ta": "\"{idea}\" இன்னும் கொஞ்சம் பயிற்சி தேவை. நண்பருக்குச் சொல்லிக் கொடுப்பது போல மீண்டும் ஒருமுறை உங்கள் சொந்த வார்த்தைகளில் சொல்லுங்கள்."
+    },
+    "partly_idea": {
+      "en": "You are close on \"{idea}\" in {topic}. Next time, add one example from home or school when you explain it.",
+      "ta": "{topic} பாடத்தில் \"{idea}\" கிட்டத்தட்ட சரியாகச் சொன்னீர்கள். அடுத்த முறை வீட்டிலோ பள்ளியிலோ பார்த்த ஒரு உதாரணத்தையும் சேர்த்துச் சொல்லுங்கள்."
+    },
+    "open_gap": {
+      "en": "\"{idea}\" builds on \"{prereq}\" from Class {prereq_class}. A quick look at that lesson first will make it easier.",
+      "ta": "\"{idea}\" என்பது {prereq_class}-ஆம் வகுப்பின் \"{prereq}\" பாடத்தின் மேல் கட்டப்பட்டது. முதலில் அதைச் சிறிது பார்த்தால் இது எளிதாகும்."
+    },
+    "open_gap_noclass": {
+      "en": "\"{idea}\" builds on \"{prereq}\". A quick look at that lesson first will make it easier.",
+      "ta": "\"{idea}\" என்பது \"{prereq}\" பாடத்தின் மேல் கட்டப்பட்டது. முதலில் அதைச் சிறிது பார்த்தால் இது எளிதாகும்."
+    },
+    "due_revisit": {
+      "en": "{topic} is ready for its {days}-day revisit. Teaching it back once more now helps it stay with you.",
+      "ta": "{topic} பாடத்தை {days} நாள் கழித்துத் திருப்பிப் பார்க்கும் நேரம் வந்துவிட்டது. இப்போது மீண்டும் ஒருமுறை சொல்லிக் கொடுத்தால் நன்றாக நினைவில் இருக்கும்."
+    },
+    "start_topic": {
+      "en": "A short 10-minute session on {topic} is a good next step.",
+      "ta": "{topic} பாடத்தில் ஒரு சிறிய 10 நிமிடப் பயிற்சி நல்ல அடுத்த படி."
+    },
+    "learning_style_2": {
+      "en": "Understands best with everyday examples: that is what made \"{topic}\" click. Ask for an example (\"oru example sollu\") when something feels hard.",
+      "ta": "அன்றாட உதாரணங்களோட சொன்னா நல்லா புரியுது: \"{topic}\" அப்படித்தான் புரிஞ்சுது. கஷ்டமா இருந்தா \"ஒரு example சொல்லு\" என்று கேளுங்கள்."
+    },
+    "learning_style_3": {
+      "en": "Understands best in small, simple steps: that is how \"{topic}\" made sense. Saying \"konjam simple-a sollu\" helps.",
+      "ta": "சின்னச் சின்ன படிகளா சொன்னா நல்லா புரியுது: \"{topic}\" அப்படித்தான் புரிஞ்சுது. \"கொஞ்சம் simple-ஆ சொல்லு\" என்று கேட்கலாம்."
+    },
+    "learning_style_4": {
+      "en": "Understands best when we start from the basics first: that is how \"{topic}\" made sense. Going back to the earlier lesson first is a good habit.",
+      "ta": "அடிப்படையிலிருந்து தொடங்கினா நல்லா புரியுது: \"{topic}\" அப்படித்தான் புரிஞ்சுது. முதலில் முந்தைய பாடத்தைப் பார்ப்பது நல்ல பழக்கம்."
+    }
+  },
+  "summary": {
+    "tamil": {
+      "nothing": "{name}, {period} இன்னும் பயிற்சி தொடங்கவில்லை. {next}",
+      "main": "{name}, {period} {minutes} நிமிடம் படித்தீர்கள். {topics} பாடங்கள் பார்த்தீர்கள், {covered} கருத்துகளை நன்றாக விளக்கினீர்கள்.",
+      "streak": "தொடர்ந்து {streak} நாள் படிக்கிறீர்கள், அருமை!",
+      "weak": "\"{idea}\" இன்னும் கொஞ்சம் பயிற்சி தேவை.",
+      "next": "அடுத்து {topic} படிக்கலாம்.",
+      "period": {
+        "week": "இந்த வாரம்",
+        "month": "இந்த மாதம்",
+        "all": "இதுவரை"
+      }
+    },
+    "tanglish": {
+      "nothing": "{name}, {period} இன்னும் practice start பண்ணல. {next}",
+      "main": "{name}, {period} {minutes} நிமிஷம் படிச்சீங்க. {topics} topics பார்த்தீங்க, {covered} ideas நல்லா explain பண்ணீங்க.",
+      "streak": "{streak} நாள் தொடர்ந்து படிக்கிறீங்க, super!",
+      "weak": "\"{idea}\" இன்னும் கொஞ்சம் practice வேணும்.",
+      "next": "அடுத்து {topic} படிக்கலாம்.",
+      "period": {
+        "week": "இந்த week",
+        "month": "இந்த month",
+        "all": "இதுவரை"
+      }
+    },
+    "english": {
+      "nothing": "{name}, no practice yet {period}. {next}",
+      "main": "{name}, {period} you studied for {minutes} minutes, went through {topics} topics and explained {covered} ideas well.",
+      "streak": "You have studied {streak} days in a row. Lovely!",
+      "weak": "\"{idea}\" needs a little more practice.",
+      "next": "Next, let's study {topic}.",
+      "period": {
+        "week": "this week",
+        "month": "this month",
+        "all": "so far"
+      }
+    }
+  }
+}

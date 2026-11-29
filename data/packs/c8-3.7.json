@@ -1,0 +1,177 @@
+{
+ "id": "c8-3.7",
+ "section_id": "c8-3.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.7",
+ "title_en": "Multiple Reflections",
+ "title_ta": "பன்முக எதிரொளிப்பு",
+ "page": 28,
+ "pages": [
+  28,
+  29
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.7-i1",
+   "en": "When two plane mirrors are inclined, the image formed by one mirror acts as an object for the other mirror, producing multiple images.",
+   "ta": "ஒரு கண்ணாடியால் உருவான பிம்பம் மற்றொரு கண்ணாடிக்கு பொருளாக செயல்பட்டு பல பிம்பங்களை உருவாக்குகிறது.",
+   "probe_ta": "இரண்டு கண்ணாடிகளுக்கு நடுவில் உள்ள பொருளின் பிம்பம் எப்படி அடுத்த கண்ணாடிக்கு பொருளாக மாறுகிறது?",
+   "terms": [
+    "plane mirrors",
+    "multiple reflection"
+   ],
+   "evidence": "This is because, the ‘image’ formed by one mirror acts as an ‘object’ for the other mirror.",
+   "chunk_id": "en-c8-3.7-02",
+   "page": 28,
+   "evidence_score": 84.6
+  },
+  {
+   "id": "c8-3.7-i2",
+   "en": "The number of images formed depends on the angle of inclination of the mirrors, and equals 360° minus 1 when the angle is a factor of 360°.",
+   "ta": "கண்ணாடிகளின் சாய்வு கோணத்தைப் பொறுத்து பிம்பங்களின் எண்ணிக்கை மாறுகிறது, மேலும் 360° கோணத்தின் காரணியாக இருந்தால் 360° – 1 பிம்பங்கள் உருவாகும்.",
+   "probe_ta": "கண்ணாடிகள் 90 டிகிரி கோணத்தில் இருந்தால் எத்தனை பிம்பங்கள் தெரியும்?",
+   "terms": [
+    "angle of inclination"
+   ],
+   "evidence": "The number of images formed, depends on the angle of inclination of the mirrors.",
+   "chunk_id": "en-c8-3.7-02",
+   "page": 28,
+   "evidence_score": 98.7
+  },
+  {
+   "id": "c8-3.7-i3",
+   "en": "A kaleidoscope is a device based on the principle of multiple reflection of light, using two or more mirrors inclined to each other to produce numerous patterns of images.",
+   "ta": "கலைக்கண்ணாடி என்பது பல எதிரொளிப்பு கொள்கையின் அடிப்படையில் செயல்படும் ஒரு கருவி, இதில் இரண்டு அல்லது அதற்கு மேற்பட்ட கண்ணாடிகள் சாய்வாக வைக்கப்பட்டு பல பிம்ப வடிவங்கள் உருவாக்கப்படுகின்றன.",
+   "probe_ta": "கலைக்கண்ணாடிக்குள் வண்ணமயமான வடிவங்கள் எப்படி உருவாகின்றன?",
+   "terms": [
+    "kaleidoscope",
+    "multiple reflection"
+   ],
+   "evidence": "It has two or more mirrors inclined to each other.",
+   "chunk_id": "en-c8-3.7-02",
+   "page": 28,
+   "evidence_score": 90.0
+  },
+  {
+   "id": "c8-3.7-i4",
+   "en": "A periscope is an instrument used for viewing bodies or ships over and around another body or a submarine, based on the principle of the law of reflection of light.",
+   "ta": "சுற்றுக்கண்ணாடி என்பது மற்றொரு பொருளின் அல்லது நீர்மூழ்கிக் கப்பலின் மீது மற்றும் சுற்றிலும் உள்ள உடல்கள் அல்லது கப்பல்களைப் பார்க்கப் பயன்படும் ஒரு கருவி, இது ஒளி எதிரொளிப்பு விதியின் அடிப்படையில் செயல்படுகிறது.",
+   "probe_ta": "சுற்றுக்கண்ணாடிக்குள் ஒளி எப்படி திரும்பி கண்ணுக்கு வருகிறது?",
+   "terms": [
+    "periscope",
+    "law of reflection"
+   ],
+   "evidence": "It is based on the principle of the law of reflection of light.",
+   "chunk_id": "en-c8-3.7-04",
+   "page": 29,
+   "evidence_score": 95.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "multiple reflection",
+   "ta": "பன்முக எதிரொளிப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "kaleidoscope",
+   "ta": "கலைக்கண்ணாடி",
+   "source": "llm"
+  },
+  {
+   "en": "periscope",
+   "ta": "சுற்றுக்கண்ணாடி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.7-i1",
+   "ta": "இரண்டு கண்ணாடிகளுக்கு நடுவில் உள்ள பொருளின் பிம்பம் எப்படி அடுத்த கண்ணாடிக்கு பொருளாக மாறுகிறது?"
+  },
+  {
+   "idea_id": "c8-3.7-i2",
+   "ta": "கண்ணாடிகள் 90 டிகிரி கோணத்தில் இருந்தால் எத்தனை பிம்பங்கள் தெரியும்?"
+  },
+  {
+   "idea_id": "c8-3.7-i3",
+   "ta": "கலைக்கண்ணாடிக்குள் வண்ணமயமான வடிவங்கள் எப்படி உருவாகின்றன?"
+  },
+  {
+   "idea_id": "c8-3.7-i4",
+   "ta": "சுற்றுக்கண்ணாடிக்குள் ஒளி எப்படி திரும்பி கண்ணுக்கு வருகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-3.5",
+   "reason": "Uses the law of reflection of light which was introduced in the laws of reflection section.",
+   "evidence": "It is based on the principle of the law of reflection of light.",
+   "chunk_id": "en-c8-3.7-04",
+   "evidence_score": 100.0,
+   "title_en": "Laws of Reflection",
+   "class": 8,
+   "term": null,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-3-q13",
+   "text": "If an object is placed between two mirrors which are parallel to each other, the number of images formed is __________.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-3-q21",
+   "text": "Explain the working of a periscope.",
+   "part": "Answer in detail.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-3-q24",
+   "text": "If two plane mirrors are inclined to each other at an angle of 45°, find the number of images formed.",
+   "part": "Numerical problems.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-3.7-01",
+   "en-c8-3.7-02",
+   "en-c8-3.7-03",
+   "en-c8-3.7-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2399c2de907b9390d3ab",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

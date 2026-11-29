@@ -1,0 +1,184 @@
+{
+ "id": "c8-21.6",
+ "section_id": "c8-21.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Crop Production and Management",
+ "section_no": "21.6",
+ "title_en": "Agriculture Research Institutions",
+ "title_ta": "வேளாண் ஆராய்ச்சி நிறுவனங்கள்",
+ "page": 253,
+ "pages": [
+  253,
+  254
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-21.6-i1",
+   "en": "Agricultural research institutions formulate practices based on recent research and farmers' needs.",
+   "ta": "சமீபத்திய ஆராய்ச்சி முடிவுகள் மற்றும் விவசாயிகளின் தேவைகளின் அடிப்படையில் வேளாண் ஆராய்ச்சி நிறுவனங்கள் விவசாய நடைமுறைகளை உருவாக்குகின்றன.",
+   "probe_ta": "இந்த நிறுவனங்கள் எப்படி விவசாயிகளின் தேவைகளை கண்டுபிடிக்கின்றன?",
+   "terms": [
+    "agricultural research institutions"
+   ],
+   "evidence": "Agricultural research institutions formulate the agricultural practices based on recent research results and farmers’ needs.",
+   "chunk_id": "en-c8-21.6-01",
+   "page": 253,
+   "evidence_score": 82.8
+  },
+  {
+   "id": "c8-21.6-i2",
+   "en": "The Indian Agricultural Research Institute is a national institute for agricultural research, education and extension, commonly known as the Pusa Institute.",
+   "ta": "இந்திய வேளாண் ஆராய்ச்சி நிறுவனம் என்பது வேளாண் ஆராய்ச்சி, கல்வி மற்றும் விரிவாக்கத்திற்கான ஒரு தேசிய நிறுவனம் ஆகும், இது பொதுவாக பூசா நிறுவனம் என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "IARI-க்கு எப்படி நிதி உதவி கிடைக்கிறது?",
+   "terms": [
+    "Indian Agricultural Research Institute",
+    "Pusa Institute"
+   ],
+   "evidence": "The Indian Agricultural Research Institute is a national institute for agricultural research, education and extension.",
+   "chunk_id": "en-c8-21.6-01",
+   "page": 253,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c8-21.6-i3",
+   "en": "The Indian Council of Agricultural Research is an autonomous body responsible for co-ordinating agricultural education and research in India.",
+   "ta": "இந்திய வேளாண் ஆராய்ச்சி கவுன்சில் என்பது இந்தியாவில் வேளாண் கல்வி மற்றும் ஆராய்ச்சியை ஒருங்கிணைக்கும் ஒரு தன்னாட்சி அமைப்பாகும்.",
+   "probe_ta": "ICAR-ன் தலைவர் யார்?",
+   "terms": [
+    "Indian Council of Agricultural Research"
+   ],
+   "evidence": "The Indian Council of Agricultural Research is an autonomous body responsible for co-ordinating agricultural education and research in India.",
+   "chunk_id": "en-c8-21.6-01",
+   "page": 253,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-21.6-i4",
+   "en": "Krishi Vigyan Kendra is a farm science centre that serves as the ultimate link between ICAR and farmers.",
+   "ta": "கிரிக்ஷி விஞ்ஞான் கேந்திரா என்பது ஒரு பண்ணை அறிவியல் மையம், இது ICAR மற்றும் விவசாயிகளுக்கு இடையிலான இறுதி இணைப்பாக செயல்படுகிறது.",
+   "probe_ta": "KVK-கள் எப்போது முதல் தொடங்கப்பட்டன?",
+   "terms": [
+    "Krishi Vigyan Kendra"
+   ],
+   "evidence": "These centres serve as the ultimate link between ICAR (Indian council of Agricultural research) and farmers.",
+   "chunk_id": "en-c8-21.6-01",
+   "page": 253,
+   "evidence_score": 67.1
+  },
+  {
+   "id": "c8-21.6-i5",
+   "en": "Each KVK operates a small farm to test new technologies, such as seed varieties or innovative farming methods developed by ICAR institutes.",
+   "ta": "ஒவ்வொரு KVK-வும் ICAR நிறுவனங்களால் உருவாக்கப்பட்ட விதை வகைகள் அல்லது புதுமையான விவசாய முறைகள் போன்ற புதிய தொழில்நுட்பங்களை சோதிக்க ஒரு சிறிய பண்ணையை இயக்குகிறது.",
+   "probe_ta": "KVK-கள் புதிய தொழில்நுட்பங்களை எப்படி சோதிக்கின்றன?",
+   "terms": [
+    "KVK"
+   ],
+   "evidence": "Responsibilities of KVK Each KVK operates a small farm to test new technologies, such as seed varieties or innovative farming methods developed by ICAR institutes.",
+   "chunk_id": "en-c8-21.6-02",
+   "page": 254,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Agricultural research institutions",
+   "ta": "வேளாண் ஆராய்ச்சி நிறுவனங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Indian Agricultural Research Institute",
+   "ta": "இந்திய வேளாண் ஆராய்ச்சி நிறுவனம்",
+   "source": "llm"
+  },
+  {
+   "en": "Indian Council of Agricultural Research",
+   "ta": "இந்திய வேளாண் ஆராய்ச்சி கவுன்சில்",
+   "source": "llm"
+  },
+  {
+   "en": "Krishi Vigyan Kendra",
+   "ta": "கிரிக்ஷி விஞ்ஞான் கேந்திரா",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-21.6-i1",
+   "ta": "இந்த நிறுவனங்கள் எப்படி விவசாயிகளின் தேவைகளை கண்டுபிடிக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-21.6-i2",
+   "ta": "IARI-க்கு எப்படி நிதி உதவி கிடைக்கிறது?"
+  },
+  {
+   "idea_id": "c8-21.6-i3",
+   "ta": "ICAR-ன் தலைவர் யார்?"
+  },
+  {
+   "idea_id": "c8-21.6-i4",
+   "ta": "KVK-கள் எப்போது முதல் தொடங்கப்பட்டன?"
+  },
+  {
+   "idea_id": "c8-21.6-i5",
+   "ta": "KVK-கள் புதிய தொழில்நுட்பங்களை எப்படி சோதிக்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-21-q10",
+   "text": "\u0007 centers serve as the ultimate link between ICAR and farmers.",
+   "part": "Fill in the blanks",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-21-q11",
+   "text": "\u0007Several popular high yielding varieties of major crops have been developed by",
+   "part": "Fill in the blanks",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-21-q15",
+   "text": "Give a brief account on Krishi Vigyan Kendra.",
+   "part": "Answer briefly.",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 4,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-21.6-01",
+   "en-c8-21.6-02",
+   "en-c8-21.6-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d98a19892573a5a82c74",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

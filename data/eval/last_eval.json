@@ -1,0 +1,2887 @@
+{
+ "ran_at": "2026-11-28T12:44:20+00:00",
+ "queries": 828,
+ "by_kind": {
+  "exercise": 796,
+  "tanglish": 32
+ },
+ "modes": {
+  "full/e5": {
+   "groups": {
+    "all": {
+     "bm25": {
+      "n": 828,
+      "recall@3": 0.889,
+      "recall@5": 0.932,
+      "mrr": 0.808
+     },
+     "vector": {
+      "n": 828,
+      "recall@3": 0.901,
+      "recall@5": 0.946,
+      "mrr": 0.823
+     },
+     "fused": {
+      "n": 828,
+      "recall@3": 0.929,
+      "recall@5": 0.955,
+      "mrr": 0.851
+     }
+    },
+    "class 6": {
+     "bm25": {
+      "n": 167,
+      "recall@3": 0.946,
+      "recall@5": 0.982,
+      "mrr": 0.86
+     },
+     "vector": {
+      "n": 167,
+      "recall@3": 0.934,
+      "recall@5": 0.976,
+      "mrr": 0.847
+     },
+     "fused": {
+      "n": 167,
+      "recall@3": 0.946,
+      "recall@5": 0.982,
+      "mrr": 0.878
+     }
+    },
+    "class 6 exercise": {
+     "bm25": {
+      "n": 157,
+      "recall@3": 0.949,
+      "recall@5": 0.987,
+      "mrr": 0.863
+     },
+     "vector": {
+      "n": 157,
+      "recall@3": 0.955,
+      "recall@5": 0.987,
+      "mrr": 0.868
+     },
+     "fused": {
+      "n": 157,
+      "recall@3": 0.949,
+      "recall@5": 0.987,
+      "mrr": 0.882
+     }
+    },
+    "exercise": {
+     "bm25": {
+      "n": 796,
+      "recall@3": 0.886,
+      "recall@5": 0.931,
+      "mrr": 0.805
+     },
+     "vector": {
+      "n": 796,
+      "recall@3": 0.905,
+      "recall@5": 0.947,
+      "mrr": 0.83
+     },
+     "fused": {
+      "n": 796,
+      "recall@3": 0.928,
+      "recall@5": 0.955,
+      "mrr": 0.85
+     }
+    },
+    "class 8": {
+     "bm25": {
+      "n": 661,
+      "recall@3": 0.874,
+      "recall@5": 0.92,
+      "mrr": 0.795
+     },
+     "vector": {
+      "n": 661,
+      "recall@3": 0.893,
+      "recall@5": 0.938,
+      "mrr": 0.817
+     },
+     "fused": {
+      "n": 661,
+      "recall@3": 0.924,
+      "recall@5": 0.949,
+      "mrr": 0.845
+     }
+    },
+    "class 8 exercise": {
+     "bm25": {
+      "n": 639,
+      "recall@3": 0.87,
+      "recall@5": 0.917,
+      "mrr": 0.79
+     },
+     "vector": {
+      "n": 639,
+      "recall@3": 0.892,
+      "recall@5": 0.937,
+      "mrr": 0.82
+     },
+     "fused": {
+      "n": 639,
+      "recall@3": 0.923,
+      "recall@5": 0.947,
+      "mrr": 0.842
+     }
+    },
+    "class 8 tanglish": {
+     "bm25": {
+      "n": 22,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.924
+     },
+     "vector": {
+      "n": 22,
+      "recall@3": 0.909,
+      "recall@5": 0.955,
+      "mrr": 0.716
+     },
+     "fused": {
+      "n": 22,
+      "recall@3": 0.955,
+      "recall@5": 1.0,
+      "mrr": 0.918
+     }
+    },
+    "tanglish": {
+     "bm25": {
+      "n": 32,
+      "recall@3": 0.969,
+      "recall@5": 0.969,
+      "mrr": 0.885
+     },
+     "vector": {
+      "n": 32,
+      "recall@3": 0.812,
+      "recall@5": 0.906,
+      "mrr": 0.657
+     },
+     "fused": {
+      "n": 32,
+      "recall@3": 0.938,
+      "recall@5": 0.969,
+      "mrr": 0.886
+     }
+    },
+    "class 6 tanglish": {
+     "bm25": {
+      "n": 10,
+      "recall@3": 0.9,
+      "recall@5": 0.9,
+      "mrr": 0.8
+     },
+     "vector": {
+      "n": 10,
+      "recall@3": 0.6,
+      "recall@5": 0.8,
+      "mrr": 0.528
+     },
+     "fused": {
+      "n": 10,
+      "recall@3": 0.9,
+      "recall@5": 0.9,
+      "mrr": 0.817
+     }
+    }
+   },
+   "misses": [
+    {
+     "id": "c6-t1-3-q13",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c6-t1-3.5"
+     ],
+     "got": [
+      "c6-t1-3.6",
+      "c6-t1-5.3",
+      "c6-t1-2.1"
+     ],
+     "query": "\u0007Water obtained from tube wells is usually water."
+    },
+    {
+     "id": "c6-t1-7-q16",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c6-t1-7.0"
+     ],
+     "got": [
+      "c6-t1-1.1",
+      "c6-t1-3.2",
+      "c6-t1-2.2"
+     ],
+     "query": "Write a short note on Data."
+    },
+    {
+     "id": "c8-1-q40",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-4.1",
+      "c8-2.1",
+      "c8-8.2"
+     ],
+     "query": "Your friend was absent to school yesterday. You are enquiring about his absence. He told that he had fever and it was me"
+    },
+    {
+     "id": "c8-2-q28",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-2.7"
+     ],
+     "got": [
+      "c8-6.1",
+      "c8-7.5",
+      "c8-5.6"
+     ],
+     "query": "How do you feel when you touch a nail immediately after it is hammered into a wooden plank? Why?"
+    },
+    {
+     "id": "c8-2-q44",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-2.3"
+     ],
+     "got": [
+      "c8-2.7",
+      "c8-3.8",
+      "c8-12.2"
+     ],
+     "query": "Why is it not advisable to use a fountain pen while travelling in an aeroplane?"
+    },
+    {
+     "id": "c8-4-q21",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-4.2"
+     ],
+     "got": [
+      "c8-3.4",
+      "c8-15.0",
+      "c8-9.3"
+     ],
+     "query": "What are the applications of conduction in our daily life?"
+    },
+    {
+     "id": "c8-6-q17",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-6.2"
+     ],
+     "got": [
+      "c8-1.4",
+      "c8-2.7",
+      "c8-2.1"
+     ],
+     "query": "Assertion: Two persons on the surface of moon cannot talk to each other. Reason: There is no atmosphere on moon. A. Both"
+    },
+    {
+     "id": "c8-7-q10",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-7.7"
+     ],
+     "got": [
+      "c8-7.1",
+      "c8-2.2",
+      "c8-19.6"
+     ],
+     "query": "  are used to lift heavy iron pieces."
+    },
+    {
+     "id": "c8-9-q25",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-9.2"
+     ],
+     "got": [
+      "c8-7.5",
+      "c8-14.1",
+      "c8-5.0"
+     ],
+     "query": "Why are utensils made up of aluminium and brass?"
+    },
+    {
+     "id": "c8-10-q03",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-9.1",
+      "c8-5.8",
+      "c8-13.2"
+     ],
+     "query": "  undergoes rusting. Tin Sodium Copper Iron"
+    },
+    {
+     "id": "c8-10-q05",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-9.3",
+      "c8-12.6"
+     ],
+     "query": "Brine is a concentrated solution of  . sodium sulphate sodium chloride calcium chloride sodium bromide"
+    },
+    {
+     "id": "c8-10-q06",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-9.3",
+      "c8-12.5",
+      "c8-10.1"
+     ],
+     "query": "Limestone contains   mainly. calcium chloride calcium carbonate calcium nitrate calcium sulphate"
+    },
+    {
+     "id": "c8-10-q07",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-5.8",
+      "c8-10.1",
+      "c8-4.1"
+     ],
+     "query": "Which of the following factor induces electrtolysis? Heat Light Electricity Catalysis"
+    },
+    {
+     "id": "c8-10-q08",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-11.2",
+      "c8-12.9"
+     ],
+     "query": "In Haber’s process of producing ammonia   is used as a catalyst. nitrogen hydrogen iron nickel"
+    },
+    {
+     "id": "c8-10-q09",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-11.5",
+      "c8-11.0",
+      "c8-14.3"
+     ],
+     "query": "Dissolved gases like sulphur dioxide and nitrogen oxides in rain water causes   acid rain base rain heavy rain neutral r"
+    },
+    {
+     "id": "c8-10-q10",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-22.1",
+      "c8-11.0",
+      "c8-11.3"
+     ],
+     "query": "  is/are responsible for global warming. Carbon dioxide Methane Chlorofluorocarbons Carbon dioxide, Methane, Chlorofluor"
+    },
+    {
+     "id": "c8-10-q13",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-21.2",
+      "c8-9.2",
+      "c8-10.1"
+     ],
+     "query": "  is the basic material to manufacture urea."
+    },
+    {
+     "id": "c8-10-q14",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-5.8",
+      "c8-13.1"
+     ],
+     "query": "Electrolysis of brine solution gives   gases."
+    },
+    {
+     "id": "c8-10-q25",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-5.8",
+      "c8-13.1",
+      "c8-10.1"
+     ],
+     "query": "What happens when an iron nail is placed in copper sulphate solution?"
+    },
+    {
+     "id": "c8-10-q28",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-13.1",
+      "c8-5.8"
+     ],
+     "query": "What happens to the brine during electrolysis?"
+    },
+    {
+     "id": "c8-10-q35",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-16.8",
+      "c8-16.3",
+      "c8-10.1"
+     ],
+     "query": "Explain the role of yeast in making cakes and buns in a bakery?"
+    },
+    {
+     "id": "c8-10-q36",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-22.1",
+      "c8-11.4",
+      "c8-15.6"
+     ],
+     "query": "Burning of fossil fuels is responsible for global warming. Justify the statement."
+    },
+    {
+     "id": "c8-10-q41",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.0",
+      "c8-22.1",
+      "c8-5.8"
+     ],
+     "query": "Kumar is going to build a house. To purchase the iron rods required for construction, he visited an iron and steel shop "
+    },
+    {
+     "id": "c8-10-q42",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-8.2",
+      "c8-10.0",
+      "c8-13.0"
+     ],
+     "query": "Palanikumar is a Lawyer. He lives in a luxurious flat. Due to high rent, he wants to shift his residence to a place wher"
+    },
+    {
+     "id": "c8-11-q21",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-11.0"
+     ],
+     "got": [
+      "c8-20.6",
+      "c8-22.1",
+      "c8-6.8"
+     ],
+     "query": "It is said that sleeping beneath the tree during night is not good for health. What is the reason?"
+    },
+    {
+     "id": "c8-11-q23",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-11.1"
+     ],
+     "got": [
+      "c8-11.0",
+      "c8-2.3",
+      "c8-6.3"
+     ],
+     "query": "How do astronauts breathe when they go beyond earth’s atmosphere?"
+    },
+    {
+     "id": "c8-12-q02",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-12.1"
+     ],
+     "got": [
+      "c8-9.0",
+      "c8-9.1",
+      "c8-12.0"
+     ],
+     "query": "An element is composed of   atoms."
+    },
+    {
+     "id": "c8-12-q03",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-12.2"
+     ],
+     "got": [
+      "c8-12.0",
+      "c8-5.0",
+      "c8-9.1"
+     ],
+     "query": "An atom is made up of  ,   and  ."
+    },
+    {
+     "id": "c8-12-q19",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-12.2"
+     ],
+     "got": [
+      "c8-5.2",
+      "c8-12.5",
+      "c8-5.3"
+     ],
+     "query": "How can we prove that the electrons carry negative charge?"
+    },
+    {
+     "id": "c8-15-q01",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-15.2"
+     ],
+     "got": [
+      "c8-15.1",
+      "c8-10.1",
+      "c8-12.8"
+     ],
+     "query": "The chemical mixed with LPG that helps in the detection of its leakage is   a. methanol b. ethanol c. camphor d. mercapt"
+    },
+    {
+     "id": "c8-15-q10",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-15.4"
+     ],
+     "got": [
+      "c8-15.7",
+      "c8-15.5",
+      "c8-15.6"
+     ],
+     "query": "An example for fossil fuel is  "
+    },
+    {
+     "id": "c8-16-q01",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-16.2"
+     ],
+     "got": [
+      "c8-18.2",
+      "c8-16.9",
+      "c8-16.0"
+     ],
+     "query": "Microorganisms are measured in  . cm mm micron meter."
+    },
+    {
+     "id": "c8-16-q32",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-16.10"
+     ],
+     "got": [
+      "c8-16.8",
+      "c8-12.9",
+      "c8-12.8"
+     ],
+     "query": "Write a short note on probiotics."
+    },
+    {
+     "id": "c8-17-q20",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-17.8"
+     ],
+     "got": [
+      "c8-5.3",
+      "c8-13.4",
+      "c8-19.5"
+     ],
+     "query": "In polypetalae, the petals are free."
+    },
+    {
+     "id": "c8-17-q40",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-17.8"
+     ],
+     "got": [
+      "c8-17.7",
+      "c8-1.1",
+      "c8-18.5"
+     ],
+     "query": "Draw the outline of Bentham and Hooker's system of classification."
+    },
+    {
+     "id": "c8-18-q08",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-18.2"
+     ],
+     "got": [
+      "c8-18.4",
+      "c8-18.0",
+      "c8-18.1"
+     ],
+     "query": "  is the structural and functional unit of living organisms."
+    },
+    {
+     "id": "t6-09",
+     "kind": "tanglish",
+     "rank": 6,
+     "gold": [
+      "c6-t1-5.3"
+     ],
+     "got": [
+      "c6-t1-2.2",
+      "c6-t1-2.1",
+      "c6-t1-4.0"
+     ],
+     "query": "ottagam paalaivanathula eppadi vaazhudhu"
+    }
+   ],
+   "vector_ms_median": 6.01,
+   "hybrid_ms_median": 6.07
+  },
+  "full/minilm": {
+   "groups": {
+    "all": {
+     "bm25": {
+      "n": 828,
+      "recall@3": 0.889,
+      "recall@5": 0.932,
+      "mrr": 0.808
+     },
+     "vector": {
+      "n": 828,
+      "recall@3": 0.842,
+      "recall@5": 0.9,
+      "mrr": 0.765
+     },
+     "fused": {
+      "n": 828,
+      "recall@3": 0.896,
+      "recall@5": 0.938,
+      "mrr": 0.83
+     }
+    },
+    "class 6": {
+     "bm25": {
+      "n": 167,
+      "recall@3": 0.946,
+      "recall@5": 0.982,
+      "mrr": 0.86
+     },
+     "vector": {
+      "n": 167,
+      "recall@3": 0.928,
+      "recall@5": 0.97,
+      "mrr": 0.848
+     },
+     "fused": {
+      "n": 167,
+      "recall@3": 0.952,
+      "recall@5": 0.988,
+      "mrr": 0.894
+     }
+    },
+    "class 6 exercise": {
+     "bm25": {
+      "n": 157,
+      "recall@3": 0.949,
+      "recall@5": 0.987,
+      "mrr": 0.863
+     },
+     "vector": {
+      "n": 157,
+      "recall@3": 0.949,
+      "recall@5": 0.968,
+      "mrr": 0.868
+     },
+     "fused": {
+      "n": 157,
+      "recall@3": 0.955,
+      "recall@5": 0.987,
+      "mrr": 0.899
+     }
+    },
+    "exercise": {
+     "bm25": {
+      "n": 796,
+      "recall@3": 0.886,
+      "recall@5": 0.931,
+      "mrr": 0.805
+     },
+     "vector": {
+      "n": 796,
+      "recall@3": 0.843,
+      "recall@5": 0.897,
+      "mrr": 0.767
+     },
+     "fused": {
+      "n": 796,
+      "recall@3": 0.894,
+      "recall@5": 0.936,
+      "mrr": 0.828
+     }
+    },
+    "class 8": {
+     "bm25": {
+      "n": 661,
+      "recall@3": 0.874,
+      "recall@5": 0.92,
+      "mrr": 0.795
+     },
+     "vector": {
+      "n": 661,
+      "recall@3": 0.82,
+      "recall@5": 0.882,
+      "mrr": 0.744
+     },
+     "fused": {
+      "n": 661,
+      "recall@3": 0.882,
+      "recall@5": 0.926,
+      "mrr": 0.814
+     }
+    },
+    "class 8 exercise": {
+     "bm25": {
+      "n": 639,
+      "recall@3": 0.87,
+      "recall@5": 0.917,
+      "mrr": 0.79
+     },
+     "vector": {
+      "n": 639,
+      "recall@3": 0.817,
+      "recall@5": 0.879,
+      "mrr": 0.742
+     },
+     "fused": {
+      "n": 639,
+      "recall@3": 0.879,
+      "recall@5": 0.923,
+      "mrr": 0.81
+     }
+    },
+    "class 8 tanglish": {
+     "bm25": {
+      "n": 22,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "mrr": 0.924
+     },
+     "vector": {
+      "n": 22,
+      "recall@3": 0.909,
+      "recall@5": 0.955,
+      "mrr": 0.813
+     },
+     "fused": {
+      "n": 22,
+      "recall@3": 0.955,
+      "recall@5": 1.0,
+      "mrr": 0.918
+     }
+    },
+    "tanglish": {
+     "bm25": {
+      "n": 32,
+      "recall@3": 0.969,
+      "recall@5": 0.969,
+      "mrr": 0.885
+     },
+     "vector": {
+      "n": 32,
+      "recall@3": 0.812,
+      "recall@5": 0.969,
+      "mrr": 0.724
+     },
+     "fused": {
+      "n": 32,
+      "recall@3": 0.938,
+      "recall@5": 1.0,
+      "mrr": 0.889
+     }
+    },
+    "class 6 tanglish": {
+     "bm25": {
+      "n": 10,
+      "recall@3": 0.9,
+      "recall@5": 0.9,
+      "mrr": 0.8
+     },
+     "vector": {
+      "n": 10,
+      "recall@3": 0.6,
+      "recall@5": 1.0,
+      "mrr": 0.528
+     },
+     "fused": {
+      "n": 10,
+      "recall@3": 0.9,
+      "recall@5": 1.0,
+      "mrr": 0.825
+     }
+    }
+   },
+   "misses": [
+    {
+     "id": "c6-t1-3-q13",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c6-t1-3.5"
+     ],
+     "got": [
+      "c6-t1-5.3",
+      "c6-t1-3.6",
+      "c6-t1-2.1"
+     ],
+     "query": "\u0007Water obtained from tube wells is usually water."
+    },
+    {
+     "id": "c6-t1-3-q14",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c6-t1-3.6"
+     ],
+     "got": [
+      "c6-t1-2.1",
+      "c6-t1-3.2",
+      "c6-t1-2.2"
+     ],
+     "query": "Which among the following will get attracted to by magnet? (safety pins, pencil and rubber band)"
+    },
+    {
+     "id": "c8-1-q10",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-12.7",
+      "c8-12.6",
+      "c8-12.4"
+     ],
+     "query": "One mole of a substance contains   atoms or molecules."
+    },
+    {
+     "id": "c8-1-q13",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-7.6",
+      "c8-3.8",
+      "c8-3.0"
+     ],
+     "query": "The intersection of two straight lines gives us  ."
+    },
+    {
+     "id": "c8-1-q40",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-16.9",
+      "c8-4.1",
+      "c8-22.4"
+     ],
+     "query": "Your friend was absent to school yesterday. You are enquiring about his absence. He told that he had fever and it was me"
+    },
+    {
+     "id": "c8-2-q28",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-2.7"
+     ],
+     "got": [
+      "c8-7.5",
+      "c8-6.1",
+      "c8-5.6"
+     ],
+     "query": "How do you feel when you touch a nail immediately after it is hammered into a wooden plank? Why?"
+    },
+    {
+     "id": "c8-2-q44",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-2.3"
+     ],
+     "got": [
+      "c8-6.2",
+      "c8-4.2",
+      "c8-2.4"
+     ],
+     "query": "Why is it not advisable to use a fountain pen while travelling in an aeroplane?"
+    },
+    {
+     "id": "c8-4-q20",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-4.1"
+     ],
+     "got": [
+      "c8-4.5",
+      "c8-4.2",
+      "c8-13.2"
+     ],
+     "query": "Assertion: A system can be converted from one state to another state. Reason: It takes place when the temperature of the"
+    },
+    {
+     "id": "c8-4-q21",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-4.2"
+     ],
+     "got": [
+      "c8-2.0",
+      "c8-5.8",
+      "c8-15.0"
+     ],
+     "query": "What are the applications of conduction in our daily life?"
+    },
+    {
+     "id": "c8-4-q31",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-4.2"
+     ],
+     "got": [
+      "c8-13.2",
+      "c8-13.4",
+      "c8-2.5"
+     ],
+     "query": "Why does the bottom of a lake not freeze in severe winter though the surface is all frozen?"
+    },
+    {
+     "id": "c8-6-q11",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-6.3"
+     ],
+     "got": [
+      "c8-6.1",
+      "c8-6.2",
+      "c8-6.5"
+     ],
+     "query": "The vibrations of a simple pendulum are also known as  ."
+    },
+    {
+     "id": "c8-6-q16",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-6.2"
+     ],
+     "got": [
+      "c8-5.6",
+      "c8-6.4",
+      "c8-3.8"
+     ],
+     "query": "Assertion: When lightning strikes, the sound is heard a little after the flash is seen. Reason: The velocity of light is"
+    },
+    {
+     "id": "c8-6-q17",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-6.2"
+     ],
+     "got": [
+      "c8-8.2",
+      "c8-11.1",
+      "c8-2.1"
+     ],
+     "query": "Assertion: Two persons on the surface of moon cannot talk to each other. Reason: There is no atmosphere on moon. A. Both"
+    },
+    {
+     "id": "c8-7-q10",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-7.7"
+     ],
+     "got": [
+      "c8-7.2",
+      "c8-13.2",
+      "c8-7.4"
+     ],
+     "query": "  are used to lift heavy iron pieces."
+    },
+    {
+     "id": "c8-8-q06",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-8.1"
+     ],
+     "got": [
+      "c8-15.6",
+      "c8-15.1",
+      "c8-15.2"
+     ],
+     "query": "Cryogenic fuels are stored at room temperature low temperature very low temperature very high temperature"
+    },
+    {
+     "id": "c8-9-q31",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-9.3"
+     ],
+     "got": [
+      "c8-14.2",
+      "c8-14.1",
+      "c8-9.2"
+     ],
+     "query": "Mention the uses of the following compounds. Baking soda Bleaching powder Quick lime"
+    },
+    {
+     "id": "c8-10-q03",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-5.8",
+      "c8-13.2",
+      "c8-14.1"
+     ],
+     "query": "  undergoes rusting. Tin Sodium Copper Iron"
+    },
+    {
+     "id": "c8-10-q05",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-12.9",
+      "c8-12.7"
+     ],
+     "query": "Brine is a concentrated solution of  . sodium sulphate sodium chloride calcium chloride sodium bromide"
+    },
+    {
+     "id": "c8-10-q06",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-9.3",
+      "c8-13.4",
+      "c8-14.1"
+     ],
+     "query": "Limestone contains   mainly. calcium chloride calcium carbonate calcium nitrate calcium sulphate"
+    },
+    {
+     "id": "c8-10-q07",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-5.8",
+      "c8-5.7",
+      "c8-10.1"
+     ],
+     "query": "Which of the following factor induces electrtolysis? Heat Light Electricity Catalysis"
+    },
+    {
+     "id": "c8-10-q08",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-12.9",
+      "c8-11.2"
+     ],
+     "query": "In Haber’s process of producing ammonia   is used as a catalyst. nitrogen hydrogen iron nickel"
+    },
+    {
+     "id": "c8-10-q09",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-11.5",
+      "c8-11.0",
+      "c8-11.3"
+     ],
+     "query": "Dissolved gases like sulphur dioxide and nitrogen oxides in rain water causes   acid rain base rain heavy rain neutral r"
+    },
+    {
+     "id": "c8-10-q12",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-5.8",
+      "c8-13.2",
+      "c8-10.1"
+     ],
+     "query": "Iron objects undergo rusting when exposed to   and  ."
+    },
+    {
+     "id": "c8-10-q13",
+     "kind": "exercise",
+     "rank": 10,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-9.2",
+      "c8-14.2",
+      "c8-15.2"
+     ],
+     "query": "  is the basic material to manufacture urea."
+    },
+    {
+     "id": "c8-10-q14",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-5.8",
+      "c8-13.1"
+     ],
+     "query": "Electrolysis of brine solution gives   gases."
+    },
+    {
+     "id": "c8-10-q16",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-16.8",
+      "c8-21.7",
+      "c8-14.4"
+     ],
+     "query": "  is the enzyme responsible for browning of vegetables and fruits."
+    },
+    {
+     "id": "c8-10-q25",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-5.8",
+      "c8-10.1",
+      "c8-13.2"
+     ],
+     "query": "What happens when an iron nail is placed in copper sulphate solution?"
+    },
+    {
+     "id": "c8-10-q28",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-5.8",
+      "c8-13.1"
+     ],
+     "query": "What happens to the brine during electrolysis?"
+    },
+    {
+     "id": "c8-10-q29",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-11.3",
+      "c8-11.1"
+     ],
+     "query": "On heating, calcium carbonate gives calcium oxide and oxygen. Is it an exothermic reaction or an endothermic reaction?"
+    },
+    {
+     "id": "c8-10-q35",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-16.8",
+      "c8-10.1",
+      "c8-18.6"
+     ],
+     "query": "Explain the role of yeast in making cakes and buns in a bakery?"
+    },
+    {
+     "id": "c8-10-q36",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-22.1",
+      "c8-15.6",
+      "c8-15.7"
+     ],
+     "query": "Burning of fossil fuels is responsible for global warming. Justify the statement."
+    },
+    {
+     "id": "c8-10-q38",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-13.2",
+      "c8-5.8"
+     ],
+     "query": "Is rusting good for iron materials? Explain."
+    },
+    {
+     "id": "c8-10-q39",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-14.4",
+      "c8-21.4",
+      "c8-17.1"
+     ],
+     "query": "Do all the fruits and vegetables undergo browning? Explain."
+    },
+    {
+     "id": "c8-10-q41",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-7.5",
+      "c8-5.8",
+      "c8-10.0"
+     ],
+     "query": "Kumar is going to build a house. To purchase the iron rods required for construction, he visited an iron and steel shop "
+    },
+    {
+     "id": "c8-10-q42",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-22.1",
+      "c8-22.6",
+      "c8-8.2"
+     ],
+     "query": "Palanikumar is a Lawyer. He lives in a luxurious flat. Due to high rent, he wants to shift his residence to a place wher"
+    },
+    {
+     "id": "c8-11-q21",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-11.0"
+     ],
+     "got": [
+      "c8-20.6",
+      "c8-22.3",
+      "c8-22.1"
+     ],
+     "query": "It is said that sleeping beneath the tree during night is not good for health. What is the reason?"
+    },
+    {
+     "id": "c8-12-q02",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-12.1"
+     ],
+     "got": [
+      "c8-12.0",
+      "c8-12.8",
+      "c8-5.0"
+     ],
+     "query": "An element is composed of   atoms."
+    },
+    {
+     "id": "c8-12-q03",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-12.2"
+     ],
+     "got": [
+      "c8-5.0",
+      "c8-12.1",
+      "c8-12.0"
+     ],
+     "query": "An atom is made up of  ,   and  ."
+    },
+    {
+     "id": "c8-13-q10",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-13.4"
+     ],
+     "got": [
+      "c8-6.2",
+      "c8-2.6",
+      "c8-3.8"
+     ],
+     "query": "Loading speeds up the process of  "
+    },
+    {
+     "id": "c8-13-q19",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-13.2"
+     ],
+     "got": [
+      "c8-6.7",
+      "c8-11.5",
+      "c8-13.5"
+     ],
+     "query": "Aquatic animals can breathe in water."
+    },
+    {
+     "id": "c8-13-q28",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-13.2"
+     ],
+     "got": [
+      "c8-11.3",
+      "c8-11.0",
+      "c8-13.1"
+     ],
+     "query": "State the importance of dissolved oxygen and carbon dioxide in water."
+    },
+    {
+     "id": "c8-14-q36",
+     "kind": "exercise",
+     "rank": 13,
+     "gold": [
+      "c8-14.3"
+     ],
+     "got": [
+      "c8-12.9",
+      "c8-6.2",
+      "c8-3.9"
+     ],
+     "query": "Heshna and Keerthi are friends. Keerthi’s teeth are white without caries, but Heshna has teeth with caries. Why? How is "
+    },
+    {
+     "id": "c8-15-q01",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-15.2"
+     ],
+     "got": [
+      "c8-15.1",
+      "c8-13.4",
+      "c8-12.9"
+     ],
+     "query": "The chemical mixed with LPG that helps in the detection of its leakage is   a. methanol b. ethanol c. camphor d. mercapt"
+    },
+    {
+     "id": "c8-16-q01",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-16.2"
+     ],
+     "got": [
+      "c8-16.9",
+      "c8-1.1",
+      "c8-16.0"
+     ],
+     "query": "Microorganisms are measured in  . cm mm micron meter."
+    },
+    {
+     "id": "c8-16-q32",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-16.10"
+     ],
+     "got": [
+      "c8-16.8",
+      "c8-12.9",
+      "c8-12.8"
+     ],
+     "query": "Write a short note on probiotics."
+    },
+    {
+     "id": "c8-17-q20",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-17.8"
+     ],
+     "got": [
+      "c8-14.4",
+      "c8-17.4",
+      "c8-11.1"
+     ],
+     "query": "In polypetalae, the petals are free."
+    },
+    {
+     "id": "c8-17-q32",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-17.6"
+     ],
+     "got": [
+      "c8-12.9",
+      "c8-17.8",
+      "c8-12.6"
+     ],
+     "query": "Write any two characters of dicotyledons."
+    },
+    {
+     "id": "c8-17-q40",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-17.8"
+     ],
+     "got": [
+      "c8-17.7",
+      "c8-9.1",
+      "c8-1.1"
+     ],
+     "query": "Draw the outline of Bentham and Hooker's system of classification."
+    },
+    {
+     "id": "c8-18-q08",
+     "kind": "exercise",
+     "rank": 10,
+     "gold": [
+      "c8-18.2"
+     ],
+     "got": [
+      "c8-18.4",
+      "c8-18.3",
+      "c8-18.1"
+     ],
+     "query": "  is the structural and functional unit of living organisms."
+    },
+    {
+     "id": "c8-20-q05",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-20.1"
+     ],
+     "got": [
+      "c8-20.2",
+      "c8-20.7",
+      "c8-20.3"
+     ],
+     "query": "Many adolescent boys and girls get pimples on face, due to the secretions of   gland. sweat sebaceous sweat and sebaceou"
+    },
+    {
+     "id": "c8-20-q25",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-20.6"
+     ],
+     "got": [
+      "c8-13.4",
+      "c8-20.8",
+      "c8-21.2"
+     ],
+     "query": "Using clean toilets for defecation is a good practice."
+    }
+   ],
+   "vector_ms_median": 5.62,
+   "hybrid_ms_median": 5.69
+  },
+  "packs-only/e5": {
+   "groups": {
+    "all": {
+     "bm25": {
+      "n": 661,
+      "recall@3": 0.787,
+      "recall@5": 0.85,
+      "mrr": 0.715
+     },
+     "vector": {
+      "n": 661,
+      "recall@3": 0.844,
+      "recall@5": 0.893,
+      "mrr": 0.768
+     },
+     "fused": {
+      "n": 661,
+      "recall@3": 0.849,
+      "recall@5": 0.88,
+      "mrr": 0.779
+     }
+    },
+    "class 8": {
+     "bm25": {
+      "n": 661,
+      "recall@3": 0.787,
+      "recall@5": 0.85,
+      "mrr": 0.715
+     },
+     "vector": {
+      "n": 661,
+      "recall@3": 0.844,
+      "recall@5": 0.893,
+      "mrr": 0.768
+     },
+     "fused": {
+      "n": 661,
+      "recall@3": 0.849,
+      "recall@5": 0.88,
+      "mrr": 0.779
+     }
+    },
+    "class 8 exercise": {
+     "bm25": {
+      "n": 639,
+      "recall@3": 0.781,
+      "recall@5": 0.845,
+      "mrr": 0.709
+     },
+     "vector": {
+      "n": 639,
+      "recall@3": 0.84,
+      "recall@5": 0.89,
+      "mrr": 0.764
+     },
+     "fused": {
+      "n": 639,
+      "recall@3": 0.845,
+      "recall@5": 0.878,
+      "mrr": 0.773
+     }
+    },
+    "exercise": {
+     "bm25": {
+      "n": 639,
+      "recall@3": 0.781,
+      "recall@5": 0.845,
+      "mrr": 0.709
+     },
+     "vector": {
+      "n": 639,
+      "recall@3": 0.84,
+      "recall@5": 0.89,
+      "mrr": 0.764
+     },
+     "fused": {
+      "n": 639,
+      "recall@3": 0.845,
+      "recall@5": 0.878,
+      "mrr": 0.773
+     }
+    },
+    "class 8 tanglish": {
+     "bm25": {
+      "n": 22,
+      "recall@3": 0.955,
+      "recall@5": 1.0,
+      "mrr": 0.89
+     },
+     "vector": {
+      "n": 22,
+      "recall@3": 0.955,
+      "recall@5": 0.955,
+      "mrr": 0.868
+     },
+     "fused": {
+      "n": 22,
+      "recall@3": 0.955,
+      "recall@5": 0.955,
+      "mrr": 0.939
+     }
+    },
+    "tanglish": {
+     "bm25": {
+      "n": 22,
+      "recall@3": 0.955,
+      "recall@5": 1.0,
+      "mrr": 0.89
+     },
+     "vector": {
+      "n": 22,
+      "recall@3": 0.955,
+      "recall@5": 0.955,
+      "mrr": 0.868
+     },
+     "fused": {
+      "n": 22,
+      "recall@3": 0.955,
+      "recall@5": 0.955,
+      "mrr": 0.939
+     }
+    }
+   },
+   "misses": [
+    {
+     "id": "c8-1-q04",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-3.8",
+      "c8-3.9",
+      "c8-3.0"
+     ],
+     "query": "Luminous intensity is the intensity of   laser light UV light visible light IR light"
+    },
+    {
+     "id": "c8-1-q07",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-3.5",
+      "c8-3.7",
+      "c8-3.8"
+     ],
+     "query": "The solid angle is measured in  ."
+    },
+    {
+     "id": "c8-1-q13",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-3.0",
+      "c8-12.2",
+      "c8-23.2"
+     ],
+     "query": "The intersection of two straight lines gives us  ."
+    },
+    {
+     "id": "c8-1-q17",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-3.8",
+      "c8-3.5",
+      "c8-3.9"
+     ],
+     "query": "Intensity of light coming from a candle is approximately equal to one ‘candela’."
+    },
+    {
+     "id": "c8-1-q19",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-3.7",
+      "c8-3.1",
+      "c8-3.9"
+     ],
+     "query": "Angle formed at the top of a cone is an example for ‘plane angle’."
+    },
+    {
+     "id": "c8-1-q23",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-3.5",
+      "c8-3.8",
+      "c8-3.2"
+     ],
+     "query": "Assertion: Radian is the unit of solid angle. Reason: One radian is the angle subtended at the centre of a circle by an "
+    },
+    {
+     "id": "c8-1-q35",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-17.6",
+      "c8-3.8",
+      "c8-6.3"
+     ],
+     "query": "What do you mean by luminous intensity?"
+    },
+    {
+     "id": "c8-1-q37",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-1.2"
+     ],
+     "got": [
+      "c8-3.8",
+      "c8-3.5",
+      "c8-3.1"
+     ],
+     "query": "What are the differences between plane angle and solid angle?"
+    },
+    {
+     "id": "c8-2-q09",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-2.4"
+     ],
+     "got": [
+      "c8-5.5",
+      "c8-13.2",
+      "c8-19.6"
+     ],
+     "query": "Hydraulic lift works under the principle of  ."
+    },
+    {
+     "id": "c8-2-q25",
+     "kind": "exercise",
+     "rank": 10,
+     "gold": [
+      "c8-2.5"
+     ],
+     "got": [
+      "c8-2.6",
+      "c8-2.4",
+      "c8-2.7"
+     ],
+     "query": "\u0007Assertion: Water strider slides easily on the surface of water. Reason: Water strider experiences less buoyant force. a"
+    },
+    {
+     "id": "c8-2-q28",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-2.7"
+     ],
+     "got": [
+      "c8-5.6",
+      "c8-6.1",
+      "c8-5.5"
+     ],
+     "query": "How do you feel when you touch a nail immediately after it is hammered into a wooden plank? Why?"
+    },
+    {
+     "id": "c8-2-q38",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-2.7"
+     ],
+     "got": [
+      "c8-20.5",
+      "c8-7.7",
+      "c8-21.4"
+     ],
+     "query": "Why is a ball bearing used in a cycle hub?"
+    },
+    {
+     "id": "c8-2-q44",
+     "kind": "exercise",
+     "rank": 12,
+     "gold": [
+      "c8-2.3"
+     ],
+     "got": [
+      "c8-20.6",
+      "c8-15.7",
+      "c8-5.5"
+     ],
+     "query": "Why is it not advisable to use a fountain pen while travelling in an aeroplane?"
+    },
+    {
+     "id": "c8-4-q03",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-4.3"
+     ],
+     "got": [
+      "c8-4.1",
+      "c8-15.6",
+      "c8-4.0"
+     ],
+     "query": "Which of the following substances will absorb more heat energy? Solid Liquid Gas All the above"
+    },
+    {
+     "id": "c8-4-q12",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-4.1"
+     ],
+     "got": [
+      "c8-4.2",
+      "c8-1.2",
+      "c8-2.4"
+     ],
+     "query": "If the temperature of a liquid in a container is decreased, then the interatomic distance will  ."
+    },
+    {
+     "id": "c8-4-q21",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-4.2"
+     ],
+     "got": [
+      "c8-9.3",
+      "c8-7.7",
+      "c8-20.6"
+     ],
+     "query": "What are the applications of conduction in our daily life?"
+    },
+    {
+     "id": "c8-4-q31",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-4.2"
+     ],
+     "got": [
+      "c8-13.2",
+      "c8-2.5",
+      "c8-2.3"
+     ],
+     "query": "Why does the bottom of a lake not freeze in severe winter though the surface is all frozen?"
+    },
+    {
+     "id": "c8-5-q09",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-5.8"
+     ],
+     "got": [
+      "c8-5.7",
+      "c8-5.4",
+      "c8-9.2"
+     ],
+     "query": "  has a thin metallic filament that melts and breaks the connection when the circuit is overheated."
+    },
+    {
+     "id": "c8-6-q05",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-6.5"
+     ],
+     "got": [
+      "c8-5.5",
+      "c8-12.7",
+      "c8-6.7"
+     ],
+     "query": "Find the odd one out. Harmonium Flute Nadaswaram Violin"
+    },
+    {
+     "id": "c8-6-q12",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-6.3"
+     ],
+     "got": [
+      "c8-6.2",
+      "c8-6.1",
+      "c8-6.4"
+     ],
+     "query": "Sound travels in the form of  ."
+    },
+    {
+     "id": "c8-6-q17",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-6.2"
+     ],
+     "got": [
+      "c8-2.3",
+      "c8-5.1",
+      "c8-5.5"
+     ],
+     "query": "Assertion: Two persons on the surface of moon cannot talk to each other. Reason: There is no atmosphere on moon. A. Both"
+    },
+    {
+     "id": "c8-8-q06",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-8.1"
+     ],
+     "got": [
+      "c8-11.3",
+      "c8-4.2",
+      "c8-15.1"
+     ],
+     "query": "Cryogenic fuels are stored at room temperature low temperature very low temperature very high temperature"
+    },
+    {
+     "id": "c8-8-q16",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-8.1"
+     ],
+     "got": [
+      "c8-21.6",
+      "c8-8.3",
+      "c8-8.2"
+     ],
+     "query": "PSLV and GSLV are India’s popular satellites."
+    },
+    {
+     "id": "c8-8-q22",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-8.1"
+     ],
+     "got": [
+      "c8-15.7",
+      "c8-15.6",
+      "c8-15.2"
+     ],
+     "query": "What are cryogenic fuels?"
+    },
+    {
+     "id": "c8-9-q08",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-9.2"
+     ],
+     "got": [
+      "c8-14.1",
+      "c8-11.1",
+      "c8-12.7"
+     ],
+     "query": "Pencil lead contains graphite diamond aluminium sulphur"
+    },
+    {
+     "id": "c8-9-q15",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-9.3"
+     ],
+     "got": [
+      "c8-11.0",
+      "c8-15.3",
+      "c8-11.3"
+     ],
+     "query": "Write the constituent elements and their symbols for the following compounds. Carbon monoxide Washing soda"
+    },
+    {
+     "id": "c8-9-q23",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-9.2"
+     ],
+     "got": [
+      "c8-11.1",
+      "c8-11.3",
+      "c8-7.7"
+     ],
+     "query": "Can you store pickle in an aluminium utensil? Give reason."
+    },
+    {
+     "id": "c8-9-q25",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-9.2"
+     ],
+     "got": [
+      "c8-11.1",
+      "c8-4.0",
+      "c8-12.0"
+     ],
+     "query": "Why are utensils made up of aluminium and brass?"
+    },
+    {
+     "id": "c8-9-q32",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-9.2"
+     ],
+     "got": [
+      "c8-11.3",
+      "c8-11.2",
+      "c8-11.1"
+     ],
+     "query": "Give reasons for the following. (a) Aluminum foils are used to wrap food items. (b) Immersion rods for heating liquids a"
+    },
+    {
+     "id": "c8-9-q33",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-9.2"
+     ],
+     "got": [
+      "c8-7.0",
+      "c8-11.1",
+      "c8-7.4"
+     ],
+     "query": "Why wires cannot be drawn from materials such as stone or wood?"
+    },
+    {
+     "id": "c8-10-q02",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-14.3",
+      "c8-5.8"
+     ],
+     "query": "Burning of matchstick is an example for chemical reaction caused by   contact in physical states electricity light catal"
+    },
+    {
+     "id": "c8-10-q03",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-11.1",
+      "c8-5.8",
+      "c8-11.3"
+     ],
+     "query": "  undergoes rusting. Tin Sodium Copper Iron"
+    },
+    {
+     "id": "c8-10-q04",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-17.1",
+      "c8-16.4",
+      "c8-20.7"
+     ],
+     "query": "The pigment responsible for browning of apples is  . hydrated iron (II) oxide melanin starch ozone"
+    },
+    {
+     "id": "c8-10-q05",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-13.4",
+      "c8-18.6",
+      "c8-9.3"
+     ],
+     "query": "Brine is a concentrated solution of  . sodium sulphate sodium chloride calcium chloride sodium bromide"
+    },
+    {
+     "id": "c8-10-q06",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-11.3",
+      "c8-9.3",
+      "c8-13.4"
+     ],
+     "query": "Limestone contains   mainly. calcium chloride calcium carbonate calcium nitrate calcium sulphate"
+    },
+    {
+     "id": "c8-10-q07",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.1",
+      "c8-5.8",
+      "c8-4.1"
+     ],
+     "query": "Which of the following factor induces electrtolysis? Heat Light Electricity Catalysis"
+    },
+    {
+     "id": "c8-10-q08",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-11.2",
+      "c8-15.3",
+      "c8-14.1"
+     ],
+     "query": "In Haber’s process of producing ammonia   is used as a catalyst. nitrogen hydrogen iron nickel"
+    },
+    {
+     "id": "c8-10-q09",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-11.5",
+      "c8-14.2",
+      "c8-11.3"
+     ],
+     "query": "Dissolved gases like sulphur dioxide and nitrogen oxides in rain water causes   acid rain base rain heavy rain neutral r"
+    },
+    {
+     "id": "c8-10-q10",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-15.1",
+      "c8-22.1",
+      "c8-15.7"
+     ],
+     "query": "  is/are responsible for global warming. Carbon dioxide Methane Chlorofluorocarbons Carbon dioxide, Methane, Chlorofluor"
+    },
+    {
+     "id": "c8-10-q12",
+     "kind": "exercise",
+     "rank": 15,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-7.0",
+      "c8-5.8",
+      "c8-10.0"
+     ],
+     "query": "Iron objects undergo rusting when exposed to   and  ."
+    },
+    {
+     "id": "c8-10-q13",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-17.2",
+      "c8-21.2",
+      "c8-14.4"
+     ],
+     "query": "  is the basic material to manufacture urea."
+    },
+    {
+     "id": "c8-10-q14",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-13.1",
+      "c8-5.8",
+      "c8-11.3"
+     ],
+     "query": "Electrolysis of brine solution gives   gases."
+    },
+    {
+     "id": "c8-10-q16",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-14.1",
+      "c8-16.3",
+      "c8-10.0"
+     ],
+     "query": "  is the enzyme responsible for browning of vegetables and fruits."
+    },
+    {
+     "id": "c8-10-q25",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-13.4",
+      "c8-14.4",
+      "c8-7.2"
+     ],
+     "query": "What happens when an iron nail is placed in copper sulphate solution?"
+    },
+    {
+     "id": "c8-10-q28",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-13.1",
+      "c8-5.8",
+      "c8-10.1"
+     ],
+     "query": "What happens to the brine during electrolysis?"
+    },
+    {
+     "id": "c8-10-q35",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-16.3",
+      "c8-16.8",
+      "c8-18.0"
+     ],
+     "query": "Explain the role of yeast in making cakes and buns in a bakery?"
+    },
+    {
+     "id": "c8-10-q36",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-22.1",
+      "c8-15.1",
+      "c8-11.4"
+     ],
+     "query": "Burning of fossil fuels is responsible for global warming. Justify the statement."
+    },
+    {
+     "id": "c8-10-q37",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-11.5",
+      "c8-11.0",
+      "c8-13.5"
+     ],
+     "query": "Discuss how acid rain occurs due to emission of smoke from vehicles and industries?"
+    },
+    {
+     "id": "c8-10-q38",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-7.2",
+      "c8-5.8",
+      "c8-7.4"
+     ],
+     "query": "Is rusting good for iron materials? Explain."
+    },
+    {
+     "id": "c8-10-q41",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-10.2"
+     ],
+     "got": [
+      "c8-10.0",
+      "c8-15.6",
+      "c8-20.7"
+     ],
+     "query": "Kumar is going to build a house. To purchase the iron rods required for construction, he visited an iron and steel shop "
+    },
+    {
+     "id": "c8-11-q05",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-11.2"
+     ],
+     "got": [
+      "c8-11.3",
+      "c8-11.0",
+      "c8-15.4"
+     ],
+     "query": "Which of the following is known as azote? Oxygen Nitrogen Sulpher Carbon dioxide"
+    },
+    {
+     "id": "c8-11-q21",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-11.0"
+     ],
+     "got": [
+      "c8-20.6",
+      "c8-6.8",
+      "c8-22.6"
+     ],
+     "query": "It is said that sleeping beneath the tree during night is not good for health. What is the reason?"
+    },
+    {
+     "id": "c8-11-q23",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-11.1"
+     ],
+     "got": [
+      "c8-2.3",
+      "c8-8.1",
+      "c8-11.0"
+     ],
+     "query": "How do astronauts breathe when they go beyond earth’s atmosphere?"
+    },
+    {
+     "id": "c8-12-q03",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-12.2"
+     ],
+     "got": [
+      "c8-12.0",
+      "c8-12.1",
+      "c8-4.0"
+     ],
+     "query": "An atom is made up of  ,   and  ."
+    },
+    {
+     "id": "c8-12-q16",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-12.8"
+     ],
+     "got": [
+      "c8-11.3",
+      "c8-14.1",
+      "c8-11.0"
+     ],
+     "query": "Write the skeleton equation for the following word equation and then balance them. Carbon + Oxygen → Carbon dioxide Phos"
+    },
+    {
+     "id": "c8-12-q19",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-12.2"
+     ],
+     "got": [
+      "c8-5.2",
+      "c8-5.3",
+      "c8-12.5"
+     ],
+     "query": "How can we prove that the electrons carry negative charge?"
+    },
+    {
+     "id": "c8-13-q10",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-13.4"
+     ],
+     "got": [
+      "c8-21.2",
+      "c8-6.2",
+      "c8-7.7"
+     ],
+     "query": "Loading speeds up the process of  "
+    },
+    {
+     "id": "c8-13-q11",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-13.6"
+     ],
+     "got": [
+      "c8-13.4",
+      "c8-13.5",
+      "c8-13.0"
+     ],
+     "query": "Sewage should be treated well before being discharged it into water bodies."
+    },
+    {
+     "id": "c8-13-q28",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-13.2"
+     ],
+     "got": [
+      "c8-11.3",
+      "c8-18.5",
+      "c8-13.1"
+     ],
+     "query": "State the importance of dissolved oxygen and carbon dioxide in water."
+    },
+    {
+     "id": "c8-14-q15",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-14.3"
+     ],
+     "got": [
+      "c8-17.1",
+      "c8-16.4",
+      "c8-21.7"
+     ],
+     "query": "Wasp sting contains  "
+    },
+    {
+     "id": "c8-14-q18",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-14.1"
+     ],
+     "got": [
+      "c8-14.2",
+      "c8-15.1",
+      "c8-11.5"
+     ],
+     "query": "Most of the acids are not soluble in water."
+    },
+    {
+     "id": "c8-14-q36",
+     "kind": "exercise",
+     "rank": 6,
+     "gold": [
+      "c8-14.3"
+     ],
+     "got": [
+      "c8-3.9",
+      "c8-18.2",
+      "c8-12.9"
+     ],
+     "query": "Heshna and Keerthi are friends. Keerthi’s teeth are white without caries, but Heshna has teeth with caries. Why? How is "
+    },
+    {
+     "id": "c8-15-q01",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-15.2"
+     ],
+     "got": [
+      "c8-15.5",
+      "c8-15.3",
+      "c8-12.8"
+     ],
+     "query": "The chemical mixed with LPG that helps in the detection of its leakage is   a. methanol b. ethanol c. camphor d. mercapt"
+    },
+    {
+     "id": "c8-16-q01",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-16.2"
+     ],
+     "got": [
+      "c8-18.2",
+      "c8-16.4",
+      "c8-16.0"
+     ],
+     "query": "Microorganisms are measured in  . cm mm micron meter."
+    },
+    {
+     "id": "c8-16-q04",
+     "kind": "exercise",
+     "rank": 9,
+     "gold": [
+      "c8-16.2"
+     ],
+     "got": [
+      "c8-17.7",
+      "c8-17.4",
+      "c8-3.6"
+     ],
+     "query": "Based on shape, the bacteria are classified into   types. two three four five"
+    },
+    {
+     "id": "c8-16-q12",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-16.9"
+     ],
+     "got": [
+      "c8-16.1",
+      "c8-16.7",
+      "c8-20.5"
+     ],
+     "query": "Female anopheles mosquito is a carrier of dengue virus."
+    },
+    {
+     "id": "c8-16-q31",
+     "kind": "exercise",
+     "rank": 11,
+     "gold": [
+      "c8-16.10"
+     ],
+     "got": [
+      "c8-18.2",
+      "c8-20.6",
+      "c8-6.6"
+     ],
+     "query": "How can we improve the beneficial bacterial count in human beings?"
+    },
+    {
+     "id": "c8-16-q32",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-16.10"
+     ],
+     "got": [
+      "c8-12.9",
+      "c8-12.6",
+      "c8-16.0"
+     ],
+     "query": "Write a short note on probiotics."
+    },
+    {
+     "id": "c8-17-q18",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-17.3"
+     ],
+     "got": [
+      "c8-17.6",
+      "c8-17.4",
+      "c8-17.5"
+     ],
+     "query": "Xylem and phloem are absent in  plants."
+    },
+    {
+     "id": "c8-17-q20",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-17.8"
+     ],
+     "got": [
+      "c8-13.4",
+      "c8-14.4",
+      "c8-15.4"
+     ],
+     "query": "In polypetalae, the petals are free."
+    },
+    {
+     "id": "c8-17-q40",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-17.8"
+     ],
+     "got": [
+      "c8-17.7",
+      "c8-17.0",
+      "c8-1.1"
+     ],
+     "query": "Draw the outline of Bentham and Hooker's system of classification."
+    },
+    {
+     "id": "c8-18-q08",
+     "kind": "exercise",
+     "rank": 13,
+     "gold": [
+      "c8-18.2"
+     ],
+     "got": [
+      "c8-17.0",
+      "c8-18.4",
+      "c8-18.1"
+     ],
+     "query": "  is the structural and functional unit of living organisms."
+    },
+    {
+     "id": "c8-18-q35",
+     "kind": "exercise",
+     "rank": null,
+     "gold": [
+      "c8-18.5"
+     ],
+     "got": [
+      "c8-17.5",
+      "c8-20.6",
+      "c8-2.7"
+     ],
+     "query": "Dr. Usha is a pulmonologist (Doctor for respiratory diseases). One day, a school student named Arjun, met her with respi"
+    },
+    {
+     "id": "c8-18-q36",
+     "kind": "exercise",
+     "rank": 10,
+     "gold": [
+      "c8-18.5"
+     ],
+     "got": [
+      "c8-6.2",
+      "c8-21.7",
+      "c8-3.8"
+     ],
+     "query": "Explain why you are not able to breathe normally when you are in closed and crowded places?"
+    },
+    {
+     "id": "c8-20-q18",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-20.7"
+     ],
+     "got": [
+      "c8-20.6",
+      "c8-16.6",
+      "c8-17.3"
+     ],
+     "query": "  helps to prevent thyroid gland related diseases."
+    },
+    {
+     "id": "c8-20-q25",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-20.6"
+     ],
+     "got": [
+      "c8-20.8",
+      "c8-21.2",
+      "c8-9.3"
+     ],
+     "query": "Using clean toilets for defecation is a good practice."
+    },
+    {
+     "id": "c8-20-q31",
+     "kind": "exercise",
+     "rank": 7,
+     "gold": [
+      "c8-20.4"
+     ],
+     "got": [
+      "c8-18.6",
+      "c8-18.2",
+      "c8-20.0"
+     ],
+     "query": "Explain the process of pregnancy."
+    },
+    {
+     "id": "c8-21-q11",
+     "kind": "exercise",
+     "rank": 8,
+     "gold": [
+      "c8-21.6"
+     ],
+     "got": [
+      "c8-21.2",
+      "c8-21.1",
+      "c8-17.6"
+     ],
+     "query": "\u0007Several popular high yielding varieties of major crops have been developed by"
+    },
+    {
+     "id": "t8-16",
+     "kind": "tanglish",
+     "rank": 6,
+     "gold": [
+      "c8-12.2"
+     ],
+     "got": [
+      "c8-5.1",
+      "c8-12.4",
+      "c8-12.3"
+     ],
+     "query": "atom-la electron proton neutron enna"
+    }
+   ],
+   "vector_ms_median": 5.77,
+   "hybrid_ms_median": 5.82,
+   "note": "174 sections have packs; queries whose gold section has no pack count as misses"
+  }
+ },
+ "summary": {
+  "full/e5": {
+   "n": 828,
+   "recall@3": 0.929,
+   "recall@5": 0.955,
+   "mrr": 0.851
+  },
+  "full/minilm": {
+   "n": 828,
+   "recall@3": 0.896,
+   "recall@5": 0.938,
+   "mrr": 0.83
+  },
+  "packs-only/e5": {
+   "n": 661,
+   "recall@3": 0.849,
+   "recall@5": 0.88,
+   "mrr": 0.779
+  }
+ },
+ "per_class": {
+  "class 6": {
+   "n": 167,
+   "recall@3": 0.946,
+   "recall@5": 0.982,
+   "mrr": 0.878
+  },
+  "class 8": {
+   "n": 661,
+   "recall@3": 0.924,
+   "recall@5": 0.949,
+   "mrr": 0.845
+  }
+ }
+}

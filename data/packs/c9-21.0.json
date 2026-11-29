@@ -1,0 +1,120 @@
+{
+ "id": "c9-21.0",
+ "section_id": "c9-21.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Nutrition and Health",
+ "section_no": "21.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 247,
+ "pages": [
+  247
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-21.0-i1",
+   "en": "Food is any substance of plant or animal origin consumed to provide nutritional support, containing essential nutrients that provide energy, support growth, repair tissues, and protect against diseases.",
+   "ta": "தாவர அல்லது விலங்கு தோற்றத்தில் உள்ள எந்தவொரு பொருளும் உயிரினங்களுக்கு ஊட்டச்சத்து ஆதரவை வழங்க உட்கொள்ளப்படுகிறது; இது ஆற்றலை அளித்து, வளர்ச்சிக்கு உதவுவதோடு, தேய்ந்த திசுக்களை சரிசெய்து நோய்களிலிருந்து உடலைப் பாதுகாக்கிறது.",
+   "probe_ta": "உணவு எப்படி நமது உடலை நோய்களிலிருந்து பாதுகாக்கிறது?",
+   "terms": [
+    "nutrients",
+    "energy"
+   ],
+   "evidence": "Food is defined as any substance of either plant or animal origin consumed to provide nutritional support for an organism.",
+   "chunk_id": "en-c9-21.0-01",
+   "page": 247,
+   "evidence_score": 84.9
+  },
+  {
+   "id": "c9-21.0-i2",
+   "en": "Food contamination with microorganisms is a major source of illness in the form of infections or poisoning, and food safety is a major concern.",
+   "ta": "உணவில் நுண்ணுயிரிகள் கலந்து மாசுபடுவது தொற்று அல்லது நச்சுத்தன்மை வடிவில் நோயை ஏற்படுத்தும் முக்கிய காரணமாகும், எனவே உணவு பாதுகாப்பு இன்று ஒரு முக்கிய கவலையாக உள்ளது.",
+   "probe_ta": "நுண்ணுயிரிகள் உணவை எப்படி கெடுத்து நோயை உருவாக்குகின்றன?",
+   "terms": [
+    "contamination",
+    "microorganisms"
+   ],
+   "evidence": "Food contamination with microorganisms is a major source of illness either in the form of infections or poisoning.",
+   "chunk_id": "en-c9-21.0-01",
+   "page": 247,
+   "evidence_score": 96.4
+  },
+  {
+   "id": "c9-21.0-i3",
+   "en": "Adulteration of foodstuffs is commonly practiced in India by traders, where food is contaminated or adulterated from production to consumption for financial gain.",
+   "ta": "இந்தியாவில் வியாபாரிகளால் நிதி லாபத்திற்காக உற்பத்தி முதல் நுகர்வு வரை உணவு மாசுபடுத்தப்படுகிறது அல்லது கலப்படம் செய்யப்படுகிறது.",
+   "probe_ta": "வியாபாரிகள் ஏன் உணவில் கலப்படம் செய்கிறார்கள்?",
+   "terms": [
+    "adulteration",
+    "financial gain"
+   ],
+   "evidence": "Food is contaminated or adulterated from production to consumption for financial gain.",
+   "chunk_id": "en-c9-21.0-01",
+   "page": 247,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-21.0-i4",
+   "en": "Food laws have come into existence to maintain the quality of food produced in the country.",
+   "ta": "நமது நாட்டில் உற்பத்தி செய்யப்படும் உணவின் தரத்தை பராமரிக்க உணவு சட்டங்கள் உருவாக்கப்பட்டுள்ளன.",
+   "probe_ta": "உணவு சட்டங்கள் ஏன் தேவைப்படுகின்றன?",
+   "terms": [
+    "food laws",
+    "quality"
+   ],
+   "evidence": "Food laws have come into existence to maintain the quality of food produced in our country.",
+   "chunk_id": "en-c9-21.0-01",
+   "page": 247,
+   "evidence_score": 96.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Adulteration",
+   "ta": "கலப்படம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-21.0-i1",
+   "ta": "உணவு எப்படி நமது உடலை நோய்களிலிருந்து பாதுகாக்கிறது?"
+  },
+  {
+   "idea_id": "c9-21.0-i2",
+   "ta": "நுண்ணுயிரிகள் உணவை எப்படி கெடுத்து நோயை உருவாக்குகின்றன?"
+  },
+  {
+   "idea_id": "c9-21.0-i3",
+   "ta": "வியாபாரிகள் ஏன் உணவில் கலப்படம் செய்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-21.0-i4",
+   "ta": "உணவு சட்டங்கள் ஏன் தேவைப்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-21.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "cdbfc75f918dfa13ce1b",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "id": "c8-11.2",
+ "section_id": "c8-11.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Air",
+ "section_no": "11.2",
+ "title_en": "Nitrogen",
+ "title_ta": "நைடரஜன்",
+ "page": 117,
+ "pages": [
+  117,
+  118
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-11.2-i1",
+   "en": "Nitrogen is an essential element present in proteins and nucleic acids, which are the building blocks of all living things, and all living organisms contain it.",
+   "ta": "நைடரஜன் புரதங்கள் மற்றும் nucleic acids-ல் உள்ளது; இது எல்லா உயிரினங்களுக்கும் வளர்ச்சிக்குத் தேவைப்படும் ஒரு முக்கியமான தனிமம்.",
+   "probe_ta": "ஆனா எல்லா உயிரினங்கள்லயும் நைடரஜன் எப்படி இருக்கு?",
+   "terms": [
+    "proteins",
+    "nucleic acids",
+    "building blocks"
+   ],
+   "evidence": "It is an essential element present in proteins and nucleic acids which are the ‘building blocks’ of all living things.",
+   "chunk_id": "en-c8-11.2-01",
+   "page": 117,
+   "evidence_score": 95.8
+  },
+  {
+   "id": "c8-11.2-i2",
+   "en": "Nitrogen exists in free state as dinitrogen (N2) in atmospheric air and volcanic gases, and in combined state as minerals like nitre and in organic matters such as protein and enzymes.",
+   "ta": "நைடரஜன் free state-ல் dinitrogen (N2) ஆகவும், combined state-ல் nitre போன்ற தாதுக்களாகவும், protein, enzymes போன்ற organic matters-ஆகவும் காணப்படுகிறது.",
+   "probe_ta": "காத்துல இருக்குற நைடரஜனுக்கும், மினரல்ஸ்ல இருக்குற நைடரஜனுக்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "dinitrogen",
+    "combined state",
+    "minerals"
+   ],
+   "evidence": "Nitrogen exists in free state in the atmospheric air as dinitrogen (N2).",
+   "chunk_id": "en-c8-11.2-01",
+   "page": 117,
+   "evidence_score": 80.0
+  },
+  {
+   "id": "c8-11.2-i3",
+   "en": "Nitrogen is a colourless, tasteless, and odourless gas that is slightly lighter than air, slightly soluble in water, and neutral to litmus.",
+   "ta": "நைடரஜன் நிறமற்ற, சுவையற்ற, மணமற்ற வாயு; இது காத்தை விட லேசானது, தண்ணீரில் சிறிதளவு கரையக்கூடியது, மற்றும் litmus-க்கு neutral ஆனது.",
+   "probe_ta": "நைடரஜன் காத்தை விட லேசான வாயுவா இருந்தாலும், அதுக்கு சுவையோ மணமோ இருக்காதா?",
+   "terms": [
+    "colourless",
+    "odourless",
+    "neutral"
+   ],
+   "evidence": "nucleic acid etc. �It is a colourless, tasteless and odourless gas.  �It is slightly lighter than air.  �It is slightly soluble in water.  �Nitrogen becomes a liquid",
+   "chunk_id": "en-c8-11.2-01",
+   "page": 117,
+   "evidence_score": 80.6
+  },
+  {
+   "id": "c8-11.2-i4",
+   "en": "Nitrogen is inactive at ordinary conditions but combines with many elements at high temperature and pressure or in the presence of a catalyst to form metal nitrides and nitrogen compounds like ammonia.",
+   "ta": "சாதாரண நிலைகளில் நைடரஜன் inactive-ஆக இருக்கும்; ஆனால் அதிக வெப்பம், அழுத்தம் அல்லது catalyst இருக்கும்போது metals மற்றும் non-metals உடன் இணைந்து nitrides மற்றும் ammonia போன்ற சேர்மங்களை உருவாக்குகிறது.",
+   "probe_ta": "சாதாரண நிலைமையில நைடரஜன் எந்த வினைக்கும் உட்படாதா?",
+   "terms": [
+    "catalyst",
+    "metal nitrides",
+    "ammonia"
+   ],
+   "evidence": "It combines with many elements at high temperature and pressure or in the presence of catalyst.",
+   "chunk_id": "en-c8-11.2-02",
+   "page": 117,
+   "evidence_score": 97.9
+  },
+  {
+   "id": "c8-11.2-i5",
+   "en": "Liquid nitrogen is used as a refrigerant, to provide an inert atmosphere for certain chemical reactions, to prepare ammonia for fertilizers and nitric acid, as a substitute for compressed air in tyres, and to reduce mercury evaporation in high temperature thermometers.",
+   "ta": "Liquid nitrogen-ஐ refrigerant ஆகவும், சில chemical reactions-க்கு inert atmosphere ஆகவும், உரம் மற்றும் nitric acid தயாரிக்கவும், டயர்ல compressed air-க்கு பதிலாகவும், high temperature thermometer-ல் mercury ஆவியாவதைக் குறைக்கவும் பயன்படுத்துகிறார்கள்.",
+   "probe_ta": "டயர்ல காத்துக்கு பதிலா நைடரஜனை ஏன் பயன்படுத்துறாங்க?",
+   "terms": [
+    "refrigerant",
+    "inert atmosphere",
+    "ammonia"
+   ],
+   "evidence": "Nitrogen Ammonia �Liquid nitrogen is used as a refrigerant.  �It provides an inert atmosphere for  conducting certain chemical reactions. �It is used to prepare ammonia (by Haber’s ",
+   "chunk_id": "en-c8-11.2-02",
+   "page": 117,
+   "evidence_score": 78.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Nitrogen",
+   "ta": "நைடரஜன்",
+   "source": "llm"
+  },
+  {
+   "en": "Proteins",
+   "ta": "புரதங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-11.2-i1",
+   "ta": "ஆனா எல்லா உயிரினங்கள்லயும் நைடரஜன் எப்படி இருக்கு?"
+  },
+  {
+   "idea_id": "c8-11.2-i2",
+   "ta": "காத்துல இருக்குற நைடரஜனுக்கும், மினரல்ஸ்ல இருக்குற நைடரஜனுக்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c8-11.2-i3",
+   "ta": "நைடரஜன் காத்தை விட லேசான வாயுவா இருந்தாலும், அதுக்கு சுவையோ மணமோ இருக்காதா?"
+  },
+  {
+   "idea_id": "c8-11.2-i4",
+   "ta": "சாதாரண நிலைமையில நைடரஜன் எந்த வினைக்கும் உட்படாதா?"
+  },
+  {
+   "idea_id": "c8-11.2-i5",
+   "ta": "டயர்ல காத்துக்கு பதிலா நைடரஜனை ஏன் பயன்படுத்துறாங்க?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-11-q05",
+   "text": "Which of the following is known as azote?",
+   "part": "Choose the best answer.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "Oxygen",
+    "Nitrogen",
+    "Sulpher",
+    "Carbon dioxide"
+   ]
+  },
+  {
+   "id": "c8-11-q07",
+   "text": "Nitrogen is ___________ than air.",
+   "part": "Fill in the blanks.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-11-q08",
+   "text": "___________ is used as a fertilizer.",
+   "part": "Fill in the blanks.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-11-q12",
+   "text": "List out the uses of nitrogen.",
+   "part": "Answer briefly.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 4,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-11-q13",
+   "text": "Write about the reaction of nitrogen with non metals.",
+   "part": "Answer briefly.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 4,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-11.2-01",
+   "en-c8-11.2-02",
+   "en-c8-11.2-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f220a40f1d4a216ea426",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-9.1",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-11.1",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

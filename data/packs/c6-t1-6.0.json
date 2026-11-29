@@ -1,0 +1,135 @@
+{
+ "id": "c6-t1-6.0",
+ "section_id": "c6-t1-6.0",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Health and Hygiene",
+ "section_no": "6.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 81,
+ "pages": [
+  81
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-6.0-i1",
+   "en": "Health refers to a state of complete emotional and physical well-being, and healthcare helps people maintain this optimal state.",
+   "ta": "ஆரோக்கியம் என்பது முழுமையான உணர்ச்சி மற்றும் உடல் நலத்தின் நிலையாகும், மேலும் சுகாதாரப் பாதுகாப்பு இந்த நிலையைத் தக்கவைக்க உதவுகிறது.",
+   "probe_ta": "நோய் இல்லாமல் இருப்பது மட்டும்தான் ஆரோக்கியமா, அல்லது வேறு என்ன இருக்கிறது?",
+   "terms": [
+    "health",
+    "well-being"
+   ],
+   "evidence": "The word 'health' refers to a state of complete emotional and physical well-being.",
+   "chunk_id": "en-c6-t1-6.0-01",
+   "page": 81,
+   "evidence_score": 92.1
+  },
+  {
+   "id": "c6-t1-6.0-i2",
+   "en": "According to the WHO, health is a state of complete physical, mental, and social well-being, and not merely the absence of disease or infirmity.",
+   "ta": "உலக சுகாதார அமைப்பின் (WHO) படி, ஆரோக்கியம் என்பது உடல், மனம் மற்றும் சமூக நலனின் முழுமையான நிலையாகும்; இது நோய் இல்லாத நிலை மட்டுமல்ல.",
+   "probe_ta": "WHO ஆரோக்கியத்தை எப்படி வரையறுக்கிறது?",
+   "terms": [
+    "World Health Organization",
+    "social well-being"
+   ],
+   "evidence": "As defined by World Health Organization (WHO), 'health is a state of complete physical, mental, and social well being, and not merely the absence of disease or infirmity'.",
+   "chunk_id": "en-c6-t1-6.0-01",
+   "page": 81,
+   "evidence_score": 92.8
+  },
+  {
+   "id": "c6-t1-6.0-i3",
+   "en": "Health is a dynamic condition resulting from a body's constant adjustment and adaptation in response to stresses and changes in the environment to maintain an inner equilibrium called homeostasis.",
+   "ta": "சுற்றுச்சூழலில் ஏற்படும் மாற்றங்கள் மற்றும் அழுத்தங்களுக்கு ஏற்ப உடல் தொடர்ந்து தன்னை மாற்றியமைத்து, உள் சமநிலையை homeostasis என்று அழைப்பதன் மூலம் ஆரோக்கியம் ஒரு மாறும் நிலையாக உள்ளது.",
+   "probe_ta": "சுற்றுச்சூழல் மாறும்போது உடல் எப்படி தன்னை மாற்றிக்கொள்கிறது?",
+   "terms": [
+    "homeostasis",
+    "adaptation"
+   ],
+   "evidence": "Health is a dynamic condition resulting from a body's constant adjustment and adaptation in response to stresses and changes in the environment for maintaining an inner equilibrium called homeostasis.",
+   "chunk_id": "en-c6-t1-6.0-01",
+   "page": 81,
+   "evidence_score": 97.4
+  },
+  {
+   "id": "c6-t1-6.0-i4",
+   "en": "Hygiene is the practice of keeping yourself and your surroundings clean to prevent illness or the spread of diseases.",
+   "ta": "நோய்கள் அல்லது நோய்கள் பரவுவதைத் தடுக்க, உங்களையும் உங்கள் சுற்றுப்புறத்தையும் சுத்தமாக வைத்திருக்கும் பழக்கமே சுகாதாரம் (Hygiene) ஆகும்.",
+   "probe_ta": "சுத்தம் செய்வது நோய்களை எப்படித் தடுக்கிறது?",
+   "terms": [
+    "hygiene",
+    "cleanliness"
+   ],
+   "evidence": "Hygiene is defined as the practice of keeping yourself and your surroundings clean, in order to prevent illness or the spread of diseases.",
+   "chunk_id": "en-c6-t1-6.0-01",
+   "page": 81,
+   "evidence_score": 91.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "health",
+   "ta": "ஆரோக்கியம்",
+   "source": "llm"
+  },
+  {
+   "en": "homeostasis",
+   "ta": "உள் சமநிலை",
+   "source": "llm"
+  },
+  {
+   "en": "hygiene",
+   "ta": "சுகாதாரம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Personal Hygiene",
+   "ta": "தன் சுத்தம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-6.0-i1",
+   "ta": "நோய் இல்லாமல் இருப்பது மட்டும்தான் ஆரோக்கியமா, அல்லது வேறு என்ன இருக்கிறது?"
+  },
+  {
+   "idea_id": "c6-t1-6.0-i2",
+   "ta": "WHO ஆரோக்கியத்தை எப்படி வரையறுக்கிறது?"
+  },
+  {
+   "idea_id": "c6-t1-6.0-i3",
+   "ta": "சுற்றுச்சூழல் மாறும்போது உடல் எப்படி தன்னை மாற்றிக்கொள்கிறது?"
+  },
+  {
+   "idea_id": "c6-t1-6.0-i4",
+   "ta": "சுத்தம் செய்வது நோய்களை எப்படித் தடுக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-6.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ca69c88f286d771251ba",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

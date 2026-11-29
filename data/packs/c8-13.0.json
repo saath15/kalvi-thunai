@@ -1,0 +1,78 @@
+{
+ "id": "c8-13.0",
+ "section_id": "c8-13.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Water",
+ "section_no": "13.0",
+ "title_en": "Introduction",
+ "title_ta": "நீர் அறிமுகம்",
+ "page": 139,
+ "pages": [
+  139
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-13.0-i1",
+   "en": "In this lesson, students will learn about the sources, properties, and uses of water, as well as water pollution and treatment methods.",
+   "ta": "இந்த பாடத்தில் தண்ணீரின் மூலங்கள், பண்புகள், பயன்பாடுகள் மற்றும் மாசடைதல் பற்றியும் கற்றுக்கொள்வோம்.",
+   "probe_ta": "இந்த பாடத்துல நாம என்னென்ன விஷயங்கள் படிக்கப் போறோம்?",
+   "terms": [
+    "water treatment methods"
+   ],
+   "evidence": "In this lesson, we will learn about the sources, properties and uses of water and also about water pollution and water treatment methods.",
+   "chunk_id": "en-c8-13.0-01",
+   "page": 139,
+   "evidence_score": 88.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "water resources",
+   "ta": "நீர் வளங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "climate change",
+   "ta": "காலநிலை மாற்றம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-13.0-i1",
+   "ta": "இந்த பாடத்துல நாம என்னென்ன விஷயங்கள் படிக்கப் போறோம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-13.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "35d4a7e1b3c152bbea90",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Water is essential for survival and many daily activities, but resources are depleting due to population growth, lifestyle changes, pollution, and climate variability.",
+    "reason": "no book sentence matches the idea (best partial_ratio 54 < 60)",
+    "chunk_id": "en-c8-13.0-01"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

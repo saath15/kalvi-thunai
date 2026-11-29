@@ -1,0 +1,235 @@
+{
+ "id": "c8-10.1",
+ "section_id": "c8-10.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 10,
+ "chapter_title": "Changes around Us",
+ "section_no": "10.1",
+ "title_en": "Chemical changes",
+ "title_ta": "வேதியியல் மாற்றம்",
+ "page": 104,
+ "pages": [
+  104,
+  105,
+  106,
+  107
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-10.1-i1",
+   "en": "A chemical change is a permanent and irreversible change which produces a new substance.",
+   "ta": "Chemical change என்பது நிரந்தரமான மற்றும் மாற்ற முடியாத மாற்றம், இது புதிய பொருளை உருவாக்குகிறது.",
+   "probe_ta": "Chemical change ஆன பிறகு பழைய பொருளை மீண்டும் பெற முடியுமா?",
+   "terms": [
+    "chemical change",
+    "permanent"
+   ],
+   "evidence": "A chemical change is a permanent and irreversible change which produces a new substance.",
+   "chunk_id": "en-c8-10.1-01",
+   "page": 104,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-10.1-i2",
+   "en": "Chemical changes are otherwise called as chemical reactions, because one or more substances (reactants) undergo a reaction to form one or more new substances (products).",
+   "ta": "Chemical changes என்பதை chemical reactions என்றும் சொல்வார்கள், ஏனெனில் reactants புதிய products ஆக மாறுகின்றன.",
+   "probe_ta": "Reactants மற்றும் products என்றால் என்ன?",
+   "terms": [
+    "chemical reactions",
+    "reactants",
+    "products"
+   ],
+   "evidence": "Chemical changes are otherwise called as chemical reactions, because one or more substances (reactants) undergo a reaction to form one or more new substances (products).",
+   "chunk_id": "en-c8-10.1-01",
+   "page": 104,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-10.1-i3",
+   "en": "Chemical changes can take place in the following conditions: contact in physical states, solution of reactants, electricity, heat, light, catalyst.",
+   "ta": "Chemical changes contact in physical states, solution of reactants, electricity, heat, light, catalyst ஆகிய நிலைகளில் நிகழலாம்.",
+   "probe_ta": "Heat இல்லாமலேயே chemical change நடக்க முடியுமா?",
+   "terms": [
+    "catalyst",
+    "electrolysis"
+   ],
+   "evidence": "Chemical changes can take place in the following conditions. a.",
+   "chunk_id": "en-c8-10.1-03",
+   "page": 104,
+   "evidence_score": 96.8
+  },
+  {
+   "id": "c8-10.1-i4",
+   "en": "Chemical reactions accompanying evolution of heat are called exothermic reactions.",
+   "ta": "வெப்பம் வெளியேறும் chemical reactions exothermic reactions என்று அழைக்கப்படுகின்றன.",
+   "probe_ta": "Exothermic reaction என்றால் என்ன?",
+   "terms": [
+    "exothermic reactions"
+   ],
+   "evidence": "More to Know Chemical reactions accompanying evolution of heat are called exothermic reactions.",
+   "chunk_id": "en-c8-10.1-08",
+   "page": 106,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-10.1-i5",
+   "en": "Chemical reactions induced by light are called as photochemical reactions.",
+   "ta": "ஒளியால் தூண்டப்படும் chemical reactions photochemical reactions என்று அழைக்கப்படுகின்றன.",
+   "probe_ta": "Photochemical reaction எதற்கு உதாரணம்?",
+   "terms": [
+    "photochemical reactions"
+   ],
+   "evidence": "Thus, chemical reactions induced by light are called as photochemical reactions.",
+   "chunk_id": "en-c8-10.1-09",
+   "page": 106,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "chemical reaction",
+   "ta": "வேதியியல் வினை",
+   "source": "llm"
+  },
+  {
+   "en": "electrolysis",
+   "ta": "மினனாறபகுத்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "exothermic reactions",
+   "ta": "வெப்ப உமிழ் வினைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "photochemical reactions",
+   "ta": "ஒளிவேதியியல் வினைகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-10.1-i1",
+   "ta": "Chemical change ஆன பிறகு பழைய பொருளை மீண்டும் பெற முடியுமா?"
+  },
+  {
+   "idea_id": "c8-10.1-i2",
+   "ta": "Reactants மற்றும் products என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-10.1-i3",
+   "ta": "Heat இல்லாமலேயே chemical change நடக்க முடியுமா?"
+  },
+  {
+   "idea_id": "c8-10.1-i4",
+   "ta": "Exothermic reaction என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-10.1-i5",
+   "ta": "Photochemical reaction எதற்கு உதாரணம்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-10.0",
+   "reason": "This section builds on the introduction to physical and chemical changes to define chemical changes specifically.",
+   "evidence": "Rusting of iron 4.",
+   "chunk_id": "en-c8-10.1-03",
+   "evidence_score": 66.7,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 10
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-10-q01",
+   "text": "Burning of paper is a __________ change.",
+   "part": "Choose the best answer.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "physical",
+    "chemical",
+    "physical and chemical",
+    "neutral"
+   ]
+  },
+  {
+   "id": "c8-10-q11",
+   "text": "Photosynthesis is a chemical reaction that takes place in the presence of __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-10-q17",
+   "text": "A chemical reaction is a temporary reaction.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 111,
+   "unit_no": 10,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-10-q22",
+   "text": "Define a chemical reaction.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-10-q31",
+   "text": "Why photosynthesis is a chemical reaction?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 112,
+   "unit_no": 10,
+   "part_no": 5,
+   "q_no": 10,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-10.1-01",
+   "en-c8-10.1-02",
+   "en-c8-10.1-03",
+   "en-c8-10.1-04",
+   "en-c8-10.1-05",
+   "en-c8-10.1-06",
+   "en-c8-10.1-07",
+   "en-c8-10.1-08",
+   "en-c8-10.1-09",
+   "en-c8-10.1-10",
+   "en-c8-10.1-11",
+   "en-c8-10.1-12"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6a87f208e166dd77e023",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

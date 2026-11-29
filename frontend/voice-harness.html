@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice Harness</title>
+  <style>
+    :root { color-scheme: light; --g: #2e7d32; --line: #c2c9bd; }
+    body { margin: 0; padding: 16px; font: 15px/1.45 "Noto Sans Tamil", system-ui, sans-serif; background: #f7fbf2; color: #181d17; }
+    h1 { font-size: 18px; margin: 0 0 12px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+    button, select, input[type=text] { min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font: inherit; }
+    button { cursor: pointer; } button.primary { background: var(--g); color: #fff; border: 0; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; margin-bottom: 10px; }
+    #state { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #d5e8cf; font-weight: 700; text-transform: uppercase; font-size: 12px; letter-spacing: .5px; }
+    #state[data-state="speaking"] { background: #b9f0b4; } #state[data-state="teaching"] { background: #1b5e20; color: #fff; }
+    #state[data-state="thinking"] { background: #ffe2c2; } #state[data-state="listening"] { background: #bcebef; }
+    .meter { height: 8px; background: #e5eae0; border-radius: 4px; overflow: hidden; } #level { height: 100%; width: 0; background: var(--g); transition: width .1s; }
+    .cap { font-size: 20px; min-height: 1.5em; } .muted { color: #424940; font-size: 12px; }
+    pre { margin: 0; font: 12px/1.4 ui-monospace, Consolas, monospace; white-space: pre-wrap; max-height: 260px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h1>Kalvi Thunai voice harness</h1>
+  <div class="row">
+    <button id="connect">Connect</button>
+    <button id="start" class="primary">Start</button>
+    <button id="stop">Stop</button>
+    <button id="interrupt">Interrupt</button>
+    <label><input id="teach" type="checkbox"> teach mode</label>
+  </div>
+  <div class="row">
+    <select id="phrase">
+      <option value="flip">flip</option><option value="thinking">thinking</option>
+      <option value="filler_aprom">filler_aprom</option><option value="distress">distress (2 sentences)</option>
+      <option value="noise">noise</option><option value="finish">finish</option>
+    </select>
+    <button id="say">Say</button>
+    <input id="keyterms" type="text" value="photosynthesis, chlorophyll" aria-label="Keyterms">
+    <input id="name" type="text" placeholder="display name" aria-label="Display name">
+  </div>
+  <div class="card"><span id="state" data-state="idle">idle</span> <span class="muted">mic level</span><div class="meter"><div id="level"></div></div></div>
+  <div class="card"><div class="muted">partial</div><div id="partial" class="cap"></div><div class="muted">final transcript</div><div id="final" class="cap"></div><div class="muted">app line</div><div id="app" class="cap"></div></div>
+  <div class="card"><div class="muted">log</div><pre id="log"></pre></div>
+  <div class="card"><div class="muted">snapshot</div><pre id="snap"></pre></div>
+  <script type="module" src="/src/voice/harness.ts"></script>
+</body>
+</html>

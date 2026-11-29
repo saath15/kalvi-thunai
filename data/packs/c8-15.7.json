@@ -1,0 +1,252 @@
+{
+ "id": "c8-15.7",
+ "section_id": "c8-15.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.7",
+ "title_en": "Alternative Fuel",
+ "title_ta": "மாற்று எரிபொருள்கள்",
+ "page": 176,
+ "pages": [
+  176
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.7-i1",
+   "en": "Traditional fuels including petroleum are non-renewable and will be depleted soon, with coal lasting 148 years, petroleum 40 years, and natural gas 61 years.",
+   "ta": "பாரம்பரிய எரிபொருள்கள் புதுப்பிக்க முடியாதவை; நிலக்கரி 148 ஆண்டுகள், பெட்ரோலியம் 40 ஆண்டுகள், இயற் கைவாயு 61 ஆண்டுகள் மட்டுமே இருக்கும் என மதிப்பிடப்பட்டுள்ளது.",
+   "probe_ta": "பாரம்பரிய எரிபொருள்கள் எவ்வளவு காலம் இருக்கும்?",
+   "terms": [
+    "non renewable",
+    "fossil fuels"
+   ],
+   "evidence": "The traditional fuel that we use today including petroleum are non renewable and they would be depleted soon.",
+   "chunk_id": "en-c8-15.7-01",
+   "page": 176,
+   "evidence_score": 82.1
+  },
+  {
+   "id": "c8-15.7-i2",
+   "en": "Fossil fuels emit harmful gases like carbon dioxide, carbon monoxide and sulphur dioxide which pollute the atmosphere and cause temperature rise.",
+   "ta": "புதைபடிவ எரிபொருள்கள் கார்பன் டை ஆக்சைடு, கார்பன் மோனாக்சைடு, கந்தக டை ஆக்சைடு போன்ற தீங்கு விளைவிக்கும் வாயுக்களை வெளியிடுகின்றன; இவை வளிமண்டலத்தைப் மாசுபடுத்தி வெப்பநிலை உயர்வை ஏற்படுத்துகின்றன.",
+   "probe_ta": "புதைபடிவ எரிபொருள்களால் என்னென்ன தீமைகள் ஏற்படுகின்றன?",
+   "terms": [
+    "carbon dioxide",
+    "carbon monoxide",
+    "sulphur dioxide"
+   ],
+   "evidence": "More over fossil fuels emit harmful gases like carbon dioxide, carbon monoxide and sulphur dioxide which pollute the atmosphere.",
+   "chunk_id": "en-c8-15.7-01",
+   "page": 176,
+   "evidence_score": 95.5
+  },
+  {
+   "id": "c8-15.7-i3",
+   "en": "Bio diesel is obtained from vegetable oils such as soya bean oil, jatropha oil, corn oil, sunflower oil, cotton seed oil, rice-bran oil and rubber seed oil.",
+   "ta": "உயிரி டீசல் என்பது சோயா பீன் எண்ணெய், ஜட்ரோபா எண்ணெய், சோள எண்ணெய், சூரியகாந்தி எண்ணெய், பருத்தி விதை எண்ணெய், அரிசி தவிடு எண்ணெய், ரப்பர் விதை எண்ணெய் போன்ற தாவர எண்ணெய்களிலிருந்து பெறப்படுகிறது.",
+   "probe_ta": "உயிரி டீசல் எந்தெந்த எண்ணெய்களிலிருந்து கிடைக்கிறது?",
+   "terms": [
+    "Bio Diesel"
+   ],
+   "evidence": "Bio diesel is a fuel obtained from vegetable oils such as soya bean oil, jatropha oil, corn oil, sunflower oil, cotton seed oil, rice-bran oil and rubber seed oil.",
+   "chunk_id": "en-c8-15.7-01",
+   "page": 176,
+   "evidence_score": 96.3
+  },
+  {
+   "id": "c8-15.7-i4",
+   "en": "Hydrogen is a clean fuel that gives out only water while burning, has the highest energy content, and does not pollute air.",
+   "ta": "ஐதரஜன் எதிர்காலத்தில் சிறந்த மாற்று எரிபொருளாக இருக்கும்; இது எரியும்போது தண்ணீரை மட்டுமே வெளியிடும், அதிக ஆற்றல் கொண்டது, காற்றை மாசுபடுத்தாது.",
+   "probe_ta": "ஐதரஜன் ஏன் சிறந்த மாற்று எரிபொருளாகக் கருதப்படுகிறது?",
+   "terms": [
+    "hydrogen"
+   ],
+   "evidence": "It does not pollute air.",
+   "chunk_id": "en-c8-15.7-01",
+   "page": 176,
+   "evidence_score": 95.7
+  },
+  {
+   "id": "c8-15.7-i5",
+   "en": "Wind energy is obtained using wind mills that rotate blades when wind blows, producing electricity via a dynamo, with mills located in Kayathar, Aralvaimozhi, Palladam and Kudimangalam in Tamil Nadu.",
+   "ta": "காற்றாலைகள் மூலம் காற்றாற்றல் பெறப்படுகிறது; காற்று வீசும்போது அவை சுழன்று டைனமோ மூலம் மின்சாரம் தயாரிக்கிறது. தமிழ்நாட்டில் காயாம்துரை, அரல்வாய்மொழி, பல்லடம், குடिमங்கலம் ஆகிய இடங்களில் இவை அமைந்துள்ளன.",
+   "probe_ta": "காற்றாலைகள் மூலம் மின்சாரம் எப்படி தயாரிக்கப்படுகிறது?",
+   "terms": [
+    "Wind energy"
+   ],
+   "evidence": "Wind mills are mostly located at Kayathar, Aralvaimozhi, Palladam and Kudimangalam in Tamil Nadu.",
+   "chunk_id": "en-c8-15.7-01",
+   "page": 176,
+   "evidence_score": 89.6
+  },
+  {
+   "id": "c8-15.7-i6",
+   "en": "Gobar gas is obtained by the fermentation of cow dung in the absence of air and mainly contains methane and a little ethane, widely used in rural areas for cooking and operating engines.",
+   "ta": "கோபர் வாயு என்பது காற்றில்லா நிலையில் பசுஞ்சாணத்தின் நொதித்தலால் கிடைக்கிறது; இதில் மீத்தேன் அதிகம், ஈத்தேன் சிறிதளவு உள்ளது. இது கிராமங்களில் சமையலுக்கும் இயந்திரங்களுக்கும் பயன்படுகிறது.",
+   "probe_ta": "கோபர் வாயு எப்படி கிடைக்கிறது?",
+   "terms": [
+    "Gobar gas"
+   ],
+   "evidence": "It is widely used in rural areas for cooking and operating engines.",
+   "chunk_id": "en-c8-15.7-01",
+   "page": 176,
+   "evidence_score": 96.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Bio Diesel",
+   "ta": "உயிரி டீசல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Natural gas",
+   "ta": "இயற் கைவாயு",
+   "source": "glossary"
+  },
+  {
+   "en": "Wind energy",
+   "ta": "காறறாறறல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Fuel",
+   "ta": "எரிபொருள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.7-i1",
+   "ta": "பாரம்பரிய எரிபொருள்கள் எவ்வளவு காலம் இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-15.7-i2",
+   "ta": "புதைபடிவ எரிபொருள்களால் என்னென்ன தீமைகள் ஏற்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-15.7-i3",
+   "ta": "உயிரி டீசல் எந்தெந்த எண்ணெய்களிலிருந்து கிடைக்கிறது?"
+  },
+  {
+   "idea_id": "c8-15.7-i4",
+   "ta": "ஐதரஜன் ஏன் சிறந்த மாற்று எரிபொருளாகக் கருதப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-15.7-i5",
+   "ta": "காற்றாலைகள் மூலம் மின்சாரம் எப்படி தயாரிக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-15.7-i6",
+   "ta": "கோபர் வாயு எப்படி கிடைக்கிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-15.6",
+   "reason": "This section builds on the definition and classification of fuels introduced in the previous section.",
+   "evidence": "The traditional fuel that we use today including petroleum are non renewable and they would be depleted soon.",
+   "chunk_id": "en-c8-15.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Fuel",
+   "class": 8,
+   "term": null,
+   "chapter": 15
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-15-q17",
+   "text": "Name the places in Tamilnadu harnessing wind energy from wind mills.",
+   "part": "Answer briefly.",
+   "printed_page": 179,
+   "unit_no": 15,
+   "part_no": 1,
+   "q_no": 7,
+   "options": []
+  }
+ ],
+ "story_bank": [
+  {
+   "setting": "school garden",
+   "covers": [
+    "c8-15.7-i1",
+    "c8-15.7-i2",
+    "c8-15.7-i3",
+    "c8-15.7-i4"
+   ],
+   "sentences": [
+    {
+     "ta": "நமது school garden-ல் ஆசிரியர் பேசினார்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "பாரம்பரிய fuels ஆன petroleum, நிலக்கரி, natural gas ஆகியவை புதுப்பிக்க முடியாதவை; இவை விரைவில் தீர்ந்துவிடும்.",
+     "idea_ids": [
+      "c8-15.7-i1"
+     ]
+    },
+    {
+     "ta": "இந்த fossil fuels கார்பன் டை ஆக்சைடு, கார்பன் மோனாக்சைடு, கந்தக டை ஆக்சைடு போன்ற தீங்கு விளைவிக்கும் வாயுக்களை வெளியிடுகின்றன.",
+     "idea_ids": [
+      "c8-15.7-i2"
+     ]
+    },
+    {
+     "ta": "இதனால் வளிமண்டலம் மாசுபட்டு temperature rise ஏற்படுகிறது.",
+     "idea_ids": []
+    },
+    {
+     "ta": "எனவே உயிரி டீசல் எனப்படும் bio diesel சோயா பீன் எண்ணெய், சூரியகாந்தி எண்ணெய் போன்ற தாவர எண்ணெய்களிலிருந்து பெறப்படுகிறது.",
+     "idea_ids": [
+      "c8-15.7-i3"
+     ]
+    },
+    {
+     "ta": "மேலும் ஐதரஜன் என்ற clean fuel எரியும்போது தண்ணீரை மட்டுமே வெளியிடும், அதிக ஆற்றல் கொண்டது, காற்றை மாசுபடுத்தாது.",
+     "idea_ids": [
+      "c8-15.7-i4"
+     ]
+    }
+   ],
+   "word_count": 69,
+   "approved": false,
+   "approved_by": null,
+   "audio": null,
+   "id": "c8-15.7-s1",
+   "model": "sarvam-105b-conversations",
+   "provider": "sarvam",
+   "attempts": 2
+  }
+ ],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-15.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5614e4275d525b08267e",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true,
+  "story_attempts": [
+   {
+    "what": "story",
+    "setting": "school garden",
+    "reason": "42 words, outside (60, 110)",
+    "words": 42
+   }
+  ]
+ }
+}

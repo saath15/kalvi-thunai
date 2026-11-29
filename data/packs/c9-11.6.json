@@ -1,0 +1,106 @@
+{
+ "id": "c9-11.6",
+ "section_id": "c9-11.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Atomic Structure",
+ "section_no": "11.6",
+ "title_en": "Isotopes, Isobars and",
+ "title_ta": "ஐசோடோப்புகள், ஐசோபார்கள் மற்றும் ஐசோடோன்கள்",
+ "page": 132,
+ "pages": [
+  132
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-11.6-i1",
+   "en": "Isotopes are atoms of the same element that have the same atomic number but different mass numbers.",
+   "ta": "ஐசோடோப்புகள் என்பவை ஒரே தனிமத்தைச் சேர்ந்த அணுக்கள் ஆகும், இவை ஒரே அணு எண்ணைக் கொண்டிருந்தாலும் வெவ்வேறு நிறை எண்களைக் கொண்டிருக்கும்.",
+   "probe_ta": "ஹைட்ரஜன் அணுவின் ஐசோடோப்புகளுக்கு இடையே என்ன வித்தியாசம் உள்ளது?",
+   "terms": [
+    "isotopes"
+   ],
+   "evidence": "Other such examples are: 35 37 6C, 13 i) carbon,12 6C ii) Chlorine 17Cl 17Cl On the basis of these examples, isotopes are defined as the different atoms of the same element, having same atomic number but different mass numbers.",
+   "chunk_id": "en-c9-11.6-01",
+   "page": 132,
+   "evidence_score": 86.5
+  },
+  {
+   "id": "c9-11.6-i2",
+   "en": "Isobars are atoms of different elements with different atomic numbers but the same mass number.",
+   "ta": "ஐசோபார்கள் என்பவை வெவ்வேறு தனிமங்களின் அணுக்கள் ஆகும், இவை வெவ்வேறு அணு எண்களைக் கொண்டிருந்தாலும் ஒரே நிறை எண்ணைக் கொண்டிருக்கும்.",
+   "probe_ta": "கால்சியமும் ஆர்கானும் ஏன் ஐசோபார்கள் ஆகின்றன?",
+   "terms": [
+    "isobars"
+   ],
+   "evidence": "Atoms of different elements with different atomic numbers, and same mass number are known as isobars.",
+   "chunk_id": "en-c9-11.6-02",
+   "page": 132,
+   "evidence_score": 86.2
+  },
+  {
+   "id": "c9-11.6-i3",
+   "en": "Isotones are atoms of different elements with different atomic numbers and different mass numbers, but with the same number of neutrons.",
+   "ta": "ஐசோடோன்கள் என்பவை வெவ்வேறு தனிமங்களின் அணுக்கள் ஆகும், இவை வெவ்வேறு அணு எண்களையும் நிறை எண்களையும் கொண்டிருந்தாலும் ஒரே எண்ணிக்கையிலான நியூட்ரான்களைக் கொண்டிருக்கும்.",
+   "probe_ta": "போரான் மற்றும் கார்பன் ஏன் ஐசோடோன்கள் ஆகின்றன?",
+   "terms": [
+    "isotones"
+   ],
+   "evidence": "Atoms of different elements with different atomic numbers and different mass numbers, but with same number of neutrons are called isotones Draw the model of the following pairs of isotones:",
+   "chunk_id": "en-c9-11.6-02",
+   "page": 132,
+   "evidence_score": 92.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Isotopes",
+   "ta": "சிற்றினம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-11.6-i1",
+   "ta": "ஹைட்ரஜன் அணுவின் ஐசோடோப்புகளுக்கு இடையே என்ன வித்தியாசம் உள்ளது?"
+  },
+  {
+   "idea_id": "c9-11.6-i2",
+   "ta": "கால்சியமும் ஆர்கானும் ஏன் ஐசோபார்கள் ஆகின்றன?"
+  },
+  {
+   "idea_id": "c9-11.6-i3",
+   "ta": "போரான் மற்றும் கார்பன் ஏன் ஐசோடோன்கள் ஆகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-11.6-01",
+   "en-c9-11.6-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:13+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2dfeda6aeec4e088511e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-11.3",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

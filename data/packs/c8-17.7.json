@@ -1,0 +1,168 @@
+{
+ "id": "c8-17.7",
+ "section_id": "c8-17.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.7",
+ "title_en": "Taxonomy",
+ "title_ta": "வகைப்பாட்டியல்",
+ "page": 199,
+ "pages": [
+  199
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.7-i1",
+   "en": "Taxonomy is the branch of biology dealing with identification, classification, description and nomenclature of living organisms.",
+   "ta": "வகைப்பாட்டியல் என்பது உயிரியலின் ஒரு பிரிவு, இது உயிரினங்களின் அடையாளம் காணுதல், வகைப்படுத்துதல், விளக்கம் மற்றும் பெயரிடல் ஆகியவற்றை கையாள்கிறது.",
+   "probe_ta": "வகைப்பாட்டியல் என்றால் என்ன?",
+   "terms": [
+    "Taxonomy",
+    "nomenclature"
+   ],
+   "evidence": "Taxonomy is the branch of biology that deals with the study of identification, classification, description and nomenclature of living organisms.",
+   "chunk_id": "en-c8-17.7-01",
+   "page": 199,
+   "evidence_score": 85.2
+  },
+  {
+   "id": "c8-17.7-i2",
+   "en": "Plants are arranged into groups based on similarities and differences, which is called classification.",
+   "ta": "தாவரங்கள் ஒற்றுமைகள் மற்றும் வேறுபாடுகளின் அடிப்படையில் வெவ்வேறு குழுக்களாகவும் பிரிவுகளாகவும் அமைக்கப்படுகின்றன, இது வகைப்பாடு என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "தாவரங்களை எப்படி வெவ்வேறு குழுக்களாக அமைக்கிறார்கள்?",
+   "terms": [
+    "classification"
+   ],
+   "evidence": "It is called classification.",
+   "chunk_id": "en-c8-17.7-01",
+   "page": 199,
+   "evidence_score": 96.3
+  },
+  {
+   "id": "c8-17.7-i3",
+   "en": "There are four types of classification: Artificial, Natural, Phylogenetic, and Modern systems.",
+   "ta": "வகைப்பாட்டில் நான்கு வகைகள் உள்ளன: செயற்கை முறை, இயற்கை முறை, பரிணாம முறை, மற்றும் நவீன முறை.",
+   "probe_ta": "வகைப்பாட்டில் எத்தனை வகைகள் உள்ளன?",
+   "terms": [
+    "Artificial system",
+    "Natural system",
+    "Phylogenetic system",
+    "Modern system"
+   ],
+   "evidence": "There are four types of classification.",
+   "chunk_id": "en-c8-17.7-01",
+   "page": 199,
+   "evidence_score": 98.7
+  },
+  {
+   "id": "c8-17.7-i4",
+   "en": "The earliest system classifies plants based on one or few morphological characters, such as Linnaeus classification in Species plantarum.",
+   "ta": "மிகப் பழமையான முறை தாவரங்களை ஒன்று அல்லது சில உருவவியல் பண்புகளின் அடிப்படையில் வகைப்படுத்துகிறது, எடுத்துக்காட்டாக Carolus Linnaeus எழுதிய Species plantarum-ல் உள்ள Linnaeus classification.",
+   "probe_ta": "செயற்கை முறை வகைப்பாடு எதன் அடிப்படையில் நடக்கிறது?",
+   "terms": [
+    "morphological characters",
+    "Linnaeus classification"
+   ],
+   "evidence": "Plants are classified on the basis of one or few morphological characters.",
+   "chunk_id": "en-c8-17.7-01",
+   "page": 199,
+   "evidence_score": 78.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Taxonomy",
+   "ta": "வகைப்பாட்டியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Herbarium",
+   "ta": "மூலிகைச்சாலை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.7-i1",
+   "ta": "வகைப்பாட்டியல் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-17.7-i2",
+   "ta": "தாவரங்களை எப்படி வெவ்வேறு குழுக்களாக அமைக்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-17.7-i3",
+   "ta": "வகைப்பாட்டில் எத்தனை வகைகள் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-17.7-i4",
+   "ta": "செயற்கை முறை வகைப்பாடு எதன் அடிப்படையில் நடக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q10",
+   "text": "The word ‘Taxonomy’ is derived from _________",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-17-q12",
+   "text": "The book 'Genera Plantarum' was published by ____________",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-17-q22",
+   "text": "Artificial system of classification is based on a few characters of the plant.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-17-q35",
+   "text": "Write a short note on natural system of classification.",
+   "part": "�Answer briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-17.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1d355e7e5d7c6902cec5",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

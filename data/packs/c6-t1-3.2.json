@@ -1,0 +1,197 @@
+{
+ "id": "c6-t1-3.2",
+ "section_id": "c6-t1-3.2",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Matter Around Us",
+ "section_no": "3.2",
+ "title_en": "Mass, Shape and Volume of Solids, Liquids and Gases",
+ "title_ta": "திட, திரவ, வாயுக்களின் நிறை, வடிவம் மற்றும் கனஅளவு",
+ "page": 36,
+ "pages": [
+  36,
+  37,
+  38
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-3.2-i1",
+   "en": "A solid has a definite shape and volume because its particles are tightly packed, so it does not need a container to hold its shape.",
+   "ta": "திடப்பொருளின் துகள்கள் நெருக்கமாக அடைபட்டு இருப்பதால் அதற்குத் திட்டவட்டமான வடிவம் மற்றும் கனஅளவு உள்ளது, எனவே அதன் வடிவத்தை அறியக் கொள்கலன் தேவையில்லை.",
+   "probe_ta": "கல் போன்ற திடப்பொருளைப் பைகளில் போட்டால் அதன் வடிவம் மாறுமா?",
+   "terms": [
+    "solid",
+    "definite shape",
+    "volume"
+   ],
+   "evidence": "Yes / No A solid does not need a container.",
+   "chunk_id": "en-c6-t1-3.2-01",
+   "page": 36,
+   "evidence_score": 76.7
+  },
+  {
+   "id": "c6-t1-3.2-i2",
+   "en": "Objects can be grouped based on their properties such as the materials they are made of, whether they are living or non-living, or whether they can float or be stretched.",
+   "ta": "பொருட்களை அவை தயாரிக்கப்பட்ட பொருட்கள், உயிருள்ளதா உயிரற்றதா, அல்லது மிதக்குமா நீட்டுமா போன்ற பண்புகளின் அடிப்படையில் குழுவாக்கலாம்.",
+   "probe_ta": "பிளாஸ்டிக் மற்றும் மரப் பொருட்களை எப்படி வேறுபடுத்துவது?",
+   "terms": [
+    "properties",
+    "solids",
+    "liquids",
+    "gases"
+   ],
+   "evidence": "You can group them according to their uses, the materials with which they are made of or some other properties.",
+   "chunk_id": "en-c6-t1-3.2-03",
+   "page": 36,
+   "evidence_score": 62.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "solid",
+   "ta": "திட",
+   "source": "llm"
+  },
+  {
+   "en": "liquid",
+   "ta": "திரவ",
+   "source": "llm"
+  },
+  {
+   "en": "gas",
+   "ta": "வாயு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-3.2-i1",
+   "ta": "கல் போன்ற திடப்பொருளைப் பைகளில் போட்டால் அதன் வடிவம் மாறுமா?"
+  },
+  {
+   "idea_id": "c6-t1-3.2-i2",
+   "ta": "பிளாஸ்டிக் மற்றும் மரப் பொருட்களை எப்படி வேறுபடுத்துவது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-3-q09",
+   "text": "\u0007In solids, the space between the particles is less than in .",
+   "part": "Fill in the blanks.",
+   "printed_page": 50,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q16",
+   "text": "Liquids have no fixed volume but have fixed shape.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q17",
+   "text": "Particles in solids are free to move.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q35",
+   "text": "A rubber ball changes its shape on pressing. Can it be called a solid?",
+   "part": "Answer briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q36",
+   "text": "\u0007Why do gases not have fixed shape?",
+   "part": "Answer briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q42",
+   "text": "Distinguish the properties of solid, liquid and gas. Draw a suitable diagram.",
+   "part": "Higher Order Thinking Questions.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 8,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q44",
+   "text": "Justify your answer. Figure 1 Figure 2 Figure 3 Arrangement of particles in three different phases of matter is shown above.",
+   "part": "Higher Order Thinking Questions.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 8,
+   "q_no": 3,
+   "options": [
+    "Which state is represented by Fig. 1?",
+    "\u0007In which state will the inter particle attraction be maximum?",
+    "\u0007Which one of them cannot be contained in an open vessel?",
+    "\u0007Which one can take the shape of its container?"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-3.2-01",
+   "en-c6-t1-3.2-02",
+   "en-c6-t1-3.2-03",
+   "en-c6-t1-3.2-04",
+   "en-c6-t1-3.2-05",
+   "en-c6-t1-3.2-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "55e6618c9c5ae85fcd55",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Solids, liquids, and gases can be classified based on whether they are hard, flow, or are very light and free-flowing.",
+    "reason": "no book sentence matches the idea (best partial_ratio 56 < 60)",
+    "chunk_id": "en-c6-t1-3.2-05"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.0",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.1",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

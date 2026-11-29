@@ -1,0 +1,352 @@
+{
+ "id": "c8-18.6",
+ "section_id": "c8-18.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Life",
+ "section_no": "18.6",
+ "title_en": "Physiological Processes",
+ "title_ta": "உடறசெயலியல் செயல்பாடுகள்",
+ "page": 211,
+ "pages": [
+  211,
+  212,
+  213,
+  214
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-18.6-i1",
+   "en": "Physiological processes describe how biomolecules, cells, tissues, organs and organ systems work together to sustain life.",
+   "ta": "உயிரணுக்கள், திசுக்கள், உறுப்புகள் மற்றும் உறுப்பு அமைப்புகள் இணைந்து உயிரை நிலைநிறுத்தும் முறைகளை உடறசெயலியல் செயல்பாடுகள் என்கிறோம்.",
+   "probe_ta": "வெப்பநிலை மாறினாலும் உடலின் வெப்பநிலை மாறாமல் இருக்க எந்த உறுப்புகள் உதவுகின்றன?",
+   "terms": [
+    "physiological processes",
+    "homeostasis"
+   ],
+   "evidence": "The ways in which biomolecules, cells, tissues, organs and organs systems work together to accomplish the complex goal of sustaining life are called physiological processes.",
+   "chunk_id": "en-c8-18.6-01",
+   "page": 211,
+   "evidence_score": 75.7
+  },
+  {
+   "id": "c8-18.6-i2",
+   "en": "Homeostasis is a self-regulating property that maintains internal balance for survival through nervous and hormonal systems.",
+   "ta": "உயிரினத்தின் உள் சமநிலையை நரம்பு மற்றும் ஹார்மோன் அமைப்புகள் மூலம் பேணுவதே உடறசெயலியல் சமநிலை எனப்படும்.",
+   "probe_ta": "உடல் வெப்பநிலை அதிகமானால் வியர்வை சுரப்பது எப்படி உடலை சமநிலையில் வைக்கிறது?",
+   "terms": [
+    "homeostasis",
+    "autonomic nervous system"
+   ],
+   "evidence": "Homeostasis is a property of human biological system where the self-regulating process tends to maintain the balance for the survival.",
+   "chunk_id": "en-c8-18.6-01",
+   "page": 211,
+   "evidence_score": 60.6
+  },
+  {
+   "id": "c8-18.6-i3",
+   "en": "Diffusion is the movement of particles from higher concentration to lower concentration to equalize the concentration throughout the medium.",
+   "ta": "பரவல் என்பது அதிக செறிவுள்ள இடத்திலிருந்து குறைந்த செறிவுள்ள இடத்திற்கு துகள்கள் நகர்ந்து சமநிலையை ஏற்படுத்தும் முறையாகும்.",
+   "probe_ta": "ஒரு அறையில் ஊதுபத்தி எரித்தால் வாசனை எப்படி எல்லா இடத்திற்கும் பரவுகிறது?",
+   "terms": [
+    "diffusion"
+   ],
+   "evidence": "Diffusion is the movement of particles from an area of higher concentration to lower concentration.",
+   "chunk_id": "en-c8-18.6-02",
+   "page": 211,
+   "evidence_score": 93.5
+  },
+  {
+   "id": "c8-18.6-i4",
+   "en": "Osmosis is the movement of solvent particles across a semipermeable membrane from a dilute solution into a concentrated solution.",
+   "ta": "ஊடுபரவல் என்பது அரை ஊடுருவக்கூடிய சவ்வு வழியாக நீர்த்துப்போன கரைசலில் இருந்து செறிவூட்டப்பட்ட கரைசலுக்கு கரைப்பான் நகரும் செயல்முறையாகும்.",
+   "probe_ta": "செல்லின் வெளியே உப்பு நீர் அதிகமாக இருந்தால் உள்ளே என்ன ஆகும்?",
+   "terms": [
+    "osmosis",
+    "semipermeable membrane"
+   ],
+   "evidence": "Osmosis is the movement of solvent particles across a semipermeable membrane from a dilute solution into a concentrated solution.",
+   "chunk_id": "en-c8-18.6-03",
+   "page": 212,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-18.6-i5",
+   "en": "Osmoregulation is the process by which an organism regulates water balance and maintains the homeostasis of the body.",
+   "ta": "உடல் நீர் சமநிலையை சீராக்கி உடறசெயலியல் சமநிலையை பேணுவதே உவர்நிலை ஒழுங்குமுறை எனப்படும்.",
+   "probe_ta": "கடல் மீன்கள் எப்படி சுற்றியுள்ள நீரின் உப்புத்தன்மைக்கு ஏற்ப தங்கள் உடலை மாற்றிக்கொள்கின்றன?",
+   "terms": [
+    "osmoregulation",
+    "osmolality"
+   ],
+   "evidence": "Osmoregulation is the process by which an organism regulates the water balance in its body and maintains the homeostasis of the body.",
+   "chunk_id": "en-c8-18.6-04",
+   "page": 213,
+   "evidence_score": 86.3
+  },
+  {
+   "id": "c8-18.6-i6",
+   "en": "Cellular respiration breaks down glucose into a usable energy form, producing ATP in the cytoplasm and mitochondria.",
+   "ta": "செல்லுலார் சுவாசம் என்பது குளுக்கோஸை செல்லுக்கு தேவையான ஆற்றலாக மாற்றி ஏடிபி-யாக வழங்கும் செயல்முறையாகும்.",
+   "probe_ta": "ஆக்ஸிஜன் இல்லாமல் ஈஸ்ட் எப்படி ஆற்றலை உருவாக்குகிறது?",
+   "terms": [
+    "cellular respiration",
+    "aerobic respiration",
+    "anaerobic respiration"
+   ],
+   "evidence": "Cellular respiration takes place in the cytoplasm and mitochondria of the cells.",
+   "chunk_id": "en-c8-18.6-04",
+   "page": 213,
+   "evidence_score": 66.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Unit",
+   "ta": "அலகு",
+   "source": "glossary"
+  },
+  {
+   "en": "Diffusion",
+   "ta": "விரவுதல், பரவுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Reaction",
+   "ta": "வினை",
+   "source": "glossary"
+  },
+  {
+   "en": "Acid",
+   "ta": "அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Base",
+   "ta": "காரம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Fuel",
+   "ta": "எரிபொருள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Fuse",
+   "ta": "மின்உருகு இழை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-18.6-i1",
+   "ta": "வெப்பநிலை மாறினாலும் உடலின் வெப்பநிலை மாறாமல் இருக்க எந்த உறுப்புகள் உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c8-18.6-i2",
+   "ta": "உடல் வெப்பநிலை அதிகமானால் வியர்வை சுரப்பது எப்படி உடலை சமநிலையில் வைக்கிறது?"
+  },
+  {
+   "idea_id": "c8-18.6-i3",
+   "ta": "ஒரு அறையில் ஊதுபத்தி எரித்தால் வாசனை எப்படி எல்லா இடத்திற்கும் பரவுகிறது?"
+  },
+  {
+   "idea_id": "c8-18.6-i4",
+   "ta": "செல்லின் வெளியே உப்பு நீர் அதிகமாக இருந்தால் உள்ளே என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c8-18.6-i5",
+   "ta": "கடல் மீன்கள் எப்படி சுற்றியுள்ள நீரின் உப்புத்தன்மைக்கு ஏற்ப தங்கள் உடலை மாற்றிக்கொள்கின்றன?"
+  },
+  {
+   "idea_id": "c8-18.6-i6",
+   "ta": "ஆக்ஸிஜன் இல்லாமல் ஈஸ்ட் எப்படி ஆற்றலை உருவாக்குகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-18.2",
+   "reason": "This section builds on the concept of cells because cellular respiration takes place in the cytoplasm and mitochondria of the cells.",
+   "evidence": "Cellular respiration takes place in the cytoplasm and mitochondria of the cells.",
+   "chunk_id": "en-c8-18.6-04",
+   "evidence_score": 100.0,
+   "title_en": "Cells",
+   "class": 8,
+   "term": null,
+   "chapter": 18
+  },
+  {
+   "section_id": "c8-18.5",
+   "reason": "This section builds on organ systems because the liver, kidney, brain and endocrine system help to maintain homeostasis.",
+   "evidence": "The liver, kidney, and brain (hypothalamus), autonomic nervous system and the endocrine system help to maintain homeostasis.",
+   "chunk_id": "en-c8-18.6-01",
+   "evidence_score": 100.0,
+   "title_en": "Organ System",
+   "class": 8,
+   "term": null,
+   "chapter": 18
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-18-q03",
+   "text": "Maintenance of constant internal environment of the body is known as _________.",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 215,
+   "unit_no": 18,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "homeostasis",
+    "homeophytes",
+    "homeokinesis",
+    "homeophilics"
+   ]
+  },
+  {
+   "id": "c8-18-q04",
+   "text": "In the absence of oxygen, glucose is broken down in to ______________.",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 215,
+   "unit_no": 18,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "lactic acid",
+    "citric acid",
+    "acetic acid",
+    "nitric acid Science"
+   ]
+  },
+  {
+   "id": "c8-18-q06",
+   "text": "Osmosis is the movement of water molecules from ______________.",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "\u0007higher concentration to a region of lower concentration.",
+    "\u0007lower concentration to a region of higher concentration.",
+    "Both of these",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-18-q07",
+   "text": "The erythrocyte is placed in ______________ solution which has lesser concentration of solutes and greater concentration of water than in the cytoplasm.",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "hypotonic",
+    "hypertonic",
+    "neutral",
+    "acidic"
+   ]
+  },
+  {
+   "id": "c8-18-q10",
+   "text": "______________ is a good example for anaerobic respiration.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-18-q13",
+   "text": "In hypotonic condition, concentration of the external and the internal solution of the organism are same .",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 4,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-18-q14",
+   "text": "Diffusion is the movement of particles from an area of lower concentration to higher concentration .",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 4,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-18-q22",
+   "text": "Differentiate osmoconformers and osmoregulators.",
+   "part": "Answer very briefly.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-18-q25",
+   "text": "Tabulate the differences between aerobic and anaerobic respiration.",
+   "part": "Answer briefly.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-18-q27",
+   "text": "Which organ and organ system help to maintain homeostasis?",
+   "part": "Answer briefly.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-18-q29",
+   "text": "Explain osmosis with an example.",
+   "part": "Answer in detail.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-18.6-01",
+   "en-c8-18.6-02",
+   "en-c8-18.6-03",
+   "en-c8-18.6-04",
+   "en-c8-18.6-05",
+   "en-c8-18.6-06",
+   "en-c8-18.6-07",
+   "en-c8-18.6-08",
+   "en-c8-18.6-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d683389e3d7475279b6d",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

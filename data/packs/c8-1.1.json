@@ -1,0 +1,116 @@
+{
+ "id": "c8-1.1",
+ "section_id": "c8-1.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.1",
+ "title_en": "Unit Systems",
+ "title_ta": "அலகு",
+ "page": 1,
+ "pages": [
+  1
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-1.1-i1",
+   "en": "A perfect measurement requires three things: an instrument, a standard quantity, and an acceptable unit.",
+   "ta": "சரியான அளவீட்டிற்கு மூன்று விஷயங்கள் தேவை: ஒரு கருவி, ஒரு நிலையான அளவு, மற்றும் ஏற்றுக்கொள்ளக்கூடிய அலகு.",
+   "probe_ta": "சரியான அளவீட்டிற்கு என்னென்ன மூணு விஷயங்கள் தேவை?",
+   "terms": [
+    "instrument",
+    "standard quantity",
+    "unit"
+   ],
+   "evidence": "They are: an instrument, a standard quantity and an acceptable unit.",
+   "chunk_id": "en-c8-1.1-01",
+   "page": 1,
+   "evidence_score": 93.0
+  },
+  {
+   "id": "c8-1.1-i2",
+   "en": "The CGS, MKS and SI units are metric systems of units and the FPS is a British system of units.",
+   "ta": "CGS, MKS மற்றும் SI அலகுகள் அளவீட்டு முறைமைகளாகும், FPS என்பது பிரிட்டிஷ் முறைமையாகும்.",
+   "probe_ta": "FPS முறைமை ஏன் அளவீட்டு முறைமை இல்லை?",
+   "terms": [
+    "metric systems",
+    "FPS system"
+   ],
+   "evidence": "It is a British system of units.",
+   "chunk_id": "en-c8-1.1-03",
+   "page": 1,
+   "evidence_score": 96.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "unit",
+   "ta": "அலகு",
+   "source": "glossary"
+  },
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-1.1-i1",
+   "ta": "சரியான அளவீட்டிற்கு என்னென்ன மூணு விஷயங்கள் தேவை?"
+  },
+  {
+   "idea_id": "c8-1.1-i2",
+   "ta": "FPS முறைமை ஏன் அளவீட்டு முறைமை இல்லை?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-1.0",
+   "reason": "This section defines measurement which is built upon in this section to list the three requirements for perfect measurement.",
+   "evidence": "We need three things for a perfect measurement.",
+   "chunk_id": "en-c8-1.1-01",
+   "evidence_score": 78.3,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 1
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-1-q31",
+   "text": "What is measurement?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-1.1-01",
+   "en-c8-1.1-02",
+   "en-c8-1.1-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7731e0baa79d85746b51",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

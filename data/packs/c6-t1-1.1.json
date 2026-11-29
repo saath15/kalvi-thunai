@@ -1,0 +1,365 @@
+{
+ "id": "c6-t1-1.1",
+ "section_id": "c6-t1-1.1",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurements",
+ "section_no": "1.1",
+ "title_en": "Length",
+ "title_ta": "1.1 நீளம்",
+ "page": 3,
+ "pages": [
+  3,
+  4,
+  5,
+  6
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-1.1-i1",
+   "en": "The distance between one point and another desired point is known as length, and its standard unit is the metre (m).",
+   "ta": "ஒரு புள்ளியிலிருந்து மற்றொரு புள்ளிக்கு இடையிலான தூரம் நீளம் எனப்படும், இதன் நிலையான அலகு மீட்டர் (m) ஆகும்.",
+   "probe_ta": "நீளத்தின் நிலையான அலகு எது?",
+   "terms": [
+    "length",
+    "metre"
+   ],
+   "evidence": "The distance between one point and the other desired point is known as length.",
+   "chunk_id": "en-c6-t1-1.1-01",
+   "page": 3,
+   "evidence_score": 95.4
+  },
+  {
+   "id": "c6-t1-1.1-i2",
+   "en": "Very small lengths are measured in millimetre (mm) and centimetre (cm), while larger lengths like building height are measured in metre.",
+   "ta": "மிகச் சிறிய நீளங்களை மில்லிமீட்டர் (mm) மற்றும் சென்டிமீட்டர் (cm) அளவிலும், பெரிய நீளங்களை மீட்டர் அளவிலும் அளக்கலாம்.",
+   "probe_ta": "பெரிய கட்டிடத்தின் உயரத்தை எந்த அலகு மூலம் அளப்போம்?",
+   "terms": [
+    "millimetre",
+    "centimetre",
+    "metre"
+   ],
+   "evidence": "Very small lengths can be measured in millimetre (mm) and centimetre (cm).",
+   "chunk_id": "en-c6-t1-1.1-01",
+   "page": 3,
+   "evidence_score": 95.8
+  },
+  {
+   "id": "c6-t1-1.1-i3",
+   "en": "The distance between two cities or villages is expressed in kilometre (km), where 1 km equals 1000 m.",
+   "ta": "இரண்டு நகரங்கள் அல்லது கிராமங்களுக்கு இடையிலான தூரம் கிலோமீட்டர் (km) இல் அளக்கப்படுகிறது, 1 km = 1000 m.",
+   "probe_ta": "இரண்டு நகரங்களுக்கு இடையிலான தூரத்தை எந்த அலகில் சொல்வோம்?",
+   "terms": [
+    "kilometre"
+   ],
+   "evidence": "It is expressed in kilometre (km).",
+   "chunk_id": "en-c6-t1-1.1-01",
+   "page": 3,
+   "evidence_score": 91.2
+  },
+  {
+   "id": "c6-t1-1.1-i4",
+   "en": "The International System of Units (SI Units) provides a common set of units adopted by scientists worldwide, where the SI unit for length is metre.",
+   "ta": "உலகெங்கிலும் உள்ள அறிவியலாளர்கள் பயன்படுத்தும் பொதுவான அளவீட்டு முறை SI Units ஆகும், இதில் நீளத்திற்கான SI அலகு மீட்டர் ஆகும்.",
+   "probe_ta": "அறிவியலாளர்கள் பயன்படுத்தும் பொதுவான அளவீட்டு முறைக்கு என்ன பெயர்?",
+   "terms": [
+    "International System of Units",
+    "SI Units"
+   ],
+   "evidence": "This system is called as the International System of Units or SI Units.",
+   "chunk_id": "en-c6-t1-1.1-03",
+   "page": 4,
+   "evidence_score": 73.7
+  },
+  {
+   "id": "c6-t1-1.1-i5",
+   "en": "To avoid parallax error, the eye must be placed vertically above the point of measurement, and the object should be kept parallel to the scale starting from '0'.",
+   "ta": "இடமாறு தோற்றப்பிழையைத் தவிர்க்க, அளவிட வேண்டிய புள்ளியின் செங்குத்து மீது கண்ணை வைக்க வேண்டும், மேலும் பொருளை அளவுகோலுக்கு இணையாக '0' இலிருந்து அளக்க வேண்டும்.",
+   "probe_ta": "அளக்கும்போது கண்ணை எங்கே வைக்க வேண்டும்?",
+   "terms": [
+    "Parallax error",
+    "Vertical"
+   ],
+   "evidence": "Your eye must be vertically above the point where the measurement has to be A B C taken.",
+   "chunk_id": "en-c6-t1-1.1-09",
+   "page": 6,
+   "evidence_score": 71.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "length",
+   "ta": "நீளம்",
+   "source": "llm"
+  },
+  {
+   "en": "metre",
+   "ta": "மீட்டர்",
+   "source": "llm"
+  },
+  {
+   "en": "Parallax error",
+   "ta": "இடமாறு தோற்றப்பிழை",
+   "source": "glossary"
+  },
+  {
+   "en": "Vertical",
+   "ta": "செங்குத்து",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-1.1-i1",
+   "ta": "நீளத்தின் நிலையான அலகு எது?"
+  },
+  {
+   "idea_id": "c6-t1-1.1-i2",
+   "ta": "பெரிய கட்டிடத்தின் உயரத்தை எந்த அலகு மூலம் அளப்போம்?"
+  },
+  {
+   "idea_id": "c6-t1-1.1-i3",
+   "ta": "இரண்டு நகரங்களுக்கு இடையிலான தூரத்தை எந்த அலகில் சொல்வோம்?"
+  },
+  {
+   "idea_id": "c6-t1-1.1-i4",
+   "ta": "அறிவியலாளர்கள் பயன்படுத்தும் பொதுவான அளவீட்டு முறைக்கு என்ன பெயர்?"
+  },
+  {
+   "idea_id": "c6-t1-1.1-i5",
+   "ta": "அளக்கும்போது கண்ணை எங்கே வைக்க வேண்டும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-1-q01",
+   "text": "The height of a tree can be measured by",
+   "part": "Choose the correct answer.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "metre scale c) plastic ruler",
+    "metre rod d) \u0007measuring tape"
+   ]
+  },
+  {
+   "id": "c6-t1-1-q02",
+   "text": "Conversion of 7 m into cm gives _____",
+   "part": "Choose the correct answer.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "70 cm c) 700 cm",
+    "7 cm d) 7000 cm"
+   ]
+  },
+  {
+   "id": "c6-t1-1-q03",
+   "text": "Quantity that can be measured is called ____",
+   "part": "Choose the correct answer.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "physical quantity c) unit",
+    "measurement d) motion IV. Complete the analogy. 1. Sugar : Beam balance :: Lime juice :______ 2. Height of a person : cm :: Length of your sharpened pencil lead :______ 3. Milk : Volume :: Vegetables :______ V. Match the following. 1. \u0007Length of the fore arm a. metre 2. SI unit of length b. second 3. Nano",
+    "103"
+   ]
+  },
+  {
+   "id": "c6-t1-1-q04",
+   "text": "Choose the correct one",
+   "part": "Choose the correct answer.",
+   "printed_page": 11
+  },
+  {
+   "id": "c6-t1-1-q05",
+   "text": "While measuring the length of an object using a ruler, the position of your eye should be",
+   "part": "Choose the correct answer.",
+   "printed_page": 11
+  },
+  {
+   "id": "c6-t1-1-q06",
+   "text": "SI Unit of length is \b .",
+   "part": "Fill in the blanks.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q08",
+   "text": "The distance between Delhi and Chennai can be measured in .",
+   "part": "Fill in the blanks.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q09",
+   "text": "1 m = cm.",
+   "part": "Fill in the blanks.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q10",
+   "text": "5 km = m.",
+   "part": "Fill in the blanks.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q12",
+   "text": "Length of one’s chest can be measured using metre scale.",
+   "part": "\u0007 State True or False. If false, correct the statement.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q13",
+   "text": "Ten millimetre makes one centimetre.",
+   "part": "\u0007 State True or False. If false, correct the statement.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q14",
+   "text": "A hand span is a reliable measure of length.",
+   "part": "\u0007 State True or False. If false, correct the statement.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q15",
+   "text": "The SI system of units is accepted everywhere in the world.",
+   "part": "\u0007 State True or False. If false, correct the statement.",
+   "printed_page": 11
+  },
+  {
+   "id": "c6-t1-1-q24",
+   "text": "What is the full form of SI system?",
+   "part": "Answer in a word or two.",
+   "printed_page": 11
+  },
+  {
+   "id": "c6-t1-1-q26",
+   "text": "Find the odd one out. kilogram, millimetre, centimetre, nanometre",
+   "part": "Answer in a word or two.",
+   "printed_page": 11
+  },
+  {
+   "id": "c6-t1-1-q28",
+   "text": "What are the two parts present in a measurement?",
+   "part": "Answer in a word or two.",
+   "printed_page": 11
+  },
+  {
+   "id": "c6-t1-1-q39",
+   "text": "Define measurement.",
+   "part": "Answer briefly.",
+   "printed_page": 12
+  },
+  {
+   "id": "c6-t1-1-q41",
+   "text": "The distance between two places is",
+   "part": "Answer briefly.",
+   "printed_page": 12
+  },
+  {
+   "id": "c6-t1-1-q42",
+   "text": "65 km. Convert it into metre and cm.",
+   "part": "Answer briefly.",
+   "printed_page": 12
+  },
+  {
+   "id": "c6-t1-1-q43",
+   "text": "What are the rules to be followed to make accurate measurement with scale?",
+   "part": "Answer briefly.",
+   "printed_page": 12
+  },
+  {
+   "id": "c6-t1-1-q44",
+   "text": "The distance between your school and your house is 2250 m. Express this distance in kilometre.",
+   "part": "Solve the following.",
+   "printed_page": 12
+  },
+  {
+   "id": "c6-t1-1-q45",
+   "text": "While measuring the length of a sharpened pencil, reading of the scale at one end is 2.0 cm and at the other end is 12.1 cm. What is the length of the pencil?",
+   "part": "Solve the following.",
+   "printed_page": 12
+  },
+  {
+   "id": "c6-t1-1-q46",
+   "text": "Explain two methods that you can use to measure the length of a curved line.",
+   "part": "Answer in detail.",
+   "printed_page": 12
+  },
+  {
+   "id": "c6-t1-1-q47",
+   "text": "Fill in the following chart. Basic Unit Property Definition Length Mass Volume Time Instrument used for measuring AREA & PERIMETER",
+   "part": "Answer in detail.",
+   "printed_page": 13
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-1.1-01",
+   "en-c6-t1-1.1-02",
+   "en-c6-t1-1.1-03",
+   "en-c6-t1-1.1-04",
+   "en-c6-t1-1.1-05",
+   "en-c6-t1-1.1-06",
+   "en-c6-t1-1.1-07",
+   "en-c6-t1-1.1-08",
+   "en-c6-t1-1.1-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:36+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "01975c7e4b2cb3b1992b",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-1.0",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

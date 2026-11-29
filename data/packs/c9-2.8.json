@@ -1,0 +1,131 @@
+{
+ "id": "c9-2.8",
+ "section_id": "c9-2.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.8",
+ "title_en": "Uniform circular motion",
+ "title_ta": "சீரான வட்ட இயக்க",
+ "page": 21,
+ "pages": [
+  21
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.8-i1",
+   "en": "When a stone tied to a thread is released after moving in a circular path, it moves along a straight line tangential to the circular path.",
+   "ta": "ஒரு நூலில் கட்டப்பட்ட கல் வட்டப் பாதையில் நகர்த்தப்பட்டு விடுவிக்கப்பட்டால், அது வட்டப் பாதைக்கு தொடுகோடாக ஒரு நேர்கோட்டில் நகர்கிறது.",
+   "probe_ta": "கல்லை விட்ட உடனே அது எந்த திசையில போகும்?",
+   "terms": [
+    "tangential",
+    "circular path"
+   ],
+   "evidence": "If you carefully observe, on being released the stone moves along a straight line tangential to the circular path.",
+   "chunk_id": "en-c9-2.8-01",
+   "page": 21,
+   "evidence_score": 76.8
+  },
+  {
+   "id": "c9-2.8-i2",
+   "en": "When an object moves with a constant speed along a circular path, its velocity changes due to the continuous change in direction, making it an accelerated motion.",
+   "ta": "ஒரு பொருள் மாறாத வேகத்தில் வட்டப் பாதையில் நகரும் போது, திசை தொடர்ந்து மாறுவதால் அதன் திசைவேகம் மாறுகிறது, எனவே இது ஒரு முடுக்கப்பட்ட இயக்கம் ஆகும்.",
+   "probe_ta": "வேகம் மாறலைனாலும் வட்டத்துல போறது ஏன் முடுக்கம்?",
+   "terms": [
+    "uniform circular motion",
+    "velocity"
+   ],
+   "evidence": "When an object is moving with a constant speed along a circular path, the velocity changes due to the change in direction.",
+   "chunk_id": "en-c9-2.8-01",
+   "page": 21,
+   "evidence_score": 87.7
+  },
+  {
+   "id": "c9-2.8-i3",
+   "en": "Examples of accelerated motion include the revolution of the earth around the sun, the revolution of the moon around the earth, and the tip of the second's hand of a clock.",
+   "ta": "முடுக்கப்பட்ட இயக்கத்திற்கு உதாரணங்களாக சூரியனைச் சுற்றி வரும் பூமி, பூமியைச் சுற்றி வரும் சந்திரன் மற்றும் கடிகாரத்தின் இரண்டாம் முள்ளின் நுனி ஆகியவை உள்ளன.",
+   "probe_ta": "பூமி சூரியனை சுத்துறது சீரான வட்ட இயக்கமா?",
+   "terms": [
+    "revolution",
+    "accelerated motion"
+   ],
+   "evidence": "For example, revolution of earth around the sun, revolution of moon around the earth and the tip of the second’s hand of a clock are all accelarated motions.",
+   "chunk_id": "en-c9-2.8-01",
+   "page": 21,
+   "evidence_score": 81.9
+  },
+  {
+   "id": "c9-2.8-i4",
+   "en": "If an object moving along a circular path of radius r takes time T to return to its starting position, its speed v is given by V = 2πr/T.",
+   "ta": "r ஆரமுள்ள வட்டப் பாதையில் நகரும் ஒரு பொருள் அதன் தொடக்க நிலைக்குத் திரும்ப T நேரம் எடுத்தால், அதன் வேகம் V = 2πr/T எனக் கொடுக்கப்படுகிறது.",
+   "probe_ta": "வட்டத்துல போற பொருளோட வேகத்தை எப்படி கண்டுபிடிக்கிறது?",
+   "terms": [
+    "circumference",
+    "speed"
+   ],
+   "evidence": "If an object, moving along a circular path of radius, r takes time, T to come back to its starting position, then the speed, v is given by, Speed = Circumference/Time taken V = 2pr/T",
+   "chunk_id": "en-c9-2.8-01",
+   "page": 21,
+   "evidence_score": 86.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Uniform motion",
+   "ta": "சீரான இயக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Velocity",
+   "ta": "திசைவேகம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.8-i1",
+   "ta": "கல்லை விட்ட உடனே அது எந்த திசையில போகும்?"
+  },
+  {
+   "idea_id": "c9-2.8-i2",
+   "ta": "வேகம் மாறலைனாலும் வட்டத்துல போறது ஏன் முடுக்கம்?"
+  },
+  {
+   "idea_id": "c9-2.8-i3",
+   "ta": "பூமி சூரியனை சுத்துறது சீரான வட்ட இயக்கமா?"
+  },
+  {
+   "idea_id": "c9-2.8-i4",
+   "ta": "வட்டத்துல போற பொருளோட வேகத்தை எப்படி கண்டுபிடிக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.8-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a3c22a76a06a22459299",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-2.7",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

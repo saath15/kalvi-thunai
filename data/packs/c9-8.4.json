@@ -1,0 +1,110 @@
+{
+ "id": "c9-8.4",
+ "section_id": "c9-8.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.4",
+ "title_en": "Distinguishing different Sounds",
+ "title_ta": "வெவ்வேறு ஒலிகளை வேறுபடுத்துதல்",
+ "page": 93,
+ "pages": [
+  93
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.4-i1",
+   "en": "Sounds can be distinguished by loudness, pitch, and timbre; loudness depends on the amplitude of the wave, where a hard strike produces a louder sound with higher energy.",
+   "ta": "ஒலிகளை உரப்பளவு, சுருதி மற்றும் தரம் ஆகியவற்றால் வேறுபடுத்தலாம்; உரப்பளவு அலையின் வீச்சைப் பொறுத்தது, கடினமாக அடித்தால் அதிக ஆற்றலுடன் உரத்த ஒலி உருவாகும்.",
+   "probe_ta": "ஒரே அதிர்வெண்ல சத்தம் எப்படி வேறா இருக்கு?",
+   "terms": [
+    "loudness",
+    "amplitude",
+    "intensity"
+   ],
+   "evidence": "Loudness or softness of sound depends on the amplitude of the wave.",
+   "chunk_id": "en-c9-8.4-01",
+   "page": 93,
+   "evidence_score": 68.7
+  },
+  {
+   "id": "c9-8.4-i2",
+   "en": "Pitch distinguishes whether a sound is shrill or base, where high pitch is shrill and low pitch is flat, and two sounds of the same amplitude but different frequencies will differ in pitch.",
+   "ta": "சுருதி ஒலி கூர்மையா அல்லது ஆழமா என்பதை வேறுபடுத்துகிறது, அதிக சுருதி கூர்மையாகவும் குறைந்த சுருதி ஆழமாகவும் இருக்கும், ஒரே வீச்சில் வெவ்வேறு அதிர்வெண்களைக் கொண்ட இரண்டு ஒலிகள் சுருதியில் வேறுபடும்.",
+   "probe_ta": "சுருதி அதிகமா இருந்தா சத்தம் எப்படி இருக்கும்?",
+   "terms": [
+    "pitch"
+   ],
+   "evidence": "High pitch sound is shrill and low pitch sound is flat.",
+   "chunk_id": "en-c9-8.4-02",
+   "page": 93,
+   "evidence_score": 76.4
+  },
+  {
+   "id": "c9-8.4-i3",
+   "en": "Timbre is the characteristic that distinguishes two sounds of the same loudness and pitch emitted by two different instruments, where a single frequency sound is a tone and a collection of tones is a note.",
+   "ta": "தரம் என்பது ஒரே உரப்பளவு மற்றும் சுருதியில் வெவ்வேறு கருவிகளால் உமிழப்படும் இரண்டு ஒலிகளை வேறுபடுத்தும் பண்பாகும், ஒற்றை அதிர்வெண் கொண்ட ஒலி தொனி எனவும் தொனிகளின் தொகுப்பு குறி எனவும் அழைக்கப்படுகிறது.",
+   "probe_ta": "ஒரே சத்தம் வேற வேற கருவியில வந்தா எப்படித் தெரியும்?",
+   "terms": [
+    "timbre",
+    "tone",
+    "note"
+   ],
+   "evidence": "A sound of single frequency is called a tone and a collection of tones is called a note.",
+   "chunk_id": "en-c9-8.4-02",
+   "page": 93,
+   "evidence_score": 81.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "intensity",
+   "ta": "தீவிரம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.4-i1",
+   "ta": "ஒரே அதிர்வெண்ல சத்தம் எப்படி வேறா இருக்கு?"
+  },
+  {
+   "idea_id": "c9-8.4-i2",
+   "ta": "சுருதி அதிகமா இருந்தா சத்தம் எப்படி இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-8.4-i3",
+   "ta": "ஒரே சத்தம் வேற வேற கருவியில வந்தா எப்படித் தெரியும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.4-01",
+   "en-c9-8.4-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:01+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "55eb4656b8c060887d2b",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.3",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

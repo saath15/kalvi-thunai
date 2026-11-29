@@ -1,0 +1,159 @@
+{
+ "id": "c9-7.5b",
+ "section_id": "c9-7.5b",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Heat",
+ "section_no": "7.5",
+ "title_en": "Change of state",
+ "title_ta": "பொருள் நிலையின் மாற்றம்",
+ "page": 86,
+ "pages": [
+  86
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-7.5b-i1",
+   "en": "The process of changing a substance from one physical state to another at a definite temperature is known as change of state.",
+   "ta": "ஒரு பொருளை ஒரு குறிப்பிட்ட வெப்பநிலையில் ஒரு நிலையிலிருந்து மற்றொரு நிலைக்கு மாற்றுவது பொருள் நிலையின் மாற்றம் எனப்படும்.",
+   "probe_ta": "வெப்பநிலையை மாற்றினால் பொருளின் நிலை மாறுமா?",
+   "terms": [
+    "change of state"
+   ],
+   "evidence": "The process of changing of a substance from one physical state to another at a definite temperature is known as change of state.",
+   "chunk_id": "en-c9-7.5b-01",
+   "page": 86,
+   "evidence_score": 97.6
+  },
+  {
+   "id": "c9-7.5b-i2",
+   "en": "Melting or fusion is the process in which a solid is converted to liquid by absorbing heat, and the temperature at which this occurs is called the melting point.",
+   "ta": "திடப்பொருளை வெப்பத்தை உறிஞ்சி திரவமாக மாற்றுவது உருகுதல் அல்லது Fusion ஆகும், இது நிகழும் வெப்பநிலை உருகுநிலை எனப்படும்.",
+   "probe_ta": "உருகுநிலைக்கு மேல் திடப்பொருளுக்கு என்ன நடக்கும்?",
+   "terms": [
+    "melting",
+    "fusion",
+    "melting point"
+   ],
+   "evidence": "The temperature at which a solid changes its state to liquid is called melting point.",
+   "chunk_id": "en-c9-7.5b-01",
+   "page": 86,
+   "evidence_score": 74.7
+  },
+  {
+   "id": "c9-7.5b-i3",
+   "en": "Boiling or vaporization is the process in which a liquid is converted to vapor by absorbing heat, and the temperature at which this occurs is called the boiling point.",
+   "ta": "திரவத்தை வெப்பத்தை உறிஞ்சி ஆவியாக மாற்றுவது கொதித்தல் அல்லது Vaporization ஆகும், இது நிகழும் வெப்பநிலை கொதிநிலை எனப்படும்.",
+   "probe_ta": "திரவம் கொதிநிலையில் வாயுவாக மாறுவதற்கு என்ன தேவை?",
+   "terms": [
+    "boiling",
+    "vaporization",
+    "boiling point"
+   ],
+   "evidence": "The process in which a liquid is converted to vapor by absorbing heat is called boiling or vaporization.",
+   "chunk_id": "en-c9-7.5b-01",
+   "page": 86,
+   "evidence_score": 76.9
+  },
+  {
+   "id": "c9-7.5b-i4",
+   "en": "Condensation is the process in which vapor is converted to liquid by releasing heat, and the temperature at which this occurs is called the condensation point.",
+   "ta": "வாயுவை வெப்பத்தை வெளியிட்டு திரவமாக மாற்றுவது ஒடுக்கம் எனப்படும், இது நிகழும் வெப்பநிலை ஒடுங்குநிலை எனப்படும்.",
+   "probe_ta": "வாயு குளிர்ந்தால் திரவமாக மாறுவது ஏன்?",
+   "terms": [
+    "condensation",
+    "condensation point"
+   ],
+   "evidence": "The process in which a vapor is converted to liquid by releasing heat is called condensation.",
+   "chunk_id": "en-c9-7.5b-02",
+   "page": 86,
+   "evidence_score": 79.6
+  },
+  {
+   "id": "c9-7.5b-i5",
+   "en": "Sublimation is the process in which a solid is converted to gaseous state without becoming liquid, as seen in dry ice and naphthalene balls.",
+   "ta": "சில திடப்பொருட்கள் திரவமாக மாறாமல் நேரடியாக வாயு நிலைக்கு மாறுவது பதங்கமாதல் எனப்படும், இதற்கு dry ice மற்றும் naphthalene balls உதாரணம்.",
+   "probe_ta": "பதங்கமாதலில் திரவ நிலை வருகிறதா?",
+   "terms": [
+    "sublimation"
+   ],
+   "evidence": "The process in which a solid is converted to gaseous state is called sublimation.",
+   "chunk_id": "en-c9-7.5b-02",
+   "page": 86,
+   "evidence_score": 81.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "change of state",
+   "ta": "பொருள் நிலையின் மாற்றம்",
+   "source": "llm"
+  },
+  {
+   "en": "melting point",
+   "ta": "உருகுநிலை",
+   "source": "llm"
+  },
+  {
+   "en": "boiling point",
+   "ta": "கொதிநிலை",
+   "source": "llm"
+  },
+  {
+   "en": "condensation point",
+   "ta": "ஒடுங்குநிலை",
+   "source": "llm"
+  },
+  {
+   "en": "sublimation",
+   "ta": "பதங்கமாதல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-7.5b-i1",
+   "ta": "வெப்பநிலையை மாற்றினால் பொருளின் நிலை மாறுமா?"
+  },
+  {
+   "idea_id": "c9-7.5b-i2",
+   "ta": "உருகுநிலைக்கு மேல் திடப்பொருளுக்கு என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c9-7.5b-i3",
+   "ta": "திரவம் கொதிநிலையில் வாயுவாக மாறுவதற்கு என்ன தேவை?"
+  },
+  {
+   "idea_id": "c9-7.5b-i4",
+   "ta": "வாயு குளிர்ந்தால் திரவமாக மாறுவது ஏன்?"
+  },
+  {
+   "idea_id": "c9-7.5b-i5",
+   "ta": "பதங்கமாதலில் திரவ நிலை வருகிறதா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-7.5b-01",
+   "en-c9-7.5b-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:57+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "aba303d8ab169e9501a0",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

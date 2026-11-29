@@ -1,0 +1,118 @@
+{
+ "id": "c9-17.0",
+ "section_id": "c9-17.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Animal Kingdom",
+ "section_no": "17.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 199,
+ "pages": [
+  199
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-17.0-i1",
+   "en": "Living organisms show vast diversity in their external appearance, internal structure, behavior, and mode of living, which forms the basis for studying them in an orderly manner.",
+   "ta": "உயிரினங்கள் அவற்றின் வெளிப்புற தோற்றம், உள் அமைப்பு, நடத்தை மற்றும் வாழும் முறை ஆகியவற்றில் வேறுபாடுகளைக் கொண்டுள்ளன, இது அவற்றை வரிசைப்படுத்தப்பட்ட முறையில் படிக்க அடிப்படையாக அமைகிறது.",
+   "probe_ta": "இந்த உயிரினங்களின் வேறுபாடுகளை நாம் எப்படி எளிதாகப் படிக்கலாம்?",
+   "terms": [
+    "diversity",
+    "classification"
+   ],
+   "evidence": "Every organism exhibits variation in their external appearance, internal structure and behavior, mode of living etc.",
+   "chunk_id": "en-c9-17.0-01",
+   "page": 199,
+   "evidence_score": 80.2
+  },
+  {
+   "id": "c9-17.0-i2",
+   "en": "The method of arranging organisms into groups based on their similarities and differences is called classification, and taxonomy is the science that makes studying wide varieties of organisms easier.",
+   "ta": "உயிரினங்களை அவற்றின் ஒற்றுமைகள் மற்றும் வேறுபாடுகளின் அடிப்படையில் குழுவாக்கும் முறை classification எனப்படும், மேலும் taxonomy என்பது பரந்த உயிரினங்களை எளிதாகப் படிக்க உதவும் அறிவியல் ஆகும்.",
+   "probe_ta": "taxonomy என்றால் என்ன, அது எப்படி உதவுகிறது?",
+   "terms": [
+    "classification",
+    "taxonomy"
+   ],
+   "evidence": "The method of arranging organism into groups on the basis of similarities and differences is called classification.",
+   "chunk_id": "en-c9-17.0-01",
+   "page": 199,
+   "evidence_score": 92.6
+  },
+  {
+   "id": "c9-17.0-i3",
+   "en": "Carolus Linnaeus, a Swedish botanist, made the first systematic approach to classification and introduced a standard naming system using Latin terms for genus, species, and larger groupings.",
+   "ta": "ஸ்வீடன் நாட்டைச் சேர்ந்த தாவரவியலாளர் Carolus Linnaeus, உயிரினங்களை வரிசைப்படுத்தும் முதல் முறையான அணுகுமுறையை உருவாக்கினார், மேலும் genus, species போன்ற குழுக்களுக்கு லத்தீன் சொற்களைப் பயன்படுத்தி பெயரிடும் முறையை அறிமுகப்படுத்தினார்.",
+   "probe_ta": "Linnaeus உயிரினங்களுக்குப் பெயரிட எந்த மொழியைப் பயன்படுத்தினார்?",
+   "terms": [
+    "binomial nomenclature",
+    "genus",
+    "species"
+   ],
+   "evidence": "He generated the standard system for naming organisms in terms of genus, species and more extensive groupings using Latin terms.",
+   "chunk_id": "en-c9-17.0-01",
+   "page": 199,
+   "evidence_score": 63.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "classification",
+   "ta": "வழ்கப்பாடு",
+   "source": "glossary"
+  },
+  {
+   "en": "taxonomy",
+   "ta": "வழ்கப்பாடு",
+   "source": "glossary"
+  },
+  {
+   "en": "species",
+   "ta": "சிற்றினம்",
+   "source": "glossary"
+  },
+  {
+   "en": "genus",
+   "ta": "க்பரினம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-17.0-i1",
+   "ta": "இந்த உயிரினங்களின் வேறுபாடுகளை நாம் எப்படி எளிதாகப் படிக்கலாம்?"
+  },
+  {
+   "idea_id": "c9-17.0-i2",
+   "ta": "taxonomy என்றால் என்ன, அது எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-17.0-i3",
+   "ta": "Linnaeus உயிரினங்களுக்குப் பெயரிட எந்த மொழியைப் பயன்படுத்தினார்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-17.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d1c1f8b276f0d3751506",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

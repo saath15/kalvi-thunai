@@ -1,0 +1,108 @@
+{
+ "id": "c8-22.7",
+ "section_id": "c8-22.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.7",
+ "title_en": "PBR (People’s Bio-diversity Register)",
+ "title_ta": "மக்கள் பல்லுயிர் பதிவேடு",
+ "page": 271,
+ "pages": [
+  271
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.7-i1",
+   "en": "The People’s Bio-diversity Register is a document containing comprehensive information on locally available bio-resources including landscape and demography.",
+   "ta": "மக்கள் பல்லுயிர் பதிவேடு என்பது ஒரு பகுதியில் கிடைக்கும் தாவரங்கள், விலங்குகள், நுண்ணுயிரிகள் பற்றிய முழுமையான தகவல்களை கொண்ட ஆவணம்.",
+   "probe_ta": "இந்த பதிவேட்டை யார் தயார் பண்றாங்க?",
+   "terms": [
+    "Bio-resources",
+    "Local body"
+   ],
+   "evidence": "People’s Bio-diversity Register is a document which contains comprehensive information on locally available bio-resources including landscape and demography of a particular area or village.",
+   "chunk_id": "en-c8-22.7-01",
+   "page": 271,
+   "evidence_score": 95.2
+  },
+  {
+   "id": "c8-22.7-i2",
+   "en": "A Bio-diversity Management Committee is set up in each local body to prepare the register with guidance from the National Biodiversity Authority.",
+   "ta": "ஒவ்வொரு உள்ளாட்சி அமைப்பிலும் உயிரியல் பன்முகத்தன்மை மேலாண்மைக் குழு அமைக்கப்பட்டு, தேசிய பல்லுயிர் ஆணையத்தின் வழிகாட்டுதலுடன் பதிவேடு தயாரிக்கப்படுகிறது.",
+   "probe_ta": "இந்த பதிவேட்டுல பாரம்பரிய அறிவு பத்தி எழுதுவாங்களா?",
+   "terms": [
+    "Bio-diversity Management Committee",
+    "National Biodiversity Authority",
+    "Local body"
+   ],
+   "evidence": "A Bio-diversity Management Committee is set up in each local body according to the provisions of Biological Diversity Act, 2002.",
+   "chunk_id": "en-c8-22.7-01",
+   "page": 271,
+   "evidence_score": 72.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Bio-resources",
+   "ta": "உயிரியல் வளங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Bio-diversity Management Committee",
+   "ta": "பல்லுயிர் மேலாண்மைக் குழு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.7-i1",
+   "ta": "இந்த பதிவேட்டை யார் தயார் பண்றாங்க?"
+  },
+  {
+   "idea_id": "c8-22.7-i2",
+   "ta": "இந்த பதிவேட்டுல பாரம்பரிய அறிவு பத்தி எழுதுவாங்களா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-22-q22",
+   "text": "What is PBR?",
+   "part": "Answer briefly.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 5,
+   "q_no": 7,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-22.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e7e18e67b5b25674bf11",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-22.6",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

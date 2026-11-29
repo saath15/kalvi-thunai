@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+# Build-time only (ingest, packs): not needed in the image.
+PyMuPDF>=1.24
+sarvamai>=0.1.20

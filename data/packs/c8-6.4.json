@@ -1,0 +1,261 @@
+{
+ "id": "c8-6.4",
+ "section_id": "c8-6.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.4",
+ "title_en": "Properties of Sound",
+ "title_ta": "ஒலியின் பண்புகள்",
+ "page": 64,
+ "pages": [
+  64
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.4-i1",
+   "en": "Loudness is the characteristic that enables us to distinguish a weak sound from a loud sound, depending on the amplitude.",
+   "ta": "உரப்பன்மை என்பது மெல்லிய ஒலியையும் உரத்த ஒலியையும் வேறுபடுத்திக் காட்டும் பண்பாகும், இது வீச்சைப் பொறுத்தது.",
+   "probe_ta": "டிரம்மை மென்மையாக அடித்தால் ஒலி ஏன் குறைவாக இருக்கிறது?",
+   "terms": [
+    "loudness",
+    "amplitude"
+   ],
+   "evidence": "It is defined as the characteristic of a sound that enables us to distinguish a weak or feeble sound from a loud sound.",
+   "chunk_id": "en-c8-6.4-01",
+   "page": 64,
+   "evidence_score": 81.5
+  },
+  {
+   "id": "c8-6.4-i2",
+   "en": "Pitch is the characteristic that enables us to distinguish between a flat sound and a shrill sound, depending on frequency.",
+   "ta": "சுருதி என்பது தட்டையான ஒலியையும் கூர்மையான ஒலியையும் வேறுபடுத்திக் காட்டும் பண்பாகும், இது அதிர்வெண்ணைப் பொறுத்தது.",
+   "probe_ta": "பெண் குரல் ஆண் குரலை விட ஏன் கூர்மையாக இருக்கிறது?",
+   "terms": [
+    "pitch",
+    "frequency"
+   ],
+   "evidence": "The pitch is the characteristic of sound that enables us to distinguish between a flat sound and a shrill sound.",
+   "chunk_id": "en-c8-6.4-03",
+   "page": 64,
+   "evidence_score": 93.3
+  },
+  {
+   "id": "c8-6.4-i3",
+   "en": "Quality or timbre enables us to distinguish between two sounds with the same pitch and amplitude, and sounds are classified as audible, infrasonic, and ultrasonic based on frequency.",
+   "ta": "தரம் அல்லது timbre என்பது ஒரே சுருதி மற்றும் உரப்பன்மை கொண்ட இரண்டு ஒலிகளை வேறுபடுத்திக் காட்டும் பண்பாகும், அதிர்வெண்ணின் அடிப்படையில் ஒலிகள் கேட்கும் ஒலி, குற்றொலி மற்றும் மீயொலி என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "20 Hz க்கும் குறைவான அதிர்வெண் கொண்ட ஒலி மனிதர்களால் கேட்குமா?",
+   "terms": [
+    "audible sound",
+    "infrasonic",
+    "ultrasonic"
+   ],
+   "evidence": "The quality or timbre is the characteristic of sound that enables us to distinguish between two sounds that have the same pitch and amplitude.",
+   "chunk_id": "en-c8-6.4-03",
+   "page": 64,
+   "evidence_score": 79.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Amplitude",
+   "ta": "வீச்சு",
+   "source": "glossary"
+  },
+  {
+   "en": "Frequency",
+   "ta": "அதிர்வெண்",
+   "source": "llm"
+  },
+  {
+   "en": "Infrasonic",
+   "ta": "குற்றொலி",
+   "source": "glossary"
+  },
+  {
+   "en": "Ultrasonic",
+   "ta": "மீயொலி",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.4-i1",
+   "ta": "டிரம்மை மென்மையாக அடித்தால் ஒலி ஏன் குறைவாக இருக்கிறது?"
+  },
+  {
+   "idea_id": "c8-6.4-i2",
+   "ta": "பெண் குரல் ஆண் குரலை விட ஏன் கூர்மையாக இருக்கிறது?"
+  },
+  {
+   "idea_id": "c8-6.4-i3",
+   "ta": "20 Hz க்கும் குறைவான அதிர்வெண் கொண்ட ஒலி மனிதர்களால் கேட்குமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-6-q02",
+   "text": "Which of the following are the characteristics of vibrations? i. Frequency ii. Time period iii. Pitch iv. Loudness",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "i and ii",
+    "ii and iii",
+    "iii and iv",
+    "i and iv"
+   ]
+  },
+  {
+   "id": "c8-6-q03",
+   "text": "The amplitude of the sound wave decides its",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "speed",
+    "pitch",
+    "loudness",
+    "frequency"
+   ]
+  },
+  {
+   "id": "c8-6-q07",
+   "text": "The range of audible frequency for the human ear is",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "2 Hz to 2000 Hz",
+    "20 Hz to 2000 Hz",
+    "20 Hz to 20000 Hz",
+    "200 Hz to 20000 Hz"
+   ]
+  },
+  {
+   "id": "c8-6-q08",
+   "text": "If the amplitude and frequency of a sound wave are increased, which of the following is true?",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 8,
+   "options": [
+    "Loudness increases and pitch is higher.",
+    "\u0007Loudness increases and pitch is unchanged.",
+    "\u0007Loudness increases and pitch is lower.",
+    "\u0007Loudness decreases and pitch is lower."
+   ]
+  },
+  {
+   "id": "c8-6-q13",
+   "text": "High frequency sounds that cannot be heard by you are called_________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-6-q14",
+   "text": "Pitch of a sound depends on the ________ vibration.",
+   "part": "Fill in the blanks.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-6-q15",
+   "text": "If the thickness of a vibrating string is increased, its pitch ___________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-6-q20",
+   "text": "To increase loudness of sound by four times, how much should the amplitude of vibration be changed?",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-6-q21",
+   "text": "What is an ultrasonic sound?",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-6-q25",
+   "text": "Define the following terms.",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 8,
+   "options": [
+    "Amplitude",
+    "Loudness"
+   ]
+  },
+  {
+   "id": "c8-6-q28",
+   "text": "What are the properties of sound?",
+   "part": "Answer in detail.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-6.4-01",
+   "en-c8-6.4-02",
+   "en-c8-6.4-03",
+   "en-c8-6.4-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "83c2268599563d21eeba",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-6.3",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

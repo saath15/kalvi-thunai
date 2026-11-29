@@ -1,0 +1,189 @@
+{
+ "id": "c8-13.1",
+ "section_id": "c8-13.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Water",
+ "section_no": "13.1",
+ "title_en": "Composition",
+ "title_ta": "நீரின் இயைபு",
+ "page": 139,
+ "pages": [
+  139,
+  140
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-13.1-i1",
+   "en": "Three fourths of the planet is filled with water, which exists in solid, liquid, and gas states, mainly in oceans, ice caps, and groundwater.",
+   "ta": "பூமியின் முக்கால்வாசி தண்ணீர் நிறைஞ்சிருக்கு, இது திட, திரவ, வாயு நிலைகளில் இருக்கு.",
+   "probe_ta": "தண்ணீர் எப்படி திடமா, திரவமா, வாயுவா மாறுது?",
+   "terms": [
+    "dihydrogen monoxide",
+    "ground water"
+   ],
+   "evidence": "Three fourths of our planet earth is filled with water.",
+   "chunk_id": "en-c8-13.1-01",
+   "page": 139,
+   "evidence_score": 87.4
+  },
+  {
+   "id": "c8-13.1-i2",
+   "en": "Water is a chemically stable compound with the chemical name dihydrogen monoxide (H2O) that can be broken into hydrogen and oxygen by passing an electrical current through it.",
+   "ta": "தண்ணீர் ஒரு நிலையான வேதிப்பொருள், இதோட பெயர் dihydrogen monoxide, கரண்ட் பாத்தா ஹைட்ரஜன் ஆக்சிஜனா பிரிஞ்சிரும்.",
+   "probe_ta": "கரண்ட் பாத்தா தண்ணில இருந்து என்னென்ன வாயுக்கள் வரும்?",
+   "terms": [
+    "electrolysis of water",
+    "hydrogen",
+    "oxygen"
+   ],
+   "evidence": "Water is a chemically stable compound.",
+   "chunk_id": "en-c8-13.1-01",
+   "page": 139,
+   "evidence_score": 98.7
+  },
+  {
+   "id": "c8-13.1-i3",
+   "en": "The process of breaking down water molecules by passing an electric current is called electrolysis, which can be demonstrated using carbon electrodes in a glass beaker filled with water.",
+   "ta": "கரண்ட் மூலமா தண்ணி மூலக்கூறுகளை உடைக்கிற முறைக்கு electrolysis-னு பேரு.",
+   "probe_ta": "எக்ஸ்பெரிமெண்ட்ல கார்பன் எலக்ட்ரோடு எப்படி பயன்படுது?",
+   "terms": [
+    "electrolysis",
+    "carbon electrodes"
+   ],
+   "evidence": "The process of breaking down of water molecules by the passage of electric current is known as electrolysis of water.",
+   "chunk_id": "en-c8-13.1-01",
+   "page": 139,
+   "evidence_score": 83.5
+  },
+  {
+   "id": "c8-13.1-i4",
+   "en": "Henry Cavendish first prepared water in 1781 by discovering hydrogen gas when active metals reacted with sulphuric acid, and water is also produced by reducing metal oxide by hydrogen or by burning hydrocarbons.",
+   "ta": "ஹென்றி காவண்டிஷ் 1781-ல தண்ணியை முதல்ல தயாரிச்சாரு, உலோகங்கள் அமிலத்தோட சேரும்போது ஹைட்ரஜன் வந்து தண்ணியா மாறுது.",
+   "probe_ta": "ஹென்றி காவண்டிஷ் எப்படி ஹைட்ரஜன் வாயுவை கண்டுபிடிச்சாரு?",
+   "terms": [
+    "metal oxide",
+    "hydrocarbons"
+   ],
+   "evidence": "He discovered hydrogen gas when active metals reacted with sulphuric acid.",
+   "chunk_id": "en-c8-13.1-04",
+   "page": 140,
+   "evidence_score": 93.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "electrolysis",
+   "ta": "மினனாறபகுத்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "hydrogen",
+   "ta": "ஹைட்ரஜன்",
+   "source": "llm"
+  },
+  {
+   "en": "oxygen",
+   "ta": "ஆக்சிஜன்",
+   "source": "llm"
+  },
+  {
+   "en": "dihydrogen monoxide",
+   "ta": "டைஹைட்ரஜன் மோனாக்சைடு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-13.1-i1",
+   "ta": "தண்ணீர் எப்படி திடமா, திரவமா, வாயுவா மாறுது?"
+  },
+  {
+   "idea_id": "c8-13.1-i2",
+   "ta": "கரண்ட் பாத்தா தண்ணில இருந்து என்னென்ன வாயுக்கள் வரும்?"
+  },
+  {
+   "idea_id": "c8-13.1-i3",
+   "ta": "எக்ஸ்பெரிமெண்ட்ல கார்பன் எலக்ட்ரோடு எப்படி பயன்படுது?"
+  },
+  {
+   "idea_id": "c8-13.1-i4",
+   "ta": "ஹென்றி காவண்டிஷ் எப்படி ஹைட்ரஜன் வாயுவை கண்டுபிடிச்சாரு?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-13.0",
+   "reason": "This section introduces the basic importance of water before discussing its composition.",
+   "evidence": "It is a test for water.",
+   "chunk_id": "en-c8-13.1-03",
+   "evidence_score": 71.1,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 13
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-13-q03",
+   "text": "The gas collected at the cathode on electrolysis of water is",
+   "part": "Choose the correct answer.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "oxygen",
+    "hydrogen",
+    "nitrogen",
+    "carbon dioxide"
+   ]
+  },
+  {
+   "id": "c8-13-q27",
+   "text": "Name the gas evolved at cathode and anode when water is electrolysed. State their ratio by volume.",
+   "part": "\u0007Answer in brief.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-13-q34",
+   "text": "What is Electrolysis? Explain the electrolysis of water.",
+   "part": "Answer in detail.",
+   "printed_page": 154,
+   "unit_no": 13,
+   "part_no": 8,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-13.1-01",
+   "en-c8-13.1-02",
+   "en-c8-13.1-03",
+   "en-c8-13.1-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "8980b600f51cdba42832",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

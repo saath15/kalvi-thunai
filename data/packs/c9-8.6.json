@@ -1,0 +1,138 @@
+{
+ "id": "c9-8.6",
+ "section_id": "c9-8.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.6",
+ "title_en": "Reflection of Sound",
+ "title_ta": "ஒலியின் எதிரொலிப்பு",
+ "page": 96,
+ "pages": [
+  96
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.6-i1",
+   "en": "Sound bounces off a solid or liquid surface like a rubber ball bouncing off a wall, and a large obstacle is needed for sound wave reflection.",
+   "ta": "ஒலி ஒரு சுவர்லிருந்து ரப்பர் பந்து குதிப்பது போல திடமான அல்லது திரவ ஊடகத்தின் மேற்பரப்பில் குதிக்கிறது, மேலும் ஒலி அலைகளின் எதிரொலிப்புக்கு பெரிய தடை தேவை.",
+   "probe_ta": "ஒலி ஒரு சுவரில் மோதும்போது எப்படி குதிக்கிறது?",
+   "terms": [
+    "reflection of sound",
+    "surface"
+   ],
+   "evidence": "Sound bounces off a surface of solid or a liquid medium like a rubber ball that bounces off from a wall.",
+   "chunk_id": "en-c9-8.6-01",
+   "page": 96,
+   "evidence_score": 78.5
+  },
+  {
+   "id": "c9-8.6-i2",
+   "en": "The laws of reflection state that the angle of incidence equals the angle of reflection, and the incident sound, reflected sound, and normal lie in the same plane.",
+   "ta": "எதிரொலிப்பு விதிகள் என்னவென்றால், ஒலி விழும் கோணம் எதிரொலிக்கும் கோணத்திற்கு சமம், மேலும் விழும் ஒலி, எதிரொலிக்கும் ஒலி மற்றும் நார்மல் ஆகியவை ஒரே தளத்தில் இருக்கும்.",
+   "probe_ta": "ஒலி விழும் கோணமும் எதிரொலிக்கும் கோணமும் சமமாக இருக்குமா?",
+   "terms": [
+    "normal"
+   ],
+   "evidence": "The laws of reflection are: The angle in which the sound is incident is equal to the angle in which it is reflected.",
+   "chunk_id": "en-c9-8.6-01",
+   "page": 96,
+   "evidence_score": 70.0
+  },
+  {
+   "id": "c9-8.6-i3",
+   "en": "Megaphones, loudspeakers, horns, and musical instruments like nathaswaram, shehnai, and trumpets are designed to send sound in a particular direction using a tube and conical opening to reflect sound successively.",
+   "ta": "மெகாஃபோன், லவுட் ஸ்பீக்கர், ஹார்ன் மற்றும் நாதஸ்வரம், ஷெனாய், ட்ரம்பெட் போன்ற இசைக்கருவிகள் ஒலியை எல்லா திசைகளிலும் பரவாமல் ஒரு குறிப்பிட்ட திசையில் அனுப்பும் வகையில் வடிவமைக்கப்பட்டுள்ளன, இதில் குழாய் மற்றும் கூம்பு திறப்பு ஒலி தொடர்ச்சியாக எதிரொலிக்கச் செய்கிறது.",
+   "probe_ta": "மெகாஃபோன் எப்படி ஒலியை நேராக அனுப்புகிறது?",
+   "terms": [
+    "reflection of sound"
+   ],
+   "evidence": "are in the same plane. of sound Megaphones, loud speakers, horns, musical instruments such as nathaswaram, shehnai and trumpets are all designed to send sound in a particular direction without",
+   "chunk_id": "en-c9-8.6-01",
+   "page": 96,
+   "evidence_score": 82.8
+  },
+  {
+   "id": "c9-8.6-i4",
+   "en": "A stethoscope is a medical instrument where body sounds reach the doctor's ears through multiple reflections in the connecting tube.",
+   "ta": "ஸ்டெதாஸ்கோப் என்பது ஒரு மருத்துவ கருவி, இதில் உடலின் ஒலிகள் இணைப்பு குழாயில் பல எதிரொலிப்புகள் மூலம் மருத்துவரின் காதுகளை அடைகின்றன.",
+   "probe_ta": "ஸ்டெதாஸ்கோப் மூலம் உடலின் ஒலி எப்படி டாக்டருக்கு கேட்கிறது?",
+   "terms": [
+    "reflection of sound"
+   ],
+   "evidence": "In stethoscopes, these sounds reach doctor’s ears by multiple reflections that happen in the connecting tube.",
+   "chunk_id": "en-c9-8.6-01",
+   "page": 96,
+   "evidence_score": 77.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "reflection of sound",
+   "ta": "ஒலி எதிகராளித்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "surface",
+   "ta": "கமற்பரபு",
+   "source": "glossary"
+  },
+  {
+   "en": "Frequency",
+   "ta": "அதிரகவண்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.6-i1",
+   "ta": "ஒலி ஒரு சுவரில் மோதும்போது எப்படி குதிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-8.6-i2",
+   "ta": "ஒலி விழும் கோணமும் எதிரொலிக்கும் கோணமும் சமமாக இருக்குமா?"
+  },
+  {
+   "idea_id": "c9-8.6-i3",
+   "ta": "மெகாஃபோன் எப்படி ஒலியை நேராக அனுப்புகிறது?"
+  },
+  {
+   "idea_id": "c9-8.6-i4",
+   "ta": "ஸ்டெதாஸ்கோப் மூலம் உடலின் ஒலி எப்படி டாக்டருக்கு கேட்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:07+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "375c9ab4005b4f9033dc",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.0",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-6.1",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

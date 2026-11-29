@@ -1,0 +1,120 @@
+{
+ "id": "c8-5.1",
+ "section_id": "c8-5.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.1",
+ "title_en": "Atom",
+ "title_ta": "அணு",
+ "page": 46,
+ "pages": [
+  46
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-5.1-i1",
+   "en": "An atom contains protons, electrons, and neutrons, with protons and neutrons located inside the central nucleus.",
+   "ta": "அணுவில் புரோட்டான், எலக்ட்ரான், நியூட்ரான் உள்ளன, புரோட்டான் மற்றும் நியூட்ரான் அணுவின் மையத்தில் உள்ள உட்கருவில் உள்ளன.",
+   "probe_ta": "அணுவின் மையத்தில் என்ன துகள்கள் உள்ளன?",
+   "terms": [
+    "nucleus",
+    "sub-atomic particles"
+   ],
+   "evidence": "An atom consists of proton, electron and neutron which are called sub-atomic particles.",
+   "chunk_id": "en-c8-5.1-01",
+   "page": 46,
+   "evidence_score": 69.4
+  },
+  {
+   "id": "c8-5.1-i2",
+   "en": "Electrons revolve around the nucleus in orbits, and the number of protons equals the number of electrons in an atom.",
+   "ta": "எலக்ட்ரான்கள் உட்கருவைச் சுற்றி ஆர்பிட்களில் சுற்றுகின்றன, ஒரு அணுவில் புரோட்டான்களின் எண்ணிக்கையும் எலக்ட்ரான்களின் எண்ணிக்கையும் சமமாக இருக்கும்.",
+   "probe_ta": "அணுவில் புரோட்டானும் எலக்ட்ரானும் சமமாக இருப்பதற்கான காரணம் என்ன?",
+   "terms": [
+    "orbits",
+    "electrons"
+   ],
+   "evidence": "Electrons revolve around the nucleus in different paths called orbits.",
+   "chunk_id": "en-c8-5.1-01",
+   "page": 46,
+   "evidence_score": 79.3
+  },
+  {
+   "id": "c8-5.1-i3",
+   "en": "Inner orbit electrons are strongly attracted and cannot be easily removed, whereas outermost orbit electrons are loosely bound and can be easily removed.",
+   "ta": "உள் ஆர்பிட் எலக்ட்ரான்கள் வலுவாக ஈர்க்கப்பட்டு எளிதில் நீக்க முடியாது, வெளி ஆர்பிட் எலக்ட்ரான்கள் தளர்வாகப் பிணைக்கப்பட்டு எளிதில் நீக்கப்படும்.",
+   "probe_ta": "அணுவிலிருந்து எலக்ட்ரானை எளிதாக நீக்க முடியுமா?",
+   "terms": [
+    "attraction",
+    "outermost orbits"
+   ],
+   "evidence": "But, the electrons in the outermost orbits are loosely bound and they can be easily removed from the atom. – Electron orbits – – + + Neutron Electron – + + + Proton + + – Nucleus – –",
+   "chunk_id": "en-c8-5.1-01",
+   "page": 46,
+   "evidence_score": 64.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "nucleus",
+   "ta": "உட்கரு",
+   "source": "glossary"
+  },
+  {
+   "en": "sub-atomic particles",
+   "ta": "உட்கருத் துகள்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-5.1-i1",
+   "ta": "அணுவின் மையத்தில் என்ன துகள்கள் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-5.1-i2",
+   "ta": "அணுவில் புரோட்டானும் எலக்ட்ரானும் சமமாக இருப்பதற்கான காரணம் என்ன?"
+  },
+  {
+   "idea_id": "c8-5.1-i3",
+   "ta": "அணுவிலிருந்து எலக்ட்ரானை எளிதாக நீக்க முடியுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-5.0",
+   "reason": "Uses the concept of atoms introduced in the introduction to explain subatomic particles.",
+   "evidence": "An atom consists of proton, electron and neutron which are called sub-atomic particles.",
+   "chunk_id": "en-c8-5.1-01",
+   "evidence_score": 67.9,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-5.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f476a37795c3ca69e38f",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

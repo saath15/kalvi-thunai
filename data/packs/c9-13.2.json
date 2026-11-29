@@ -1,0 +1,102 @@
+{
+ "id": "c9-13.2",
+ "section_id": "c9-13.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Chemical Bonding",
+ "section_no": "13.2",
+ "title_en": "Lewis dot structure",
+ "title_ta": "லூயிஸ் புள்ளி அமைப்பு",
+ "page": 150,
+ "pages": [
+  150
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-13.2-i1",
+   "en": "The Lewis dot structure depicts valence electrons using dots around the element symbol, where a single dot represents an unpaired electron and a pair of dots represents paired electrons.",
+   "ta": "லூயிஸ் புள்ளி அமைப்பு தனிமத்தின் குறியீட்டைச் சுற்றி புள்ளிகளைப் பயன்படுத்தி வெளி ஓட்டு எலக்ட்ரான்களைக் காட்டுகிறது, ஒற்றைப் புள்ளி இணைக்கப்படாத எலக்ட்ரானையும், இரட்டைப் புள்ளிகள் இணைக்கப்பட்ட எலக்ட்ரான்களையும் குறிக்கின்றன.",
+   "probe_ta": "புள்ளிகளை விட வேறு குறியீடுகளைப் பயன்படுத்தலாமா?",
+   "terms": [
+    "Lewis dot structure",
+    "valence electrons"
+   ],
+   "evidence": "Table 13.3 Lewis dot structure",
+   "chunk_id": "en-c9-13.2-01",
+   "page": 150,
+   "evidence_score": 83.0
+  },
+  {
+   "id": "c9-13.2-i2",
+   "en": "Dots are placed one to each side of the letter symbol until all four sides are occupied, then two to a side until all valence electrons are accounted for.",
+   "ta": "நான்கு பக்கங்களும் நிரம்பும் வரை ஒவ்வொரு பக்கத்திலும் ஒரு புள்ளி வைக்கப்பட்டு, பின்னர் எல்லா வெளி ஓட்டு எலக்ட்ரான்களும் கணக்கிடப்படும் வரை பக்கத்திற்கு இரண்டு புள்ளிகள் வீதம் எழுதப்படுகின்றன.",
+   "probe_ta": "நான்கு பக்கங்களுக்கும் மேல் புள்ளிகள் வைக்க வேண்டுமா?",
+   "terms": [
+    "valence electrons"
+   ],
+   "evidence": "Note that dots are placed one to each side of the letter symbol until all four sides are occupied.",
+   "chunk_id": "en-c9-13.2-03",
+   "page": 150,
+   "evidence_score": 94.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Lewis dot structure",
+   "ta": "லூயிஸ் புள்ளி அமைப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "valence electrons",
+   "ta": "வெளி ஓட்டு எலக்ட்ரான்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-13.2-i1",
+   "ta": "புள்ளிகளை விட வேறு குறியீடுகளைப் பயன்படுத்தலாமா?"
+  },
+  {
+   "idea_id": "c9-13.2-i2",
+   "ta": "நான்கு பக்கங்களுக்கும் மேல் புள்ளிகள் வைக்க வேண்டுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-13.1",
+   "reason": "Builds on the concept of valence electrons to depict them visually",
+   "evidence": "Therefore, it is helpful to have a method to depict the valence electrons in the atoms.",
+   "chunk_id": "en-c9-13.2-01",
+   "evidence_score": 60.2,
+   "title_en": "Kossel – Lewis approach to chemical bonds",
+   "class": 9,
+   "term": null,
+   "chapter": 13
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-13.2-01",
+   "en-c9-13.2-02",
+   "en-c9-13.2-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:17+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "437665fd82b3de1f847c",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

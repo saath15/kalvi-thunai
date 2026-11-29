@@ -1,0 +1,271 @@
+{
+ "id": "c8-11.3",
+ "section_id": "c8-11.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Air",
+ "section_no": "11.3",
+ "title_en": "Carbon dioxide",
+ "title_ta": "காரபன் டைஆக் சைடு",
+ "page": 118,
+ "pages": [
+  118,
+  119
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-11.3-i1",
+   "en": "Carbon dioxide is a chemical compound with one carbon and two oxygen atoms bonded together, represented by the formula CO2, and is a gas at room temperature.",
+   "ta": "காரபன் டைஆக் சைடு என்பது ஒரு carbon மற்றும் இரண்டு oxygen atoms இணைந்து உருவாகும் சேர்மம்; இதன் சூத்திரம் CO2, மற்றும் இது அறை வெப்பநிலையில் வாயுவாக உள்ளது.",
+   "probe_ta": "CO2-ல எத்தனை oxygen atoms இருக்கு?",
+   "terms": [
+    "carbon dioxide",
+    "formula",
+    "chemical compound"
+   ],
+   "evidence": "It is a gas at room temperature.",
+   "chunk_id": "en-c8-11.3-01",
+   "page": 118,
+   "evidence_score": 96.8
+  },
+  {
+   "id": "c8-11.3-i2",
+   "en": "Carbon dioxide is heavier than air, does not support combustion, is fairly soluble in water, and turns blue litmus slightly red, making it acidic in nature.",
+   "ta": "காரபன் டைஆக் சைடு காத்தை விட கனமானது, எரிதலை ஆதரிக்காது, தண்ணீரில் சிறிதளவு கரையக்கூடியது, மற்றும் நீல litmus-ஐ சற்று சிவப்பு நிறமாக்குவதால் இது acidic தன்மை கொண்டது.",
+   "probe_ta": "நீல litmus-ஐ சிவப்பு நிறமாக்குறதுனால இது acid-ஆ?",
+   "terms": [
+    "acidic",
+    "combustion",
+    "litmus"
+   ],
+   "evidence": "CO2. �Carbon dioxide is a colourless and  odourless gas. �It is heavier than air.  �It does not support combustion.  �It is fairly soluble in water and turns",
+   "chunk_id": "en-c8-11.3-01",
+   "page": 118,
+   "evidence_score": 67.2
+  },
+  {
+   "id": "c8-11.3-i3",
+   "en": "Solid carbon dioxide is called dry ice, which undergoes sublimation, meaning it converts directly from solid to vapour without reaching the liquid state.",
+   "ta": "திடமான காரபன் டைஆக் சைடை dry ice என்று சொல்வார்கள்; இது பதங்கமாதல் (sublimation) அடைகிறது, அதாவது திரவ நிலையை அடையாமல் திடத்திலிருந்து வாயுவாக மாறுகிறது.",
+   "probe_ta": "dry ice ஏன் திரவமா மாறாம நேரடியாக வாயுவா மாறுது?",
+   "terms": [
+    "sublimation",
+    "dry ice"
+   ],
+   "evidence": "This solid form of CO2 is called dry ice which undergoes sublimation.",
+   "chunk_id": "en-c8-11.3-02",
+   "page": 119,
+   "evidence_score": 82.4
+  },
+  {
+   "id": "c8-11.3-i4",
+   "en": "Carbon dioxide reacts with lighter metals like sodium and potassium to form carbonates, while magnesium gives its oxide and carbon, and it neutralizes bases like sodium hydroxide to form salts and water.",
+   "ta": "காரபன் டைஆக் சைடு sodium, potassium போன்ற லேசான உலோகங்களுடன் சேர்ந்து carbonates-ஐ உருவாக்குகிறது; magnesium ஆக்சிஜனையும் கார்பனையும் கொடுக்கிறது, மேலும் இது NaOH போன்ற bases-ஐ neutralize செய்து உப்புகள் மற்றும் தண்ணீரை உருவாக்குகிறது.",
+   "probe_ta": "காரபன் டைஆக் சைடு base-ஐ neutralize பண்ணும்போது என்ன உருவாகும்?",
+   "terms": [
+    "carbonates",
+    "neutralizes",
+    "bases"
+   ],
+   "evidence": "Lighter metals like sodium, potassium and calcium, combine with CO2 to form corresponding carbonates whereas magnesium gives its oxide and carbon.",
+   "chunk_id": "en-c8-11.3-02",
+   "page": 119,
+   "evidence_score": 69.6
+  },
+  {
+   "id": "c8-11.3-i5",
+   "en": "Passing a limited amount of carbon dioxide through lime water turns it milky due to insoluble calcium carbonate, and passing an excess amount turns it milky first then clears due to soluble calcium hydrogen carbonate.",
+   "ta": "சுணணாம்பு நீர் வழியாக குறைந்த அளவு CO2-ஐ செலுத்தும்போது கரையாத கால்சியம் கார்பனேட் உருவாவதால் பால் போல மாறுகிறது; அதிக அளவு செலுத்தும்போது முதலில் பால் போல மாறி பின்னர் கரையக்கூடிய கால்சியம் ஹைட்ரஜன் கார்பனேட் உருவாவதால் தெளிவடைகிறது.",
+   "probe_ta": "சுணணாம்பு நீர் ஏன் பால் மாதிரி மாறுது?",
+   "terms": [
+    "lime water",
+    "calcium carbonate",
+    "calcium hydrogen carbonate"
+   ],
+   "evidence": "NaOH + CO2 NaHCO3 + H2O Sodium bicarbonate (Calcium hydroxide) When a limited amount of CO2 is passed through lime water, it turns milky due to the formation of insoluble calcium carbonate.",
+   "chunk_id": "en-c8-11.3-02",
+   "page": 119,
+   "evidence_score": 64.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Carbon dioxide",
+   "ta": "காரபன் டைஆக் சைடு",
+   "source": "llm"
+  },
+  {
+   "en": "Sublimation",
+   "ta": "பதங்கமாதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Acid",
+   "ta": "அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Base",
+   "ta": "காரம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Lime water",
+   "ta": "சுணணாம்பு நீர்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-11.3-i1",
+   "ta": "CO2-ல எத்தனை oxygen atoms இருக்கு?"
+  },
+  {
+   "idea_id": "c8-11.3-i2",
+   "ta": "நீல litmus-ஐ சிவப்பு நிறமாக்குறதுனால இது acid-ஆ?"
+  },
+  {
+   "idea_id": "c8-11.3-i3",
+   "ta": "dry ice ஏன் திரவமா மாறாம நேரடியாக வாயுவா மாறுது?"
+  },
+  {
+   "idea_id": "c8-11.3-i4",
+   "ta": "காரபன் டைஆக் சைடு base-ஐ neutralize பண்ணும்போது என்ன உருவாகும்?"
+  },
+  {
+   "idea_id": "c8-11.3-i5",
+   "ta": "சுணணாம்பு நீர் ஏன் பால் மாதிரி மாறுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-11-q02",
+   "text": "Aerated water contains",
+   "part": "Choose the best answer.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "air",
+    "oxygen",
+    "carbon dioxide",
+    "nitrogen"
+   ]
+  },
+  {
+   "id": "c8-11-q03",
+   "text": "Solvay process is a method to manufacture",
+   "part": "Choose the best answer.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "lime water",
+    "aerated water",
+    "distilled water",
+    "sodium carbonate"
+   ]
+  },
+  {
+   "id": "c8-11-q04",
+   "text": "Carbon dioxide with water changes",
+   "part": "Choose the best answer.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "blue litmus to red",
+    "red litmus to blue",
+    "blue litmus to yellow",
+    "doesn’t react with litmus"
+   ]
+  },
+  {
+   "id": "c8-11-q09",
+   "text": "Dry ice is used as a ___________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-11-q15",
+   "text": "What is dry ice? What are its uses?",
+   "part": "Answer briefly.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 4,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-11-q16",
+   "text": "What happens when carbon dioxide is passed through lime water? Write the equation for this reaction.",
+   "part": "Answer in detail.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-11-q18",
+   "text": "How does carbon dioxide react with the following?",
+   "part": "Answer in detail.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 5,
+   "q_no": 3,
+   "options": [
+    "Potassium",
+    "Lime water",
+    "Sodium hydroxide"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-11.3-01",
+   "en-c8-11.3-02",
+   "en-c8-11.3-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "535012168cd612f3d9ab",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-11.2",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-9.3",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-10.1",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

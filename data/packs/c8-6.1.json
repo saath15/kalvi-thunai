@@ -1,0 +1,138 @@
+{
+ "id": "c8-6.1",
+ "section_id": "c8-6.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.1",
+ "title_en": "Production of Sound",
+ "title_ta": "ஒலி உருவாதல்",
+ "page": 60,
+ "pages": [
+  60,
+  61
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.1-i1",
+   "en": "Sound is produced when an object is set to vibrate, and this to and fro motion causes surrounding substances to vibrate, spreading sound to the surroundings.",
+   "ta": "ஒரு பொருள் அதிர்வுறும் போது ஒலி உருவாகிறது, இந்த முன்னும் பின்னுமான இயக்கம் சுற்றியுள்ள பொருட்களை அதிர்வுறச் செய்து ஒலியைப் பரப்புகிறது.",
+   "probe_ta": "ரப்பர் பேண்டை இழுத்து விட்டால் மட்டும் ஏன் ஒலி வராது, ஏன் அதை மீட்டுத் தான் ஒலியைக் கேட்க வேண்டும்?",
+   "terms": [
+    "vibration",
+    "medium"
+   ],
+   "evidence": "Sound is produced when an object is set to vibrate.",
+   "chunk_id": "en-c8-6.1-01",
+   "page": 60,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c8-6.1-i2",
+   "en": "When a stretched rubber band is plucked, it vibrates and produces a humming sound as long as it vibrates, confirming that sound is produced by vibrating particles.",
+   "ta": "நீட்டப்பட்ட ரப்பர் பேண்டை மீட்டும் போது அது அதிர்வுற்று, அது அதிர்வுறும் வரை மெல்லிய முணுமுணுப்பு ஒலி உண்டாகிறது, இது அதிர்வுறும் துகள்களால் ஒலி உருவாகிறது என்பதை உறுதிப்படுத்துகிறது.",
+   "probe_ta": "ரப்பர் பேண்ட் அதிர்வுறுவதை நிறுத்தியவுடன் ஒலி ஏன் நின்று போகிறது?",
+   "terms": [
+    "vibrating particles"
+   ],
+   "evidence": "This confirms that sound is produced by vibrating particles.",
+   "chunk_id": "en-c8-6.1-03",
+   "page": 60,
+   "evidence_score": 93.3
+  },
+  {
+   "id": "c8-6.1-i3",
+   "en": "A vibrating pan produces sound, and the vibrations can be felt by touching the pan, though in some cases vibrations are visible.",
+   "ta": "அதிர்வுறும் பாத்திரம் ஒலியை உருவாக்குகிறது, அந்தப் பாத்திரத்தைத் தொடும் போது அதிர்வுகளை உணர முடியும், சில நேரங்களில் அதிர்வுகள் கண்ணுக்குத் தெரியும்.",
+   "probe_ta": "பாத்திரத்தைத் தொடும் போது அதிர்வு தெரிந்தால், ஒலி ஏன் கேட்காமல் போகலாம்?",
+   "terms": [
+    "vibrations"
+   ],
+   "evidence": "But in some cases vibrations are visible.",
+   "chunk_id": "en-c8-6.1-05",
+   "page": 61,
+   "evidence_score": 96.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Sound",
+   "ta": "ஒலி",
+   "source": "llm"
+  },
+  {
+   "en": "Vibration",
+   "ta": "அதிர்வுகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Medium",
+   "ta": "ஊடகம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.1-i1",
+   "ta": "ரப்பர் பேண்டை இழுத்து விட்டால் மட்டும் ஏன் ஒலி வராது, ஏன் அதை மீட்டுத் தான் ஒலியைக் கேட்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c8-6.1-i2",
+   "ta": "ரப்பர் பேண்ட் அதிர்வுறுவதை நிறுத்தியவுடன் ஒலி ஏன் நின்று போகிறது?"
+  },
+  {
+   "idea_id": "c8-6.1-i3",
+   "ta": "பாத்திரத்தைத் தொடும் போது அதிர்வு தெரிந்தால், ஒலி ஏன் கேட்காமல் போகலாம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-6-q10",
+   "text": "Sound is produced by __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-6-q18",
+   "text": "What is vibration?",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-6.1-01",
+   "en-c8-6.1-02",
+   "en-c8-6.1-03",
+   "en-c8-6.1-04",
+   "en-c8-6.1-05",
+   "en-c8-6.1-06",
+   "en-c8-6.1-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "47ad6c915ac1fe4b55a2",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

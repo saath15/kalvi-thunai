@@ -1,0 +1,131 @@
+{
+ "id": "c9-3.0",
+ "section_id": "c9-3.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 26,
+ "pages": [
+  26
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.0-i1",
+   "en": "A small iron nail sinks in water, while a huge heavy ship floats on seawater, and astronauts wear special suits in space because of a common reason called pressure.",
+   "ta": "ஒரு சிறிய இரும்பு ஆணி தண்ணீரில் மூழ்குகிறது, ஆனால் ஒரு பெரிய கப்பல் கடல் நீரில் மிதக்கிறது, விண்வெளிக்குச் செல்லும் விண்வெளி வீரர்கள் சிறப்பு உடைகளை அணிகிறார்கள், இவை அனைத்திற்கும் பொதுவான காரணம் அழுத்தம் ஆகும்.",
+   "probe_ta": "ஆனா இரும்பு ஆணி மூழ்கி கப்பல் மிதக்குது, இது எப்படி சாத்தியம்?",
+   "terms": [
+    "pressure",
+    "fluids"
+   ],
+   "evidence": "A small iron nail sinks in water, whereas a huge ship of heavy mass floats on sea water.",
+   "chunk_id": "en-c9-3.0-01",
+   "page": 26,
+   "evidence_score": 86.6
+  },
+  {
+   "id": "c9-3.0-i2",
+   "en": "If pressure increases in a solid, it experiences tension and ultimately deforms or breaks, whereas in fluids it causes them to flow rather than to deform.",
+   "ta": "திடப்பொருளில் அழுத்தம் அதிகரித்தால், அது இழுவிசையை அனுபவித்து இறுதியில் உருமாறுகிறது அல்லது உடைகிறது, ஆனால் திரவங்களில் அது உருமாறாமல் பாயச் செய்கிறது.",
+   "probe_ta": "திடப்பொருளில் அழுத்தம் அதிகமானால் என்ன ஆகும்?",
+   "terms": [
+    "tension",
+    "deform"
+   ],
+   "evidence": "In the case of fluids it causes them to flow rather than to deform.",
+   "chunk_id": "en-c9-3.0-01",
+   "page": 26,
+   "evidence_score": 90.5
+  },
+  {
+   "id": "c9-3.0-i3",
+   "en": "Liquids and gases share some common characteristics, but they have many distinctive characteristics on their own, and it is easy to compress a gas whereas liquids are incompressible.",
+   "ta": "திரவங்களும் வாயுக்களும் சில பொதுவான பண்புகளைக் கொண்டுள்ளன, ஆனால் அவை தமக்கே உரிய பல தனித்துவமான பண்புகளையும் கொண்டுள்ளன, வாயுவை எளிதாக அழுத்தி சுருக்கலாம், ஆனால் திரவங்களை அழுத்தி சுருக்க முடியாது.",
+   "probe_ta": "வாயுவை சுருக்க முடியுமா, திரவத்தை சுருக்க முடியுமா?",
+   "terms": [
+    "liquids",
+    "gases",
+    "compress"
+   ],
+   "evidence": "It is easy to compress a gas whereas liquids are incompressible.",
+   "chunk_id": "en-c9-3.0-01",
+   "page": 26,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-3.0-i4",
+   "en": "In this lesson, students will study about pressure in fluids, density of fluids and their application in practical life.",
+   "ta": "இந்த பாடத்தில், திரவங்களில் உள்ள அழுத்தம், திரவங்களின் அடர்த்தி மற்றும் அவற்றின் நடைமுறைப் பயன்பாடுகள் பற்றி படிக்கலாம்.",
+   "probe_ta": "இந்த பாடத்தில் என்னென்ன படிக்கப் போறோம்?",
+   "terms": [
+    "density",
+    "fluids"
+   ],
+   "evidence": "In this lesson you will study about pressure in fluids, density of fluids and their application in practical life.",
+   "chunk_id": "en-c9-3.0-01",
+   "page": 26,
+   "evidence_score": 93.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "pressure",
+   "ta": "அழுத்தம்",
+   "source": "llm"
+  },
+  {
+   "en": "fluids",
+   "ta": "திரவங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "density",
+   "ta": "அடர்த்தி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.0-i1",
+   "ta": "ஆனா இரும்பு ஆணி மூழ்கி கப்பல் மிதக்குது, இது எப்படி சாத்தியம்?"
+  },
+  {
+   "idea_id": "c9-3.0-i2",
+   "ta": "திடப்பொருளில் அழுத்தம் அதிகமானால் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-3.0-i3",
+   "ta": "வாயுவை சுருக்க முடியுமா, திரவத்தை சுருக்க முடியுமா?"
+  },
+  {
+   "idea_id": "c9-3.0-i4",
+   "ta": "இந்த பாடத்தில் என்னென்ன படிக்கப் போறோம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b6d4cf06f977ebf971d8",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

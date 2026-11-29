@@ -1,0 +1,192 @@
+{
+ "id": "c9-25.1",
+ "section_id": "c9-25.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 25,
+ "chapter_title": "LibreOffice Impress",
+ "section_no": "25.1",
+ "title_en": "Presentation",
+ "title_ta": "",
+ "page": 302,
+ "pages": [
+  302,
+  304,
+  306,
+  307,
+  308,
+  310,
+  311,
+  312,
+  314,
+  315,
+  316
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-25.1-i1",
+   "en": "A presentation is a structured delivery of information and a systematic display of information along with graphics, movies, sound, etc., all displayed together on the screen.",
+   "ta": "Presentation என்பது தகவல்களை ஒழுங்கமைத்து வழங்கும் முறையாகும், மேலும் graphics, movies, sound போன்றவற்றோடு சேர்ந்து திரையில் ஒன்றாகக் காட்டப்படும் முறையாகும்.",
+   "probe_ta": "Presentation-ல் தகவல்களுடன் வேறு என்னென்ன காட்டப்படும்?",
+   "terms": [
+    "presentation",
+    "graphics",
+    "movies",
+    "sound"
+   ],
+   "evidence": "A presentation is a structured delivery of information.",
+   "chunk_id": "en-c9-25.1-01",
+   "page": 302,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-25.1-i2",
+   "en": "A LibreOffice Impress presentation is a combination of many slides, and to prepare a presentation, we must prepare its slides first.",
+   "ta": "LibreOffice Impress presentation என்பது பல slides-இன் கலவையாகும், எனவே presentation-ஐத் தயாரிக்க முதலில் அதன் slides-ஐத் தயாரிக்க வேண்டும்.",
+   "probe_ta": "Presentation-ஐத் தயாரிக்க முதலில் எதை உருவாக்க வேண்டும்?",
+   "terms": [
+    "slides",
+    "presentation"
+   ],
+   "evidence": "You know that a LibreOffice Impress presentation is a combination of many slides.",
+   "chunk_id": "en-c9-25.1-01",
+   "page": 302,
+   "evidence_score": 89.8
+  },
+  {
+   "id": "c9-25.1-i3",
+   "en": "To insert a new slide, click the Slide Menu, click New Slide from the slides menu, and choose the layout you want, such as Blank.",
+   "ta": "புதிய slide-ஐச் சேர்க்க, Slide Menu-ஐ click செய்து, slides menu-விலிருந்து New Slide-ஐ click செய்து, Blank போன்ற தேவையான layout-ஐத் தேர்ந்தெடுக்க வேண்டும்.",
+   "probe_ta": "புதிய slide-ஐச் சேர்க்க எந்த menu-வை click செய்ய வேண்டும்?",
+   "terms": [
+    "Slide Menu",
+    "New Slide",
+    "layout"
+   ],
+   "evidence": "Choose the layout you want.",
+   "chunk_id": "en-c9-25.1-01",
+   "page": 302,
+   "evidence_score": 96.3
+  },
+  {
+   "id": "c9-25.1-i4",
+   "en": "To insert a picture in a slide, choose insert > Image or click the Insert image icon from the Standard Toolbar.",
+   "ta": "Slide-ல் picture-ஐச் சேர்க்க, insert > Image என்பதைத் தேர்ந்தெடுக்கலாம் அல்லது Standard Toolbar-லிருந்து Insert image icon-ஐ click செய்யலாம்.",
+   "probe_ta": "Slide-ல் படத்தைச் சேர்க்க எந்த icon-ஐப் பயன்படுத்தலாம்?",
+   "terms": [
+    "picture",
+    "Standard Toolbar"
+   ],
+   "evidence": "To Insert a Picture in a slide, choose insert >Image or click the Insert image icon from the Standard Toolbar.",
+   "chunk_id": "en-c9-25.1-01",
+   "page": 302,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-25.1-i5",
+   "en": "Slide transitions are effects that take place when one slide gives way to the next, like Roll down from top or Fly in from left, and they smooth the transition between slides.",
+   "ta": "Slide transitions என்பது ஒரு slide அடுத்த slide-க்கு மாறும்போது ஏற்படும் effects ஆகும், அதாவது Roll down from top அல்லது Fly in from left போன்றவை, இவை slides-க்கு இடையேயான மாற்றத்தை smooth ஆக்குகின்றன.",
+   "probe_ta": "Slide transitions என்றால் என்ன, அது எப்படி வேலை செய்கிறது?",
+   "terms": [
+    "Slide transitions",
+    "slide show"
+   ],
+   "evidence": "Slide transitions are the effects that take place when one slide gives way to the next one in the presentation, like Roll down from top or Fly in from left.",
+   "chunk_id": "en-c9-25.1-02",
+   "page": 304,
+   "evidence_score": 89.8
+  },
+  {
+   "id": "c9-25.1-i6",
+   "en": "To view a slide show, click the Slide Show tab on the Ribbon or press the F5 Key on the Keyboard to start the slide show from the first slide.",
+   "ta": "Slide show-ஐப் பார்க்க, Ribbon-ல் உள்ள Slide Show tab-ஐ click செய்யலாம் அல்லது Keyboard-ல் F5 Key-ஐ அழுத்தி முதல் slide-லிருந்து slide show-ஐத் தொடங்கலாம்.",
+   "probe_ta": "Slide show-ஐத் தொடங்க எந்த key-ஐ அழுத்த வேண்டும்?",
+   "terms": [
+    "Slide Show",
+    "F5 Key"
+   ],
+   "evidence": "Click the Slide Show tab on the Ribbon.",
+   "chunk_id": "en-c9-25.1-03",
+   "page": 306,
+   "evidence_score": 97.4
+  }
+ ],
+ "terms": [],
+ "probes": [
+  {
+   "idea_id": "c9-25.1-i1",
+   "ta": "Presentation-ல் தகவல்களுடன் வேறு என்னென்ன காட்டப்படும்?"
+  },
+  {
+   "idea_id": "c9-25.1-i2",
+   "ta": "Presentation-ஐத் தயாரிக்க முதலில் எதை உருவாக்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-25.1-i3",
+   "ta": "புதிய slide-ஐச் சேர்க்க எந்த menu-வை click செய்ய வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-25.1-i4",
+   "ta": "Slide-ல் படத்தைச் சேர்க்க எந்த icon-ஐப் பயன்படுத்தலாம்?"
+  },
+  {
+   "idea_id": "c9-25.1-i5",
+   "ta": "Slide transitions என்றால் என்ன, அது எப்படி வேலை செய்கிறது?"
+  },
+  {
+   "idea_id": "c9-25.1-i6",
+   "ta": "Slide show-ஐத் தொடங்க எந்த key-ஐ அழுத்த வேண்டும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-25.0",
+   "reason": "Uses the term LibreOffice Impress which was introduced in the previous section",
+   "evidence": "Click the LibreOffice Impress 2.",
+   "chunk_id": "en-c9-25.1-01",
+   "evidence_score": 78.1,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 25
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-25.1-01",
+   "en-c9-25.1-02",
+   "en-c9-25.1-03",
+   "en-c9-25.1-04",
+   "en-c9-25.1-05",
+   "en-c9-25.1-06",
+   "en-c9-25.1-07",
+   "en-c9-25.1-08",
+   "en-c9-25.1-09",
+   "en-c9-25.1-10",
+   "en-c9-25.1-11",
+   "en-c9-25.1-12",
+   "en-c9-25.1-13",
+   "en-c9-25.1-14",
+   "en-c9-25.1-15",
+   "en-c9-25.1-16",
+   "en-c9-25.1-17",
+   "en-c9-25.1-18"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:03+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "899adcb780859a55d501",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

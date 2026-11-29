@@ -1,0 +1,160 @@
+{
+ "id": "c6-t1-3.4",
+ "section_id": "c6-t1-3.4",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Matter Around Us",
+ "section_no": "3.4",
+ "title_en": "Compressibility of gases compared to liquids and solids",
+ "title_ta": "வாயுக்களின் அழுத்தக்கூடிய தன்மை திரவங்கள் மற்றும் திடப்பொருள்களுடன் ஒப்பிடும்போது",
+ "page": 39,
+ "pages": [
+  39,
+  40
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-3.4-i1",
+   "en": "Gases are highly compressible compared to liquids and solids, as observed when pressing the plunger of a syringe filled with air moves freely while pressing water or chalk powder is difficult.",
+   "ta": "காற்றால் நிரப்பப்பட்ட சிரஞ்சியின் பிளஞ்சரை அழுத்துவது எளிது, ஆனால் தண்ணீர் அல்லது சாக்பவுடரை அழுத்துவது கடினம் என்பதால் திரவங்கள் மற்றும் திடப்பொருள்களை விட வாயுக்கள் அதிக அழுத்தக்கூடியவை.",
+   "probe_ta": "காற்றை விடத் தண்ணீரை அழுத்துவது எளிதா?",
+   "terms": [
+    "compressible",
+    "gases",
+    "liquids",
+    "solids"
+   ],
+   "evidence": "Press the plunger down.",
+   "chunk_id": "en-c6-t1-3.4-01",
+   "page": 39,
+   "evidence_score": 82.6
+  },
+  {
+   "id": "c6-t1-3.4-i2",
+   "en": "Liquefaction of gases is the process where substances in the gaseous state are converted to the liquid state by increasing pressure and reducing temperature.",
+   "ta": "வாயு நிலையில் உள்ள பொருட்கள் அழுத்தத்தை அதிகரித்து வெப்பநிலையைக் குறைப்பதன் மூலம் திரவ நிலைக்கு மாறும் செயல்முறை நீரமாக்கல் எனப்படும்.",
+   "probe_ta": "வாயுவை எப்படித் திரவமாக்குவது?",
+   "terms": [
+    "liquefaction",
+    "pressure",
+    "temperature"
+   ],
+   "evidence": "'Liquefaction of gases' is the process by which substances in their gaseous state are converted to the liquid state.",
+   "chunk_id": "en-c6-t1-3.4-03",
+   "page": 40,
+   "evidence_score": 93.8
+  },
+  {
+   "id": "c6-t1-3.4-i3",
+   "en": "Solids have little space between tightly packed particles with strong attraction, liquids have greater space with less attraction, and gases have the greatest space with the least attraction.",
+   "ta": "திடப்பொருளில் துகள்களுக்கு இடையே குறைவான இடைவெளியும் வலுவான ஈர்ப்பும் உள்ளது, திரவத்தில் அதிக இடைவெளியும் குறைந்த ஈர்ப்பும் உள்ளது, வாயுவில் அதிக இடைவெளியும் மிகக் குறைந்த ஈர்ப்பும் உள்ளது.",
+   "probe_ta": "வாயுத் துகள்களுக்கு இடையே இடைவெளி எவ்வளவு?",
+   "terms": [
+    "solids",
+    "liquids",
+    "gases",
+    "attraction"
+   ],
+   "evidence": "S.no.: 3.; Solids: There is little space between solid particles.",
+   "chunk_id": "en-c6-t1-3.4-04",
+   "page": 40,
+   "evidence_score": 70.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "compressible",
+   "ta": "அழுத்தப்படக்கூடிய",
+   "source": "glossary"
+  },
+  {
+   "en": "liquefaction",
+   "ta": "நீரமாக்கல்",
+   "source": "glossary"
+  },
+  {
+   "en": "pressure",
+   "ta": "அழுத்தம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-3.4-i1",
+   "ta": "காற்றை விடத் தண்ணீரை அழுத்துவது எளிதா?"
+  },
+  {
+   "idea_id": "c6-t1-3.4-i2",
+   "ta": "வாயுவை எப்படித் திரவமாக்குவது?"
+  },
+  {
+   "idea_id": "c6-t1-3.4-i3",
+   "ta": "வாயுத் துகள்களுக்கு இடையே இடைவெளி எவ்வளவு?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-3.1",
+   "reason": "Uses the concept of space between particles and force of attraction",
+   "evidence": "They are free to move.; Gases: The space between gas particles is the greatest.",
+   "chunk_id": "en-c6-t1-3.4-04",
+   "evidence_score": 63.3,
+   "title_en": "Physical Nature of Matter",
+   "class": 6,
+   "term": 1,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-3-q15",
+   "text": "Air is not compressible.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-3.4-01",
+   "en-c6-t1-3.4-02",
+   "en-c6-t1-3.4-03",
+   "en-c6-t1-3.4-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7979bc8b5b32885d350b",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.0",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.2",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.3",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

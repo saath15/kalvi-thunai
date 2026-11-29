@@ -1,0 +1,110 @@
+{
+ "id": "c9-22.4",
+ "section_id": "c9-22.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.4",
+ "title_en": "Airborne Diseases",
+ "title_ta": "காற்றில் பரவும் நோய்கள்",
+ "page": 263,
+ "pages": [
+  263,
+  264
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.4-i1",
+   "en": "Airborne diseases are caused by bacteria and viruses, and most respiratory tract infections are acquired by inhaling air containing pathogens transmitted through droplets from coughs or sneezes.",
+   "ta": "காற்றில் பரவும் நோய்கள் பாக்டீரியா மற்றும் வைரஸ்களால் ஏற்படுகின்றன; இருமல் அல்லது தும்மலில் இருந்து வரும் துளிகள் மூலம் நோய்க்கிருமிகள் உள்ளே சென்று தொற்று உண்டாகிறது.",
+   "probe_ta": "இந்த நோய்கள் எப்படி பரவுகின்றன?",
+   "terms": [
+    "airborne diseases",
+    "droplet infection"
+   ],
+   "evidence": "Airborne diseases are caused by bacteria and viruses.",
+   "chunk_id": "en-c9-22.4-01",
+   "page": 263,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c9-22.4-i2",
+   "en": "Common cold is caused by Rhino virus with symptoms including fever, cough, running nose, sneezing, and headache affecting the upper respiratory tract.",
+   "ta": "சாதாரண சளி Rhino வைரஸால் ஏற்படுகிறது; மூக்கு ஒழுகுதல், தும்மல், தலைவலி போன்ற அறிகுறிகள் மேல் சுவாசக் குழாயை பாதிக்கின்றன.",
+   "probe_ta": "சளிக்குக் காரணம் என்ன வைரஸ்?",
+   "terms": [
+    "Rhino virus"
+   ],
+   "evidence": "Disease: ommon old; Causative Organism: Rhino virus; Mode of Transmission: Droplet infection; Tissue/ Organ Afefcted: Upper respiratory tract (Inflammation of nasal chamber); Symptoms: Fever, cough, running nose, sneezing and headache.",
+   "chunk_id": "en-c9-22.4-02",
+   "page": 263,
+   "evidence_score": 61.6
+  },
+  {
+   "id": "c9-22.4-i3",
+   "en": "Tuberculosis is caused by Mycobacterium tuberculosis and is transmitted by droplet infection from sputum of infected persons, affecting the lungs with symptoms like persistent cough and weight loss.",
+   "ta": "காசநோய் Mycobacterium tuberculosis பாக்டீரியாவால் ஏற்படுகிறது; பாதிக்கப்பட்டவர்களின் இருமல் துளிகள் மூலம் பரவி நுரையீரலைப் பாதிக்கிறது, தொடர்ச்சியான இருமல் மற்றும் உடல் எடை குறைதல் இதன் அறிகுறிகள்.",
+   "probe_ta": "காசநோய் எப்படி பரவும்?",
+   "terms": [
+    "tuberculosis",
+    "Mycobacterium tuberculosis"
+   ],
+   "evidence": "Table 22.4 Airborne diseases caused by bacteria: Tuberculosis; Mycobacterium tuberculosis; Droplet infection from sputum of infected persons; Lungs; Persistent cough, chest pain, loss of weight and appetite.",
+   "chunk_id": "en-c9-22.4-03",
+   "page": 264,
+   "evidence_score": 69.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Airborne diseases",
+   "ta": "காற்றில் பரவும் நோய்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.4-i1",
+   "ta": "இந்த நோய்கள் எப்படி பரவுகின்றன?"
+  },
+  {
+   "idea_id": "c9-22.4-i2",
+   "ta": "சளிக்குக் காரணம் என்ன வைரஸ்?"
+  },
+  {
+   "idea_id": "c9-22.4-i3",
+   "ta": "காசநோய் எப்படி பரவும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.4-01",
+   "en-c9-22.4-02",
+   "en-c9-22.4-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7388c7b20f8a25760761",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.3",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

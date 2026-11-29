@@ -1,0 +1,145 @@
+{
+ "id": "c6-t1-5.2",
+ "section_id": "c6-t1-5.2",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "The World of Animals",
+ "section_no": "5.2",
+ "title_en": "Unicellular and Multicellular Organisms",
+ "title_ta": "ஒற்றை செல் மற்றும் பல செல் உயிரினங்கள்",
+ "page": 71,
+ "pages": [
+  71,
+  72
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-5.2-i1",
+   "en": "Living things are made of small units called cells, and organisms made of a single cell are unicellular, while those made of many cells are multicellular.",
+   "ta": "உயிரினங்கள் செல்கள் எனப்படும் சிறிய அலகுகளால் ஆனவை; ஒரே ஒரு செல்லால் ஆனவை unicellular organisms என்றும், பல செல்களால் ஆனவை multicellular organisms என்றும் அழைக்கப்படுகின்றன.",
+   "probe_ta": "ஒற்றை செல் உயிரினம் என்றால் என்ன, பல செல் உயிரினம் என்றால் என்ன?",
+   "terms": [
+    "cell",
+    "unicellular",
+    "multicellular"
+   ],
+   "evidence": "Living things are made of small units called cells.",
+   "chunk_id": "en-c6-t1-5.2-01",
+   "page": 71,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c6-t1-5.2-i2",
+   "en": "Unicellular organisms like Amoeba, paramecium, and euglena perform all life functions within a single cell using organelles, while multicellular organisms like fish, frog, and man have specialized tissues, organs, and organ systems.",
+   "ta": "Amoeba, paramecium மற்றும் Euglena போன்ற unicellular organisms தங்கள் அனைத்து வாழ்க்கை செயல்பாடுகளையும் organelles உதவியுடன் ஒரே செல்லுக்குள் செய்கின்றன; மீன், தவளை மற்றும் மனிதன் போன்ற multicellular organisms திசுக்கள், உறுப்புகள் மற்றும் உறுப்பு அமைப்புகளைக் கொண்டுள்ளன.",
+   "probe_ta": "Amoeba எப்படி உணவு செரிமானம் மற்றும் சுவாசம் செய்கிறது?",
+   "terms": [
+    "organelle",
+    "tissues"
+   ],
+   "evidence": "Unicellular organisms are small, usually microscopic.",
+   "chunk_id": "en-c6-t1-5.2-01",
+   "page": 71,
+   "evidence_score": 66.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "cell",
+   "ta": "செல்",
+   "source": "llm"
+  },
+  {
+   "en": "unicellular",
+   "ta": "ஒற்றை செல்",
+   "source": "llm"
+  },
+  {
+   "en": "multicellular",
+   "ta": "பல செல்",
+   "source": "llm"
+  },
+  {
+   "en": "organelle",
+   "ta": "உறுப்பணு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-5.2-i1",
+   "ta": "ஒற்றை செல் உயிரினம் என்றால் என்ன, பல செல் உயிரினம் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c6-t1-5.2-i2",
+   "ta": "Amoeba எப்படி உணவு செரிமானம் மற்றும் சுவாசம் செய்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-5-q11",
+   "text": "Based on the number of cells present animals are classified into and",
+   "part": "Fill in the blanks.",
+   "printed_page": 77
+  },
+  {
+   "id": "c6-t1-5-q13",
+   "text": "Amoeba moves with the help of",
+   "part": "Fill in the blanks.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q16",
+   "text": "Amoeba is a unicellular organism and it moves with pseudopodia.",
+   "part": "\u0007State True or False. If false, write the correct statement.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q18",
+   "text": "Paramecium is a multicelluar organism.",
+   "part": "\u0007State True or False. If false, write the correct statement.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q26",
+   "text": "Name the locomotory organ of Amoeba.",
+   "part": "Answer very briefly.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q29",
+   "text": "Differentiate between unicellular and multicellular organisms.",
+   "part": "Answer briefly.",
+   "printed_page": 78
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-5.2-01",
+   "en-c6-t1-5.2-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:45+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "943a020b27c44a763454",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-5.1",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

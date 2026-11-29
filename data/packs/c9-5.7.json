@@ -1,0 +1,147 @@
+{
+ "id": "c9-5.7",
+ "section_id": "c9-5.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.7",
+ "title_en": "Electromagnetic Induction",
+ "title_ta": "மின்காந்த தூண்டல்",
+ "page": 59,
+ "pages": [
+  59,
+  60
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.7-i1",
+   "en": "In 1831, Michael Faraday explained that an e.m.f can be produced across a conductor when the magnetic flux linked with it is changed.",
+   "ta": "1831-ல் மைக்கேல் ஃபாரடே, ஒரு கடத்தியுடன் இணைக்கப்பட்ட காந்தப் பாயம் மாறும்போது அதன் குறுக்கே e.m.f உருவாகும் என்று விளக்கினார்.",
+   "probe_ta": "காந்தப் பாயம் மாறும்போது மின்னழுத்தம் எப்படி உருவாகிறது?",
+   "terms": [
+    "electromagnetic induction",
+    "magnetic flux",
+    "emf"
+   ],
+   "evidence": "In 1831, Michael Faraday explained the possibility of producing an e.m.f across the conductor when the magnetic flux linked with the conductor is changed.",
+   "chunk_id": "en-c9-5.7-01",
+   "page": 59,
+   "evidence_score": 79.2
+  },
+  {
+   "id": "c9-5.7-i2",
+   "en": "In Faraday's experiment, when the switch is turned on or off, a deflection occurs in the galvanometer attached to the second coil, proving the generation of current.",
+   "ta": "ஃபாரடேயின் சோதனையில், சுவிட்சை ஆன் அல்லது ஆஃப் செய்யும் போது, இரண்டாவது சுருளுடன் இணைக்கப்பட்ட கால்வனோமீட்டரில் விலகல் ஏற்பட்டு மின்னோட்டம் உருவாகிறது என்பது நிரூபிக்கப்படுகிறது.",
+   "probe_ta": "சுவிட்சை ஆன் செய்தாலும் ஆஃப் செய்தாலும் கால்வனோமீட்டரில் ஏன் விலகல் ஏற்படுகிறது?",
+   "terms": [
+    "galvanometer",
+    "electromagnetic induction"
+   ],
+   "evidence": "A galvanometer is attached to the coil on the right.",
+   "chunk_id": "en-c9-5.7-01",
+   "page": 59,
+   "evidence_score": 75.0
+  },
+  {
+   "id": "c9-5.7-i3",
+   "en": "Whenever there is a change in the magnetic flux linked with a closed circuit, an emf is produced, and this phenomenon is known as electromagnetic induction.",
+   "ta": "மூடிய சுற்றுடன் இணைக்கப்பட்ட காந்தப் பாயத்தில் மாற்றம் ஏற்படும்போதெல்லாம் ஒரு e.m.f உருவாகிறது, இந்த நிகழ்வு மின்காந்த தூண்டல் எனப்படுகிறது.",
+   "probe_ta": "காந்தப் பாயத்தில் மாற்றம் ஏற்பட்டால் மட்டுமே மின்னழுத்தம் உருவாகுமா?",
+   "terms": [
+    "electromagnetic induction",
+    "closed circuit",
+    "emf"
+   ],
+   "evidence": "that whenever there is a change in the magnetic flux linked with a closed circuit an emf is produced and the amount of emf induced varies directly as the rate",
+   "chunk_id": "en-c9-5.7-02",
+   "page": 59,
+   "evidence_score": 82.4
+  },
+  {
+   "id": "c9-5.7-i4",
+   "en": "The direction of the induced current is given by Lenz’s law, which states that the induced current flows in a direction to oppose the change that causes it, or by Fleming’s Right Hand Rule.",
+   "ta": "தூண்டப்பட்ட மின்னோட்டத்தின் திசையை லென்ஸ் விதி (Lenz’s law) மூலம் அறியலாம், அதாவது அது மாற்றத்தை எதிர்க்கும் திசையில் பாயும்; அல்லது ஃப்ளெமிங்கின் வலது கை விதியால் அறியலாம்.",
+   "probe_ta": "தூண்டப்பட்ட மின்னோட்டம் எந்த திசையில் பாயும் என்பதை எப்படி முடிவு செய்வது?",
+   "terms": [
+    "induced current"
+   ],
+   "evidence": "Note: The direction of the induced current was given by Lenz’s law, which states that the induced current in the coil flows in such a direction as to oppose the change that causes it.",
+   "chunk_id": "en-c9-5.7-02",
+   "page": 59,
+   "evidence_score": 91.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "electromagnetic induction",
+   "ta": "மின்காந்த தூண்டல்",
+   "source": "llm"
+  },
+  {
+   "en": "induced emf",
+   "ta": "தூண்டப்பட்ட மின்னழுத்தம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.7-i1",
+   "ta": "காந்தப் பாயம் மாறும்போது மின்னழுத்தம் எப்படி உருவாகிறது?"
+  },
+  {
+   "idea_id": "c9-5.7-i2",
+   "ta": "சுவிட்சை ஆன் செய்தாலும் ஆஃப் செய்தாலும் கால்வனோமீட்டரில் ஏன் விலகல் ஏற்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-5.7-i3",
+   "ta": "காந்தப் பாயத்தில் மாற்றம் ஏற்பட்டால் மட்டுமே மின்னழுத்தம் உருவாகுமா?"
+  },
+  {
+   "idea_id": "c9-5.7-i4",
+   "ta": "தூண்டப்பட்ட மின்னோட்டம் எந்த திசையில் பாயும் என்பதை எப்படி முடிவு செய்வது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-5.4",
+   "reason": "Requires understanding of force on a current carrying conductor in a magnetic field to explain coil movement.",
+   "evidence": "Here also, current is induced.",
+   "chunk_id": "en-c9-5.7-01",
+   "evidence_score": 60.0,
+   "title_en": "Force on a current carrying conductor in a magnetic field",
+   "class": 9,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.7-01",
+   "en-c9-5.7-02",
+   "en-c9-5.7-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c36bf5f2506413ba91b8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-5.3",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "c9-15.9",
+ "section_id": "c9-15.9",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.9",
+ "title_en": "Role of students in the prevention of plastic pollution",
+ "title_ta": "15.9 பிளாஸ்டிக் மாசுபாட்டை தடுப்பதில் மாணவர்களின் பங்கு",
+ "page": 181,
+ "pages": [
+  181,
+  182,
+  183
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.9-i1",
+   "en": "Students can minimize plastic pollution by sharing scientific knowledge about plastics and their effects with parents, relatives, and friends, and by teaching them how to avoid harmful plastics by searching for resin codes.",
+   "ta": "மாணவர்கள் பிளாஸ்டிக் பற்றிய அறிவியல் அறிவை மற்றவர்களுக்கு பகிர்ந்து பிளாஸ்டிக் மாசுபாட்டை குறைக்கலாம்.",
+   "probe_ta": "ரெசின் குறியீடுகளை வைத்து பாதுகாப்பான பிளாஸ்டிக்கை எப்படி கண்டுபிடிப்பது?",
+   "terms": [
+    "resin codes",
+    "pollution"
+   ],
+   "evidence": "You can help by teaching them how to avoid harmful plastics by searching for the resin codes.",
+   "chunk_id": "en-c9-15.9-01",
+   "page": 181,
+   "evidence_score": 92.0
+  },
+  {
+   "id": "c9-15.9-i2",
+   "en": "Students should not litter the environment, should not burn plastics because they release toxic gases harmful to health and contribute to climate change, and should not use one-time use or throwaway plastics like bags, cups, plates, and straws.",
+   "ta": "மாணவர்கள் பிளாஸ்டிக்கை எரிப்பதோ அல்லது குப்பையாக வீசுவதோ கூடாது, ஒரு முறை பயன்படுத்தும் பிளாஸ்டிக் பொருட்களையும் பயன்படுத்தக் கூடாது.",
+   "probe_ta": "பிளாஸ்டிக்கை எரித்தால் என்ன நச்சு வாயு வெளியேறுகிறது?",
+   "terms": [
+    "toxic gases",
+    "climate change"
+   ],
+   "evidence": "Do not burn plastics since they release toxic gases that are harmful to our health and contribute to climate change.",
+   "chunk_id": "en-c9-15.9-01",
+   "page": 181,
+   "evidence_score": 84.5
+  },
+  {
+   "id": "c9-15.9-i3",
+   "en": "Students should segregate plastic waste and hand it over to municipal authorities so that it can be recycled, and educate at least one person per day about how to identify resin codes and avoid unsafe plastics such as resin code #3 PVC, #6 PS, and #7 ABS/PC.",
+   "ta": "மாணவர்கள் பிளாஸ்டிக் கழிவுகளை பிரித்து நகராட்சி அதிகாரிகளிடம் கொடுக்க வேண்டும், மேலும் தினமும் ஒருவருக்கு பாதுகாப்பற்ற பிளாஸ்டிக்கை பற்றி கற்பிக்க வேண்டும்.",
+   "probe_ta": "பாதுகாப்பற்ற பிளாஸ்டிக் வகைகளின் ரெசின் குறியீடுகள் யாவை?",
+   "terms": [
+    "recycle",
+    "unsafe plastics"
+   ],
+   "evidence": "Educate at least one person per day about how to identify the resin codes and avoid unsafe plastics (resin code #3 PVC, #6 PS and #7 ABS/PC).",
+   "chunk_id": "en-c9-15.9-01",
+   "page": 181,
+   "evidence_score": 93.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "unsafe plastics",
+   "ta": "தீங்கு விளைவிக்கும் பிளாஸ்டிக்",
+   "source": "glossary"
+  },
+  {
+   "en": "one-time use plastic",
+   "ta": "ஒன்-டைம் யூஸ் பிளாஸ்டிக்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.9-i1",
+   "ta": "ரெசின் குறியீடுகளை வைத்து பாதுகாப்பான பிளாஸ்டிக்கை எப்படி கண்டுபிடிப்பது?"
+  },
+  {
+   "idea_id": "c9-15.9-i2",
+   "ta": "பிளாஸ்டிக்கை எரித்தால் என்ன நச்சு வாயு வெளியேறுகிறது?"
+  },
+  {
+   "idea_id": "c9-15.9-i3",
+   "ta": "பாதுகாப்பற்ற பிளாஸ்டிக் வகைகளின் ரெசின் குறியீடுகள் யாவை?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.9-01",
+   "en-c9-15.9-02",
+   "en-c9-15.9-03",
+   "en-c9-15.9-04",
+   "en-c9-15.9-05",
+   "en-c9-15.9-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e6b93f57e174c4ae516a",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-15.8",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

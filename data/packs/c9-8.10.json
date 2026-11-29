@@ -1,0 +1,146 @@
+{
+ "id": "c9-8.10",
+ "section_id": "c9-8.10",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.10",
+ "title_en": "SONAR",
+ "title_ta": "சோனார்",
+ "page": 98,
+ "pages": [
+  98
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.10-i1",
+   "en": "SONAR stands for SOund Navigation And Ranging and is a device that uses ultrasonic waves to measure the distance, direction, and speed of underwater objects.",
+   "ta": "சோனார் என்பது ஒலி வழிசெலுத்தல் மற்றும் வரம்பு என்று பொருள்படும், இது நீருக்கடியில் உள்ள பொருட்களின் தூரம், திசை மற்றும் திழ்சகவ்கம் ஆகியவற்றை அளவிட அல்ட்ராசோனிக் அலைகளைப் பயன்படுத்தும் ஒரு சாதனமாகும்.",
+   "probe_ta": "சோனார் எதை அளக்க பயன்படுகிறது?",
+   "terms": [
+    "SONAR",
+    "ultrasonic waves"
+   ],
+   "evidence": "SONAR stands for SOund Navigation And Ranging.",
+   "chunk_id": "en-c9-8.10-01",
+   "page": 98,
+   "evidence_score": 98.9
+  },
+  {
+   "id": "c9-8.10-i2",
+   "en": "Sonar consists of a transmitter and a detector installed at the bottom of boats and ships, where the transmitter produces ultrasonic waves that travel through water, strike an object, and get reflected back to be sensed by the detector.",
+   "ta": "சோனார் என்பது படகுகள் மற்றும் கப்பல்களின் அடியில் நிறுவப்பட்ட டிரான்ஸ்மிட்டர் மற்றும் டிடெக்டரைக் கொண்டுள்ளது, இதில் டிரான்ஸ்மிட்டர் அல்ட்ராசோனிக் அலைகளை உருவாக்குகிறது, அவை தண்ணீரில் பயணித்து, ஒரு பொருளில் மோதி, எதிரொலித்து டிடெக்டரால் உணரப்படுகின்றன.",
+   "probe_ta": "சோனாரில் டிரான்ஸ்மிட்டரின் வேலை என்ன?",
+   "terms": [
+    "transmitter",
+    "detector"
+   ],
+   "evidence": "Sonar consists of a transmitter and a detector and is installed at the bottom of boats and ships.",
+   "chunk_id": "en-c9-8.10-01",
+   "page": 98,
+   "evidence_score": 95.7
+  },
+  {
+   "id": "c9-8.10-i3",
+   "en": "The detector converts the ultrasonic waves into electrical signals which are appropriately interpreted, and the distance of the object can be calculated by knowing the speed of sound in water and the time interval between transmission and reception.",
+   "ta": "டிடெக்டர் அல்ட்ராசோனிக் அலைகளை மின் சமிக்ஞைகளாக மாற்றுகிறது, அவை பொருத்தமாக விளக்கப்படுகின்றன, மேலும் ஒலி கடந்து சென்ற நேரம் மற்றும் பெறப்பட்ட நேரத்திற்கு இடையிலான இடைவெளியையும் தண்ணீரில் ஒலியின் திழ்சகவ்கத்தையும் அறிந்து பொருளின் தூரத்தைக் கணக்கிடலாம்.",
+   "probe_ta": "கடல் அடியில் உள்ள பொருளின் தூரத்தை எப்படி கணக்கிடுகிறார்கள்?",
+   "terms": [
+    "echo-ranging"
+   ],
+   "evidence": "The detector converts the ultrasonic waves into electrical signals which are appropriately interpreted.",
+   "chunk_id": "en-c9-8.10-01",
+   "page": 98,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c9-8.10-i4",
+   "en": "This method is called echo-ranging and is used to determine the depth of the sea and to locate underwater hills, valleys, submarines, and icebergs.",
+   "ta": "இந்த முறை எதிரொலி வரம்பு என்று அழைக்கப்படுகிறது, இது கடலின் ஆழத்தை தீர்மானிக்கவும் நீருக்கடியில் உள்ள மலைகள், பள்ளத்தாக்குகள், நீர்மூழ்கிக் கப்பல்கள் மற்றும் பனிப்பாறைகளைக் கண்டறியவும் பயன்படுத்தப்படுகிறது.",
+   "probe_ta": "சோனார் மூலம் கடலின் ஆழத்தை கண்டுபிடிக்க முடியுமா?",
+   "terms": [
+    "echo-ranging"
+   ],
+   "evidence": "This method is called echo-ranging.",
+   "chunk_id": "en-c9-8.10-01",
+   "page": 98,
+   "evidence_score": 98.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "SONAR",
+   "ta": "சோனார்",
+   "source": "llm"
+  },
+  {
+   "en": "Velocity",
+   "ta": "திழ்சகவ்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.10-i1",
+   "ta": "சோனார் எதை அளக்க பயன்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-8.10-i2",
+   "ta": "சோனாரில் டிரான்ஸ்மிட்டரின் வேலை என்ன?"
+  },
+  {
+   "idea_id": "c9-8.10-i3",
+   "ta": "கடல் அடியில் உள்ள பொருளின் தூரத்தை எப்படி கணக்கிடுகிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-8.10-i4",
+   "ta": "சோனார் மூலம் கடலின் ஆழத்தை கண்டுபிடிக்க முடியுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-8.5",
+   "reason": "Uses the speed of sound to calculate distance in water.",
+   "evidence": "Then, the speed of sound through sea water is 2d /t = v.",
+   "chunk_id": "en-c9-8.10-01",
+   "evidence_score": 68.0,
+   "title_en": "Speed of Sound",
+   "class": 9,
+   "term": null,
+   "chapter": 8
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.10-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:07+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a4c19400fd89bdf67beb",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.9",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.6",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

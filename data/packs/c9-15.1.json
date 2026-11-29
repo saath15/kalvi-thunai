@@ -1,0 +1,126 @@
+{
+ "id": "c9-15.1",
+ "section_id": "c9-15.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.1",
+ "title_en": "Discovery of Carbon- Milestones",
+ "title_ta": "கார்பனின் கண்டுபிடிப்பு - மைல்கற்கள்",
+ "page": 172,
+ "pages": [
+  172
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.1-i1",
+   "en": "Carbon has been known since ancient times in the form of soot, charcoal, graphite and diamonds, though ancient cultures did not realize they were different forms of the same element.",
+   "ta": "கார்பன் பழங்காலத்திலிருந்தே கரும்புகை, கரி, கிராஃபைட் மற்றும் வைரங்களாக அறியப்பட்டது, ஆனால் அவை ஒரே தனிமத்தின் வெவ்வேறு வடிவங்கள் என்பதை பழங்கால மக்கள் உணரவில்லை.",
+   "probe_ta": "பழங்கால மக்கள் கரி மற்றும் வைரத்தை ஒரே பொருளாக நினைத்தார்களா?",
+   "terms": [
+    "soot",
+    "graphite",
+    "allotropes"
+   ],
+   "evidence": "Carbon has been known since ancient times in the form of soot, charcoal, graphite and diamonds.",
+   "chunk_id": "en-c9-15.1-01",
+   "page": 172,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c9-15.1-i2",
+   "en": "In 1772, Lavoisier focused the Sun’s rays on a diamond in a closed jar and observed it burn and disappear, concluding that diamond and charcoal were made of the same element because the jar's weight was unchanged and it formed carbon dioxide.",
+   "ta": "1772 இல், லாவோசியர் ஒரு மூடிய கண்ணாடி ஜாடியில் வைரத்தின் மீது சூரிய ஒளியை குவித்து அது எரிந்து மறைவதைக் கண்டார், ஜாடியின் எடை மாறவில்லை என்பதாலும் அது கார்பன் டை ஆக்சைடை உருவாக்கியதாலும் வைரமும் கரித்துண்டும் ஒரே தனிமத்தால் ஆனவை என்று முடிவு செய்தார்.",
+   "probe_ta": "லாவோசியர் வைரத்தை வைத்து என்ன சோதனை செய்தார்?",
+   "terms": [
+    "Antoine Lavoisier",
+    "carbon dioxide"
+   ],
+   "evidence": "He concluded that diamond and charcoal were made of the same element – carbon.",
+   "chunk_id": "en-c9-15.1-01",
+   "page": 172,
+   "evidence_score": 87.2
+  },
+  {
+   "id": "c9-15.1-i3",
+   "en": "In 1955, Francis Bundy and his co-workers demonstrated that graphite could be transformed into diamond at high temperature and pressure, and later Richard Smalley discovered fullerenes and Kostya Novoselov and Andre Geim discovered graphene.",
+   "ta": "1955 இல், பிரான்சிஸ் பண்டி மற்றும் அவரது குழுவினர் அதிக வெப்பநிலை மற்றும் அழுத்தத்தில் கிராஃபைட்டை வைரமாக மாற்ற முடியும் என்று நிரூபித்தனர், மேலும் ரிச்சர்ட் ஸ்மாலி ஃபுல்லரீன்களைக் கண்டுபிடித்தார், கோஸ்டியா நோவோசெலோவ் மற்றும் ஆண்ட்ரே கெய்ம் ஒட்டும் நாடாவைப் பயன்படுத்தி கிராஃபீனைக் கண்டுபிடித்தனர்.",
+   "probe_ta": "கிராஃபீனை எப்படி கண்டுபிடித்தார்கள்?",
+   "terms": [
+    "fullerenes",
+    "graphene"
+   ],
+   "evidence": "Richard Smalley discovered fullerenes, a new form of carbon in which the atoms are arranged in soccer-ball shapes.",
+   "chunk_id": "en-c9-15.1-02",
+   "page": 172,
+   "evidence_score": 63.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "allotropes",
+   "ta": "புறகவற்றுழம வடிவம்",
+   "source": "glossary"
+  },
+  {
+   "en": "diamond",
+   "ta": "வைரம்",
+   "source": "llm"
+  },
+  {
+   "en": "graphite",
+   "ta": "கிராஃபைட்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.1-i1",
+   "ta": "பழங்கால மக்கள் கரி மற்றும் வைரத்தை ஒரே பொருளாக நினைத்தார்களா?"
+  },
+  {
+   "idea_id": "c9-15.1-i2",
+   "ta": "லாவோசியர் வைரத்தை வைத்து என்ன சோதனை செய்தார்?"
+  },
+  {
+   "idea_id": "c9-15.1-i3",
+   "ta": "கிராஃபீனை எப்படி கண்டுபிடித்தார்கள்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-15.0",
+   "reason": "Builds on the introduction that carbon is a non-metallic element and exists in forms like charcoal and diamonds.",
+   "evidence": "Carbon has been known since ancient times in the form of soot, charcoal, graphite and diamonds.",
+   "chunk_id": "en-c9-15.1-01",
+   "evidence_score": 61.7,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 15
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.1-01",
+   "en-c9-15.1-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:26+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b62b77d9ae043a0d21bb",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

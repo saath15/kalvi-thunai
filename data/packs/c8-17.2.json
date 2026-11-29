@@ -1,0 +1,246 @@
+{
+ "id": "c8-17.2",
+ "section_id": "c8-17.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.2",
+ "title_en": "Fungi",
+ "title_ta": "பூஞ்சைகள்",
+ "page": 193,
+ "pages": [
+  193,
+  194,
+  195
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.2-i1",
+   "en": "Fungi belong to thallophyta, their plant body is not differentiated into root, stem, and leaf, and consists of filament-like structures called hyphae that form a network called mycelium.",
+   "ta": "பூஞ்சைகள் தாலோபைட்டாவைச் சேர்ந்தவை; இவற்றின் தாவர உடல் வேர், தண்டு, இலை என பிரிக்கப்படவில்லை, மேலும் இவை ஹைஃபா எனப்படும் நூல் போன்ற அமைப்புகளால் ஆனவை, இவை மைசீலியம் எனப்படும் வலையமைப்பாக அமையப்பட்டுள்ளன.",
+   "probe_ta": "பூஞ்சைகளின் தாவர உடல் எப்படி இருக்கும், ஹைஃபா மற்றும் மைசீலியம் என்றால் என்ன?",
+   "terms": [
+    "hyphae",
+    "mycelium",
+    "thallophyta"
+   ],
+   "evidence": "Its plant body is not differentiated into root, stem, and leaves.",
+   "chunk_id": "en-c8-17.2-01",
+   "page": 193,
+   "evidence_score": 90.8
+  },
+  {
+   "id": "c8-17.2-i2",
+   "en": "The cell wall of fungi is made of chitin, their reserve food materials are glycogen and oil because they lack chlorophyll and starch, making them heterotrophs.",
+   "ta": "பூஞ்சைகளின் செல் சுவர் கைட்டின் என்ற வேதிப்பொருளால் ஆனது; இவற்றின் சேமிப்பு உணவுப் பொருட்கள் கிளைகோஜன் மற்றும் எண்ணெய் ஆகும், ஏனெனில் இவற்றில் குளோரோபில் மற்றும் ஸ்டார்ச் இல்லை, எனவே இவை ஹெட்டரோட்ரோப்கள்.",
+   "probe_ta": "பூஞ்சைகளில் குளோரோபில் இல்லாததால் என்ன சேமிப்பு உணவு இருக்கும்?",
+   "terms": [
+    "chitin",
+    "glycogen",
+    "heterotrophs"
+   ],
+   "evidence": "The reserve food materials of fungi are glycogen and oil.",
+   "chunk_id": "en-c8-17.2-01",
+   "page": 193,
+   "evidence_score": 82.5
+  },
+  {
+   "id": "c8-17.2-i3",
+   "en": "Heterotrophs in fungi are of three types: parasites that absorb food from living organisms using haustoria, saprophytes that grow on dead and decaying organic matter, and symbionts that live mutually beneficially with algae or higher plants in roots as mycorrhizae.",
+   "ta": "பூஞ்சைகளின் ஹெட்டரோட்ரோப்கள் மூன்று வகைகளாகும்: வாழும் உயிரினங்களிலிருந்து ஹாஸ்டோரியா எனப்படும் சிறப்பு வேர் மூலம் உணவை உறிஞ்சும் ஒட்டுண்ணிகள், இறந்த மற்றும் அழுகும் கரிமப் பொருட்களின் மீது வளர்ந்து உணவைப் பெறும் சாப்ரோபைட்டுகள், மற்றும் பாசிகளுடன் அல்லது தாவர வேர்களில் மைக்கோரைசா என சிம்பயோன்ட்களாக வாழும் பரஸ்பரம் பயனடையும் உயிரினங்கள்.",
+   "probe_ta": "பூஞ்சைகள் ஒட்டுண்ணியாகவும், சாப்ரோபைட்டாகவும், சிம்பயோன்ட்டாகவும் எப்படி வாழும்?",
+   "terms": [
+    "parasites",
+    "saprophytes",
+    "symbionts",
+    "haustoria"
+   ],
+   "evidence": "They grow upon the dead and decaying organic matters and get food from them.",
+   "chunk_id": "en-c8-17.2-01",
+   "page": 193,
+   "evidence_score": 71.1
+  },
+  {
+   "id": "c8-17.2-i4",
+   "en": "Fungi are classified into four classes: Phycomycetes, Ascomycetes, Basidiomycetes, and Deuteromycetes, and they are useful to humans as they provide antibiotics like penicillin and cephalosporin, edible mushrooms like Agaricus, vitamin B2 from Ashbya gospii and Eremothecium goshbyii, and alcohol fermentation from yeast enzymes.",
+   "ta": "பூஞ்சைகள் Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes என நான்கு வகுப்புகளாகப் பிரிக்கப்படுகின்றன; இவை மனிதர்களுக்கு பல வழிகளில் பயன்படுகின்றன, உதாரணமாக பெனிசிலியம் நாட்டம் மூலம் பெனிசிலின் மற்றும் செஃபாலோஸ்போரின் போன்ற நுண்ணுயிர் எதிர்ப்பிகள், அகாரிகஸ் எனப்படும் உண்ணக்கூடிய காளான், ஆஷ்பியா கோஸ்பி மற்றும் எரெமோதெசியம் கோஷி மூலம் வைட்டமின் B2, மற்றும் ஈஸ்ட் மூலம் மொலாசஸை ஆல்கஹாலாக மாற்றும் நொதிகள் கிடைக்கின்றன.",
+   "probe_ta": "பூஞ்சைகள் மனிதர்களுக்கு மருந்தாகவும் உணவாகவும் எப்படிப் பயன்படுகின்றன?",
+   "terms": [
+    "Phycomycetes",
+    "Ascomycetes",
+    "Basidiomycetes",
+    "Deuteromycetes"
+   ],
+   "evidence": "Fungi Myxomycetes Eumycetes Class 1 Class 2 Class 3 Class 4 Phycomycetes Ascomycetes Basidiomycetes Deuteromycetes Fungi are useful to us in many ways.",
+   "chunk_id": "en-c8-17.2-02",
+   "page": 194,
+   "evidence_score": 70.6
+  },
+  {
+   "id": "c8-17.2-i5",
+   "en": "Fungi cause various diseases in plants and humans, such as wilt disease in cotton by Fusarium vasinfectum, Tikka disease in groundnut by Cercospora personata, red rot in sugarcane by Colletotrichum falcatum, blast disease in paddy by Pyricularia oryzae, white rust in radish by Albugo candida, ringworm by Trichophyton sp., dandruff by Microsporum furfur, and athlete's foot by Tinea pedis.",
+   "ta": "பூஞ்சைகள் தாவரங்கள் மற்றும் மனிதர்களில் பல்வேறு நோய்களை ஏற்படுத்துகின்றன, உதாரணமாக பருத்தியில் வில்ட் நோய் Fusarium vasinfectum மூலமும், நிலக்கடலையில் டிக்கா நோய் Cercospora personata மூலமும், கரும்பில் சிவப்பு அழுகல் Colletotrichum falcatum மூலமும், நெல்லில் பிளாஸ்ட் நோய் Pyricularia oryzae மூலமும், முள்ளங்கியில் வெள்ளை துரு Albugo candida மூலமும், மனிதர்களில் ரிங் வார்ம் Trichophyton sp., பொடுகு Microsporum furfur, மற்றும் அத்லீட்ஸ் ஃபுட் Tinea pedis மூலமும் ஏற்படுகின்றன.",
+   "probe_ta": "பூஞ்சைகளால் தாவரங்களிலும் மனிதர்களிலும் என்னென்ன நோய்கள் வரும்?",
+   "terms": [
+    "pathogen",
+    "diseases"
+   ],
+   "evidence": "Fungi cause various diseases in plants and animals.",
+   "chunk_id": "en-c8-17.2-02",
+   "page": 194,
+   "evidence_score": 92.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Fungi",
+   "ta": "பூஞ்சைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Mycology",
+   "ta": "மைக்காலஜி",
+   "source": "llm"
+  },
+  {
+   "en": "Mycorrhizae",
+   "ta": "மைக்கோரைசா",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.2-i1",
+   "ta": "பூஞ்சைகளின் தாவர உடல் எப்படி இருக்கும், ஹைஃபா மற்றும் மைசீலியம் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-17.2-i2",
+   "ta": "பூஞ்சைகளில் குளோரோபில் இல்லாததால் என்ன சேமிப்பு உணவு இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-17.2-i3",
+   "ta": "பூஞ்சைகள் ஒட்டுண்ணியாகவும், சாப்ரோபைட்டாகவும், சிம்பயோன்ட்டாகவும் எப்படி வாழும்?"
+  },
+  {
+   "idea_id": "c8-17.2-i4",
+   "ta": "பூஞ்சைகள் மனிதர்களுக்கு மருந்தாகவும் உணவாகவும் எப்படிப் பயன்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-17.2-i5",
+   "ta": "பூஞ்சைகளால் தாவரங்களிலும் மனிதர்களிலும் என்னென்ன நோய்கள் வரும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q04",
+   "text": "One of the following is an edible mushroom",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "Polyporus",
+    "Agaricus",
+    "Pennicillium",
+    "Aspergillus"
+   ]
+  },
+  {
+   "id": "c8-17-q09",
+   "text": "Penicillin is an antibiotic which is extracted from",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 9,
+   "options": [
+    "algae",
+    "fungi",
+    "bryophytes",
+    "pteridophytes"
+   ]
+  },
+  {
+   "id": "c8-17-q16",
+   "text": "The reserve food material of fungi are _________ and __________",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-17-q23",
+   "text": "Cell wall of fungi is made up of chitin.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-17-q34",
+   "text": "Write any two economic importance of fungi.",
+   "part": "�Answer very briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-17-q37",
+   "text": "Write the differences between algae and fungi.",
+   "part": "�Answer briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-17.2-01",
+   "en-c8-17.2-02",
+   "en-c8-17.2-03",
+   "en-c8-17.2-04",
+   "en-c8-17.2-05",
+   "en-c8-17.2-06",
+   "en-c8-17.2-07",
+   "en-c8-17.2-08",
+   "en-c8-17.2-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:57+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e54396c2f74e8b312101",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-16.3",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-17.1",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

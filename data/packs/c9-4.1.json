@@ -1,0 +1,178 @@
+{
+ "id": "c9-4.1",
+ "section_id": "c9-4.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Electric Charge and Electric Current",
+ "section_no": "4.1",
+ "title_en": "Electric charges",
+ "title_ta": "4.1 மின்சுமைகள்",
+ "page": 39,
+ "pages": [
+  39,
+  40,
+  41,
+  42,
+  43
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-4.1-i1",
+   "en": "An atom has a nucleus with positively charged protons and chargeless neutrons, with negatively charged electrons orbiting it; normally atoms are neutral, but losing an electron makes a positive ion and gaining an electron makes a negative ion.",
+   "ta": "அணுவில் நேர்மின்சுமை கொண்ட புரோட்டான்கள் மற்றும் மின்சுமையற்ற நியூட்ரான்கள் கொண்ட உட்கரு உள்ளது, அதைச் சுற்றி எதிர்மின்சுமை கொண்ட எலக்ட்ரான்கள் சுற்றுகின்றன; பொதுவாக அணுக்கள் நடுநிலையாக இருக்கும், ஆனால் ஒரு எலக்ட்ரானை இழந்தால் நேர்மின் அயனியும், கூடுதல் எலக்ட்ரானைப் பெற்றால் எதிர்மின் அயனியும் ஆகும்.",
+   "probe_ta": "அணுவில் இருந்து எலக்ட்ரானை எடுத்தால் என்ன ஆகும்?",
+   "terms": [
+    "positive ion",
+    "negative ion",
+    "nucleus"
+   ],
+   "evidence": "Inside each atom there is a nucleus with positively charged protons and chargeless neutrons and negatively charged electrons orbiting the nucleus.",
+   "chunk_id": "en-c9-4.1-01",
+   "page": 39,
+   "evidence_score": 86.4
+  },
+  {
+   "id": "c9-4.1-i2",
+   "en": "Rubbing a plastic comb on dry hair transfers electrons from the hair to the comb, leaving the hair positively charged and the comb negatively charged.",
+   "ta": "உலர்ந்த முடியில் பிளாஸ்டிக் சீப்பை வேகமாக உரசும்போது, முடியில் இருந்து எலக்ட்ரான்கள் சீப்பின் விளிம்பில் குவிகின்றன; இதனால் முடி நேர்மின்சுமை கொண்டதாகவும் சீப்பு எதிர்மின்சுமை கொண்டதாகவும் மாறுகிறது.",
+   "probe_ta": "சீப்பை முடியில் உரசும்போது ஏன் ஈர்க்கிறது?",
+   "terms": [
+    "electric charge"
+   ],
+   "evidence": "If an electron is removed from the atom, the atom becomes positively charged.",
+   "chunk_id": "en-c9-4.1-01",
+   "page": 39,
+   "evidence_score": 68.8
+  },
+  {
+   "id": "c9-4.1-i3",
+   "en": "The fundamental unit of electric charge is the charge of an electron, e = 1.6 × 10–19 C, and any charge q is an integral multiple of this unit (q = ne).",
+   "ta": "மின்சுமையின் அடிப்படை அலகு எலக்ட்ரானின் மின்சுமை ஆகும், e = 1.6 × 10–19 C, மற்றும் எந்தவொரு மின்சுமை q-வும் இந்த அலகின் முழு எண் மடங்காகும் (q = ne).",
+   "probe_ta": "ஒரு கூலும் மின்சுமையில் எத்தனை எலக்ட்ரான்கள் இருக்கும்?",
+   "terms": [
+    "coulomb",
+    "electron charge"
+   ],
+   "evidence": "This indicates that any charge (q) has to be an integral multiple (n) of this fundamental unit of electron charge (e). q = ne.",
+   "chunk_id": "en-c9-4.1-01",
+   "page": 39,
+   "evidence_score": 64.2
+  },
+  {
+   "id": "c9-4.1-i4",
+   "en": "Electric charge is additive; the total charge of a system is the algebraic sum of all charges in it, and electrostatic forces between point charges obey Newton’s third law, with like charges repelling and unlike charges attracting.",
+   "ta": "மின்சுமை கூட்டல் தன்மை கொண்டது; ஒரு அமைப்பின் மொத்த மின்சுமை அதன் அனைத்து மின்சுமைகளின் இயற்கணிதக் கூடுதலாகும், மேலும் புள்ளி மின்சுமைகளுக்கு இடையிலான நிலைமின் விசைகள் நியூட்டனின் மூன்றாம் விதியை பின்பற்றுகின்றன; ஒரே மாதிரியான மின்சுமைகள் விலக்குகின்றன, மாறுபட்டவை ஈர்க்கின்றன.",
+   "probe_ta": "ஒரே மாதிரியான மின்சுமைகள் என்ன செய்யும்?",
+   "terms": [
+    "electrostatic force",
+    "like charges",
+    "unlike charges"
+   ],
+   "evidence": "Electrostatic forces between two point charges obey Newton’s third law.",
+   "chunk_id": "en-c9-4.1-02",
+   "page": 39,
+   "evidence_score": 93.0
+  },
+  {
+   "id": "c9-4.1-i5",
+   "en": "The region where a charge experiences electric force is the electric field, represented by electric lines of force whose direction is that of the force on a small positive charge.",
+   "ta": "ஒரு மின்சுமை மின் விசையை உணரும் பகுதி மின்புலம் ஆகும், இது மின்விசைக் கோடுகளால் குறிக்கப்படுகிறது; இந்தக் கோடுகளின் திசை ஒரு சிறிய நேர்மின்சுமை மீது செயல்படும் விசையின் திசையாகும்.",
+   "probe_ta": "மின்புலம் என்றால் என்ன?",
+   "terms": [
+    "electric field",
+    "electric lines of force"
+   ],
+   "evidence": "Electric lines of force are imaginary lines.",
+   "chunk_id": "en-c9-4.1-03",
+   "page": 40,
+   "evidence_score": 72.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "positive ion",
+   "ta": "நேர்மின் அயனி",
+   "source": "glossary"
+  },
+  {
+   "en": "negative ion",
+   "ta": "எதிர்மின் அயனி",
+   "source": "llm"
+  },
+  {
+   "en": "nucleus",
+   "ta": "அணு உட்கரு",
+   "source": "glossary"
+  },
+  {
+   "en": "electric field",
+   "ta": "மின்புலம்",
+   "source": "llm"
+  },
+  {
+   "en": "electric lines of force",
+   "ta": "மின்விசைக் கோடுகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-4.1-i1",
+   "ta": "அணுவில் இருந்து எலக்ட்ரானை எடுத்தால் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-4.1-i2",
+   "ta": "சீப்பை முடியில் உரசும்போது ஏன் ஈர்க்கிறது?"
+  },
+  {
+   "idea_id": "c9-4.1-i3",
+   "ta": "ஒரு கூலும் மின்சுமையில் எத்தனை எலக்ட்ரான்கள் இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-4.1-i4",
+   "ta": "ஒரே மாதிரியான மின்சுமைகள் என்ன செய்யும்?"
+  },
+  {
+   "idea_id": "c9-4.1-i5",
+   "ta": "மின்புலம் என்றால் என்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-4.1-01",
+   "en-c9-4.1-02",
+   "en-c9-4.1-03",
+   "en-c9-4.1-04",
+   "en-c9-4.1-05",
+   "en-c9-4.1-06",
+   "en-c9-4.1-07",
+   "en-c9-4.1-08",
+   "en-c9-4.1-09",
+   "en-c9-4.1-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4effc614119a10e55ade",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

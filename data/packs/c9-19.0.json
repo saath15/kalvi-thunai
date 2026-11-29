@@ -1,0 +1,108 @@
+{
+ "id": "c9-19.0",
+ "section_id": "c9-19.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Plant Physiology",
+ "section_no": "19.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 226,
+ "pages": [
+  226
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-19.0-i1",
+   "en": "Plants do not move from one place to another on their own, but their body parts can move to get sunlight, water, and nutrients.",
+   "ta": "தாவரங்கள் தாமாகவே ஒரு இடத்திலிருந்து மற்றொரு இடத்திற்கு நகர்வதில்லை, ஆனால் சூரிய ஒளி, தண்ணீர் மற்றும் ஊட்டச்சத்துக்களைப் பெற அவற்றின் உடல் பகுதிகளை நகர்த்த முடியும்.",
+   "probe_ta": "ஆனா செடிக்குத் தண்ணீர் எங்கிருந்து வருது?",
+   "terms": [
+    "stimuli",
+    "nutrients"
+   ],
+   "evidence": "Unlike animals, plants do not move on their own from one place to another, but can move their body parts for getting sunlight, water and nutrients.",
+   "chunk_id": "en-c9-19.0-01",
+   "page": 226,
+   "evidence_score": 78.0
+  },
+  {
+   "id": "c9-19.0-i2",
+   "en": "Plants are sensitive to external factors like light, gravity, and temperature, and these movements are triggered by external stimuli.",
+   "ta": "தாவரங்கள் ஒளி, ஈர்ப்பு விசை, வெப்பநிலை போன்ற வெளிப்புறக் காரணிகளுக்கு உணர்திறன் கொண்டவை, மேலும் இந்த அசைவுகள் வெளிப்புற stimuli-களால் தூண்டப்படுகின்றன.",
+   "probe_ta": "சூரியகாந்தி செடி காலையிலிருந்து சாயங்காலம் வரை எப்படி சூரியனைப் பின்தொடர்கிறது?",
+   "terms": [
+    "light",
+    "gravity",
+    "temperature"
+   ],
+   "evidence": "These movements are triggered by an external stimuli.",
+   "chunk_id": "en-c9-19.0-01",
+   "page": 226,
+   "evidence_score": 97.1
+  },
+  {
+   "id": "c9-19.0-i3",
+   "en": "In this lesson, we will study various movements in plants, photosynthesis, and transpiration.",
+   "ta": "இந்த பாடத்தில் தாவரங்களில் உள்ள பல்வேறு அசைவுகள், ஒளிச்சேர்க்கை மற்றும் நீராவிப்போக்கு ஆகியவற்றைப் பற்றி படிப்போம்.",
+   "probe_ta": "தாவரங்களில் உள்ள அசைவுகள் தவிர வேறு என்னென்ன செயல்முறைகளை இங்கே படிப்போம்?",
+   "terms": [
+    "photosynthesis",
+    "transpiration"
+   ],
+   "evidence": "In this lesson, we will study about various movements in plants, photosynthesis and transpiration.",
+   "chunk_id": "en-c9-19.0-01",
+   "page": 226,
+   "evidence_score": 93.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Plants",
+   "ta": "தாவரங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Autotrophic",
+   "ta": "த்ற்சாரபு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-19.0-i1",
+   "ta": "ஆனா செடிக்குத் தண்ணீர் எங்கிருந்து வருது?"
+  },
+  {
+   "idea_id": "c9-19.0-i2",
+   "ta": "சூரியகாந்தி செடி காலையிலிருந்து சாயங்காலம் வரை எப்படி சூரியனைப் பின்தொடர்கிறது?"
+  },
+  {
+   "idea_id": "c9-19.0-i3",
+   "ta": "தாவரங்களில் உள்ள அசைவுகள் தவிர வேறு என்னென்ன செயல்முறைகளை இங்கே படிப்போம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-19.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "8b0bcf47880ae9397ead",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

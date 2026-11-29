@@ -1,0 +1,101 @@
+{
+ "id": "c9-3.4",
+ "section_id": "c9-3.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.4",
+ "title_en": "Pascal's Law",
+ "title_ta": "பாஸ்கல் விதி",
+ "page": 31,
+ "pages": [
+  31
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.4-i1",
+   "en": "Pascal's law states that the external pressure applied on an incompressible liquid is transmitted uniformly throughout the liquid.",
+   "ta": "பாஸ்கல் விதிப்படி, அழுத்த முடியாத திரவத்தின் மீது செலுத்தப்படும் வெளிப்புற அழுத்தம் திரவம் முழுவதும் சமமாக அனுப்பப்படுகிறது.",
+   "probe_ta": "பாஸ்கல் விதி என்ன சொல்கிறது?",
+   "terms": [
+    "Pascal's law",
+    "incompressible"
+   ],
+   "evidence": "The law states that the external pressure applied on an incompressible liquid is transmitted uniformly throughout the liquid.",
+   "chunk_id": "en-c9-3.4-01",
+   "page": 31,
+   "evidence_score": 98.8
+  },
+  {
+   "id": "c9-3.4-i2",
+   "en": "The hydraulic press consists of two cylinders of different cross-sectional areas fitted with pistons, and the pressure produced by the small piston is transmitted equally to the large piston, resulting in a much larger force on the large piston.",
+   "ta": "ஹைட்ராலிக் பிரஸ் வெவ்வேறு குறுக்குவெட்டுப் பரப்பளவுகளைக் கொண்ட இரண்டு உருளைகளையும், பிஸ்டன்களையும் கொண்டுள்ளது, சிறிய பிஸ்டனால் உருவாகும் அழுத்தம் பெரிய பிஸ்டனுக்கு சமமாக அனுப்பப்படுகிறது, இதனால் பெரிய பிஸ்டனில் மிகப் பெரிய விசை செயல்படுகிறது.",
+   "probe_ta": "ஹைட்ராலிக் பிரஸ் எப்படி பெரிய விசையை உருவாக்குகிறது?",
+   "terms": [
+    "hydraulic press",
+    "force"
+   ],
+   "evidence": "It consists of two cylinders of different cross-sectional areas as shown in Figure 3.9.",
+   "chunk_id": "en-c9-3.4-01",
+   "page": 31,
+   "evidence_score": 79.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Pascal's law",
+   "ta": "பாஸ்கல் விதி",
+   "source": "llm"
+  },
+  {
+   "en": "hydraulic press",
+   "ta": "ஹைட்ராலிக் பிரஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "incompressible",
+   "ta": "அழுத்த முடியாத",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.4-i1",
+   "ta": "பாஸ்கல் விதி என்ன சொல்கிறது?"
+  },
+  {
+   "idea_id": "c9-3.4-i2",
+   "ta": "ஹைட்ராலிக் பிரஸ் எப்படி பெரிய விசையை உருவாக்குகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.4-01",
+   "en-c9-3.4-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f2e256a1202ce2488ec2",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-3.3",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

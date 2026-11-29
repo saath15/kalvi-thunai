@@ -1,0 +1,187 @@
+{
+ "id": "c9-10.2",
+ "section_id": "c9-10.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 10,
+ "chapter_title": "Matter around Us",
+ "section_no": "10.2",
+ "title_en": "Types of Mixtures",
+ "title_ta": "Mixtures-ன் வகைகள்",
+ "page": 116,
+ "pages": [
+  116,
+  117,
+  118
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-10.2-i1",
+   "en": "Mixtures are classified as homogeneous or heterogeneous based on whether the components can be seen separately and whether the composition is uniform.",
+   "ta": "Mixtures-ஐ homogeneous, heterogeneous என்று பிரிக்கலாம்; homogeneous-ல் components தனியாகத் தெரியாது, uniform composition இருக்கும்.",
+   "probe_ta": "Soil homogeneous mixture-ஆ அல்லது heterogeneous-ஆ?",
+   "terms": [
+    "homogeneous mixture",
+    "heterogeneous mixture"
+   ],
+   "evidence": "A mixture in which the components can be seen separately is called a heterogeneous mixture.",
+   "chunk_id": "en-c9-10.2-01",
+   "page": 116,
+   "evidence_score": 68.1
+  },
+  {
+   "id": "c9-10.2-i2",
+   "en": "Sublimation is the process where certain solid substances change directly from solid to gaseous state on heating, and the vapours give back the solid on cooling.",
+   "ta": "Sublimation என்பது சில solids-ஐ சூடாக்கும்போது liquid state இல்லாமல் நேரடியாக gas-ஆக மாறும்; குளிர்விக்கும்போது மீண்டும் solid-ஆக மாறும் process.",
+   "probe_ta": "Camphor ஏன் மெதுவாக மறைந்து போகும்?",
+   "terms": [
+    "sublimation"
+   ],
+   "evidence": "Certain solid substances when heated change directly from solid to gaseous state without attaining liquid state.",
+   "chunk_id": "en-c9-10.2-02",
+   "page": 117,
+   "evidence_score": 74.1
+  },
+  {
+   "id": "c9-10.2-i3",
+   "en": "Centrifugation uses high-speed rotation and centrifugal force to separate fine insoluble solids from a liquid mixture, such as cream from milk.",
+   "ta": "Centrifugation மூலம் centrifuge machine-ல் வேகமாக சுழற்றி, centrifugal force-ஐப் பயன்படுத்தி solid-ஐ liquid-லிருந்து பிரிக்கலாம்; பால்-லிருந்து cream பிரிக்க இதைப் பயன்படுத்துகிறார்கள்.",
+   "probe_ta": "Centrifugation-ல் எது மேலே போகும், எது கீழே போகும்?",
+   "terms": [
+    "centrifugation",
+    "centrifugal force"
+   ],
+   "evidence": "A centrifuge rotates at a very high speed.",
+   "chunk_id": "en-c9-10.2-04",
+   "page": 117,
+   "evidence_score": 63.9
+  },
+  {
+   "id": "c9-10.2-i4",
+   "en": "Solvent extraction separates two immiscible liquids based on their different solubilities in a suitable solvent, using a separating funnel.",
+   "ta": "இரண்டு immiscible liquids-ஐ அவற்றின் solubility வேறுபாட்டால் ஒரு suitable solvent மூலம் பிரிக்கலாம்; இதற்கு separating funnel பயன்படுகிறது.",
+   "probe_ta": "தண்ணீரும் எண்ணெயும் ஏன் கலக்காது?",
+   "terms": [
+    "solvent extraction",
+    "immiscible liquids"
+   ],
+   "evidence": "For example, mixture of water and oil can be separated using a separating funnel.",
+   "chunk_id": "en-c9-10.2-04",
+   "page": 117,
+   "evidence_score": 62.8
+  },
+  {
+   "id": "c9-10.2-i5",
+   "en": "Distillation obtains pure liquid from a solution by evaporation and condensation, and fractional distillation is used when boiling points differ by less than 25 K.",
+   "ta": "Distillation மூலம் solution-லிருந்து pure liquid-ஐப் பெறலாம்; boiling points வித்தியாசம் 25 K-க்கு குறைவாக இருந்தால் fractional distillation பயன்படுத்தப்படும்.",
+   "probe_ta": "கடல் நீரை எப்படி குடிநீரா மாற்றுவார்கள்?",
+   "terms": [
+    "distillation",
+    "fractional distillation"
+   ],
+   "evidence": "Distillation is a process of obtaining pure liquid from a solution.",
+   "chunk_id": "en-c9-10.2-05",
+   "page": 118,
+   "evidence_score": 81.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "homogeneous mixture",
+   "ta": "ஒரு படித்தான தன்மைமலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "heterogeneous",
+   "ta": "பல படித்தான தன்மைமலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "sublimation",
+   "ta": "உருகுதல்",
+   "source": "llm"
+  },
+  {
+   "en": "centrifugation",
+   "ta": "உருளைச் சுழற்சி",
+   "source": "glossary"
+  },
+  {
+   "en": "solvent extraction",
+   "ta": "கரைப்பான் பிரித்தெடுத்தல்",
+   "source": "llm"
+  },
+  {
+   "en": "distillation",
+   "ta": "வடித்தல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-10.2-i1",
+   "ta": "Soil homogeneous mixture-ஆ அல்லது heterogeneous-ஆ?"
+  },
+  {
+   "idea_id": "c9-10.2-i2",
+   "ta": "Camphor ஏன் மெதுவாக மறைந்து போகும்?"
+  },
+  {
+   "idea_id": "c9-10.2-i3",
+   "ta": "Centrifugation-ல் எது மேலே போகும், எது கீழே போகும்?"
+  },
+  {
+   "idea_id": "c9-10.2-i4",
+   "ta": "தண்ணீரும் எண்ணெயும் ஏன் கலக்காது?"
+  },
+  {
+   "idea_id": "c9-10.2-i5",
+   "ta": "கடல் நீரை எப்படி குடிநீரா மாற்றுவார்கள்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-10.0",
+   "reason": "Uses the general concept of matter being composed of substances that occupy space and have mass.",
+   "evidence": "Most of the substances that we use in our daily life are mixtures.",
+   "chunk_id": "en-c9-10.2-01",
+   "evidence_score": 60.5,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 10
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-10.2-01",
+   "en-c9-10.2-02",
+   "en-c9-10.2-03",
+   "en-c9-10.2-04",
+   "en-c9-10.2-05",
+   "en-c9-10.2-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:12+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7d91855be93066284312",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-10.1",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

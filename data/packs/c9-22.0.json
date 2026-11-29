@@ -1,0 +1,107 @@
+{
+ "id": "c9-22.0",
+ "section_id": "c9-22.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 258,
+ "pages": [
+  258
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.0-i1",
+   "en": "Microbiology is a branch of biology that studies living organisms of microscopic size, including bacteria, fungi, algae, protozoa, and viruses.",
+   "ta": "Microbiology என்பது நுண்ணுயிரிகளின் வாழ்வை ஆராயும் உயிரியல் பிரிவாகும்; இதில் பாக்டீரியா, பூஞ்சை, பாசி, புரோட்டோசோவா மற்றும் வைரஸ்கள் அடங்கும்.",
+   "probe_ta": "இந்த நுண்ணுயிரிகள் எல்லாம் எவ்வளவு சிறியவை?",
+   "terms": [
+    "microbiology",
+    "microscopic organisms"
+   ],
+   "evidence": "Microbiology (greek words: mikros -small, bios- life bearing, logy- study), is a branch of biology that deals with living organisms of microscopic size, which include bacteria, fungi, algae, protozoa and viruses.",
+   "chunk_id": "en-c9-22.0-01",
+   "page": 258,
+   "evidence_score": 87.9
+  },
+  {
+   "id": "c9-22.0-i2",
+   "en": "Microbes are found in habitats like terrestrial, aquatic, atmospheric, and living hosts, and some survive in extreme environments.",
+   "ta": "இந்த நுண்ணுயிரிகள் நிலம், நீர், காற்று மற்றும் உயிருள்ள உடல்களில் காணப்படுகின்றன; சில வெப்ப ஊற்றுகள், பனிப்படலம் போன்ற கடுமையான சூழல்களிலும் வாழும்.",
+   "probe_ta": "பனிப்படலம் போன்ற குளிரான இடங்களில் இவை எப்படி வாழும்?",
+   "terms": [
+    "habitats",
+    "extreme environments"
+   ],
+   "evidence": "Microbes are found in habitats like terrestrial, aquatic, atmospheric or in living hosts.",
+   "chunk_id": "en-c9-22.0-01",
+   "page": 258,
+   "evidence_score": 95.5
+  },
+  {
+   "id": "c9-22.0-i3",
+   "en": "Some microorganisms are beneficial and are used in the preparation of curd, bread, cheese, alcohol, vaccines, and vitamins, while others are harmful.",
+   "ta": "சில நுண்ணுயிரிகள் நமக்கு நன்மை பயக்கின்றன; தயிர், ரொட்டி, சீஸ், ஆல்கஹால், தடுப்பூசிகள் மற்றும் வைட்டமின்கள் தயாரிக்க இவை பயன்படுகின்றன, ஆனால் சில நோய்களை உண்டாக்குகின்றன.",
+   "probe_ta": "தயிர் தயாரிக்க எந்த நுண்ணுயிரி உதவுகிறது?",
+   "terms": [
+    "beneficial microbes",
+    "harmful microbes"
+   ],
+   "evidence": "Some of the microorganisms are beneficial to us and they are used in the preparation of curd, bread, cheese, alcohol, vaccines and vitamins, while some others are harmful causing diseases to plants and animals including human being.",
+   "chunk_id": "en-c9-22.0-01",
+   "page": 258,
+   "evidence_score": 89.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Microbiology",
+   "ta": "நுண்ணுயிரியல்",
+   "source": "llm"
+  },
+  {
+   "en": "Microbes",
+   "ta": "நுண்ணுயிரிகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.0-i1",
+   "ta": "இந்த நுண்ணுயிரிகள் எல்லாம் எவ்வளவு சிறியவை?"
+  },
+  {
+   "idea_id": "c9-22.0-i2",
+   "ta": "பனிப்படலம் போன்ற குளிரான இடங்களில் இவை எப்படி வாழும்?"
+  },
+  {
+   "idea_id": "c9-22.0-i3",
+   "ta": "தயிர் தயாரிக்க எந்த நுண்ணுயிரி உதவுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2c5f6a4011c834f5b3c3",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

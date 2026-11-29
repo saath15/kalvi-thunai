@@ -1,0 +1,89 @@
+{
+ "id": "c9-2.1",
+ "section_id": "c9-2.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.1",
+ "title_en": "Rest and Motion",
+ "title_ta": "இறுதி மற்றும் இயக்கம்",
+ "page": 14,
+ "pages": [
+  14
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.1-i1",
+   "en": "In physics, objects that do not change their position are at rest, while those that change their position are in motion.",
+   "ta": "இயற்பியலில், தங்கள் இடத்தை மாற்றாத பொருட்கள் ஓய்வில் உள்ளன என்றும், இடத்தை மாற்றும் பொருட்கள் இயக்கத்தில் உள்ளன என்றும் கூறப்படுகிறது.",
+   "probe_ta": "ஒரு புத்தகமும் பறக்கும் பறவையும் ஒரே நேரத்தில் எப்படி வெவ்வேறு நிலையில் இருக்க முடியும்?",
+   "terms": [
+    "rest",
+    "motion"
+   ],
+   "evidence": "In physics, the objects which do not change their position are said to be at rest, while those which change their position are said to be in motion.",
+   "chunk_id": "en-c9-2.1-01",
+   "page": 14,
+   "evidence_score": 80.8
+  },
+  {
+   "id": "c9-2.1-i2",
+   "en": "Motion is a relative phenomenon, meaning an object can appear to be in motion to one person and at rest to another.",
+   "ta": "இயக்கம் என்பது சார்பு நிகழ்வாகும், அதாவது ஒரு பொருளை ஒருவர் இயக்கத்திலும் மற்றொருவர் ஓய்விலும் இருப்பதாகக் காண முடியும்.",
+   "probe_ta": "காரில் செல்லும் ஒருவருக்கும் சாலையோரம் நிற்கும் ஒருவருக்கும் மரம் ஏன் வெவ்வேறு நிலையில் தெரிகிறது?",
+   "terms": [
+    "relative phenomenon"
+   ],
+   "evidence": "Motion is a relative phenomenon.",
+   "chunk_id": "en-c9-2.1-01",
+   "page": 14,
+   "evidence_score": 98.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Motion",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.1-i1",
+   "ta": "ஒரு புத்தகமும் பறக்கும் பறவையும் ஒரே நேரத்தில் எப்படி வெவ்வேறு நிலையில் இருக்க முடியும்?"
+  },
+  {
+   "idea_id": "c9-2.1-i2",
+   "ta": "காரில் செல்லும் ஒருவருக்கும் சாலையோரம் நிற்கும் ஒருவருக்கும் மரம் ஏன் வெவ்வேறு நிலையில் தெரிகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:31+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "9aa4773349b1a17e227c",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-2.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

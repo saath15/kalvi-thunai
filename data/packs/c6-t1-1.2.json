@@ -1,0 +1,186 @@
+{
+ "id": "c6-t1-1.2",
+ "section_id": "c6-t1-1.2",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurements",
+ "section_no": "1.2",
+ "title_en": "Mass",
+ "title_ta": "1.2 நிறை",
+ "page": 7,
+ "pages": [
+  7,
+  8
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-1.2-i1",
+   "en": "Mass is the measure of the amount of matter in an object, and its SI unit is kilogram (kg).",
+   "ta": "ஒரு பொருளில் உள்ள பருப்பொருளின் அளவே நிறை ஆகும், இதன் SI அலகு கிலோகிராம் (kg) ஆகும்.",
+   "probe_ta": "பொருளின் பருப்பொருளின் அளவை என்னவென்று சொல்வோம்?",
+   "terms": [
+    "Mass",
+    "kilogram"
+   ],
+   "evidence": "Mass is the measure of the amount of matter in an object.",
+   "chunk_id": "en-c6-t1-1.2-01",
+   "page": 7,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c6-t1-1.2-i2",
+   "en": "Weight is the gravitational pull experienced by matter, and it is directly proportional to the mass on the Earth's surface.",
+   "ta": "எடை என்பது பருப்பொருளின் மீது செயல்படும் புவியீர்ப்பு விசை ஆகும், இது பூமியின் மேற்பரப்பில் உள்ள நிறைக்கு நேர்விகிதத்தில் இருக்கும்.",
+   "probe_ta": "எடைக்கும் நிறைக்கும் என்ன தொடர்பு?",
+   "terms": [
+    "Weight",
+    "mass",
+    "gravitational pull"
+   ],
+   "evidence": "Weight is the gravitational pull experienced by matter.",
+   "chunk_id": "en-c6-t1-1.2-01",
+   "page": 7,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c6-t1-1.2-i3",
+   "en": "On the moon, where gravitational force is less than on Earth, weight reduces but mass remains the same.",
+   "ta": "நிலவில் புவியீர்ப்பு விசை குறைவாக இருப்பதால், எடை குறையும் ஆனால் நிறை மாறாமல் இருக்கும்.",
+   "probe_ta": "நிலவில் பொருளின் எடை மாறுமா?",
+   "terms": [
+    "mass",
+    "weight"
+   ],
+   "evidence": "On the moon where the gravitational force is less than that is on the earth, the weight will reduce but the mass will remain same.",
+   "chunk_id": "en-c6-t1-1.2-02",
+   "page": 7,
+   "evidence_score": 75.7
+  },
+  {
+   "id": "c6-t1-1.2-i4",
+   "en": "Bigger weights are measured in tonne, and we use a beam balance to measure mass by comparing it to a standard mass.",
+   "ta": "பெரிய எடைகளை டன் (tonne) அளவிலும், நிறையை அளக்க கற்றாசு தராசு (beam balance) மூலம் நிலையான நிறையுடன் ஒப்பிட்டு அளக்கிறோம்.",
+   "probe_ta": "பெரிய எடைகளை அளக்க எந்த அலகு பயன்படுத்துவோம்?",
+   "terms": [
+    "tonne",
+    "beam balance"
+   ],
+   "evidence": "Bigger weights are measured in tonne or metric tonne.",
+   "chunk_id": "en-c6-t1-1.2-03",
+   "page": 7,
+   "evidence_score": 81.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Mass",
+   "ta": "நிறை",
+   "source": "glossary"
+  },
+  {
+   "en": "Weight",
+   "ta": "எடை",
+   "source": "glossary"
+  },
+  {
+   "en": "tonne",
+   "ta": "டன்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-1.2-i1",
+   "ta": "பொருளின் பருப்பொருளின் அளவை என்னவென்று சொல்வோம்?"
+  },
+  {
+   "idea_id": "c6-t1-1.2-i2",
+   "ta": "எடைக்கும் நிறைக்கும் என்ன தொடர்பு?"
+  },
+  {
+   "idea_id": "c6-t1-1.2-i3",
+   "ta": "நிலவில் பொருளின் எடை மாறுமா?"
+  },
+  {
+   "idea_id": "c6-t1-1.2-i4",
+   "ta": "பெரிய எடைகளை அளக்க எந்த அலகு பயன்படுத்துவோம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-1-q07",
+   "text": "500 gm = kilogram.",
+   "part": "Fill in the blanks.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q11",
+   "text": "We can say that mass of an object is 126 kg.",
+   "part": "\u0007 State True or False. If false, correct the statement.",
+   "printed_page": 11,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-1-q25",
+   "text": "Name any one instrument used for measuring mass.",
+   "part": "Answer in a word or two.",
+   "printed_page": 11
+  },
+  {
+   "id": "c6-t1-1-q27",
+   "text": "What is the SI Unit of mass?",
+   "part": "Answer in a word or two.",
+   "printed_page": 11
+  },
+  {
+   "id": "c6-t1-1-q40",
+   "text": "Define mass.",
+   "part": "Answer briefly.",
+   "printed_page": 12
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-1.2-01",
+   "en-c6-t1-1.2-02",
+   "en-c6-t1-1.2-03",
+   "en-c6-t1-1.2-04",
+   "en-c6-t1-1.2-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:36+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4953fe7fc5354dbe99ee",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-1.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-1.1",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

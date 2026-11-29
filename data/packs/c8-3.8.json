@@ -1,0 +1,194 @@
+{
+ "id": "c8-3.8",
+ "section_id": "c8-3.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.8",
+ "title_en": "Refraction of Light",
+ "title_ta": "ஒளிவிலகல்",
+ "page": 29,
+ "pages": [
+  29,
+  30,
+  31
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.8-i1",
+   "en": "When light travels from a rarer medium like air into a denser medium like glass or water, it bends towards the normal, and when it travels from a denser medium into a rarer medium, it bends away from the normal.",
+   "ta": "ஒளி காற்றிலிருந்து கண்ணாடி அல்லது தண்ணீருக்குள் நுழையும்போது செங்குத்து நோக்கி வளையும்; அடர்த்தியான ஊடகத்திலிருந்து காற்றிற்கு வரும்போது செங்குத்து விட்டு விலகும்.",
+   "probe_ta": "ஒளி ஏன் செங்குத்து நோக்கி வளைகிறது?",
+   "terms": [
+    "refraction",
+    "rarer medium",
+    "denser medium",
+    "normal"
+   ],
+   "evidence": "When a light ray travels from the rarer medium into the denser medium, it bends towards the normal and when it travels from the denser medium into the rarer medium, it bends away from the normal.",
+   "chunk_id": "en-c8-3.8-01",
+   "page": 29,
+   "evidence_score": 82.6
+  },
+  {
+   "id": "c8-3.8-i2",
+   "en": "The bending of light as it passes from one transparent medium to another is called refraction of light, and it depends on the speed of light in the medium.",
+   "ta": "ஒளி ஒரு ஊடகத்திலிருந்து மற்றொரு ஊடகத்திற்குச் செல்லும்போது ஏற்படும் வளைவு ஒளிவிலகல் எனப்படும்; இது ஊடகத்தில் ஒளியின் வேகத்தைப் பொறுத்தது.",
+   "probe_ta": "ஒளிவிலகல் ஏன் ஏற்படுகிறது?",
+   "terms": [
+    "refraction of light",
+    "speed of light"
+   ],
+   "evidence": "This bending of light about the normal, at the point of incidence; as it passes from one transparent medium to another is called refraction of light.",
+   "chunk_id": "en-c8-3.8-01",
+   "page": 29,
+   "evidence_score": 80.5
+  },
+  {
+   "id": "c8-3.8-i3",
+   "en": "The amount of refraction in a medium is denoted by the refractive index, which is the ratio of the speed of light in air to the speed of light in that medium, and it has no unit.",
+   "ta": "ஒரு ஊடகத்தில் ஒளியின் விலகலின் அளவு ஒளிவிலகல் எண் எனப்படும்; இது காற்றில் ஒளியின் வேகத்திற்கும் ஊடகத்தில் ஒளியின் வேகத்திற்கும் உள்ள விகிதம், இதற்கு அலகு இல்லை.",
+   "probe_ta": "ஒளிவிலகல் எண்ணுக்கு ஏன் அலகு இல்லை?",
+   "terms": [
+    "refractive index",
+    "absolute refractive index"
+   ],
+   "evidence": "The amount of refraction of light in a medium is denoted by a term known as refractive index of the medium, which is the ratio of the speed of light",
+   "chunk_id": "en-c8-3.8-03",
+   "page": 30,
+   "evidence_score": 85.8
+  },
+  {
+   "id": "c8-3.8-i4",
+   "en": "Since the speed of light in any medium is less than its speed in air, the refractive index of any transparent medium is always greater than 1.",
+   "ta": "எந்த ஊடகத்திலும் ஒளியின் வேகம் காற்றை விடக் குறைவாக இருப்பதால், ஒளிவிலகல் எண் எப்போதும் 1-ஐ விட அதிகமாக இருக்கும்.",
+   "probe_ta": "ஒளிவிலகல் எண் ஏன் 1-ஐ விட அதிகமாக இருக்கிறது?",
+   "terms": [
+    "refractive index"
+   ],
+   "evidence": "Since, the speed of light in any medium is less than its speed in air, refractive index of any transparent medium is always greater than 1.",
+   "chunk_id": "en-c8-3.8-03",
+   "page": 30,
+   "evidence_score": 97.1
+  },
+  {
+   "id": "c8-3.8-i5",
+   "en": "Snell's laws of refraction state that the incident ray, the refracted ray, and the normal at the point of intersection all lie in the same plane, and the ratio of the sine of the angle of incidence to the sine of the angle of refraction equals the refractive index.",
+   "ta": "ஸ்னெல் விதிகள் படி, விழும் கதிர், விலகும் கதிர் மற்றும் செங்குத்து ஆகியவை ஒரே தளத்தில் இருக்கும்; மேலும் சைன் கோணங்களின் விகிதம் ஒளிவிலகல் எண்ணுக்குச் சமம்.",
+   "probe_ta": "ஸ்னெல் விதிகள் என்ன சொல்கின்றன?",
+   "terms": [
+    "Snell's laws of refraction",
+    "angle of incidence",
+    "angle of refraction"
+   ],
+   "evidence": "ray and the normal at the point of intersection, all lie in the same plane. ii) The ratio of the sine of the angle of incidence (i) to the sine",
+   "chunk_id": "en-c8-3.8-06",
+   "page": 31,
+   "evidence_score": 93.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "refraction",
+   "ta": "ஒளிவிலகல்",
+   "source": "llm"
+  },
+  {
+   "en": "refractive index",
+   "ta": "ஒளிவிலகல் எண்",
+   "source": "llm"
+  },
+  {
+   "en": "Snell's laws of refraction",
+   "ta": "ஸ்னெல் விதிகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.8-i1",
+   "ta": "ஒளி ஏன் செங்குத்து நோக்கி வளைகிறது?"
+  },
+  {
+   "idea_id": "c8-3.8-i2",
+   "ta": "ஒளிவிலகல் ஏன் ஏற்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-3.8-i3",
+   "ta": "ஒளிவிலகல் எண்ணுக்கு ஏன் அலகு இல்லை?"
+  },
+  {
+   "idea_id": "c8-3.8-i4",
+   "ta": "ஒளிவிலகல் எண் ஏன் 1-ஐ விட அதிகமாக இருக்கிறது?"
+  },
+  {
+   "idea_id": "c8-3.8-i5",
+   "ta": "ஸ்னெல் விதிகள் என்ன சொல்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-3-q17",
+   "text": "Define the refractive index of a medium.",
+   "part": "Answer briefly.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 4,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-3-q18",
+   "text": "State Snell’s law of refraction",
+   "part": "Answer briefly.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 4,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-3-q25",
+   "text": "Speed of light in air is 3 × 108 m s–1 and the refractive index of a medium is 1.5. Find the speed of light in the medium.",
+   "part": "Numerical problems.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-3.8-01",
+   "en-c8-3.8-02",
+   "en-c8-3.8-03",
+   "en-c8-3.8-04",
+   "en-c8-3.8-05",
+   "en-c8-3.8-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:34+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0ec9ec6915f9b722e2c4",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-3.1",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

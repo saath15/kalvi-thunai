@@ -1,0 +1,153 @@
+{
+ "id": "c9-5.9",
+ "section_id": "c9-5.9",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.9",
+ "title_en": "Transformer",
+ "title_ta": "மாற்றி",
+ "page": 61,
+ "pages": [
+  61
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.9-i1",
+   "en": "A transformer is a device used for converting low voltage into high voltage and high voltage into low voltage, working on the principle of electromagnetic induction.",
+   "ta": "மாற்றி என்பது குறைந்த மின்னழுத்தத்தை அதிக மின்னழுத்தமாகவும், அதிக மின்னழுத்தத்தை குறைந்த மின்னழுத்தமாகவும் மாற்றும் ஒரு சாதனம், இது மின்காந்த தூண்டல் தத்துவத்தின் அடிப்படையில் செயல்படுகிறது.",
+   "probe_ta": "மாற்றி எப்படி குறைந்த மின்னழுத்தத்தை அதிக மின்னழுத்தமாக மாற்றுகிறது?",
+   "terms": [
+    "transformer",
+    "electromagnetic induction",
+    "voltage"
+   ],
+   "evidence": "Transformer is a device used for converting low voltage into high voltage and high voltage into low voltage.",
+   "chunk_id": "en-c9-5.9-01",
+   "page": 61,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-5.9-i2",
+   "en": "It consists of primary and secondary coils insulated from each other, where the alternating current in the primary coil induces a magnetic field in the iron ring that induces a varying emf in the secondary coil.",
+   "ta": "இது முதன்மை மற்றும் இரண்டாம் நிலை சுருள்களைக் கொண்டுள்ளது, அவை ஒன்றிலிருந்து ஒன்று தனிமைப்படுத்தப்பட்டுள்ளன, முதன்மை சுருளில் பாயும் மாறுநிலை மின்னோட்டம் இரும்பு வளையத்தில் காந்தப்புலத்தைத் தூண்டி இரண்டாம் சுருளில் மாறுபடும் மின்னழுத்தத்தைத் தூண்டுகிறது.",
+   "probe_ta": "முதன்மை சுருளின் மின்னோட்டம் இரண்டாம் சுருளை எப்படி பாதிக்கிறது?",
+   "terms": [
+    "primary coil",
+    "secondary coil",
+    "iron core"
+   ],
+   "evidence": "It consists of primary and secondary coil insulated from each other.",
+   "chunk_id": "en-c9-5.9-01",
+   "page": 61,
+   "evidence_score": 98.5
+  },
+  {
+   "id": "c9-5.9-i3",
+   "en": "A step-up transformer has more turns in the secondary coil than the primary coil (Ns > Np) and increases voltage but decreases current, while a step-down transformer has fewer turns in the secondary coil (Ns < Np) and decreases voltage.",
+   "ta": "படி-மேல் மாற்றியில் (step-up) இரண்டாம் சுருளில் முதன்மை சுருளை விட அதிகமான சுற்றுகள் (Ns > Np) உள்ளன, இது மின்னழுத்தத்தை அதிகரித்து மின்னோட்டத்தைக் குறைக்கிறது, படி-கீழ் மாற்றியில் (step-down) இரண்டாம் சுருளில் குறைவான சுற்றுகள் (Ns < Np) உள்ளன, இது மின்னழுத்தத்தைக் குறைக்கிறது.",
+   "probe_ta": "படி-மேல் மற்றும் படி-கீழ் மாற்றிகளுக்கு இடையே உள்ள சுற்றுகளின் வித்தியாசம் என்ன?",
+   "terms": [
+    "step-up transformer",
+    "step-down transformer",
+    "turns"
+   ],
+   "evidence": "In a step up transformer, the number of turns in the secondary coil is more than the number of turns in the primary coil (Ns > Np). used to change",
+   "chunk_id": "en-c9-5.9-01",
+   "page": 61,
+   "evidence_score": 73.6
+  },
+  {
+   "id": "c9-5.9-i4",
+   "en": "A transformer cannot be used with a direct current (DC) source because the constant current in the primary coil produces no change in magnetic field lines linked with the secondary coil, so no emf is induced.",
+   "ta": "மாற்றியை நேர்நிலை மின்னோட்ட (DC) மூலத்துடன் பயன்படுத்த முடியாது, ஏனெனில் முதன்மை சுருளில் உள்ள நிலையான மின்னோட்டம் இரண்டாம் சுருளுடன் இணைக்கப்பட்ட காந்தப்புல வரிகளில் எந்த மாற்றத்தையும் ஏற்படுத்தாது, எனவே எந்த மின்னழுத்தமும் தூண்டப்படாது.",
+   "probe_ta": "மாற்றியில் ஏன் DC மின்னோட்டத்தைப் பயன்படுத்தக் கூடாது?",
+   "terms": [
+    "DC source",
+    "emf",
+    "magnetic flux"
+   ],
+   "evidence": "Then there will be no change in the number of magnetic field lines linked with the secondary coil and hence no emf will be induced in the secondary coil.",
+   "chunk_id": "en-c9-5.9-02",
+   "page": 61,
+   "evidence_score": 70.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "transformer",
+   "ta": "மாற்றி",
+   "source": "llm"
+  },
+  {
+   "en": "step-up transformer",
+   "ta": "படி-மேல் மாற்றி",
+   "source": "llm"
+  },
+  {
+   "en": "step-down transformer",
+   "ta": "படி-கீழ் மாற்றி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.9-i1",
+   "ta": "மாற்றி எப்படி குறைந்த மின்னழுத்தத்தை அதிக மின்னழுத்தமாக மாற்றுகிறது?"
+  },
+  {
+   "idea_id": "c9-5.9-i2",
+   "ta": "முதன்மை சுருளின் மின்னோட்டம் இரண்டாம் சுருளை எப்படி பாதிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-5.9-i3",
+   "ta": "படி-மேல் மற்றும் படி-கீழ் மாற்றிகளுக்கு இடையே உள்ள சுற்றுகளின் வித்தியாசம் என்ன?"
+  },
+  {
+   "idea_id": "c9-5.9-i4",
+   "ta": "மாற்றியில் ஏன் DC மின்னோட்டத்தைப் பயன்படுத்தக் கூடாது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-5.7",
+   "reason": "Relies on electromagnetic induction to explain how the primary coil induces emf in the secondary coil.",
+   "evidence": "It works on the principle of electromagnetic induction.",
+   "chunk_id": "en-c9-5.9-01",
+   "evidence_score": 71.1,
+   "title_en": "Electromagnetic Induction",
+   "class": 9,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.9-01",
+   "en-c9-5.9-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "8b291418ec183f1aa4bc",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.5",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

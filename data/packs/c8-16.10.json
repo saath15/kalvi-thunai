@@ -1,0 +1,93 @@
+{
+ "id": "c8-16.10",
+ "section_id": "c8-16.10",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.10",
+ "title_en": "Relationship Between Man and Microbes- Balances, Imbalances and Uses",
+ "title_ta": "மனிதனுக்கும் நுண்ணுயிரிகளுக்கும் இடையிலான உறவு",
+ "page": 188,
+ "pages": [
+  188
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.10-i1",
+   "en": "Thousands of bacteria, fungi and other microbes living in our gut break down toxins, manufacture vitamins and essential amino acids, and form a barrier against invaders.",
+   "ta": "நமது குடலில் வாழும் ஆயிரக்கணக்கான பாக்டீரியாக்கள், பூஞ்சைகள் மற்றும் பிற நுண்ணுயிரிகள் நச்சுகளை உடைத்து, வைட்டமின்கள் மற்றும் அத்தியாவசிய அமினோ அமிலங்களை உற்பத்தி செய்து, ஊடுருவல்களுக்கு எதிராக ஒரு தடையை உருவாக்குகின்றன.",
+   "probe_ta": "குடல் நுண்ணுயிரிகள் நமது ஆரோக்கியத்திற்கு எப்படி உதவுகின்றன?",
+   "terms": [
+    "gut microbes",
+    "amino acids"
+   ],
+   "evidence": "They break down toxins, manufacture some vitamins and essential amino acids and form a barrier against invaders.",
+   "chunk_id": "en-c8-16.10-01",
+   "page": 188,
+   "evidence_score": 95.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "gut microbes",
+   "ta": "குடல் நுண்ணுயிரிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "amino acids",
+   "ta": "அமினோ அமிலங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.10-i1",
+   "ta": "குடல் நுண்ணுயிரிகள் நமது ஆரோக்கியத்திற்கு எப்படி உதவுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-16-q31",
+   "text": "How can we improve the beneficial bacterial count in human beings?",
+   "part": "Answer in detail.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 8,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-16-q32",
+   "text": "Write a short note on probiotics.",
+   "part": "Answer in detail.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 8,
+   "q_no": 5,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-16.10-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1f87936bdae011c05406",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

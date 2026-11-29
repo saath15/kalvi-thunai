@@ -1,0 +1,134 @@
+{
+ "id": "c9-2.4",
+ "section_id": "c9-2.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.4",
+ "title_en": "Speed, Velocity and",
+ "title_ta": "வேகம், திசைவேகம் மற்றும் முடுக்கம்",
+ "page": 16,
+ "pages": [
+  16,
+  17,
+  18
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.4-i1",
+   "en": "Speed is the rate of change of distance or the distance travelled in unit time, it is a scalar quantity, and its SI unit is ms–1.",
+   "ta": "வேகம் என்பது தூரத்தின் மாறுபாட்டு வீதம் அல்லது ஒரு நேர அலகில் கடக்கப்படும் தூரம் ஆகும், இது ஸ்கேலார் அளவு மற்றும் இதன் SI அலகு ms–1 ஆகும்.",
+   "probe_ta": "ஒரு பொருள் 4 வினாடிகளில் 16 மீட்டர் சென்றால், அதன் சராசரி வேகம் என்னவாக இருக்கும்?",
+   "terms": [
+    "speed",
+    "scalar quantity"
+   ],
+   "evidence": "Speed is the rate of change of distance or the distance travelled in unit time.",
+   "chunk_id": "en-c9-2.4-01",
+   "page": 16,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c9-2.4-i2",
+   "en": "Velocity is the rate of change of displacement, it is the displacement in unit time, it is a vector quantity, and its SI unit is ms–1.",
+   "ta": "திசைவேகம் என்பது இடப்பெயர்ச்சியின் மாறுபாட்டு வீதம், இது ஒரு நேர அலகில் இடப்பெயர்ச்சி ஆகும், இது வெக்டார் அளவு மற்றும் இதன் SI அலகு ms–1 ஆகும்.",
+   "probe_ta": "வேகத்திற்கும் திசைவேகத்திற்கும் என்ன முக்கிய வேறுபாடு உள்ளது?",
+   "terms": [
+    "velocity",
+    "vector quantity"
+   ],
+   "evidence": "Velocity is the rate of change of displacement.",
+   "chunk_id": "en-c9-2.4-01",
+   "page": 16,
+   "evidence_score": 98.9
+  },
+  {
+   "id": "c9-2.4-i3",
+   "en": "Acceleration is the rate of change of velocity or the change of velocity in unit time, it is a vector quantity, and its SI unit is ms–2.",
+   "ta": "முடுக்கம் என்பது திசைவேகத்தின் மாறுபாட்டு வீதம் அல்லது ஒரு நேர அலகில் திசைவேகத்தின் மாற்றம் ஆகும், இது வெக்டார் அளவு மற்றும் இதன் SI அலகு ms–2 ஆகும்.",
+   "probe_ta": "இறுதி திசைவேகம் ஆரம்ப திசைவேகத்தை விட குறைவாக இருந்தால் முடுக்கத்தின் மதிப்பு என்னவாக இருக்கும்?",
+   "terms": [
+    "acceleration",
+    "vector quantity"
+   ],
+   "evidence": "It is a vector quantity.",
+   "chunk_id": "en-c9-2.4-02",
+   "page": 16,
+   "evidence_score": 95.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Acceleration",
+   "ta": "முடுக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.4-i1",
+   "ta": "ஒரு பொருள் 4 வினாடிகளில் 16 மீட்டர் சென்றால், அதன் சராசரி வேகம் என்னவாக இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-2.4-i2",
+   "ta": "வேகத்திற்கும் திசைவேகத்திற்கும் என்ன முக்கிய வேறுபாடு உள்ளது?"
+  },
+  {
+   "idea_id": "c9-2.4-i3",
+   "ta": "இறுதி திசைவேகம் ஆரம்ப திசைவேகத்தை விட குறைவாக இருந்தால் முடுக்கத்தின் மதிப்பு என்னவாக இருக்கும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-2.0",
+   "reason": "Uses the basic quantities of distance, speed, and time introduced in the introduction",
+   "evidence": "The SI unit of speed is ms–1.",
+   "chunk_id": "en-c9-2.4-01",
+   "evidence_score": 62.1,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 2
+  },
+  {
+   "section_id": "c9-2.3",
+   "reason": "Defines velocity using the concept of displacement defined in the previous section",
+   "evidence": "Velocity is the rate of change of displacement.",
+   "chunk_id": "en-c9-2.4-01",
+   "evidence_score": 72.3,
+   "title_en": "Distance and",
+   "class": 9,
+   "term": null,
+   "chapter": 2
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.4-01",
+   "en-c9-2.4-02",
+   "en-c9-2.4-03",
+   "en-c9-2.4-04",
+   "en-c9-2.4-05",
+   "en-c9-2.4-06",
+   "en-c9-2.4-07",
+   "en-c9-2.4-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:31+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "881877299b23d2ae01f9",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "c9-15.0",
+ "section_id": "c9-15.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 172,
+ "pages": [
+  172
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.0-i1",
+   "en": "Carbon is one of the most important non-metallic elements, and all life forms contain carbon.",
+   "ta": "கார்பன் என்பது மிகவும் முக்கியமான ஒரு உலோகமற்ற தனிமம், மேலும் அனைத்து உயிரினங்களிலும் கார்பன் உள்ளது.",
+   "probe_ta": "கார்பன் இல்லாவிட்டால் மனிதர்கள் மற்றும் செடிகள் வாழ முடியுமா?",
+   "terms": [
+    "non-metallic element",
+    "life forms"
+   ],
+   "evidence": "Carbon is one of the most important non-metallic element.",
+   "chunk_id": "en-c9-15.0-01",
+   "page": 172,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-15.0-i2",
+   "en": "Antoine Lavoisier named Carbon from the Latin word ‘Carbo’ meaning coal because carbon is the main constituent of coal.",
+   "ta": "அன்டோயின் லாவோசியர் கார்பனுக்கு 'கார்போ' என்ற லத்தீன் சொல்லிலிருந்து பெயர் வைத்தார், ஏனெனில் நிலக்கரி கார்பனின் முக்கிய கூறு.",
+   "probe_ta": "நிலக்கரி ஏன் கார்பன் என்று அழைக்கப்படுகிறது?",
+   "terms": [
+    "Antoine Lavoisier",
+    "Latin word"
+   ],
+   "evidence": "Antoine Lavoisier named Carbon from the Latin word ‘Carbo’ meaning coal.",
+   "chunk_id": "en-c9-15.0-01",
+   "page": 172,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c9-15.0-i3",
+   "en": "The earth’s crust contains 0.032% of carbon in the form of minerals like carbonates, coal and petroleum and the atmosphere has only 0.03% of carbon dioxide.",
+   "ta": "பூமியின் மேலோட்டில் கார்பனேட்டுகள், நிலக்கரி மற்றும் பெட்ரோலியம் போன்ற தாதுக்களாக 0.032% கார்பன் உள்ளது, மேலும் வளிமண்டலத்தில் 0.03% கார்பன் டை ஆக்சைடு மட்டுமே உள்ளது.",
+   "probe_ta": "கார்பன் இயற்கையில் மிகக் குறைந்த அளவே கிடைக்கிறது, அப்படியும் ஏன் அது மிகவும் முக்கியமானது?",
+   "terms": [
+    "carbon dioxide",
+    "minerals"
+   ],
+   "evidence": "The earth’s crust contains only 0.032% of carbon (i.e.320 parts per million by weight) in the form of minerals like carbonates, coal and petroleum and the atmosphere has only 0.03% of carbon dioxide (i.e.300 parts per million by weight).",
+   "chunk_id": "en-c9-15.0-01",
+   "page": 172,
+   "evidence_score": 80.8
+  },
+  {
+   "id": "c9-15.0-i4",
+   "en": "Carbon is present in our muscles, bones, organs, blood and other components of living matter, and many daily use items are made of carbon compounds.",
+   "ta": "நமது தசைகள், எலும்புகள், உறுப்புகள், இரத்தம் மற்றும் உயிருள்ள பொருட்களின் மற்ற கூறுகளில் கார்பன் உள்ளது, மேலும் நாம் தினமும் பயன்படுத்தும் பல பொருட்கள் கார்பன் சேர்மங்களால் ஆனவை.",
+   "probe_ta": "நமது உடலில் கார்பன் எங்கு எல்லாம் இருக்கிறது?",
+   "terms": [
+    "carbon compounds",
+    "living matter"
+   ],
+   "evidence": "Carbon is present in our muscles, bones, organs, blood and other components of living matter.",
+   "chunk_id": "en-c9-15.0-01",
+   "page": 172,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c9-15.0-i5",
+   "en": "Without carbon there is no possibility for the existence of plants and animals including human, so Carbon Chemistry is also called Living Chemistry.",
+   "ta": "கார்பன் இல்லாமல் மனிதர்கள் உட்பட தாவரங்கள் மற்றும் விலங்குகளின் இருப்பு சாத்தியமில்லை, எனவே கார்பன் வேதியியல் என்பது உயிருள்ள வேதியியல் என்றும் அழைக்கப்படுகிறது.",
+   "probe_ta": "கார்பன் வேதியியலை ஏன் உயிருள்ள வேதியியல் என்று சொல்கிறார்கள்?",
+   "terms": [
+    "Carbon Chemistry",
+    "Living Chemistry"
+   ],
+   "evidence": "So, without carbon there is no possibility for the existence of plants and animals including human.",
+   "chunk_id": "en-c9-15.0-01",
+   "page": 172,
+   "evidence_score": 97.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "non-metallic element",
+   "ta": "உலோகமற்ற தனிமம்",
+   "source": "llm"
+  },
+  {
+   "en": "fossil fuel",
+   "ta": "புதைபடிவ எரிபொருள்",
+   "source": "llm"
+  },
+  {
+   "en": "carbon compounds",
+   "ta": "கார்பன் சேர்மங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.0-i1",
+   "ta": "கார்பன் இல்லாவிட்டால் மனிதர்கள் மற்றும் செடிகள் வாழ முடியுமா?"
+  },
+  {
+   "idea_id": "c9-15.0-i2",
+   "ta": "நிலக்கரி ஏன் கார்பன் என்று அழைக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-15.0-i3",
+   "ta": "கார்பன் இயற்கையில் மிகக் குறைந்த அளவே கிடைக்கிறது, அப்படியும் ஏன் அது மிகவும் முக்கியமானது?"
+  },
+  {
+   "idea_id": "c9-15.0-i4",
+   "ta": "நமது உடலில் கார்பன் எங்கு எல்லாம் இருக்கிறது?"
+  },
+  {
+   "idea_id": "c9-15.0-i5",
+   "ta": "கார்பன் வேதியியலை ஏன் உயிருள்ள வேதியியல் என்று சொல்கிறார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:26+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4204c987e42bb2a0fcba",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

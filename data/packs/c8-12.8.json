@@ -1,0 +1,141 @@
+{
+ "id": "c8-12.8",
+ "section_id": "c8-12.8",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.8",
+ "title_en": "Chemical Equation",
+ "title_ta": "வேதிச்சமன்பாடு",
+ "page": 133,
+ "pages": [
+  133,
+  134
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.8-i1",
+   "en": "A chemical equation is a short hand representation of a chemical reaction using chemical symbols and formulae, consisting of reactants on the left-hand side and products on the right-hand side.",
+   "ta": "வேதிச்சமன்பாடு என்பது வேதிவினையை வேதியியல் குறியீடுகள் மற்றும் வாய்ப்பாடுகளைப் பயன்படுத்தி சுருக்கமாகக் குறிப்பதாகும், இதில் இடதுபுறம் வினைபடு பொருள்கள் மற்றும் வலதுபுறம் விளைபொருட்கள் உள்ளன.",
+   "probe_ta": "வேதிச்சமன்பாட்டில் இடதுபுறம் இருப்பது என்ன?",
+   "terms": [
+    "chemical equation",
+    "reactants",
+    "products"
+   ],
+   "evidence": "A chemical equation is a short hand representation of a chemical reaction with the help of chemical symbols and formulae.",
+   "chunk_id": "en-c8-12.8-01",
+   "page": 133,
+   "evidence_score": 91.3
+  },
+  {
+   "id": "c8-12.8-i2",
+   "en": "A balanced chemical equation requires the total number of atoms of any element on the reactant side to be equal to the total number of atoms of that element on the product side.",
+   "ta": "சமன்படுத்தப்பட்ட வேதிச்சமன்பாட்டில், எந்தவொரு தனிமத்தின் அணுக்களின் மொத்த எண்ணிக்கையும் வினைபடு பொருளின் பக்கத்திலும் விளைபொருளின் பக்கத்திலும் சமமாக இருக்க வேண்டும்.",
+   "probe_ta": "சமன்படுத்தப்பட்ட வேதிச்சமன்பாடு என்றால் என்ன?",
+   "terms": [
+    "balanced chemical equation"
+   ],
+   "evidence": "A balanced chemical equation is one in which the total number of atoms of any element on the reactant side is equal to the total number of atoms of that element on the product side.",
+   "chunk_id": "en-c8-12.8-02",
+   "page": 133,
+   "evidence_score": 91.5
+  },
+  {
+   "id": "c8-12.8-i3",
+   "en": "When balancing, the element occurring least number of times must be balanced first, and the formula of a compound should not be changed to make the elements equal.",
+   "ta": "சமன்படுத்தும் போது, குறைந்த முறை வரும் தனிமத்தை முதலில் சமன்படுத்த வேண்டும், மேலும் தனிமங்களைச் சமமாக்க சேர்மத்தின் வாய்ப்பாட்டை மாற்றக்கூடாது.",
+   "probe_ta": "சமன்படுத்தும் போது முதலில் எதைச் சமன்படுத்த வேண்டும்?",
+   "terms": [
+    "formula"
+   ],
+   "evidence": "The formula should not be changed to make the elements equal.",
+   "chunk_id": "en-c8-12.8-02",
+   "page": 133,
+   "evidence_score": 90.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "chemical equation",
+   "ta": "வேதிச்சமன்பாடு",
+   "source": "glossary"
+  },
+  {
+   "en": "reactants",
+   "ta": "வினைபடு பொருள்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "products",
+   "ta": "விளைபொருட்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.8-i1",
+   "ta": "வேதிச்சமன்பாட்டில் இடதுபுறம் இருப்பது என்ன?"
+  },
+  {
+   "idea_id": "c8-12.8-i2",
+   "ta": "சமன்படுத்தப்பட்ட வேதிச்சமன்பாடு என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-12.8-i3",
+   "ta": "சமன்படுத்தும் போது முதலில் எதைச் சமன்படுத்த வேண்டும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-12-q12",
+   "text": "What is a chemical equation?",
+   "part": "Answer briefly.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q16",
+   "text": "Write the skeleton equation for the following word equation and then balance them.",
+   "part": "Answer the following.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q17",
+   "text": "Balance the following chemical equation.",
+   "part": "Answer the following.",
+   "printed_page": 137
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-12.8-01",
+   "en-c8-12.8-02",
+   "en-c8-12.8-03",
+   "en-c8-12.8-04",
+   "en-c8-12.8-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:44+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "586f0046861c6f199b9e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-12.1",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

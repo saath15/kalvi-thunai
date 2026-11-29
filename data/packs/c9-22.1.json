@@ -1,0 +1,159 @@
+{
+ "id": "c9-22.1",
+ "section_id": "c9-22.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.1",
+ "title_en": "Microbes and their Types",
+ "title_ta": "நுண்ணுயிரிகள் மற்றும் அவற்றின் வகைகள்",
+ "page": 258,
+ "pages": [
+  258,
+  259
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.1-i1",
+   "en": "Microorganisms differ in size, morphology, habitat, metabolism, and other features; they may be unicellular (bacteria), multicellular (fungi), or acellular (virus).",
+   "ta": "நுண்ணுயிரிகள் அளவு, உருவமைப்பு, வாழ்விடம், வளர்சிதை மாற்றம் போன்றவற்றில் வேறுபடுகின்றன; இவை ஒற்றை செல் (பாக்டீரியா), பல செல் (பூஞ்சை) அல்லது செல் இல்லாதவை (வைரஸ்) என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "வைரஸ் ஏன் செல் இல்லாதது என்று சொல்கிறார்கள்?",
+   "terms": [
+    "unicellular",
+    "multicellular",
+    "acellular"
+   ],
+   "evidence": "Microorganisms differ from each other in size, morphology, habitat, metabolism and several other features.",
+   "chunk_id": "en-c9-22.1-01",
+   "page": 258,
+   "evidence_score": 86.2
+  },
+  {
+   "id": "c9-22.1-i2",
+   "en": "Bacteria are microscopic, single-celled prokaryotic organisms without a nucleus and other cell organelles, and they vary in shape as cocci, bacilli, or spirilla.",
+   "ta": "பாக்டீரியாக்கள் கரு மற்றும் பிற செல் உறுப்புகள் இல்லாத ஒற்றை செல் புரோகேரியோட்டுகள்; இவை கோக்கி, பேசில்லி, ஸ்பைரில்லா என உருவ அமைப்பில் வேறுபடுகின்றன.",
+   "probe_ta": "பாக்டீரியாவின் வெவ்வேறு வடிவங்கள் என்னென்ன?",
+   "terms": [
+    "bacteria",
+    "prokaryotic"
+   ],
+   "evidence": "Bacteria are microscopic, single celled prokaryotic organisms without nucleus and other cell organelles.",
+   "chunk_id": "en-c9-22.1-01",
+   "page": 258,
+   "evidence_score": 97.1
+  },
+  {
+   "id": "c9-22.1-i3",
+   "en": "A bacterial cell has a cell membrane covered by a rigid cell wall, and in some bacteria, an additional slimy protective layer called a capsule made of polysaccharides.",
+   "ta": "பாக்டீரியா செல்லில் செல் சவ்வு மற்றும் உறுதியான செல் சுவர் உள்ளது; சிலவற்றில் பாலிசாக்கரைடுகளால் ஆன பாதுகாப்பு அடுக்கு எனப்படும் காப்ஸ்யூல் உள்ளது.",
+   "probe_ta": "செல் சுவரின் வேலை என்ன?",
+   "terms": [
+    "cell membrane",
+    "cell wall",
+    "capsule"
+   ],
+   "evidence": "In some bacteria, outside the cell wall there is an additional slimy protective layer called capsule made up of polysaccharides.",
+   "chunk_id": "en-c9-22.1-02",
+   "page": 258,
+   "evidence_score": 83.9
+  },
+  {
+   "id": "c9-22.1-i4",
+   "en": "Viruses are non-cellular, self-replicating parasites made of protein covering a central nucleic acid (DNA or RNA), and they are the smallest infective agents.",
+   "ta": "வைரஸ்கள் செல் இல்லாத, தாமாகவே பெருக்கிக் கொள்ளும் ஒட்டுண்ணிகள்; இவை புரதத்தால் மூடப்பட்ட மைய நியூக்ளிக் அமிலத்தைக் (DNA அல்லது RNA) கொண்டவை, மேலும் இவை மிகச்சிறிய தொற்று முகவர்கள்.",
+   "probe_ta": "வைரஸ் எப்படி தன்னைத்தானே பெருக்கிக் கொள்கிறது?",
+   "terms": [
+    "virus",
+    "nucleic acid"
+   ],
+   "evidence": "Viruses are non-cellular, self-replicating parasites.",
+   "chunk_id": "en-c9-22.1-02",
+   "page": 258,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c9-22.1-i5",
+   "en": "Prions are infectious viral particles containing only proteins without nucleic acid, discovered by Stanley B. Prusiner in 1982, and they cause degeneration of nervous tissue.",
+   "ta": "பிரயான்கள் நியூக்ளிக் அமிலம் இல்லாமல் புரதம் மட்டுமே கொண்ட தொற்றுத் துகள்கள்; இவை நரம்பு திசுக்களின் சிதைவை ஏற்படுத்துகின்றன.",
+   "probe_ta": "பிரயான்கள் எப்படி நரம்புகளை பாதிக்கும்?",
+   "terms": [
+    "prions"
+   ],
+   "evidence": "This results in the degeneration of nervous tissue.",
+   "chunk_id": "en-c9-22.1-04",
+   "page": 259,
+   "evidence_score": 81.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Bacteria",
+   "ta": "பாக்டீரியா",
+   "source": "llm"
+  },
+  {
+   "en": "Virus",
+   "ta": "வைரஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "Prion",
+   "ta": "பிரயான்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.1-i1",
+   "ta": "வைரஸ் ஏன் செல் இல்லாதது என்று சொல்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-22.1-i2",
+   "ta": "பாக்டீரியாவின் வெவ்வேறு வடிவங்கள் என்னென்ன?"
+  },
+  {
+   "idea_id": "c9-22.1-i3",
+   "ta": "செல் சுவரின் வேலை என்ன?"
+  },
+  {
+   "idea_id": "c9-22.1-i4",
+   "ta": "வைரஸ் எப்படி தன்னைத்தானே பெருக்கிக் கொள்கிறது?"
+  },
+  {
+   "idea_id": "c9-22.1-i5",
+   "ta": "பிரயான்கள் எப்படி நரம்புகளை பாதிக்கும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.1-01",
+   "en-c9-22.1-02",
+   "en-c9-22.1-03",
+   "en-c9-22.1-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "3bf23bc54576c2b92a61",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.0",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

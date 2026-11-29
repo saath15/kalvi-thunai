@@ -1,0 +1,128 @@
+{
+ "id": "c9-3.3",
+ "section_id": "c9-3.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.3",
+ "title_en": "Atmospheric pressure",
+ "title_ta": "வளிமண்டல அழுத்தம்",
+ "page": 29,
+ "pages": [
+  29,
+  30
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.3-i1",
+   "en": "Earth is surrounded by a layer of air up to nearly 300 km height called the atmosphere, and since air occupies space and has weight, it exerts pressure called atmospheric pressure.",
+   "ta": "பூமி சுமார் 300 கிமீ உயரம் வரை காற்றால் சூழப்பட்டுள்ளது, இது வளிமண்டலம் என்று அழைக்கப்படுகிறது, காற்று இடத்தைப் பிடித்துள்ளதால் மற்றும் எடை உள்ளதால், அது வளிமண்டல அழுத்தம் எனப்படும் அழுத்தத்தை செலுத்துகிறது.",
+   "probe_ta": "வளிமண்டலம் எவ்வளவு உயரம் வரை இருக்கும்?",
+   "terms": [
+    "atmosphere",
+    "atmospheric pressure"
+   ],
+   "evidence": "This pressure is called atmospheric pressure.",
+   "chunk_id": "en-c9-3.3-01",
+   "page": 29,
+   "evidence_score": 94.1
+  },
+  {
+   "id": "c9-3.3-i2",
+   "en": "Atmospheric pressure decreases as we go up in mountains because air gets thinner with increasing altitude, and increases as we go down below sea level because air gets heavier.",
+   "ta": "உயரம் அதிகரிக்கும்போது காற்று மெல்லியதாக மாறுவதால் மலைகளில் மேலே செல்லும்போது வளிமண்டல அழுத்தம் குறைகிறது, மேலும் கடல் மட்டத்திற்கு கீழே செல்லும்போது காற்று கனமாக மாறுவதால் அழுத்தம் அதிகரிக்கிறது.",
+   "probe_ta": "மலை உச்சியில் அழுத்தம் அதிகமாகுமா குறையுமா?",
+   "terms": [
+    "altitude",
+    "sea level"
+   ],
+   "evidence": "Hence, the atmospheric pressure decreases as we go up in mountains.",
+   "chunk_id": "en-c9-3.3-01",
+   "page": 29,
+   "evidence_score": 90.2
+  },
+  {
+   "id": "c9-3.3-i3",
+   "en": "The instrument used to measure atmospheric pressure is called a barometer, and a mercury barometer designed by Torricelli consists of a long glass tube filled with mercury turned upside down into a container of mercury.",
+   "ta": "வளிமண்டல அழுத்தத்தை அளவிடப் பயன்படும் கருவி பாரோமீட்டர் என்று அழைக்கப்படுகிறது, மேலும் டொரிசெல்லி வடிவமைத்த பாதரச பாரோமீட்டர் என்பது பாதரசம் நிரப்பப்பட்ட ஒரு நீண்ட கண்ணாடி குழாயைக் கொண்டுள்ளது, அது பாதரசக் கொள்கலனில் தலைகீழாகத் திருப்பப்பட்டுள்ளது.",
+   "probe_ta": "பாரோமீட்டர் எப்படி வேலை செய்யும்?",
+   "terms": [
+    "barometer",
+    "mercury"
+   ],
+   "evidence": "A mercury barometer, first designed by an Italian Physicist Torricelli, consists of a long glass tube (closed at one end, open at the other) filled with mercury and turned upside down into a container of mercury.",
+   "chunk_id": "en-c9-3.3-02",
+   "page": 29,
+   "evidence_score": 79.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "atmospheric pressure",
+   "ta": "வளிமண்டல அழுத்தம்",
+   "source": "llm"
+  },
+  {
+   "en": "barometer",
+   "ta": "பாரோமீட்டர்",
+   "source": "llm"
+  },
+  {
+   "en": "mercury",
+   "ta": "பாதரசம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.3-i1",
+   "ta": "வளிமண்டலம் எவ்வளவு உயரம் வரை இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-3.3-i2",
+   "ta": "மலை உச்சியில் அழுத்தம் அதிகமாகுமா குறையுமா?"
+  },
+  {
+   "idea_id": "c9-3.3-i3",
+   "ta": "பாரோமீட்டர் எப்படி வேலை செய்யும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-3.2",
+   "reason": "Defines pressure in fluids which is extended to atmospheric pressure.",
+   "evidence": "This is more than twice the atmospheric pressure.",
+   "chunk_id": "en-c9-3.3-04",
+   "evidence_score": 75.9,
+   "title_en": "Pressure in Fluids",
+   "class": 9,
+   "term": null,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.3-01",
+   "en-c9-3.3-02",
+   "en-c9-3.3-03",
+   "en-c9-3.3-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a9368decb9fedb56406e",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

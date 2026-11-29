@@ -1,0 +1,111 @@
+{
+ "id": "c9-5.0",
+ "section_id": "c9-5.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 52,
+ "pages": [
+  52
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.0-i1",
+   "en": "Magnets are always attractive objects for humans, and natural magnets exist in nature, with the strongest being lodestone magnetite.",
+   "ta": "காந்தங்கள் மனிதர்களுக்கு எப்போதும் ஈர்க்கும் பொருட்களாக உள்ளன, இயற்கையான காந்தங்கள் இயற்கையில் காணப்படுகின்றன, அவற்றில் மிகவும் வலிமையானது லோடஸ்டோன் மேக்னடைட் ஆகும்.",
+   "probe_ta": "ஆனா கடல்ல கப்பல் ஓட்டுறவங்க இந்த காந்தத்தை எப்படி பயன்படுத்தினாங்க?",
+   "terms": [
+    "Natural magnet",
+    "Lodestone magnetite"
+   ],
+   "evidence": "Magnets are always attractive objects for the humans.",
+   "chunk_id": "en-c9-5.0-01",
+   "page": 52,
+   "evidence_score": 95.0
+  },
+  {
+   "id": "c9-5.0-i2",
+   "en": "Artificial magnets are made by humans, and the magnets available in shops are basically artificial magnets.",
+   "ta": "செயற்கை காந்தங்கள் மனிதர்களால் உருவாக்கப்படுகின்றன, கடைகளில் கிடைக்கும் காந்தங்கள் அடிப்படையில் செயற்கை காந்தங்களாகும்.",
+   "probe_ta": "கடைகள்ல விக்கிற காந்தங்கள் இயற்கையானதா இல்ல செயற்கையானதா?",
+   "terms": [
+    "Artificial magnet"
+   ],
+   "evidence": "The magnets available in the shops are basically artificial magnets.",
+   "chunk_id": "en-c9-5.0-01",
+   "page": 52,
+   "evidence_score": 97.0
+  },
+  {
+   "id": "c9-5.0-i3",
+   "en": "In this lesson we shall study about properties of magnets, magnetic effect of current, electromagnetic induction and applications of electromagnets.",
+   "ta": "இந்தப் பாடத்தில் காந்தங்களின் பண்புகள், மின்னோட்டத்தின் காந்த விளைவு, மின்காந்த தூண்டல் மற்றும் மின்காந்தங்களின் பயன்கள் பற்றி படிப்போம்.",
+   "probe_ta": "இந்தப் பாடத்துல நாம என்னென்ன விஷயங்கள் படிக்கப் போறோம்?",
+   "terms": [
+    "Electromagnetism",
+    "Electromagnetic induction"
+   ],
+   "evidence": "In this lesson we shall study about properties of magnets, magnetic effect of current, electromagnetic induction and applications of electromagnets.",
+   "chunk_id": "en-c9-5.0-01",
+   "page": 52,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Natural magnet",
+   "ta": "இயற்கை காந்தம்",
+   "source": "llm"
+  },
+  {
+   "en": "Artificial magnet",
+   "ta": "செயற்கை காந்தம்",
+   "source": "llm"
+  },
+  {
+   "en": "Lodestone magnetite",
+   "ta": "லோடஸ்டோன் மேக்னடைட்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.0-i1",
+   "ta": "ஆனா கடல்ல கப்பல் ஓட்டுறவங்க இந்த காந்தத்தை எப்படி பயன்படுத்தினாங்க?"
+  },
+  {
+   "idea_id": "c9-5.0-i2",
+   "ta": "கடைகள்ல விக்கிற காந்தங்கள் இயற்கையானதா இல்ல செயற்கையானதா?"
+  },
+  {
+   "idea_id": "c9-5.0-i3",
+   "ta": "இந்தப் பாடத்துல நாம என்னென்ன விஷயங்கள் படிக்கப் போறோம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:48+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "48ba0b8ab4da8518e1bc",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "c9-21.5",
+ "section_id": "c9-21.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Nutrition and Health",
+ "section_no": "21.5",
+ "title_en": "Food Adulteration",
+ "title_ta": "உணவு கலப்படம்",
+ "page": 252,
+ "pages": [
+  252
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-21.5-i1",
+   "en": "Adulteration is the addition or subtraction of any substance to or from food so that its natural composition and quality are affected, and an adulterant is any material used for this purpose.",
+   "ta": "கலப்படம் என்பது உணவில் எந்தவொரு பொருளையும் சேர்ப்பது அல்லது அகற்றுவது ஆகும், இதனால் அதன் இயற்கையான கலவை மற்றும் தரம் பாதிக்கப்படுகிறது; கலப்படம் செய்யப் பயன்படும் எந்தவொரு பொருளும் கலப்படம் ஆகும்.",
+   "probe_ta": "கலப்படம் என்றால் என்ன?",
+   "terms": [
+    "adulteration",
+    "adulterant"
+   ],
+   "evidence": "Adulteration is defined as the addition or subtraction of any substance to or from food, so that the natural composition and the quality of food substance is affected.",
+   "chunk_id": "en-c9-21.5-01",
+   "page": 252,
+   "evidence_score": 86.7
+  },
+  {
+   "id": "c9-21.5-i2",
+   "en": "Adulterants are classified into three categories: natural adulterants, incidental/unintentionally added adulterants, and intentionally added adulterants.",
+   "ta": "கலப்படப் பொருட்கள் மூன்று வகைகளாக பிரிக்கப்பட்டுள்ளன: இயற்கை கலப்படப் பொருட்கள், தற்செயலாக சேர்க்கப்படும் கலப்படப் பொருட்கள் மற்றும் வேண்டுமென்றே சேர்க்கப்படும் கலப்படப் பொருட்கள்.",
+   "probe_ta": "கலப்படப் பொருட்கள் எத்தனை வகைகளாக பிரிக்கப்பட்டுள்ளன?",
+   "terms": [
+    "adulterants"
+   ],
+   "evidence": "Intentionally added adulterants 1.",
+   "chunk_id": "en-c9-21.5-01",
+   "page": 252,
+   "evidence_score": 97.0
+  },
+  {
+   "id": "c9-21.5-i3",
+   "en": "Intentionally added adulterants include additives and preservatives, chemicals like calcium carbide to ripen fruits, non-certified food colours containing metallic lead, and edible synthetic wax like shellac or carnauba wax coated on fruits for a shining appearance.",
+   "ta": "வேண்டுமென்றே சேர்க்கப்படும் கலப்படப் பொருட்களில் சேர்க்கைகள் மற்றும் பாதுகாப்பிட்கள், பழங்களை பழுக்க வைக்க கால்சியம் கார்பைடு போன்ற ரசாயனங்கள், உலோக ஈயம் கொண்ட சான்றிதழ் பெறாத உணவு நிறமிகள், மற்றும் ஆப்பிள், பேரிக்காய் போன்ற பழங்களுக்கு பளபளப்பான தோற்றத்தை அளிக்க ஷெல்லாக் அல்லது கார்னூபா மெழுகு போன்ற உண்ணக்கூடிய செயற்கை மெழுகு ஆகியவை அடங்கும்.",
+   "probe_ta": "பழங்களை பளபளப்பாகக் காட்ட என்ன சேர்க்கிறார்கள்?",
+   "terms": [
+    "adulterants",
+    "synthetic wax"
+   ],
+   "evidence": "Edible synthetic wax like shellac or carnauba wax is coated on fruits like apple, pear to give a shining appearance.",
+   "chunk_id": "en-c9-21.5-02",
+   "page": 252,
+   "evidence_score": 86.5
+  },
+  {
+   "id": "c9-21.5-i4",
+   "en": "Consumption of adulterated foods may lead to serious health effects like fever, diarrhoea, nausea, vomiting, gastrointestinal disorders, asthma, allergy, neurological disorder, skin allergies, immune suppression, kidney and liver failure, colon cancer and even birth defects.",
+   "ta": "கலப்படம் செய்யப்பட்ட உணவுகளை உட்கொள்வது காய்ச்சல், வயிற்றுப்போக்கு, குமட்டல், வாந்தி, இரைப்பை குடல் கோளாறுகள், ஆஸ்துமா, அலர்ஜி, நரம்பியல் கோளாறு, தோல் அலர்ஜி, நோய் எதிர்ப்பு சக்தி குறைவு, சிறுநீரகம் மற்றும் கல்லீரல் செயலிழப்பு, பெருங்குடல் புற்றுநோய் மற்றும் பிறவி குறைபாடுகள் போன்ற கடுமையான உடல்நல பாதிப்புகளுக்கு வழிவகுக்கும்.",
+   "probe_ta": "கலப்படம் செய்யப்பட்ட உணவை சாப்பிட்டால் என்னென்ன நோய்கள் வரும்?",
+   "terms": [
+    "adulteration",
+    "health effects"
+   ],
+   "evidence": "Consumption of these adulterated foods may lead to serious health effects like fever, diarrhoea, nausea, vomiting, gastrointestinal disorders, asthma, allergy, neurological disorder, skin allergies, immune suppression, kidney and liver failure, colon cancer and even birth defects.",
+   "chunk_id": "en-c9-21.5-02",
+   "page": 252,
+   "evidence_score": 97.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Adulteration",
+   "ta": "கலப்படம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-21.5-i1",
+   "ta": "கலப்படம் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c9-21.5-i2",
+   "ta": "கலப்படப் பொருட்கள் எத்தனை வகைகளாக பிரிக்கப்பட்டுள்ளன?"
+  },
+  {
+   "idea_id": "c9-21.5-i3",
+   "ta": "பழங்களை பளபளப்பாகக் காட்ட என்ன சேர்க்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-21.5-i4",
+   "ta": "கலப்படம் செய்யப்பட்ட உணவை சாப்பிட்டால் என்னென்ன நோய்கள் வரும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-21.5-01",
+   "en-c9-21.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "58d0ffca86cf0bc18eae",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-21.0",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

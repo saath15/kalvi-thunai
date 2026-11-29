@@ -1,0 +1,128 @@
+{
+ "id": "c8-9.0",
+ "section_id": "c8-9.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Matter around Us",
+ "section_no": "9.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 94,
+ "pages": [
+  94
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-9.0-i1",
+   "en": "Matter is anything that has definite mass and occupies space, and it exists in solids, liquids, and gases.",
+   "ta": "பொருள் என்பது நிறை மற்றும் இடத்தை ஆக்கிரமிக்கும் எதுவோ அதுவாகும், இது திட, திரவ, வாயு நிலைகளில் உள்ளது.",
+   "probe_ta": "பொருள் திட, திரவ, வாயு நிலைகளில் எப்படி இருக்கும்?",
+   "terms": [
+    "matter",
+    "mass",
+    "occupies space"
+   ],
+   "evidence": "Thus, matter can be defined as anything which has definite mass and occupies space.",
+   "chunk_id": "en-c8-9.0-01",
+   "page": 94,
+   "evidence_score": 79.7
+  },
+  {
+   "id": "c8-9.0-i2",
+   "en": "Matter in any physical state is composed of smaller particles such as atom, molecules or ions.",
+   "ta": "எந்தவொரு பௌதிக நிலையிலும் உள்ள பொருள் அணு, மூலக்கூறு அல்லது அயனிகள் போன்ற சிறிய துகள்களால் ஆனது.",
+   "probe_ta": "அணுக்கள் மற்றும் மூலக்கூறுகள் எப்படி உருவாகின்றன?",
+   "terms": [
+    "atom",
+    "molecule",
+    "ion"
+   ],
+   "evidence": "Matter in any physical state is composed of smaller particles such as atom, molecules or ions.",
+   "chunk_id": "en-c8-9.0-01",
+   "page": 94,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-9.0-i3",
+   "en": "Atoms are the building blocks of matter because they exhibit all the properties of that element.",
+   "ta": "அணுக்கள் பொருளின் அடிப்படை அலகுகள், ஏனெனில் அவை அந்த தனிமத்தின் பண்புகளைக் காட்டுகின்றன.",
+   "probe_ta": "ஒரு தனிமத்தின் மிகச்சிறிய துகள் எது?",
+   "terms": [
+    "building blocks",
+    "atom",
+    "element"
+   ],
+   "evidence": "Hence, atoms are the building blocks of matter.",
+   "chunk_id": "en-c8-9.0-01",
+   "page": 94,
+   "evidence_score": 90.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "matter",
+   "ta": "பொருள்",
+   "source": "llm"
+  },
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "glossary"
+  },
+  {
+   "en": "atom",
+   "ta": "அணு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-9.0-i1",
+   "ta": "பொருள் திட, திரவ, வாயு நிலைகளில் எப்படி இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-9.0-i2",
+   "ta": "அணுக்கள் மற்றும் மூலக்கூறுகள் எப்படி உருவாகின்றன?"
+  },
+  {
+   "idea_id": "c8-9.0-i3",
+   "ta": "ஒரு தனிமத்தின் மிகச்சிறிய துகள் எது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-3.2",
+   "reason": "Builds on the concept of mass, shape and volume of matter introduced earlier.",
+   "evidence": "All kinds of matter possess mass and occupy space.",
+   "chunk_id": "en-c8-9.0-01",
+   "evidence_score": 100.0,
+   "title_en": "\u0007Mass, Shape and Volume of Solids, Liquids and Gases",
+   "class": 6,
+   "term": 1,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-9.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f997c95c11a1dbf19ecf",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "c9-9.4",
+ "section_id": "c9-9.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Universe",
+ "section_no": "9.4",
+ "title_en": "Time period of a Satellite",
+ "title_ta": "செயற்கைக்கோளின் கால அளவு",
+ "page": 108,
+ "pages": [
+  108
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-9.4-i1",
+   "en": "The time taken by a satellite to complete one revolution around the Earth is called its time period, calculated using the formula T = 2π(R + h) / v.",
+   "ta": "பூமியை ஒரு முறை சுத்தி வர ஒரு செயற்கைக்கோளுக்கு ஆகும் நேரம் time period, இது T = 2π(R + h) / v அப்படின்னு கணக்கிடப்படுது.",
+   "probe_ta": "time period-அ எப்படி கணக்கிடுறது?",
+   "terms": [
+    "time period",
+    "orbital height"
+   ],
+   "evidence": "Time taken by a satellite to complete one revolution round the Earth is called time period.",
+   "chunk_id": "en-c9-9.4-01",
+   "page": 108,
+   "evidence_score": 94.5
+  },
+  {
+   "id": "c9-9.4-i2",
+   "en": "The Pole star appears stationary in the north because it lies on the axis of rotation of the Earth, which is fixed in space.",
+   "ta": "துருவ நட்சத்திரம் பூமியோட சுழற்சி அச்சில இருக்குறதால அது நிலையா தெரியுது.",
+   "probe_ta": "துருவ நட்சத்திரம் ஏன் ஒரே இடத்துல நிக்குது?",
+   "terms": [
+    "Pole star"
+   ],
+   "evidence": "at the same place in the sky in the north direction because it lies on the axis of rotation of the Earth which itself is fixed and does not change",
+   "chunk_id": "en-c9-9.4-01",
+   "page": 108,
+   "evidence_score": 77.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "time period",
+   "ta": "கால அளவு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-9.4-i1",
+   "ta": "time period-அ எப்படி கணக்கிடுறது?"
+  },
+  {
+   "idea_id": "c9-9.4-i2",
+   "ta": "துருவ நட்சத்திரம் ஏன் ஒரே இடத்துல நிக்குது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-9.3",
+   "reason": "Uses the formula for orbital velocity and the concept of satellite revolution to define time period.",
+   "evidence": "Time taken by a satellite to complete one revolution round the Earth is called time period.",
+   "chunk_id": "en-c9-9.4-01",
+   "evidence_score": 61.0,
+   "title_en": "Orbital Velocity",
+   "class": 9,
+   "term": null,
+   "chapter": 9
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-9.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "58460e15df3c4396f4d3",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

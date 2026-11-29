@@ -1,0 +1,198 @@
+{
+ "id": "c8-5.7",
+ "section_id": "c8-5.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.7",
+ "title_en": "Electric Circuits",
+ "title_ta": "மின் சுற்றுகள்",
+ "page": 52,
+ "pages": [
+  52,
+  53,
+  54
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-5.7-i1",
+   "en": "When two terminals of a battery at different potentials are connected by a metallic wire, electrons flow from the negative terminal to the positive terminal, and this path is called an electric circuit.",
+   "ta": "வெவ்வேறு மின்னழுத்தத்தில் உள்ள மின்கலத்தின் இரு முனைகளையும் உலோகக் கம்பியால் இணைக்கும்போது, எலக்ட்ரான்கள் எதிர்மறை முனையிலிருந்து நேர்மறை முனையை நோக்கிப் பாய்கின்றன; இந்த பாதை மின்சுற்று எனப்படும்.",
+   "probe_ta": "மின்கலத்தின் முனைகளை கம்பியால் இணைத்தால் என்ன நடக்கும்?",
+   "terms": [
+    "electric circuit",
+    "metallic wire"
+   ],
+   "evidence": "Similarly, if two terminals of a battery which are at different potential are connected by a metallic wire, electrons will flow from negative terminal to positive terminal.",
+   "chunk_id": "en-c8-5.7-01",
+   "page": 52,
+   "evidence_score": 87.2
+  },
+  {
+   "id": "c8-5.7-i2",
+   "en": "A simple circuit consists of four elements: a source of electricity (battery), a path or conductor (wire), a switch to control the circuit, and an electrical resistor (lamp).",
+   "ta": "ஒரு எளிய மின்சுற்றில் நான்கு பகுதிகள் உள்ளன: மின்சக்தி மூலம் (மின்கலம்), பாயும் பாதை அல்லது கடத்தி (கம்பி), சுற்றைக் கட்டுப்படுத்தும் சுவிட்ச், மற்றும் மின்சக்தியைப் பயன்படுத்தும் மின்தடை (விளக்கு).",
+   "probe_ta": "எளிய மின்சுற்றில் எத்தனை முக்கிய பகுதிகள் உள்ளன?",
+   "terms": [
+    "conductor",
+    "electrical resistor"
+   ],
+   "evidence": "A simple circuit consists of four elements: a source of electricity (battery), a path or conductor through which electricity flows (wire), a switch to control the circuit and an electrical",
+   "chunk_id": "en-c8-5.7-01",
+   "page": 52,
+   "evidence_score": 81.6
+  },
+  {
+   "id": "c8-5.7-i3",
+   "en": "In a series circuit, there is only one path for electrons to travel through multiple resistors, so the current remains the same throughout, but the voltage gets divided across the bulbs.",
+   "ta": "தொடர் மின்சுற்றில், எலக்ட்ரான்கள் பயணிக்க ஒரே ஒரு பாதை மட்டுமே உள்ளது; எனவே சுற்றிலும் மின்னோட்டம் சமமாக இருக்கும், ஆனால் விளக்குகளில் மின்னழுத்தம் பிரிக்கப்படுகிறது.",
+   "probe_ta": "தொடர் மின்சுற்றில் மின்னழுத்தம் எப்படிப் பிரிகிறது?",
+   "terms": [
+    "series circuit",
+    "voltage"
+   ],
+   "evidence": "But, the voltage gets divided across the bulbs in the circuit.",
+   "chunk_id": "en-c8-5.7-02",
+   "page": 52,
+   "evidence_score": 85.2
+  },
+  {
+   "id": "c8-5.7-i4",
+   "en": "In a parallel circuit, there is more than one path for charges to travel, so the voltage across each resistor remains the same, but the total current from the battery is divided across each resistor.",
+   "ta": "இணை மின்சுற்றில், மின்னூட்டங்கள் பல பாதைகளில் பயணிக்க முடியும்; எனவே ஒவ்வொரு மின்தடையிலும் மின்னழுத்தம் சமமாக இருக்கும், ஆனால் மின்கலத்திலிருந்து வரும் மொத்த மின்னோட்டம் பிரிக்கப்படுகிறது.",
+   "probe_ta": "இணை மின்சுற்றில் ஒரு விளக்கு எரிந்தாலும் மற்றவை ஏன் எரிகின்றன?",
+   "terms": [
+    "parallel circuit",
+    "resistor"
+   ],
+   "evidence": "Here, voltage across the resistors (bulbs) remains the same but the current flowing through the circuit gets divided across each resistor.",
+   "chunk_id": "en-c8-5.7-04",
+   "page": 54,
+   "evidence_score": 79.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "electric circuit",
+   "ta": "மின்சுற்று",
+   "source": "llm"
+  },
+  {
+   "en": "conductor",
+   "ta": "கடத்தி",
+   "source": "llm"
+  },
+  {
+   "en": "resistor",
+   "ta": "மின்தடை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-5.7-i1",
+   "ta": "மின்கலத்தின் முனைகளை கம்பியால் இணைத்தால் என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c8-5.7-i2",
+   "ta": "எளிய மின்சுற்றில் எத்தனை முக்கிய பகுதிகள் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-5.7-i3",
+   "ta": "தொடர் மின்சுற்றில் மின்னழுத்தம் எப்படிப் பிரிகிறது?"
+  },
+  {
+   "idea_id": "c8-5.7-i4",
+   "ta": "இணை மின்சுற்றில் ஒரு விளக்கு எரிந்தாலும் மற்றவை ஏன் எரிகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-5-q03",
+   "text": "Which of the following a simple circuit must have?",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "Energy source, Battery, Load",
+    "Energy source, Wire, Load",
+    "Energy source, Wire, Switch",
+    "Battery, Wire, Switch"
+   ]
+  },
+  {
+   "id": "c8-5-q10",
+   "text": "Three bulbs are connected end to end from the battery. This connection is called _______",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-5-q15",
+   "text": "In parallel circuit, current remains the same in all components.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-5-q25",
+   "text": "What is electric circuit?",
+   "part": "Answer briefly.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-5-q30",
+   "text": "Explain series and parallel circuit.",
+   "part": "Answer in detail.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 8,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-5.7-01",
+   "en-c8-5.7-02",
+   "en-c8-5.7-03",
+   "en-c8-5.7-04",
+   "en-c8-5.7-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:32+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "17d93d3cb3c5da0069a5",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-5.4",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

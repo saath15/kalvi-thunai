@@ -1,0 +1,105 @@
+{
+ "id": "c9-24.4",
+ "section_id": "c9-24.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 24,
+ "chapter_title": "Environmental Science",
+ "section_no": "24.4",
+ "title_en": "Water Conservation",
+ "title_ta": "நீர் பாதுகாப்பு",
+ "page": 296,
+ "pages": [
+  296
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-24.4-i1",
+   "en": "Water conservation is the preservation, control and management of water resources, which includes protecting the hydrosphere and meeting current and future human demand while creating more efficient use of water.",
+   "ta": "நீர் பாதுகாப்பு என்பது நீர் வளங்களைப் பாதுகாத்தல், கட்டுப்படுத்துதல் மற்றும் நிர்வகித்தல் ஆகும், இதில் நீர்க்கோளத்தைப் பாதுகாத்தல் மற்றும் தற்போதைய மற்றும் எதிர்கால மனிதத் தேவைகளைப் பூர்த்தி செய்தல் மற்றும் நீர் வளங்களை மிகவும் திறமையாகப் பயன்படுத்துதல் ஆகியவை அடங்கும்.",
+   "probe_ta": "நீர் பாதுகாப்பு என்றால் என்ன?",
+   "terms": [
+    "water conservation"
+   ],
+   "evidence": "Water conservation is the preservation, control and management of water resources.",
+   "chunk_id": "en-c9-24.4-01",
+   "page": 296,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c9-24.4-i2",
+   "en": "Industries can conserve water by using dry cooling systems, reusing water for irrigation, and agricultural methods include using lined canals, improved techniques like sprinklers and drip irrigation, and encouraging drought-resistant crops.",
+   "ta": "தொழிற்சாலைகள் உலர்ந்த குளிரூட்டும் அமைப்புகளைப் பயன்படுத்துதல், நீர்ப்பாசனம் அல்லது பிற நோக்கங்களுக்காக நீரை மீண்டும் பயன்படுத்துதல் மூலம் நீரைச் சேமிக்கலாம், மேலும் விவசாய முறைகளில் வரிசைப்படுத்தப்பட்ட கால்வாய்கள், தெளிப்பான்கள் மற்றும் சொட்டு நீர்ப்பாசனம் போன்ற மேம்பட்ட நுட்பங்களைப் பயன்படுத்துதல் மற்றும் குறைந்த நீர் தேவைப்படும் வறட்சி எதிர்ப்பு பயிர்களை ஊக்குவித்தல் ஆகியவை அடங்கும்.",
+   "probe_ta": "தொழில்துறையில் நீரை எப்படிச் சேமிக்கலாம்?",
+   "terms": [
+    "drip irrigation"
+   ],
+   "evidence": "Some of the water conserving methods are: using lined or covered canals that reduce loss of water and evaporation. using improved techniques such as sprinklers and drip irrigation. encouraging the",
+   "chunk_id": "en-c9-24.4-01",
+   "page": 296,
+   "evidence_score": 60.2
+  },
+  {
+   "id": "c9-24.4-i3",
+   "en": "Individuals can conserve water by taking a bath with a bucket instead of a shower, using low flow taps, using recycled water for lawns, repairing leaks, and recycling or reusing water wherever possible.",
+   "ta": "தனிநபர்கள் குளிப்பதற்கு ஷவரை விட வாளி தண்ணீரைப் பயன்படுத்துதல், குறைந்த ஓட்டக் குழாய்களைப் பயன்படுத்துதல், புல்வெளிகளுக்கு மறுசுழற்சி செய்யப்பட்ட நீரைப் பயன்படுத்துதல், கசிவுகளைச் சரிசெய்தல் மற்றும் சாத்தியமான இடங்களில் நீரை மறுசுழற்சி செய்தல் அல்லது மீண்டும் பயன்படுத்துதல் மூலம் நீரைச் சேமிக்கலாம்.",
+   "probe_ta": "நாம் வீட்டில் எப்படி நீரைச் சேமிக்கலாம்?",
+   "terms": [
+    "rain water harvesting"
+   ],
+   "evidence": "Using recycled water for lawns.",
+   "chunk_id": "en-c9-24.4-01",
+   "page": 296,
+   "evidence_score": 96.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Water conservation",
+   "ta": "நீர் பாதுகாப்பு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-24.4-i1",
+   "ta": "நீர் பாதுகாப்பு என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c9-24.4-i2",
+   "ta": "தொழில்துறையில் நீரை எப்படிச் சேமிக்கலாம்?"
+  },
+  {
+   "idea_id": "c9-24.4-i3",
+   "ta": "நாம் வீட்டில் எப்படி நீரைச் சேமிக்கலாம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-24.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f74ed58baf65da8904db",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-24.0",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

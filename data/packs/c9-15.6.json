@@ -1,0 +1,89 @@
+{
+ "id": "c9-15.6",
+ "section_id": "c9-15.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.6",
+ "title_en": "Carbon compounds in everyday life",
+ "title_ta": "15.6 அன்றாட வாழ்வில் கார்பன் சேர்மங்கள்",
+ "page": 178,
+ "pages": [
+  178
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.6-i1",
+   "en": "Carbon compounds are essential for modern lifestyle and comfort, including fuels, nanomaterials, plastics, filters, and steel, though some like CO, cyanide, and certain plastics are harmful.",
+   "ta": "நமது அன்றாட வாழ்க்கையில் கார்பன் சேர்மங்கள் மிகவும் முக்கியமானவை; இவை எரிபொருட்கள், பிளாஸ்டிக், ஸ்டீல் போன்ற பலவற்றில் பயன்படுகின்றன, ஆனால் சில சேர்மங்கள் மனிதர்களுக்கு தீங்கு விளைவிக்கின்றன.",
+   "probe_ta": "பிளாஸ்டிக் தவிர வேறு எந்த கார்பன் சேர்மங்கள் மனிதர்களுக்கு தீங்கு விளைவிக்கும்?",
+   "terms": [
+    "carbon compounds",
+    "plastics"
+   ],
+   "evidence": "They include carbon-based fuels, carbon nanomaterials, plastics, carbon filters, carbon steel, etc.",
+   "chunk_id": "en-c9-15.6-01",
+   "page": 178,
+   "evidence_score": 64.6
+  },
+  {
+   "id": "c9-15.6-i2",
+   "en": "The segment discusses the role of plastics in daily life and how to become aware of toxic chemicals contained in some plastics.",
+   "ta": "இந்த பகுதியில் பிளாஸ்டிக் பொருட்களின் பங்கு மற்றும் அவற்றில் உள்ள நச்சு இரசாயனங்களை பற்றி தெரிந்து கொள்வது பற்றி விவாதிக்கப்படுகிறது.",
+   "probe_ta": "பிளாஸ்டிக் பொருட்களில் உள்ள நச்சு இரசாயனங்களை எப்படி கண்டுபிடிப்பது?",
+   "terms": [
+    "plastics",
+    "toxic chemicals"
+   ],
+   "evidence": "In the following segment, let us discuss the role of plastics in our daily life and how we can become aware of the toxic chemicals that some plastics contain.",
+   "chunk_id": "en-c9-15.6-01",
+   "page": 178,
+   "evidence_score": 82.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "carbon compounds",
+   "ta": "கார்பன் சேர்மங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "plastics",
+   "ta": "பிளாஸ்டிக்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.6-i1",
+   "ta": "பிளாஸ்டிக் தவிர வேறு எந்த கார்பன் சேர்மங்கள் மனிதர்களுக்கு தீங்கு விளைவிக்கும்?"
+  },
+  {
+   "idea_id": "c9-15.6-i2",
+   "ta": "பிளாஸ்டிக் பொருட்களில் உள்ள நச்சு இரசாயனங்களை எப்படி கண்டுபிடிப்பது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1f0f13809361531a0052",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

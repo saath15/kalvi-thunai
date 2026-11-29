@@ -1,0 +1,181 @@
+{
+ "id": "c8-15.6",
+ "section_id": "c8-15.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.6",
+ "title_en": "Fuel",
+ "title_ta": "எரிபொருள்",
+ "page": 175,
+ "pages": [
+  175,
+  176
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.6-i1",
+   "en": "Any substance that can produce heat and energy on burning is called fuel, and it is classified into solid, liquid, and gaseous types based on physical state.",
+   "ta": "எரிபொருள் என்பது எரியும் போது வெப்பமும் ஆற்றலும் தரும் பொருள்; இது திட, திரவ, வாயு நிலைகளில் வகைப்படுத்தப்படுகிறது.",
+   "probe_ta": "எரிபொருளை திட, திரவ, வாயு என்று எப்படிப் பிரிக்கிறது?",
+   "terms": [
+    "fuel",
+    "solid fuel",
+    "liquid fuel",
+    "gaseous fuel"
+   ],
+   "evidence": "Any substance that can produce heat and energy on burning is called fuel.",
+   "chunk_id": "en-c8-15.6-01",
+   "page": 175,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c8-15.6-i2",
+   "en": "An ideal fuel should be readily available, easily transportable, less expensive, have high calorific value, produce large heat, and not leave undesirable substances.",
+   "ta": "சிறந்த எரிபொருள் எளிதில் கிடைக்கக்கூடியதாகவும், கொண்டு செல்ல எளிதானதாகவும், குறைந்த செலவுடையதாகவும், அதிக வெப்பம் தரக்கூடியதாகவும் இருக்க வேண்டும்; தேவையற்ற கழிவுகளைத் தரக்கூடாது.",
+   "probe_ta": "ஒரு சிறந்த எரிபொருள் என்னென்ன குணங்களைக் கொண்டிருக்க வேண்டும்?",
+   "terms": [
+    "ideal fuel",
+    "calorific value"
+   ],
+   "evidence": "It should be readily available It should be easily transportable It should be less expensive It should have high calorific value It should produce large amount of heat It should",
+   "chunk_id": "en-c8-15.6-01",
+   "page": 175,
+   "evidence_score": 68.5
+  },
+  {
+   "id": "c8-15.6-i3",
+   "en": "Specific energy is the amount of energy produced by unit mass of a fuel, defined as energy per unit mass, and its unit is Jkg-1.",
+   "ta": "குறிப்பிட்ட ஆற்றல் என்பது ஒரு குறிப்பிட்ட நிறை எரிபொருளால் கிடைக்கும் ஆற்றல்; இது ஒரு நிறைக்கான ஆற்றல் என வரையறுக்கப்படுகிறது, இதன் அலகு Jkg-1.",
+   "probe_ta": "குறிப்பிட்ட ஆற்றல் என்றால் என்ன, அதன் அலகு என்ன?",
+   "terms": [
+    "specific energy"
+   ],
+   "evidence": "Its unit is Jkg-1.",
+   "chunk_id": "en-c8-15.6-02",
+   "page": 176,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-15.6-i4",
+   "en": "Calorific value is the quantity of heat produced by the complete combustion of fuel at constant pressure and normal conditions, measured in KJ kg-1.",
+   "ta": "வெப்ப மதிப்பு என்பது நிலையான அழுத்தத்திலும் சாதாரண நிலைகளிலும் எரிபொருள் முழுமையாக எரியும்போது கிடைக்கும் வெப்பத்தின் அளவு; இது KJ kg-1 என்ற அலகில் அளவிடப்படுகிறது.",
+   "probe_ta": "வெப்ப மதிப்பு எப்படி அளவிடப்படுகிறது?",
+   "terms": [
+    "calorific value"
+   ],
+   "evidence": "It is the quantity of heat produced by the complete combustion of fuel at constant pressure and normal conditions.",
+   "chunk_id": "en-c8-15.6-02",
+   "page": 176,
+   "evidence_score": 97.4
+  },
+  {
+   "id": "c8-15.6-i5",
+   "en": "Octane number denotes the amount of octane present in petrol, and a fuel having a high octane number is called an ideal fuel.",
+   "ta": "ஆக்ਟੇਨ எண் என்பது பெட்ரோலில் உள்ள ஆக்ட்டனின் அளவைக் குறிக்கிறது; அதிக ஆக்ਟੇਨ எண் கொண்ட எரிபொருள் சிறந்த எரிபொருள் எனப்படுகிறது.",
+   "probe_ta": "ஆக்ਟੇਨ எண் எதைக் குறிக்கிறது?",
+   "terms": [
+    "octane number"
+   ],
+   "evidence": "Octane number denotes the amount of octane present in petrol.",
+   "chunk_id": "en-c8-15.6-04",
+   "page": 176,
+   "evidence_score": 99.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "fuel",
+   "ta": "எரிபொருள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.6-i1",
+   "ta": "எரிபொருளை திட, திரவ, வாயு என்று எப்படிப் பிரிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-15.6-i2",
+   "ta": "ஒரு சிறந்த எரிபொருள் என்னென்ன குணங்களைக் கொண்டிருக்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c8-15.6-i3",
+   "ta": "குறிப்பிட்ட ஆற்றல் என்றால் என்ன, அதன் அலகு என்ன?"
+  },
+  {
+   "idea_id": "c8-15.6-i4",
+   "ta": "வெப்ப மதிப்பு எப்படி அளவிடப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-15.6-i5",
+   "ta": "ஆக்ਟੇਨ எண் எதைக் குறிக்கிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-11.1",
+   "reason": "The section mentions oxygen combining with carbon during combustion, which relies on the concept of oxygen from the earlier Air unit.",
+   "evidence": "During the combustion of fuel carbon combines with oxygen and liberates large amount of heat.",
+   "chunk_id": "en-c8-15.6-01",
+   "evidence_score": 100.0,
+   "title_en": "Oxygen",
+   "class": 8,
+   "term": null,
+   "chapter": 11
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-15-q03",
+   "text": "The unit of calorific value of fuel is __________",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 178,
+   "unit_no": 15,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "KJmol-1",
+    "KJg-1",
+    "KJkg-1",
+    "Jkg-1"
+   ]
+  },
+  {
+   "id": "c8-15-q16",
+   "text": "Distinguish between octane number and cetane number.",
+   "part": "Answer briefly.",
+   "printed_page": 179,
+   "unit_no": 15,
+   "part_no": 1,
+   "q_no": 6,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-15.6-01",
+   "en-c8-15.6-02",
+   "en-c8-15.6-03",
+   "en-c8-15.6-04",
+   "en-c8-15.6-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0c70f31fc958b85e2b2b",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

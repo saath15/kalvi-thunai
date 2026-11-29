@@ -1,0 +1,139 @@
+{
+ "id": "c8-2.5",
+ "section_id": "c8-2.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Pressure",
+ "section_no": "2.5",
+ "title_en": "Surface Tension",
+ "title_ta": "பரப்பு இழுவிசை",
+ "page": 16,
+ "pages": [
+  16
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-2.5-i1",
+   "en": "Surface tension is the property of a liquid where molecules experience a force contracting their surface area to a minimum, and it is defined as the force acting per unit length on the surface.",
+   "ta": "பரப்பு இழுவிசை என்பது ஒரு திரவத்தின் பண்பாகும், இதில் மூலக்கூறுகள் தங்கள் மேற்பரப்பளவைக் குறைக்கச் செயல்படுகின்றன, இது ஒரு அலகு நீளத்திற்கு மேற்பரப்பின் மீது செயல்படும் விசை என வரையறுக்கப்படுகிறது.",
+   "probe_ta": "காகிதக் கிளிப் தண்ணீரில் மூழ்காமல் மிதப்பது எப்படி சாத்தியம்?",
+   "terms": [
+    "surface tension",
+    "molecules"
+   ],
+   "evidence": "Surface tension is the property of a liquid.",
+   "chunk_id": "en-c8-2.5-01",
+   "page": 16,
+   "evidence_score": 98.9
+  },
+  {
+   "id": "c8-2.5-i2",
+   "en": "Surface tension causes water to rise upward in plants through narrow xylem vessels via capillarity action.",
+   "ta": "பரப்பு இழுவிசையால் தண்ணீர் குறுகிய xylem திசுக்கள் வழியாக தாவரங்களில் மேல்நோக்கி ஏறுகிறது, இது capillarity action எனப்படும்.",
+   "probe_ta": "மழைத்துளி ஏன் உருண்டையாக இருக்கிறது?",
+   "terms": [
+    "capillarity action",
+    "xylem"
+   ],
+   "evidence": "Surface tension is the property of a liquid.",
+   "chunk_id": "en-c8-2.5-01",
+   "page": 16,
+   "evidence_score": 64.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Surface tension",
+   "ta": "பரப்பு இழுவிசை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-2.5-i1",
+   "ta": "காகிதக் கிளிப் தண்ணீரில் மூழ்காமல் மிதப்பது எப்படி சாத்தியம்?"
+  },
+  {
+   "idea_id": "c8-2.5-i2",
+   "ta": "மழைத்துளி ஏன் உருண்டையாக இருக்கிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-2.4",
+   "reason": "Builds on the properties of liquids and pressure to explain surface behavior.",
+   "evidence": "Surface tension is the property of a liquid.",
+   "chunk_id": "en-c8-2.5-01",
+   "evidence_score": 66.7,
+   "title_en": "Force and Pressure in Liquids",
+   "class": 8,
+   "term": null,
+   "chapter": 2
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-2-q10",
+   "text": "The property of __________ of a liquid surface enables the water droplets to move upward in plants.",
+   "part": "Fill in the blanks.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-2-q25",
+   "text": "\u0007Assertion: Water strider slides easily on the surface of water. Reason: Water strider experiences less buoyant force.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 7,
+   "q_no": 3,
+   "options": [
+    "\u0007Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "\u0007Both assertion and reason are true, but reason is not the correct explanation of assertion.",
+    "\u0007Assertion is true, but reason is false.",
+    "\u0007Both assertion and reason are false."
+   ]
+  },
+  {
+   "id": "c8-2-q33",
+   "text": "How does surface tension help a plant?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 8,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-2.5-01",
+   "en-c8-2.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:33+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "91306e72c2da0dfc18b7",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-3.2",
+    "reason": "not an earlier section"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

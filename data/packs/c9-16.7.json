@@ -1,0 +1,152 @@
+{
+ "id": "c9-16.7",
+ "section_id": "c9-16.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Applied Chemistry",
+ "section_no": "16.7",
+ "title_en": "Forensic Chemistry",
+ "title_ta": "தடய வேதியியல்",
+ "page": 194,
+ "pages": [
+  194,
+  195
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-16.7-i1",
+   "en": "Forensic chemistry applies scientific principles, techniques, and methods to the investigation of crime, involving the collection and analysis of physical evidence such as knives, instruments, and materials.",
+   "ta": "தடய வேதியியல் குற்றங்களை விசாரிப்பதற்கு அறிவியல் கோட்பாடுகள், நுட்பங்கள் மற்றும் முறைகளைப் பயன்படுத்துகிறது, இதில் கத்திகள், கருவிகள் மற்றும் பொருட்கள் போன்ற பௌதிக ஆதாரங்களைச் சேகரித்து பகுப்பாய்வு செய்வது அடங்கும்.",
+   "probe_ta": "குற்றங்களை விசாரிக்க தடய வேதியியலில் என்னென்ன ஆதாரங்கள் சேகரிக்கப்படுகின்றன?",
+   "terms": [
+    "Forensic chemistry",
+    "Evidence"
+   ],
+   "evidence": "Forensic chemistry applies scientific prin-ciples, techniques, and methods to the investi-gation of crime.",
+   "chunk_id": "en-c9-16.7-01",
+   "page": 194,
+   "evidence_score": 98.6
+  },
+  {
+   "id": "c9-16.7-i2",
+   "en": "Forensic chemists analyze substances such as blood and DNA to attempt to determine when and by whom the crime was committed.",
+   "ta": "தடய வேதியியலாளர்கள் ரத்தம் மற்றும் DNA போன்ற பொருட்களைப் பகுப்பாய்வு செய்து, குற்றம் எப்போது, யாரால் செய்யப்பட்டது என்பதைக் கண்டறிய முயற்சிக்கின்றனர்.",
+   "probe_ta": "குற்றம் செய்தவரை கண்டுபிடிக்க ரத்தம் மற்றும் DNA எப்படி உதவுகிறது?",
+   "terms": [
+    "DNA",
+    "Analysis of evidences"
+   ],
+   "evidence": "Analysis of evidences: In criminal cases, chemists analyze substances such as blood and DNA to attempt to determine when and by whom the crime was committed.",
+   "chunk_id": "en-c9-16.7-01",
+   "page": 194,
+   "evidence_score": 97.1
+  },
+  {
+   "id": "c9-16.7-i3",
+   "en": "Fingerprint analysis involves making fingerprints visible using light or dark powder on smooth surfaces, and using ninhydrin which turns purple due to reaction with amino acids in perspiration, or high-powered laser light and cyanoacrylate ester fumes with fluorescent dyes.",
+   "ta": "கைரேகை பகுப்பாய்வில் மென்மையான பரப்புகளில் ஒளி அல்லது இருண்ட தூள் மூலம் கைரேகைகளைக் காணச் செய்யலாம், மேலும் வியர்வையில் உள்ள அமினோ அமிலங்களுடன் வினைபுரிந்து ஊதா நிறமாக மாறும் நின்ஹைட்ரின், அல்லது அதிக சக்தி கொண்ட லேசர் ஒளி மற்றும் ஒளிரும் சாயங்களுடன் சயனோஅக்ரிலேட் எஸ்டர் புகைகள் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "மறைந்த கைரேகைகளை எப்படி வெளியே கொண்டு வருவார்கள்?",
+   "terms": [
+    "Fingerprint",
+    "Ninhydrin"
+   ],
+   "evidence": "Occult fingerprints are sometimes made visible by the use of ninhydrin, which turns purple due to reaction with amino acids present in perspiration.",
+   "chunk_id": "en-c9-16.7-03",
+   "page": 195,
+   "evidence_score": 68.2
+  },
+  {
+   "id": "c9-16.7-i4",
+   "en": "Biometrics is the science that involves the study and analysis of human body prints, comparing body prints to stored specimen data to verify a person's identity.",
+   "ta": "உயிரியளவியல் என்பது மனித உடல் பதிவுகளைப் படிக்கும் மற்றும் பகுப்பாய்வு செய்யும் அறிவியலாகும், இது ஒரு நபரின் அடையாளத்தை சரிபார்க்க சேமிக்கப்பட்ட தரவுகளுடன் உடல் பதிவுகளை ஒப்பிடுகிறது.",
+   "probe_ta": "உயிரியளவியல் முறையில் ஒருவரின் அடையாளத்தை எப்படி சரிபார்க்கிறார்கள்?",
+   "terms": [
+    "Biometrics"
+   ],
+   "evidence": "Figure 16.5 Finger print Biometrics: The science that involves the study and analysis of human body prints is known as biometrics.",
+   "chunk_id": "en-c9-16.7-03",
+   "page": 195,
+   "evidence_score": 76.6
+  },
+  {
+   "id": "c9-16.7-i5",
+   "en": "Alcohol tests identify drinkers by having the person blow through a tube into a solution containing sulfuric acid, potassium dichromate, water, and silver nitrate, where oxidation of alcohol reduces dichromate to chromic ion, changing the color from orange to green.",
+   "ta": "மது அருந்துபவர்களை அடையாளம் காண, அந்த நபர் சல்பூரிக் அமிலம், பொட்டாசியம் டைகுரோமேட், தண்ணீர் மற்றும் சில்வர் நைட்ரேட் உள்ள ஒரு கரைசல் வழியாக மூச்சை ஊத வேண்டும், இதில் மதுவின் ஆக்சிஜனேற்றம் டைகுரோமேட்டை குரோமிக் அயனியாகக் குறைத்து, நிறத்தை ஆரஞ்சு நிறத்திலிருந்து பச்சை நிறமாக மாற்றுகிறது.",
+   "probe_ta": "மூச்சுப் பரிசோதனையில் நிறம் மாறுவது எப்படி மதுவின் அளவைக் காட்டுகிறது?",
+   "terms": [
+    "Alcohol test",
+    "Oxidation"
+   ],
+   "evidence": "Oxidation of the alcohol results in the reduction of dichromate to chromic ion, with a corresponding change in colour from orange to green.",
+   "chunk_id": "en-c9-16.7-04",
+   "page": 195,
+   "evidence_score": 77.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Forensic Chemistry",
+   "ta": "தடய வேதியியல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Mixture",
+   "ta": "கலவை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-16.7-i1",
+   "ta": "குற்றங்களை விசாரிக்க தடய வேதியியலில் என்னென்ன ஆதாரங்கள் சேகரிக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-16.7-i2",
+   "ta": "குற்றம் செய்தவரை கண்டுபிடிக்க ரத்தம் மற்றும் DNA எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-16.7-i3",
+   "ta": "மறைந்த கைரேகைகளை எப்படி வெளியே கொண்டு வருவார்கள்?"
+  },
+  {
+   "idea_id": "c9-16.7-i4",
+   "ta": "உயிரியளவியல் முறையில் ஒருவரின் அடையாளத்தை எப்படி சரிபார்க்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-16.7-i5",
+   "ta": "மூச்சுப் பரிசோதனையில் நிறம் மாறுவது எப்படி மதுவின் அளவைக் காட்டுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-16.7-01",
+   "en-c9-16.7-02",
+   "en-c9-16.7-03",
+   "en-c9-16.7-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:30+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "fcf3024002481d42a02f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-16.6",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

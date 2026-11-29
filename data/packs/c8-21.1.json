@@ -1,0 +1,110 @@
+{
+ "id": "c8-21.1",
+ "section_id": "c8-21.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Crop Production and Management",
+ "section_no": "21.1",
+ "title_en": "Agricultural Practices",
+ "title_ta": "வேளாண் செயல்முறைகள்",
+ "page": 244,
+ "pages": [
+  244,
+  245
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-21.1-i1",
+   "en": "Crops are grown in three seasonal categories: kharif crops in the rainy season, rabi crops in winter, and zaid crops in summer.",
+   "ta": "பயிர்கள் மூன்று பருவங்களில் வளர்க்கப்படுகின்றன: மழைக்காலத்தில் கரீப் பயிர்கள், குளிர்காலத்தில் ரபி பயிர்கள், மற்றும் கோடைகாலத்தில் ஜைத் பயிர்கள்.",
+   "probe_ta": "நம்ம ஊர்ல எந்தெந்த பருவத்துல என்னென்ன பயிர் போடுவாங்க?",
+   "terms": [
+    "kharif crops",
+    "rabi crops",
+    "zaid crops"
+   ],
+   "evidence": "The crops which are grown in summer season are called zaid crops.",
+   "chunk_id": "en-c8-21.1-01",
+   "page": 244,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c8-21.1-i2",
+   "en": "According to utility, crops are classified into categories such as human consumption, livestock consumption, cordage and textile, oil crops, and landscape gardening.",
+   "ta": "பயன்பாட்டுக்கு ஏற்ப பயிர்கள் மனித நுகர்வு, கால்நடை நுகர்வு, கயிறு மற்றும் ஜவுளி, எண்ணெய் பயிர்கள், மற்றும் நிலப்பரப்பு தோட்டக்கலை என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "பருத்தி எந்த பயன்பாட்டுக்கு வரும், அதை எப்படி சொல்றாங்க?",
+   "terms": [
+    "utility",
+    "cordage"
+   ],
+   "evidence": "These are utilized for landscape gardening.",
+   "chunk_id": "en-c8-21.1-01",
+   "page": 244,
+   "evidence_score": 71.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Agriculture",
+   "ta": "வேளாண் மை",
+   "source": "glossary"
+  },
+  {
+   "en": "Crop production",
+   "ta": "பயிர்ப் பெருக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-21.1-i1",
+   "ta": "நம்ம ஊர்ல எந்தெந்த பருவத்துல என்னென்ன பயிர் போடுவாங்க?"
+  },
+  {
+   "idea_id": "c8-21.1-i2",
+   "ta": "பருத்தி எந்த பயன்பாட்டுக்கு வரும், அதை எப்படி சொல்றாங்க?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-21-q20",
+   "text": "Explain the agricultural practices.",
+   "part": "Answer in detail.",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-21.1-01",
+   "en-c8-21.1-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b857582c68e00d85c4a0",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-21.0",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

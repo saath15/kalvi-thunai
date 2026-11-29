@@ -1,0 +1,122 @@
+{
+ "id": "c8-22.2",
+ "section_id": "c8-22.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.2",
+ "title_en": "Afforestation",
+ "title_ta": "காடுவளர்ப்பு",
+ "page": 263,
+ "pages": [
+  263,
+  264
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.2-i1",
+   "en": "Afforestation is the process of planting trees or sowing seeds in barren land to create a forest, and social forestry means the management and protection of forests and afforestation on barren land for environmental, social, and rural development.",
+   "ta": "காடுவளர்ப்பு என்பது தரிசு நிலத்தில் மரங்களை நடுவதோ அல்லது விதைகளை விதைப்பதோ ஆகும். சமூக வனவியல் என்பது காடுகளை நிர்வகித்து, தரிசு நிலங்களில் காடு வளர்ப்பதன் மூலம் சுற்றுச்சூழலுக்கும் சமூக வளர்ச்சிக்கும் உதவுவதாகும்.",
+   "probe_ta": "தரிசு நிலத்தில் காடு வளர்ப்பதால் என்ன பயன்?",
+   "terms": [
+    "Afforestation",
+    "social forestry"
+   ],
+   "evidence": "It means the management and protection of forests and afforestation on barren land with the purpose of helping the environment, social and rural development.",
+   "chunk_id": "en-c8-22.2-01",
+   "page": 263,
+   "evidence_score": 87.1
+  },
+  {
+   "id": "c8-22.2-i2",
+   "en": "Afforestation helps wild animals and humans find shelter and food, increases oxygen supply, increases water vapour for rainfall, and reduces carbon dioxide to control air pollution, greenhouse gases, and global warming.",
+   "ta": "காடுவளர்ப்பு காட்டு விலங்குகளுக்கும் மனிதர்களுக்கும் தங்குமிடமும் உணவு ஆதாரமும் தருகிறது, ஆக்ஸிஜன் அளவை அதிகரிக்கிறது, மழைக்குத் தேவையான நீர் ஆவியைக் கூட்டுகிறது, மற்றும் கார்பன் டை ஆக்சைடைக் குறைத்து காற்று மாசு, பசுமைக்குடில் வாயுக்கள், உலக வெப்பமயமாதல் ஆகியவற்றைக் கட்டுப்படுத்துகிறது.",
+   "probe_ta": "மரங்களை நடுவதால் மழை எப்படி அதிகரிக்கிறது?",
+   "terms": [
+    "greenhouse gases",
+    "global warming"
+   ],
+   "evidence": "Afforestation helps the wild animals and even humans to have shelter and to find their food source.",
+   "chunk_id": "en-c8-22.2-01",
+   "page": 263,
+   "evidence_score": 74.9
+  },
+  {
+   "id": "c8-22.2-i3",
+   "en": "Afforestation prevents desertification and soil erosion by holding top soil and nutrients, and it provides fodder, fruits, firewood, and specific trees needed by industries.",
+   "ta": "காடுவளர்ப்பு பாலைவனமாதலையும் மண் அரிப்பையும் தடுக்கிறது; மேல் மண்ணையும் ஊட்டச்சத்துக்களையும் பிடித்து வைக்கிறது. மேலும் இது தீவனம், பழங்கள், விறகு மற்றும் தொழில்களுக்குத் தேவையான குறிப்பிட்ட மரங்களையும் தருகிறது.",
+   "probe_ta": "மண் அரிப்பைத் தடுக்க மரங்கள் எப்படி உதவுகின்றன?",
+   "terms": [
+    "desertification",
+    "soil erosion"
+   ],
+   "evidence": "Afforestation enables us to avoid desertification of land.",
+   "chunk_id": "en-c8-22.2-02",
+   "page": 264,
+   "evidence_score": 74.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Afforestation",
+   "ta": "காடுவளர்ப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Desertification",
+   "ta": "பாலைவனமாதல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.2-i1",
+   "ta": "தரிசு நிலத்தில் காடு வளர்ப்பதால் என்ன பயன்?"
+  },
+  {
+   "idea_id": "c8-22.2-i2",
+   "ta": "மரங்களை நடுவதால் மழை எப்படி அதிகரிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-22.2-i3",
+   "ta": "மண் அரிப்பைத் தடுக்க மரங்கள் எப்படி உதவுகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-22.1",
+   "reason": "Builds directly on the concept of deforestation by proposing afforestation as the solution.",
+   "evidence": "To protect our planet earth, afforestation would be a better solution.",
+   "chunk_id": "en-c8-22.2-01",
+   "evidence_score": 63.1,
+   "title_en": "Deforestation",
+   "class": 8,
+   "term": null,
+   "chapter": 22
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-22.2-01",
+   "en-c8-22.2-02",
+   "en-c8-22.2-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:42:05+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "95e21fc32c5a984e4c14",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

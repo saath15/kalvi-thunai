@@ -1,0 +1,217 @@
+{
+ "id": "c8-11.1",
+ "section_id": "c8-11.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Air",
+ "section_no": "11.1",
+ "title_en": "Oxygen",
+ "title_ta": "ஆக்சிஜன்",
+ "page": 114,
+ "pages": [
+  114,
+  115,
+  116
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-11.1-i1",
+   "en": "All living things in the world need oxygen and we cannot imagine the world without oxygen.",
+   "ta": "உலகில் உள்ள அனைத்து உயிரினங்களுக்கும் ஆக்சிஜன் தேவை, ஆக்சிஜன் இல்லாமல் உலகைக் கற்பனை செய்து பார்க்க முடியாது.",
+   "probe_ta": "ஆக்சிஜன் இல்லாமல் உலகைக் கற்பனை செய்து பார்க்க முடியாது என்று ஏன் சொல்கிறார்கள்?",
+   "terms": [
+    "oxygen"
+   ],
+   "evidence": "We cannot imagine the world without oxygen.",
+   "chunk_id": "en-c8-11.1-01",
+   "page": 114,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-11.1-i2",
+   "en": "Swedish chemist C.W. Scheele first discovered oxygen in 1772 and he called the gas fire air or vital life because it was found to support the process of burning.",
+   "ta": "ஸ்வீடிஷ் வேதியியலாளர் C.W. ஷீலே 1772 இல் ஆக்சிஜனை முதன்முதலில் கண்டுபிடித்தார், மேலும் அவர் எரியும் செயல்முறையை ஆதரிப்பதால் அந்த வாயுவை ஃபயர் ஏர் அல்லது வைட்டல் லைஃப் என்று அழைத்தார்.",
+   "probe_ta": "ஆக்சிஜனை முதன்முதலில் கண்டுபிடித்தவர் யார், அவர் அதற்கு என்ன பெயர் வைத்தார்?",
+   "terms": [
+    "discovered"
+   ],
+   "evidence": "He called the gas fire air or vital life because it was found to support the process of burning.",
+   "chunk_id": "en-c8-11.1-01",
+   "page": 114,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-11.1-i3",
+   "en": "Oxygen is a colourless, odourless and tasteless gas, it is a poor conductor of heat and electricity.",
+   "ta": "ஆக்சிஜன் நிறமற்ற, மணம் இல்லாத மற்றும் சுவையற்ற வாயுவாகும், இது வெப்பம் மற்றும் மின்சாரத்தின் மோசமான கடத்தியாகும்.",
+   "probe_ta": "ஆக்சிஜன் நிறமற்ற, மணம் இல்லாத வாயுவாக இருந்தாலும், அது வெப்பத்தை கடத்துமா?",
+   "terms": [
+    "colourless",
+    "odourless"
+   ],
+   "evidence": "Figure 11.1 Percentage of elements in the Earth’s crust �Oxygen is a colourless, odourless and  tasteless gas. �It is a poor conductor of heat and electricity  �Oxygen dissolves",
+   "chunk_id": "en-c8-11.1-03",
+   "page": 115,
+   "evidence_score": 96.0
+  },
+  {
+   "id": "c8-11.1-i4",
+   "en": "Oxygen supports combustion and it reacts with metals like sodium, potassium, magnesium, aluminium, iron etc., to form their corresponding metal oxides which are generally basic in nature.",
+   "ta": "ஆக்சிஜன் எரிதலை ஆதரிக்கிறது மற்றும் சோடியம், பொட்டாசியம், மெக்னீசியம், அலுமினியம், இரும்பு போன்ற உலோகங்களுடன் வினைபுரிந்து அவற்றின் தொடர்புடைய உலோக ஆக்சைடுகளை உருவாக்குகிறது, அவை பொதுவாக காரத்தன்மை கொண்டவை.",
+   "probe_ta": "ஆக்சிஜன் மற்ற பொருட்களை எரிக்க உதவுமா, அல்லது அது தானாகவே எரியுமா?",
+   "terms": [
+    "combustion",
+    "metal oxides"
+   ],
+   "evidence": "Oxygen reacts with metals like sodium, potassium, magnesium, aluminium, iron etc., to form their corresponding metal oxides which are generally basic in nature.",
+   "chunk_id": "en-c8-11.1-03",
+   "page": 115,
+   "evidence_score": 98.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "oxygen",
+   "ta": "ஆக்சிஜன்",
+   "source": "glossary"
+  },
+  {
+   "en": "metal oxides",
+   "ta": "உலோக ஆக்சைடுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "combustion",
+   "ta": "எரிதல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-11.1-i1",
+   "ta": "ஆக்சிஜன் இல்லாமல் உலகைக் கற்பனை செய்து பார்க்க முடியாது என்று ஏன் சொல்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-11.1-i2",
+   "ta": "ஆக்சிஜனை முதன்முதலில் கண்டுபிடித்தவர் யார், அவர் அதற்கு என்ன பெயர் வைத்தார்?"
+  },
+  {
+   "idea_id": "c8-11.1-i3",
+   "ta": "ஆக்சிஜன் நிறமற்ற, மணம் இல்லாத வாயுவாக இருந்தாலும், அது வெப்பத்தை கடத்துமா?"
+  },
+  {
+   "idea_id": "c8-11.1-i4",
+   "ta": "ஆக்சிஜன் மற்ற பொருட்களை எரிக்க உதவுமா, அல்லது அது தானாகவே எரியுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-11-q01",
+   "text": "Which of the following is true about oxygen?",
+   "part": "Choose the best answer.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "Completely burning gas",
+    "Partially burning gas",
+    "Doesn’t support burning",
+    "Supports burning"
+   ]
+  },
+  {
+   "id": "c8-11-q06",
+   "text": "___________ is called as vital life.",
+   "part": "Fill in the blanks.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-11-q10",
+   "text": "The process of conversion of iron into hydrated form of oxides is called ___________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-11-q11",
+   "text": "Mention the physical properties of oxygen.",
+   "part": "Answer briefly.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 4,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-11-q17",
+   "text": "Name the compounds produced when the following substances burn in oxygen.",
+   "part": "Answer in detail.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 5,
+   "q_no": 2,
+   "options": [
+    "Carbon",
+    "Sulphur",
+    "Phosphorous",
+    "Magnesium e) Iron f) Sodium"
+   ]
+  },
+  {
+   "id": "c8-11-q23",
+   "text": "How do astronauts breathe when they go beyond earth’s atmosphere?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 123,
+   "unit_no": 11,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-11.1-01",
+   "en-c8-11.1-02",
+   "en-c8-11.1-03",
+   "en-c8-11.1-04",
+   "en-c8-11.1-05",
+   "en-c8-11.1-06",
+   "en-c8-11.1-07",
+   "en-c8-11.1-08",
+   "en-c8-11.1-09",
+   "en-c8-11.1-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f6c2dab37712cfb3aff3",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-11.0",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

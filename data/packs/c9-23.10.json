@@ -1,0 +1,108 @@
+{
+ "id": "c9-23.10",
+ "section_id": "c9-23.10",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.10",
+ "title_en": "Aquaculture",
+ "title_ta": "23.10 மீன்வளர்ப்பு",
+ "page": 280,
+ "pages": [
+  280
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.10-i1",
+   "en": "Aquaculture is the rearing of economically important aquatic organisms like fishes and prawns under controlled environmental conditions using advanced technologies.",
+   "ta": "மீன்வளர்ப்பு என்பது மீன், இறால் போன்ற பொருளாதார முக்கியத்துவம் வாய்ந்த நீர்வாழ் உயிரினங்களை மேம்பட்ட தொழில்நுட்பங்களைப் பயன்படுத்தி கட்டுப்படுத்தப்பட்ட சூழலில் வளர்ப்பதாகும்.",
+   "probe_ta": "மீன்வளர்ப்பில் எந்த வகையான உயிரினங்களை வளர்க்கிறார்கள்?",
+   "terms": [
+    "aquaculture",
+    "aquatic organisms"
+   ],
+   "evidence": "Aquaculture is the rearing of economically important aquatic organisms like fishes, prawns, shrimps, crabs, lobsters, edible oysters, pearl oysters and seaweeds under controlled and confined environmental conditions using advanced technologies.",
+   "chunk_id": "en-c9-23.10-01",
+   "page": 280,
+   "evidence_score": 72.5
+  },
+  {
+   "id": "c9-23.10-i2",
+   "en": "Aquaculture is classified into freshwater aquaculture and marine water aquaculture, also referred to as mariculture or sea farming.",
+   "ta": "மீன்வளர்ப்பு என்பது நன்னீர் மீன்வளர்ப்பு மற்றும் கடல்நீர் மீன்வளர்ப்பு என வகைப்படுத்தப்பட்டுள்ளது, கடல்நீர் வளர்ப்பு மாரிகல்ச்சர் அல்லது கடல் விவசாயம் எனவும் அழைக்கப்படுகிறது.",
+   "probe_ta": "மீன்வளர்ப்பு எத்தனை வகைகளாகப் பிரிக்கப்பட்டுள்ளது?",
+   "terms": [
+    "Freshwater aquaculture",
+    "Marine water aquaculture",
+    "Mariculture"
+   ],
+   "evidence": "Aquaculture is classified into: 1.",
+   "chunk_id": "en-c9-23.10-01",
+   "page": 280,
+   "evidence_score": 95.4
+  },
+  {
+   "id": "c9-23.10-i3",
+   "en": "It aims at the blue revolution, is a major source of export and foreign exchange, and generates employment in rural and underdeveloped areas.",
+   "ta": "இது நீலப் புரட்சியை நோக்கமாகக் கொண்டுள்ளது, ஏற்றுமதி மற்றும் அந்நியச் செலாவணி வருவாய்க்கு முக்கிய ஆதாரமாக உள்ளது, மற்றும் கிராமப்புற மற்றும் பின்தங்கிய பகுதிகளில் வேலைவாய்ப்பை உருவாக்குகிறது.",
+   "probe_ta": "மீன்வளர்ப்பு நாட்டின் பொருளாதாரத்திற்கு எப்படி உதவுகிறது?",
+   "terms": [
+    "blue revolution",
+    "foreign exchange"
+   ],
+   "evidence": "It aims at blue revolution.",
+   "chunk_id": "en-c9-23.10-01",
+   "page": 280,
+   "evidence_score": 85.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "aquaculture",
+   "ta": "மீன்வளர்ப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "mariculture",
+   "ta": "மாரிகல்ச்சர்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.10-i1",
+   "ta": "மீன்வளர்ப்பில் எந்த வகையான உயிரினங்களை வளர்க்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-23.10-i2",
+   "ta": "மீன்வளர்ப்பு எத்தனை வகைகளாகப் பிரிக்கப்பட்டுள்ளது?"
+  },
+  {
+   "idea_id": "c9-23.10-i3",
+   "ta": "மீன்வளர்ப்பு நாட்டின் பொருளாதாரத்திற்கு எப்படி உதவுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.10-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "87a3166902c91620fdf5",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

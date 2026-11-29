@@ -1,0 +1,144 @@
+{
+ "id": "c9-16.4",
+ "section_id": "c9-16.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Applied Chemistry",
+ "section_no": "16.4",
+ "title_en": "Radiochemistry",
+ "title_ta": "கதிரியக்க வேதியியல்",
+ "page": 191,
+ "pages": [
+  191
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-16.4-i1",
+   "en": "Isotopes are atoms with the same number of protons and electrons but a different number of neutrons; unstable isotopes undergo disintegration by losing energy in the form of radiation to attain stability, a phenomenon called radioactive decay.",
+   "ta": "ஐசோடோப்புகள் என்பவை ஒரே எண்ணிக்கையிலான புரோட்டான்கள் மற்றும் எலக்ட்ரான்கள், ஆனால் வெவ்வேறு எண்ணிக்கையிலான நியூட்ரான்களைக் கொண்ட அணுக்கள் ஆகும்; நிலையற்ற ஐசோடோப்புகள் நிலைத்தன்மையை அடைய கதிர்வீச்சு வடிவில் ஆற்றலை இழந்து சிதைவடைகின்றன, இது கதிரியக்க சிதைவு எனப்படும் நிகழ்வாகும்.",
+   "probe_ta": "ஒரு ஐசோடோப் ஏன் கதிர்வீச்சை வெளியிடுகிறது?",
+   "terms": [
+    "Isotopes",
+    "radioactive decay"
+   ],
+   "evidence": "Isotopes are atoms with same number of protons and electrons and a different number of neutrons.",
+   "chunk_id": "en-c9-16.4-01",
+   "page": 191,
+   "evidence_score": 92.7
+  },
+  {
+   "id": "c9-16.4-i2",
+   "en": "Radiochemistry is the study of the chemistry of radioactive and non-radioactive isotopes, including both natural and artificial isotopes, and mainly deals with the application of radioisotopes to study chemical reactions and in medical and environmental fields.",
+   "ta": "கதிரியக்க வேதியியல் என்பது கதிரியக்க மற்றும் கதிரியக்கமற்ற ஐசோடோப்புகளின் வேதியியலைப் படிக்கும் துறையாகும்; இதில் இயற்கை மற்றும் செயற்கை ஐசோடோப்புகள் அடங்கும், மேலும் இது வேதியியல் வினைகளைப் படிக்கவும் மருத்துவ மற்றும் சுற்றுச்சூழல் துறைகளில் radioisotopes பயன்பாட்டைக் கையாள்கிறது.",
+   "probe_ta": "கதிரியக்க வேதியியல் எதைப் பற்றிய படிப்பு?",
+   "terms": [
+    "Radiochemistry",
+    "radioisotopes"
+   ],
+   "evidence": "Radiochemistry is the study of chemistry of radioactive and non-radioactive isotopes.",
+   "chunk_id": "en-c9-16.4-01",
+   "page": 191,
+   "evidence_score": 95.3
+  },
+  {
+   "id": "c9-16.4-i3",
+   "en": "Radiocarbon dating is a method to determine the age of fossil wood or animal using the C-14 isotope, and radioisotopes are used to diagnose diseases such as brain tumor, thyroid disorder, blood clot, anaemia and cancer.",
+   "ta": "கதிரியக்க கார்பன் வயதுக்கணிப்பு என்பது C-14 ஐசோடோப்பைப் பயன்படுத்தி புதைபடிவ மரம் அல்லது விலங்கின் வயதைக் கண்டறியும் முறையாகும், மேலும் radioisotopes மூளைக் கட்டி, தைராய்டு கோளாறு, இரத்த உறைவு, ரத்த சோகை மற்றும் புற்றுநோய் போன்ற நோய்களைக் கண்டறியப் பயன்படுகின்றன.",
+   "probe_ta": "கதிரியக்க ஐசோடோப்புகள் நோய்களைக் கண்டறிய எப்படி உதவுகின்றன?",
+   "terms": [
+    "Radiocarbon dating",
+    "diagnosis"
+   ],
+   "evidence": "Radiocarbon dating: It is a method by which the age of fossil wood or animal is determined using C-14 isotope.",
+   "chunk_id": "en-c9-16.4-01",
+   "page": 191,
+   "evidence_score": 81.3
+  },
+  {
+   "id": "c9-16.4-i4",
+   "en": "Radioactive isotopes are used in the treatment of diseases like cancer, hyperthyroidism, blood disorders and skin diseases in a treatment called radiotherapy.",
+   "ta": "கதிரியக்க ஐசோடோப்புகள் புற்றுநோய், ஹைப்பர் தைராய்டிசம், இரத்தக் கோளாறுகள் மற்றும் தோல் நோய்கள் போன்ற நோய்களின் சிகிச்சைக்கு radiotherapy எனப்படும் சிகிச்சையில் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "கதிரியக்க ஐசோடோப்புகள் எந்தெந்த நோய்களுக்கு சிகிச்சையளிக்கப் பயன்படுகின்றன?",
+   "terms": [
+    "radiotherapy",
+    "Radioisotope"
+   ],
+   "evidence": "This kind of treatment is called radiotherapy.",
+   "chunk_id": "en-c9-16.4-03",
+   "page": 191,
+   "evidence_score": 86.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Radiochemistry",
+   "ta": "கதிரியக்க வேதியியல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Radioactive decay",
+   "ta": "கதிரியக்க சிதைவு",
+   "source": "glossary"
+  },
+  {
+   "en": "Radiocarbon dating",
+   "ta": "கதிரியக்க கார்பன் வயதுக்கணிப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Therapy",
+   "ta": "சிகிச்சை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-16.4-i1",
+   "ta": "ஒரு ஐசோடோப் ஏன் கதிர்வீச்சை வெளியிடுகிறது?"
+  },
+  {
+   "idea_id": "c9-16.4-i2",
+   "ta": "கதிரியக்க வேதியியல் எதைப் பற்றிய படிப்பு?"
+  },
+  {
+   "idea_id": "c9-16.4-i3",
+   "ta": "கதிரியக்க ஐசோடோப்புகள் நோய்களைக் கண்டறிய எப்படி உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c9-16.4-i4",
+   "ta": "கதிரியக்க ஐசோடோப்புகள் எந்தெந்த நோய்களுக்கு சிகிச்சையளிக்கப் பயன்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-16.4-01",
+   "en-c9-16.4-02",
+   "en-c9-16.4-03",
+   "en-c9-16.4-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "28c95bdc531d878c86fe",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-11.6",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

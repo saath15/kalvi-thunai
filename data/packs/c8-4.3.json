@@ -1,0 +1,233 @@
+{
+ "id": "c8-4.3",
+ "section_id": "c8-4.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Heat",
+ "section_no": "4.3",
+ "title_en": "Calorimetry",
+ "title_ta": "வெப்பமானி அளவீடு",
+ "page": 39,
+ "pages": [
+  39,
+  40
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-4.3-i1",
+   "en": "The technique used to measure the amount of heat involved in a physical or a chemical process is known as calorimetry.",
+   "ta": "இயற்பியல் அல்லது வேதியியல் செயல்பாட்டில் உள்ள வெப்பத்தின் அளவை அளவிடும் முறை வெப்பமானி அளவீடு எனப்படும்.",
+   "probe_ta": "வெப்பத்தின் அளவை எப்படி அளக்குறது?",
+   "terms": [
+    "calorimetry"
+   ],
+   "evidence": "The technique used to measure the amount of heat involved in a physical or a chemical process is known as calorimetry.",
+   "chunk_id": "en-c8-4.3-01",
+   "page": 39,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-4.3-i2",
+   "en": "Heat is measured in joule, and the most commonly used unit of heat is calorie, where one calorie is the amount of heat energy required to raise the temperature of 1 gram of water through 1°C.",
+   "ta": "வெப்பம் ஜூல் அளவிலும், பொதுவான அளவாக கலோரியிலும் அளக்கப்படுகிறது, ஒரு கலோரி என்பது 1 கிராம் நீரின் வெப்பநிலையை 1°C உயர்த்தத் தேவையான வெப்ப ஆற்றல் ஆகும்.",
+   "probe_ta": "கலோரிக்கும் ஜூல்-க்கும் என்ன சம்பந்தம்?",
+   "terms": [
+    "calorie",
+    "joule"
+   ],
+   "evidence": "The most commonly used unit of heat is calorie.",
+   "chunk_id": "en-c8-4.3-01",
+   "page": 39,
+   "evidence_score": 97.9
+  },
+  {
+   "id": "c8-4.3-i3",
+   "en": "Heat capacity is defined as the amount of heat energy required by a substance to raise its temperature by 1°C or 1 K, denoted by C', with unit cal/°C or JK-1.",
+   "ta": "வெப்ப ஏற்புத்திறன் என்பது ஒரு பொருளின் வெப்பநிலையை 1°C அல்லது 1 K உயர்த்தத் தேவையான வெப்ப ஆற்றல் ஆகும், இது C' எனக் குறிக்கப்படும், அலகு cal/°C அல்லது JK-1.",
+   "probe_ta": "வெப்ப ஏற்புத்திறனுக்கும் வெப்பக் கொள்ளளவிற்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "heat capacity",
+    "C'"
+   ],
+   "evidence": "Heat capacity is defined as the amount of heat energy required by a substance to raise its temperature by 1°C or 1 K.",
+   "chunk_id": "en-c8-4.3-03",
+   "page": 39,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c8-4.3-i4",
+   "en": "Specific heat capacity is defined as the amount of heat energy required to raise the temperature of 1 kilogram of a substance by 1°C or 1 K, denoted by C, with SI unit J kg-1 K-1.",
+   "ta": "தன்வப்ப ஏற்புத்திறன் என்பது 1 கிலோ பொருளின் வெப்பநிலையை 1°C அல்லது 1 K உயர்த்தத் தேவையான வெப்ப ஆற்றல் ஆகும், இது C எனக் குறிக்கப்படும், SI அலகு J kg-1 K-1.",
+   "probe_ta": "தண்ணீருக்கு ஏன் குறிப்பிட்ட தன்வப்ப ஏற்புத்திறன் இருக்கு?",
+   "terms": [
+    "specific heat capacity",
+    "C"
+   ],
+   "evidence": "Specific heat capacity of a substance is defined as the amount of heat energy required to raise the temperature of 1 kilogram of a substance by 1°C or 1 K.",
+   "chunk_id": "en-c8-4.3-04",
+   "page": 40,
+   "evidence_score": 94.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "calorimetry",
+   "ta": "வெப்பமானி அளவீடு",
+   "source": "llm"
+  },
+  {
+   "en": "calorie",
+   "ta": "கலோரி",
+   "source": "llm"
+  },
+  {
+   "en": "joule",
+   "ta": "ஜூல்",
+   "source": "llm"
+  },
+  {
+   "en": "heat capacity",
+   "ta": "வெப்ப ஏற்புத்திறன்",
+   "source": "glossary"
+  },
+  {
+   "en": "specific heat capacity",
+   "ta": "தன் வப்ப ஏற்புத்திறன்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-4.3-i1",
+   "ta": "வெப்பத்தின் அளவை எப்படி அளக்குறது?"
+  },
+  {
+   "idea_id": "c8-4.3-i2",
+   "ta": "கலோரிக்கும் ஜூல்-க்கும் என்ன சம்பந்தம்?"
+  },
+  {
+   "idea_id": "c8-4.3-i3",
+   "ta": "வெப்ப ஏற்புத்திறனுக்கும் வெப்பக் கொள்ளளவிற்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c8-4.3-i4",
+   "ta": "தண்ணீருக்கு ஏன் குறிப்பிட்ட தன்வப்ப ஏற்புத்திறன் இருக்கு?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-4.0",
+   "reason": "Relies on the prior understanding that heat is a form of energy measured in joule.",
+   "evidence": "We know that heat is a form of energy.",
+   "chunk_id": "en-c8-4.3-01",
+   "evidence_score": 100.0,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-4-q03",
+   "text": "Which of the following substances will absorb more heat energy?",
+   "part": "Choose the best answer.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "Solid",
+    "Liquid",
+    "Gas",
+    "All the above"
+   ]
+  },
+  {
+   "id": "c8-4-q08",
+   "text": "_______ is defined as the amount of heat required to raise the temperature of 1kg of a substance by 1°C.",
+   "part": "Fill in the blanks.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-4-q17",
+   "text": "The amount of heat gained by a substance is equal to the product of its mass and latent heat.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-4-q26",
+   "text": "Define specific heat capacity.",
+   "part": "Answer briefly.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 6,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-4-q27",
+   "text": "Define one calorie.",
+   "part": "Answer briefly.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 6,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-4-q33",
+   "text": "An iron ball requires 1000 J of heat to raise its temperature by 20°C. Calculate the heat capacity of the ball.",
+   "part": "Numerical Problems.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 9,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-4-q34",
+   "text": "The heat capacity of the vessel of mass 100 kg is 8000 J/°K. Find its specific heat capacity.",
+   "part": "Numerical Problems.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 9,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-4.3-01",
+   "en-c8-4.3-02",
+   "en-c8-4.3-03",
+   "en-c8-4.3-04",
+   "en-c8-4.3-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c3a301114e0579846b82",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

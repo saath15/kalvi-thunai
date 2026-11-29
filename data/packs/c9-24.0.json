@@ -1,0 +1,125 @@
+{
+ "id": "c9-24.0",
+ "section_id": "c9-24.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 24,
+ "chapter_title": "Environmental Science",
+ "section_no": "24.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 290,
+ "pages": [
+  290
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-24.0-i1",
+   "en": "Nature continuously undergoes changes and transformations, and environmental protection provides holistic knowledge about natural processes, human intervention effects, and solutions to environmental problems.",
+   "ta": "இயற்கை தொடர்ந்து மாற்றங்களை அடைகிறது, மேலும் சுற்றுச்சூழல் பாதுகாப்பு இயற்கை செயல்முறைகள், மனித தலையீட்டின் விளைவுகள் மற்றும் சுற்றுச்சூழல் பிரச்சனைகளுக்கான தீர்வுகள் பற்றிய முழுமையான அறிவை வழங்குகிறது.",
+   "probe_ta": "இயற்கை மாற்றங்களை அடைந்தாலும், மனிதர்களின் செயல்கள் அதை எப்படி பாதிக்கிறது?",
+   "terms": [
+    "environmental protection",
+    "natural processes"
+   ],
+   "evidence": "Environmental protection provides holistic knowledge about natural processes, effects of human intervention and solutions to overcome environmental problems.",
+   "chunk_id": "en-c9-24.0-01",
+   "page": 290,
+   "evidence_score": 90.4
+  },
+  {
+   "id": "c9-24.0-i2",
+   "en": "Environmental issues such as pollution, global warming, ozone layer depletion, acid rain, deforestation, landslide, drought and desertification have gained major focus across the world.",
+   "ta": "மாசுபாடு, உலக வெப்பமடைதல், ஓசோன் அடுக்கு குறைவு, அமில மழை, காடழிப்பு, நிலச்சரிவு, வறட்சி மற்றும் பாலைவனமாக்கல் போன்ற சுற்றுச்சூழல் பிரச்சனைகள் உலகம் முழுவதும் முக்கிய கவனம் பெற்றுள்ளன.",
+   "probe_ta": "உலகம் முழுவதும் எந்தெந்த சுற்றுச்சூழல் பிரச்சனைகள் அதிக கவனம் பெற்றுள்ளன?",
+   "terms": [
+    "global warming",
+    "ozone layer depletion"
+   ],
+   "evidence": "Environmental issues such as pollution, global warming, ozone layer depletion, acid rain, deforestation, landslide, drought and desertification have gained major focus across the world.",
+   "chunk_id": "en-c9-24.0-01",
+   "page": 290,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-24.0-i3",
+   "en": "Living organisms develop morphological, anatomical, physiological and reproductive adaptations which help them to survive better and to withstand environmental conditions.",
+   "ta": "உயிரினங்கள் தங்களைச் சுற்றியுள்ள சூழலில் சிறப்பாக வாழவும், சுற்றுச்சூழல் நிலைமைகளைத் தாங்கிக்கொள்ளவும் உருவவியல், உடற்கூறியல், உடலியல் மற்றும் இனப்பெருக்க தகவமைப்புகளை உருவாக்குகின்றன.",
+   "probe_ta": "உயிரினங்கள் கடினமான சூழலில் எப்படி உயிர்வாழ்கின்றன?",
+   "terms": [
+    "adaptations",
+    "morphological"
+   ],
+   "evidence": "All living organisms develop certain morphological, anatomical, physiological and reproductive adaptations which help them to survive better and to withstand environmental conditions.",
+   "chunk_id": "en-c9-24.0-01",
+   "page": 290,
+   "evidence_score": 95.3
+  },
+  {
+   "id": "c9-24.0-i4",
+   "en": "This lesson deals with bio-geo-chemical cycles, adaptations by the plants and animals, water conservation and recycling of water.",
+   "ta": "இந்தப் பாடத்தில் உயிர புவி கவதியியல் சுைற்சி, தாவரங்கள் மற்றும் விலங்குகளின் தகவமைப்புகள், நீர் பாதுகாப்பு மற்றும் நீரை மறுசுழற்சி செய்தல் ஆகியவை அடங்கும்.",
+   "probe_ta": "இந்தப் பாடத்தில் எந்தெந்த முக்கிய தலைப்புகள் உள்ளன?",
+   "terms": [
+    "bio-geo-chemical cycles",
+    "water conservation"
+   ],
+   "evidence": "This lesson deals with bio-geo-chemical cycles, adaptations by the plants and animals, water conservation and recycling of water.",
+   "chunk_id": "en-c9-24.0-01",
+   "page": 290,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Adaptations",
+   "ta": "தகவமைப்புகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Environmental protection",
+   "ta": "சுற்றுச்சூழல் பாதுகாப்பு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-24.0-i1",
+   "ta": "இயற்கை மாற்றங்களை அடைந்தாலும், மனிதர்களின் செயல்கள் அதை எப்படி பாதிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-24.0-i2",
+   "ta": "உலகம் முழுவதும் எந்தெந்த சுற்றுச்சூழல் பிரச்சனைகள் அதிக கவனம் பெற்றுள்ளன?"
+  },
+  {
+   "idea_id": "c9-24.0-i3",
+   "ta": "உயிரினங்கள் கடினமான சூழலில் எப்படி உயிர்வாழ்கின்றன?"
+  },
+  {
+   "idea_id": "c9-24.0-i4",
+   "ta": "இந்தப் பாடத்தில் எந்தெந்த முக்கிய தலைப்புகள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-24.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4ca1fa04ae711e0f4d15",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

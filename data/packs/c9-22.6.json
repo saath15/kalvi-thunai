@@ -1,0 +1,203 @@
+{
+ "id": "c9-22.6",
+ "section_id": "c9-22.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.6",
+ "title_en": "Vector Borne Diseases",
+ "title_ta": "22.6 வெக்டார் மூலம் பரவும் நோய்கள்",
+ "page": 265,
+ "pages": [
+  265
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.6-i1",
+   "en": "A vector is an agent that acts as an intermediate carrier of the pathogen, and diseases transmitted by vectors are called vector borne diseases.",
+   "ta": "பாதிப்பு ஏற்படுத்தும் agent-ஐ ஒரு இடைநிலை carrier ஆக செயல்படும் வெக்டார் என்று அழைக்கிறார்கள்; வெக்டார் மூலம் பரவும் நோய்களை vector borne diseases என்று சொல்கிறார்கள்.",
+   "probe_ta": "வெக்டார் என்றால் என்ன, அது நோயை எப்படி பரப்புகிறது?",
+   "terms": [
+    "vector",
+    "pathogen",
+    "vector borne diseases"
+   ],
+   "evidence": "Diseases transmitted by vectors are called vector borne diseases.",
+   "chunk_id": "en-c9-22.6-01",
+   "page": 265,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-22.6-i2",
+   "en": "Malaria is caused by the protozoan parasite Plasmodium, with four species namely P.vivax, P.malariae, P.falciparum and P.ovale causing the disease, and P.falciparum causes malignant and fatal malaria.",
+   "ta": "மலேரியா என்பது protozoan parasite Plasmodium-ஆல் வருகிறது; இதில் P.vivax, P.malariae, P.falciparum மற்றும் P.ovale என நான்கு சிற்றினங்கள் உள்ளன, மேலும் P.falciparum மலேரியாவை malignant ஆகவும் fatal ஆகவும் மாற்றுகிறது.",
+   "probe_ta": "மலேரியாவுக்கு காரணமான parasite-ன் பெயர் என்ன?",
+   "terms": [
+    "Plasmodium",
+    "protozoan",
+    "maligned"
+   ],
+   "evidence": "Malaria is caused by protozoan parasite Plasmodium.",
+   "chunk_id": "en-c9-22.6-01",
+   "page": 265,
+   "evidence_score": 92.2
+  },
+  {
+   "id": "c9-22.6-i3",
+   "en": "Malaria spreads through the bite of the female Anopheles mosquito, and symptoms include headache, nausea, muscular pain, chillness and shivering followed by rapid rise in temperature, subsiding with profuse sweating.",
+   "ta": "மலேரியா பெண் Anopheles கொசுவின் கடியால் பரவுகிறது; தலைவலி, குமட்டல், தசை வலி, குளிர் மற்றும் நடுக்கம், அதோடு வேகமாக வெப்பநிலை உயர்வு ஆகியவை அறிகுறிகள், இது வியர்வையுடன் குறையும்.",
+   "probe_ta": "மலேரியா வந்தால் உடம்புல என்னென்ன அறிகுறிகள் தெரியும்?",
+   "terms": [
+    "Anopheles mosquito",
+    "symptoms"
+   ],
+   "evidence": "Fever subsides with profuse sweating.",
+   "chunk_id": "en-c9-22.6-01",
+   "page": 265,
+   "evidence_score": 86.1
+  },
+  {
+   "id": "c9-22.6-i4",
+   "en": "Chikungunya is caused by a virus transmitted by the bite of infected Aedes aegypti mosquito during the day time, causing severe and persistent joint pain, body rashes, headache and fever with an incubation period of 2-12 days.",
+   "ta": "சிகுன்குனியா வைரஸால் வருகிறது, இது பகல் நேரத்தில் பாதிக்கப்பட்ட Aedes aegypti கொசுவின் கடியால் பரவுகிறது; கடுமையான மற்றும் தொடர்ச்சியான மூட்டு வலி, உடல் தடிப்புகள், தலைவலி மற்றும் காய்ச்சல் ஆகியவை அறிகுறிகள், இதன் incubation period 2-12 நாட்கள்.",
+   "probe_ta": "சிகுன்குனியா வைரஸ் எந்த கொசுவால் பரவுகிறது?",
+   "terms": [
+    "Aedes aegypti",
+    "incubation period",
+    "virus"
+   ],
+   "evidence": "Chikungunya is caused by virus.",
+   "chunk_id": "en-c9-22.6-02",
+   "page": 265,
+   "evidence_score": 93.5
+  },
+  {
+   "id": "c9-22.6-i5",
+   "en": "Dengue is caused by a virus transmitted by Aedes aegypti mosquito with an incubation period of 5-6 days, known as break bone fever due to intense joint and muscle pain, and symptoms include high fever, severe headache, muscle and joint pain, rashes and fall in blood platelet count.",
+   "ta": "டெங்கு வைரஸால் வருகிறது, இது Aedes aegypti கொசுவால் பரவுகிறது, இதன் incubation period 5-6 நாட்கள்; கடுமையான மூட்டு மற்றும் தசை வலி காரணமாக இது break bone fever என்று அழைக்கப்படுகிறது, மேலும் அதிக காய்ச்சல், கடுமையான தலைவலி, தசை மற்றும் மூட்டு வலி, தடிப்புகள் மற்றும் இரத்த platelet count குறைதல் ஆகியவை அறிகுறிகள்.",
+   "probe_ta": "டெங்கு காய்ச்சலை ஏன் break bone fever என்று சொல்கிறார்கள்?",
+   "terms": [
+    "break bone fever",
+    "blood platelet count"
+   ],
+   "evidence": "It is transmitted by Aedes aegypti mosquito.",
+   "chunk_id": "en-c9-22.6-02",
+   "page": 265,
+   "evidence_score": 93.2
+  },
+  {
+   "id": "c9-22.6-i6",
+   "en": "Filariasis is caused by the nematode worm Wuchereria bancrofti, transmitted by the bite of infected Culex mosquito, with an incubation period of 8-16 months, and chronic infection leads to elephantiasis affecting the legs, scrotum and arms.",
+   "ta": "ஃபைலேரியாசிஸ் என்பது nematode worm Wuchereria bancrofti-ஆல் வருகிறது, இது பாதிக்கப்பட்ட Culex கொசுவின் கடியால் பரவுகிறது, இதன் incubation period 8-16 மாதங்கள், மற்றும் chronic infection-ல் கால்கள், விந்தைகள் மற்றும் கைகளை பாதிக்கும் elephantiasis முக்கிய அறிகுறியாக இருக்கும்.",
+   "probe_ta": "ஃபைலேரியாசிஸ் நோய்க்கு காரணமான புழுவின் பெயர் என்ன?",
+   "terms": [
+    "Wuchereria bancrofti",
+    "Culex mosquito",
+    "elephantiasis"
+   ],
+   "evidence": "It is transmitted by the bite of infected Culex mosquito.",
+   "chunk_id": "en-c9-22.6-03",
+   "page": 265,
+   "evidence_score": 93.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "vector",
+   "ta": "வெக்டார்",
+   "source": "llm"
+  },
+  {
+   "en": "pathogen",
+   "ta": "பாதிப்பு ஏற்படுத்தும் agent",
+   "source": "llm"
+  },
+  {
+   "en": "Plasmodium",
+   "ta": "ப்ளாஸ்மோடியம்",
+   "source": "llm"
+  },
+  {
+   "en": "Anopheles mosquito",
+   "ta": "அனாபிலிஸ் கொசு",
+   "source": "llm"
+  },
+  {
+   "en": "Aedes aegypti",
+   "ta": "ஏடிஸ் எஜிப்டி",
+   "source": "llm"
+  },
+  {
+   "en": "Culex mosquito",
+   "ta": "கியூலெக்ஸ் கொசு",
+   "source": "llm"
+  },
+  {
+   "en": "Wuchereria bancrofti",
+   "ta": "வுசெரேரியா பான்க்ரோஃப்டி",
+   "source": "llm"
+  },
+  {
+   "en": "elephantiasis",
+   "ta": "எலிபென்டேசிஸ்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.6-i1",
+   "ta": "வெக்டார் என்றால் என்ன, அது நோயை எப்படி பரப்புகிறது?"
+  },
+  {
+   "idea_id": "c9-22.6-i2",
+   "ta": "மலேரியாவுக்கு காரணமான parasite-ன் பெயர் என்ன?"
+  },
+  {
+   "idea_id": "c9-22.6-i3",
+   "ta": "மலேரியா வந்தால் உடம்புல என்னென்ன அறிகுறிகள் தெரியும்?"
+  },
+  {
+   "idea_id": "c9-22.6-i4",
+   "ta": "சிகுன்குனியா வைரஸ் எந்த கொசுவால் பரவுகிறது?"
+  },
+  {
+   "idea_id": "c9-22.6-i5",
+   "ta": "டெங்கு காய்ச்சலை ஏன் break bone fever என்று சொல்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-22.6-i6",
+   "ta": "ஃபைலேரியாசிஸ் நோய்க்கு காரணமான புழுவின் பெயர் என்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.6-01",
+   "en-c9-22.6-02",
+   "en-c9-22.6-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:53+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "857d6e3b4842aa593422",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.3",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "c8-10.0",
+ "section_id": "c8-10.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 10,
+ "chapter_title": "Changes around Us",
+ "section_no": "10.0",
+ "title_en": "Introduction",
+ "title_ta": "நம்மைச் சுற்றியுள்ள மாற்றங்கள் அறிமுகம்",
+ "page": 104,
+ "pages": [
+  104
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-10.0-i1",
+   "en": "Many things we see in our life are changing, and some are physical changes while others are chemical changes.",
+   "ta": "நம் வாழ்க்கையில் பல பொருட்கள் மாறுகின்றன, அவற்றில் சில physical changes, சில chemical changes ஆக உள்ளன.",
+   "probe_ta": "பால் தயராக மாறுவது எந்த வகையான மாற்றம்?",
+   "terms": [
+    "physical changes",
+    "chemical changes"
+   ],
+   "evidence": "Many things we see in our life are changing.",
+   "chunk_id": "en-c8-10.0-01",
+   "page": 104,
+   "evidence_score": 98.9
+  },
+  {
+   "id": "c8-10.0-i2",
+   "en": "Folding and unfolding a paper, drying wet clothes, and bending of iron rod are examples of physical changes.",
+   "ta": "காகிதத்தை மடிப்பது, ஈரத்துணியை காயவைப்பது, இரும்பு கம்பி வளைப்பது ஆகியவை physical changes ஆகும்.",
+   "probe_ta": "காகிதத்தை மடித்தால் அது chemical change ஆகுமா?",
+   "terms": [
+    "physical changes"
+   ],
+   "evidence": "As you have studied earlier, changes like folding and unfolding a paper, drying wet clothes, bending of iron rod are some examples for physical changes.",
+   "chunk_id": "en-c8-10.0-01",
+   "page": 104,
+   "evidence_score": 93.5
+  },
+  {
+   "id": "c8-10.0-i3",
+   "en": "Burning of paper, digestion of food, turning of milk into curd and decaying of vegetables are examples for chemical changes.",
+   "ta": "காகிதம் எரிவது, உணவு செரிப்பது, பால் தயராக மாறுவது, காய்கறிகள் அழுகுவது ஆகியவை chemical changes ஆகும்.",
+   "probe_ta": "காகிதம் எரிவது ஏன் chemical change என்று சொல்கிறார்கள்?",
+   "terms": [
+    "chemical changes"
+   ],
+   "evidence": "On the other hand, changes like burning of paper, digestion of food, turning of milk into curd and decaying of vegetables are some of the examples for chemical changes.",
+   "chunk_id": "en-c8-10.0-01",
+   "page": 104,
+   "evidence_score": 90.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "physical changes",
+   "ta": "இயற்பியல் மாற்றங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "chemical changes",
+   "ta": "வேதியியல் மாற்றங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-10.0-i1",
+   "ta": "பால் தயராக மாறுவது எந்த வகையான மாற்றம்?"
+  },
+  {
+   "idea_id": "c8-10.0-i2",
+   "ta": "காகிதத்தை மடித்தால் அது chemical change ஆகுமா?"
+  },
+  {
+   "idea_id": "c8-10.0-i3",
+   "ta": "காகிதம் எரிவது ஏன் chemical change என்று சொல்கிறார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-10.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "278a85d2d99e022b9f24",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "id": "c8-2.3",
+ "section_id": "c8-2.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Pressure",
+ "section_no": "2.3",
+ "title_en": "Pressure exerted by Air",
+ "title_ta": "காற்றினால் செயல்படுத்தப்படும் அழுத்தம்",
+ "page": 14,
+ "pages": [
+  14
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-2.3-i1",
+   "en": "The envelope of air around us is called the atmosphere, and all objects on Earth experience thrust or force due to it.",
+   "ta": "நம்மைச் சுற்றியுள்ள காற்றின் உறை வளிமண்டலம் எனப்படும், பூமியின் மேற்பரப்பில் உள்ள அனைத்துப் பொருட்களும் இதனால் thrust அல்லது விசையை அனுபவிக்கின்றன.",
+   "probe_ta": "வளிமண்டலம் எவ்வளவு தூரம் வரை நீண்டுள்ளது?",
+   "terms": [
+    "atmosphere",
+    "thrust"
+   ],
+   "evidence": "All objects on the surface of the Earth experience the thrust or force due to this atmosphere.",
+   "chunk_id": "en-c8-2.3-01",
+   "page": 14,
+   "evidence_score": 76.3
+  },
+  {
+   "id": "c8-2.3-i2",
+   "en": "Atmospheric pressure is the amount of force or weight of atmospheric air acting downward on unit surface area of Earth, and it decreases with altitude.",
+   "ta": "வளிமண்டல அழுத்தம் என்பது பூமியின் மேற்பரப்பின் ஒரு அலகு பரப்பளவின் மீது கீழ்நோக்கிச் செயல்படும் காற்றின் எடை அல்லது விசையாகும், இது உயரத்திற்கு ஏற்ப குறைகிறது.",
+   "probe_ta": "மலை உச்சிக்குச் சென்றால் வளிமண்டல அழுத்தம் மாறுமா?",
+   "terms": [
+    "atmospheric pressure",
+    "altitude"
+   ],
+   "evidence": "The amount of force or weight of the atmospheric air that acts downward on unit surface area of the surface of the Earth is known as atmospheric pressure.",
+   "chunk_id": "en-c8-2.3-01",
+   "page": 14,
+   "evidence_score": 72.7
+  },
+  {
+   "id": "c8-2.3-i3",
+   "en": "Atmospheric pressure is measured using a barometer invented by Torricelli, where 1 atm equals the pressure of a 76 cm mercury column, equal to approximately 1,00,000 pascal.",
+   "ta": "Torricelli கண்டுபிடித்த barometer கருவியால் வளிமண்டல அழுத்தம் அளவிடப்படுகிறது, 1 atm என்பது 76 செ.மீ உயரமுள்ள பாதரசத் தூணின் அழுத்தத்திற்குச் சமம், இது தோராயமாக 1,00,000 pascal ஆகும்.",
+   "probe_ta": "barometer-ல் பாதரசத்தின் உயரம் 76 செ.மீ என்றால் அதன் அர்த்தம் என்ன?",
+   "terms": [
+    "atmospheric pressure",
+    "barometer",
+    "pascal"
+   ],
+   "evidence": "SI unit of atmospheric pressure is Nm-2 or pascal.",
+   "chunk_id": "en-c8-2.3-03",
+   "page": 14,
+   "evidence_score": 69.2
+  },
+  {
+   "id": "c8-2.3-i4",
+   "en": "Cooking is difficult at higher altitudes because lower atmospheric pressure reduces the boiling point of water, making the thermal energy insufficient for cooking.",
+   "ta": "அதிக உயரத்தில் வளிமண்டல அழுத்தம் குறைவதால் நீரின் கொதிநிலை குறைந்து, சமைக்கப் போதுமான வெப்ப ஆற்றல் இல்லாததால் சமைப்பது கடினம்.",
+   "probe_ta": "மலையில் தண்ணீர் ஏன் 80 டிகிரி செல்சியஸிலேயே கொதிக்கிறது?",
+   "terms": [
+    "boiling point",
+    "atmospheric pressure"
+   ],
+   "evidence": "At a higher altitude, due to lack of atmospheric pressure the boiling point of a substance reduces.",
+   "chunk_id": "en-c8-2.3-02",
+   "page": 14,
+   "evidence_score": 72.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Atmospheric pressure",
+   "ta": "வளிமண்டல அழுத்தம்",
+   "source": "llm"
+  },
+  {
+   "en": "Boiling point",
+   "ta": "கொதிநிலை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-2.3-i1",
+   "ta": "வளிமண்டலம் எவ்வளவு தூரம் வரை நீண்டுள்ளது?"
+  },
+  {
+   "idea_id": "c8-2.3-i2",
+   "ta": "மலை உச்சிக்குச் சென்றால் வளிமண்டல அழுத்தம் மாறுமா?"
+  },
+  {
+   "idea_id": "c8-2.3-i3",
+   "ta": "barometer-ல் பாதரசத்தின் உயரம் 76 செ.மீ என்றால் அதன் அர்த்தம் என்ன?"
+  },
+  {
+   "idea_id": "c8-2.3-i4",
+   "ta": "மலையில் தண்ணீர் ஏன் 80 டிகிரி செல்சியஸிலேயே கொதிக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-2-q04",
+   "text": "The value of the atmospheric pressure at sea level is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "76 cm of mercury column",
+    "760 cm of mercury column",
+    "176 cm of mercury column",
+    "7.6 cm of mercury column"
+   ]
+  },
+  {
+   "id": "c8-2-q11",
+   "text": "A simple barometer was first constructed by __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-2-q15",
+   "text": "One atmosphere is equivalent to 1,00,000 newton force acting on one square metre.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 19,
+   "unit_no": 2,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-2-q30",
+   "text": "Name two instruments which help to measure the pressure of a fluid.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-2-q31",
+   "text": "Define one atmosphere.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 8,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-2-q44",
+   "text": "Why is it not advisable to use a fountain pen while travelling in an aeroplane?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 11,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-2-q46",
+   "text": "Vidhya feels that mercury is costly. So, instead of mercury she wants to use water as a barometric liquid. Explain the difficulty of constructing a water barometer.",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 20,
+   "unit_no": 2,
+   "part_no": 11,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-2.3-01",
+   "en-c8-2.3-02",
+   "en-c8-2.3-03",
+   "en-c8-2.3-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:33+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "204d6e26160c9624cbee",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-2.2",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-1.2",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

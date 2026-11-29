@@ -1,0 +1,175 @@
+{
+ "id": "c8-3.9",
+ "section_id": "c8-3.9",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.9",
+ "title_en": "Dispersion",
+ "title_ta": "நிறப்பிரிகை",
+ "page": 31,
+ "pages": [
+  31
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.9-i1",
+   "en": "White light splits into seven colored light rays namely violet, indigo, blue, green, yellow, orange and red (VIBGYOR) when it passes through a prism.",
+   "ta": "வெள்ளை ஒளி ஒரு பட்டகத்தின் வழியே செல்லும்போது ஏழு வண்ண ஒளிக்கதிர்களாகப் பிரிகிறது: ஊதா, கருநீலம், நீலம், பச்சை, மஞ்சள், ஆரஞ்சு மற்றும் சிவப்பு (VIBGYOR).",
+   "probe_ta": "வெள்ளை ஒளி ஏன் ஏழு வண்ணங்களாகப் பிரிகிறது?",
+   "terms": [
+    "dispersion",
+    "prism",
+    "white light"
+   ],
+   "evidence": "You can observe that white light splits into seven colored light rays namely, violet, indigo, blue, green, yellow, orange and red (VIBGYOR) on the screen.",
+   "chunk_id": "en-c8-3.9-01",
+   "page": 31,
+   "evidence_score": 88.7
+  },
+  {
+   "id": "c8-3.9-i2",
+   "en": "The splitting of white light into its seven constituent colours on passing through a transparent medium is known as dispersion of light.",
+   "ta": "வெள்ளை ஒளி ஒரு ஊடகத்தின் வழியே செல்லும்போது அதன் ஏழு வண்ணங்களாகப் பிரிவது ஒளி சிதறல் எனப்படும்.",
+   "probe_ta": "ஒளி சிதறல் என்றால் என்ன?",
+   "terms": [
+    "dispersion of light",
+    "wavelength"
+   ],
+   "evidence": "Splitting of white light into its seven constituent colours (wavelength), on passing through a transparent medium is known as dispersion of light.",
+   "chunk_id": "en-c8-3.9-02",
+   "page": 31,
+   "evidence_score": 89.7
+  },
+  {
+   "id": "c8-3.9-i3",
+   "en": "Dispersion occurs because the different colours in white light have different wavelengths and travel at different speeds in a medium, causing them to be refracted at different extents.",
+   "ta": "ஒளி சிதறல் ஏற்படுகிறது ஏனெனில் வெள்ளை ஒளியில் உள்ள வெவ்வேறு வண்ணங்கள் வெவ்வேறு அலைநீளங்களையும் வேகங்களையும் கொண்டுள்ளன; இதனால் அவை வெவ்வேறு அளவுகளில் விலகுகின்றன.",
+   "probe_ta": "வெவ்வேறு வண்ணங்கள் ஏன் வெவ்வேறு வேகத்தில் பயணிக்கின்றன?",
+   "terms": [
+    "dispersion",
+    "wavelength",
+    "speed"
+   ],
+   "evidence": "It is because, light of different colours present in white light have different wavelength and they travel at different speeds in a medium.",
+   "chunk_id": "en-c8-3.9-02",
+   "page": 31,
+   "evidence_score": 84.9
+  },
+  {
+   "id": "c8-3.9-i4",
+   "en": "Red light, which has a large wavelength, is deviated less, while violet light, which has a short wavelength, is deviated more during dispersion.",
+   "ta": "சிவப்பு ஒளி பெரிய அலைநீளம் கொண்டதால் குறைவாக விலகுகிறது; ஊதா ஒளி சிறிய அலைநீளம் கொண்டதால் அதிகமாக விலகுகிறது.",
+   "probe_ta": "ஊதா ஒளி ஏன் அதிகமாக விலகுகிறது?",
+   "terms": [
+    "dispersion",
+    "wavelength",
+    "deviated"
+   ],
+   "evidence": "Thus, the red coloured light, which has a large wavelength, is deviated less while the violet coloured light, which has a short wavelength, is deviated more.",
+   "chunk_id": "en-c8-3.9-02",
+   "page": 31,
+   "evidence_score": 88.7
+  },
+  {
+   "id": "c8-3.9-i5",
+   "en": "The formation of a rainbow is an example of dispersion of white light, which can be seen on the opposite side of the Sun after rainfall when white light passes through suspended droplets in the air.",
+   "ta": "வில்லின் தோற்றம் என்பது வெள்ளை ஒளியின் சிதறலுக்கு ஒரு எடுத்துக்காட்டு; மழைக்குப் பிறகு காற்றில் தொங்கவிடப்பட்ட நீர்த்துளிகள் வழியாக வெள்ளை ஒளி செல்லும்போது இது உருவாகிறது.",
+   "probe_ta": "வில் எப்படி உருவாகிறது?",
+   "terms": [
+    "dispersion",
+    "rainbow",
+    "suspended droplets"
+   ],
+   "evidence": "The formation of rainbow is an example of dispersion of white light.",
+   "chunk_id": "en-c8-3.9-02",
+   "page": 31,
+   "evidence_score": 97.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "dispersion",
+   "ta": "ஒளி சிதறல்",
+   "source": "llm"
+  },
+  {
+   "en": "prism",
+   "ta": "பட்டகம்",
+   "source": "llm"
+  },
+  {
+   "en": "wavelength",
+   "ta": "அலைநீளம்",
+   "source": "llm"
+  },
+  {
+   "en": "rainbow",
+   "ta": "வில்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.9-i1",
+   "ta": "வெள்ளை ஒளி ஏன் ஏழு வண்ணங்களாகப் பிரிகிறது?"
+  },
+  {
+   "idea_id": "c8-3.9-i2",
+   "ta": "ஒளி சிதறல் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-3.9-i3",
+   "ta": "வெவ்வேறு வண்ணங்கள் ஏன் வெவ்வேறு வேகத்தில் பயணிக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-3.9-i4",
+   "ta": "ஊதா ஒளி ஏன் அதிகமாக விலகுகிறது?"
+  },
+  {
+   "idea_id": "c8-3.9-i5",
+   "ta": "வில் எப்படி உருவாகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-3-q22",
+   "text": "What is dispersion? Explain in detail.",
+   "part": "Answer in detail.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-3.9-01",
+   "en-c8-3.9-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:34+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7f09e2b58f06c345ce1e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-3.8",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

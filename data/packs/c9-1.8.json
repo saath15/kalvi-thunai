@@ -1,0 +1,167 @@
+{
+ "id": "c9-1.8",
+ "section_id": "c9-1.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.8",
+ "title_en": "Measuring Mass",
+ "title_ta": "நிறையைக் அளத்தல் (Measuring Mass)",
+ "page": 8,
+ "pages": [
+  8,
+  9,
+  10
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.8-i1",
+   "en": "In everyday life and commerce, the term 'weight' is commonly used but it actually refers to 'mass', and the SI unit of mass is the kilogram (kg), with different units like gram, milligram, and tonne used for different items.",
+   "ta": "பொதுவாக எடை என்று சொல்வது உண்மையில் நிறை; இதன் SI அலகு கிலோகிராம் (kg); தங்கம், மருந்து, பொருட்கள் என வாங்கும் பொருட்களுக்கு வெவ்வேறு அலகுகள் பயன்படுகின்றன.",
+   "probe_ta": "தங்கம் வாங்கும்போது எந்த அலகு பயன்படுத்துவோம்?",
+   "terms": [
+    "mass",
+    "kilogram",
+    "weight"
+   ],
+   "evidence": "The SI unit of mass is kilogram (kg).",
+   "chunk_id": "en-c9-1.8-01",
+   "page": 8,
+   "evidence_score": 89.2
+  },
+  {
+   "id": "c9-1.8-i2",
+   "en": "A beam balance compares the sample mass with standard reference masses and can measure mass accurately up to 5 g, while a physical balance is more sensitive and can measure mass correct to a milligram.",
+   "ta": "பீம் பேலன்ஸ் மாதிரி நிறையை நிலையான குறிப்பு நிறைகளுடன் ஒப்பிட்டு 5 g வரை துல்லியமாக அளக்கும்; பிசிக்கல் பேலன்ஸ் மிகவும் சென்சிட்டிவ் ஆக இருப்பதால் ஒரு மில்லிகிராம் வரை அளக்க முடியும்.",
+   "probe_ta": "பிசிக்கல் பேலன்ஸ் எவ்வளவு துல்லியமாக அளக்கும்?",
+   "terms": [
+    "beam balance",
+    "physical balance",
+    "standard reference mass"
+   ],
+   "evidence": "This balance can measure mass accurately up to 5 g (Figure 1.9).",
+   "chunk_id": "en-c9-1.8-01",
+   "page": 8,
+   "evidence_score": 71.9
+  },
+  {
+   "id": "c9-1.8-i3",
+   "en": "Digital balances are electrical devices used nowadays for accurate measurements up to a few milligrams, with the least value being 10 mg, and they are easy to handle and commonly used in jewellery shops and labs.",
+   "ta": "இப்போது டிஜிட்டல் பேலன்ஸ்கள் மின்சாரக் கருவிகளாகப் பயன்படுத்தப்படுகின்றன; இவை சில மில்லிகிராம் வரை துல்லியமாக அளக்கும், குறைந்தபட்ச மதிப்பு 10 mg; இவை நகைக்கடைகள் மற்றும் ஆய்வகங்களில் எளிதாகப் பயன்படுகின்றன.",
+   "probe_ta": "டிஜிட்டல் பேலன்ஸ் எந்த அளவுக்குத் துல்லியமாக அளக்கும்?",
+   "terms": [
+    "digital balance"
+   ],
+   "evidence": "This electrical device is easy to handle and commonly used in jewellery shops and labs.",
+   "chunk_id": "en-c9-1.8-02",
+   "page": 8,
+   "evidence_score": 85.4
+  },
+  {
+   "id": "c9-1.8-i4",
+   "en": "A spring balance consists of a spring fixed at one end and a hook attached to a rod at the other end, and it works by Hooke's law, which states that the addition of weight produces a proportional increase in the length of the spring, with a pointer sliding over a graduated scale to read the weight.",
+   "ta": "ஸ்ப்ரிங் பேலன்ஸில் ஒரு முனையில் ஸ்ப்ரிங்கும் மறுமுனையில் கொக்கியும் இருக்கும்; ஹூக்கின் விதிப்படி எடை கூடும்போது ஸ்ப்ரிங்கின் நீளம் விகிதாச்சாரமாக அதிகரிக்கும்; சுட்டிக்காட்டி அளவுகோலில் எடையைக் காட்டும்.",
+   "probe_ta": "ஸ்ப்ரிங் பேலன்ஸில் எடையை எப்படிப் படிப்பது?",
+   "terms": [
+    "spring balance",
+    "Hooke's law"
+   ],
+   "evidence": "It consists of a spring fixed at one end and a hook attached to a rod at the other end.",
+   "chunk_id": "en-c9-1.8-02",
+   "page": 8,
+   "evidence_score": 96.6
+  },
+  {
+   "id": "c9-1.8-i5",
+   "en": "Mass is the quantity of matter contained in a body, while weight is the normal force exerted by the surface on the body to balance against gravitational pull, given by mg where m is mass and g is acceleration due to gravity; mass remains the same everywhere but weight varies from place to place, such as on the Moon where gravity is 1/6th of Earth's.",
+   "ta": "நிறை என்பது உடலில் உள்ள பருப்பொருளின் அளவு; எடை என்பது ஈர்ப்பு விசையைச் சமன் செய்ய மேற்பரப்பு கொடுக்கும் செங்குத்து விசை (mg); நிறை எல்லா இடத்திலும் சமம், ஆனால் எடை இடத்திற்கு இடம் மாறும்; நிலவில் ஈர்ப்பு விசை பூமியின் 1/6 பங்கு என்பதால் அங்கு எடை குறைவு.",
+   "probe_ta": "நிலவில் மனிதனின் நிறை மாறுமா அல்லது எடை மாறுமா?",
+   "terms": [
+    "mass",
+    "weight",
+    "gravitational pull",
+    "acceleration due to gravity"
+   ],
+   "evidence": "Weight (w) is the normal force (N) exerted by the surface on the body to balance against gravitational pull on the object.",
+   "chunk_id": "en-c9-1.8-03",
+   "page": 9,
+   "evidence_score": 86.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "llm"
+  },
+  {
+   "en": "weight",
+   "ta": "எடை",
+   "source": "llm"
+  },
+  {
+   "en": "beam balance",
+   "ta": "பீம் பேலன்ஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "spring balance",
+   "ta": "ஸ்ப்ரிங் பேலன்ஸ்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.8-i1",
+   "ta": "தங்கம் வாங்கும்போது எந்த அலகு பயன்படுத்துவோம்?"
+  },
+  {
+   "idea_id": "c9-1.8-i2",
+   "ta": "பிசிக்கல் பேலன்ஸ் எவ்வளவு துல்லியமாக அளக்கும்?"
+  },
+  {
+   "idea_id": "c9-1.8-i3",
+   "ta": "டிஜிட்டல் பேலன்ஸ் எந்த அளவுக்குத் துல்லியமாக அளக்கும்?"
+  },
+  {
+   "idea_id": "c9-1.8-i4",
+   "ta": "ஸ்ப்ரிங் பேலன்ஸில் எடையை எப்படிப் படிப்பது?"
+  },
+  {
+   "idea_id": "c9-1.8-i5",
+   "ta": "நிலவில் மனிதனின் நிறை மாறுமா அல்லது எடை மாறுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.8-01",
+   "en-c9-1.8-02",
+   "en-c9-1.8-03",
+   "en-c9-1.8-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:33+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "dd7e8156a0c13e5acbb1",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.7",
+    "reason": "no sentence of this section supports the link (best 49 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

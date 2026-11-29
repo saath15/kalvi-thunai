@@ -1,0 +1,145 @@
+{
+ "id": "c9-1.1",
+ "section_id": "c9-1.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.1",
+ "title_en": "Physical Quantities",
+ "title_ta": "இயற்பியல் அளவைகள்",
+ "page": 1,
+ "pages": [
+  1,
+  2
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.1-i1",
+   "en": "Physical quantities are quantities that can be measured and are classified into fundamental quantities and derived quantities.",
+   "ta": "இயற்பியல் அளவைகள் அளவிடக்கூடிய அளவைகள், இவை அடிப்படை அளவைகள் மற்றும் பெறப்பட்ட அளவைகள் என இரண்டாக வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "அளக்கக்கூடிய அளவைகளை எப்படி வகைப்படுத்துகிறார்கள்?",
+   "terms": [
+    "physical quantity",
+    "fundamental quantity",
+    "derived quantity"
+   ],
+   "evidence": "Physical quantity is a quantity that can be measured.",
+   "chunk_id": "en-c9-1.1-01",
+   "page": 1,
+   "evidence_score": 88.7
+  },
+  {
+   "id": "c9-1.1-i2",
+   "en": "Fundamental quantities such as length, mass, time, and temperature cannot be expressed in terms of any other physical quantities.",
+   "ta": "நீளம், நிறை, நேரம், வெப்பநிலை போன்ற அடிப்படை அளவைகளை வேறு எந்த இயற்பியல் அளவைகளின் மூலமும் வெளிப்படுத்த முடியாது.",
+   "probe_ta": "வேறு அளவைகளால் வெளிப்படுத்த முடியாத அளவைகளுக்கு உதாரணம் என்ன?",
+   "terms": [
+    "fundamental quantities"
+   ],
+   "evidence": "Example: Length, mass, time, temperature etc.",
+   "chunk_id": "en-c9-1.1-01",
+   "page": 1,
+   "evidence_score": 77.8
+  },
+  {
+   "id": "c9-1.1-i3",
+   "en": "Derived quantities such as area, volume, and density can be expressed in terms of fundamental quantities, and every physical quantity has a numerical value and a unit of measurement.",
+   "ta": "பரப்பளவு, கனஅளவு, அடர்த்தி போன்ற பெறப்பட்ட அளவைகளை அடிப்படை அளவைகளின் அடிப்படையில் வெளிப்படுத்தலாம், மேலும் ஒவ்வொரு இயற்பியல் அளவிற்கும் ஒரு எண் மதிப்பும் அளவீட்டு அலகும் உண்டு.",
+   "probe_ta": "பெறப்பட்ட அளவைகளுக்கு உதாரணம் என்ன?",
+   "terms": [
+    "derived quantities",
+    "numerical value",
+    "unit"
+   ],
+   "evidence": "Physical quantities have a numerical value and a unit of measurement (say, 3 kilogram).",
+   "chunk_id": "en-c9-1.1-01",
+   "page": 1,
+   "evidence_score": 83.7
+  },
+  {
+   "id": "c9-1.1-i4",
+   "en": "A unit is a standard quantity with which unknown quantities are compared, defined as a specific magnitude of a physical quantity adopted by law or convention, such as feet for length.",
+   "ta": "அலகு என்பது தெரியாத அளவுகளை ஒப்பிடும் ஒரு தரமான அளவு, இது சட்ட அல்லது மரபு மூலம் ஏற்றுக்கொள்ளப்பட்ட ஒரு குறிப்பிட்ட இயற்பியல் அளவாக வரையறுக்கப்படுகிறது, எடுத்துக்காட்டாக நீளத்தை அளக்க அடி.",
+   "probe_ta": "அலகு என்றால் என்ன, அது எப்படி தேர்ந்தெடுக்கப்படுகிறது?",
+   "terms": [
+    "unit",
+    "standard quantity"
+   ],
+   "evidence": "A unit is a standard quantity with which the unknown quantities are compared.",
+   "chunk_id": "en-c9-1.1-01",
+   "page": 1,
+   "evidence_score": 96.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Physical quantity",
+   "ta": "இயற்பியல் அளவை",
+   "source": "llm"
+  },
+  {
+   "en": "Fundamental quantity",
+   "ta": "அடிப்படை அளவை",
+   "source": "llm"
+  },
+  {
+   "en": "Derived quantity",
+   "ta": "பெறப்பட்ட அளவை",
+   "source": "llm"
+  },
+  {
+   "en": "Unit",
+   "ta": "அலகு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.1-i1",
+   "ta": "அளக்கக்கூடிய அளவைகளை எப்படி வகைப்படுத்துகிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-1.1-i2",
+   "ta": "வேறு அளவைகளால் வெளிப்படுத்த முடியாத அளவைகளுக்கு உதாரணம் என்ன?"
+  },
+  {
+   "idea_id": "c9-1.1-i3",
+   "ta": "பெறப்பட்ட அளவைகளுக்கு உதாரணம் என்ன?"
+  },
+  {
+   "idea_id": "c9-1.1-i4",
+   "ta": "அலகு என்றால் என்ன, அது எப்படி தேர்ந்தெடுக்கப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.1-01",
+   "en-c9-1.1-02",
+   "en-c9-1.1-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "84ede5300b4fa185c4d8",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.0",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

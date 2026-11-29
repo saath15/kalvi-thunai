@@ -1,0 +1,87 @@
+{
+ "id": "c8-4.5",
+ "section_id": "c8-4.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Heat",
+ "section_no": "4.5",
+ "title_en": "Thermostat",
+ "title_ta": "வெப்பநிலை நிலைப்படுத்தி",
+ "page": 41,
+ "pages": [
+  41
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-4.5-i1",
+   "en": "A thermostat is a device which maintains the temperature of a place or an object constant, turning an appliance or a circuit on or off when a particular temperature is reached.",
+   "ta": "வெப்பநிலை நிலைப்படுத்தி என்பது ஒரு இடத்தின் அல்லது பொருளின் வெப்பநிலையை மாறாமல் வைத்திருக்கும் கருவியாகும், ஒரு குறிப்பிட்ட வெப்பநிலையை அடைந்ததும் கருவியை ஆன் அல்லது ஆஃப் செய்யும்.",
+   "probe_ta": "ஏசி ஏன் குறிப்பிட்ட நேரத்துக்கு அப்புறம் ஆஃப் ஆகுது?",
+   "terms": [
+    "thermostat"
+   ],
+   "evidence": "A thermostat is a device which maintains the temperature of a place or an object constant.",
+   "chunk_id": "en-c8-4.5-01",
+   "page": 41,
+   "evidence_score": 99.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "thermostat",
+   "ta": "வெப்பநிலை நிலைப்படுத்தி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-4.5-i1",
+   "ta": "ஏசி ஏன் குறிப்பிட்ட நேரத்துக்கு அப்புறம் ஆஃப் ஆகுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-4-q09",
+   "text": "A thermostat is a device which maintains _________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-4-q29",
+   "text": "Write a note on thermostat.",
+   "part": "Answer in detail.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-4.5-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "de14909b02542a2a9420",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

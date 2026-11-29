@@ -1,0 +1,208 @@
+{
+ "id": "c8-19.4",
+ "section_id": "c8-19.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Movements in Animals",
+ "section_no": "19.4",
+ "title_en": "Joints",
+ "title_ta": "மூட்டுகள்",
+ "page": 222,
+ "pages": [
+  222,
+  223
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-19.4-i1",
+   "en": "A joint is the point where two separate bones meet, and they can be fixed, slightly movable, or movable depending on the type of movement allowed.",
+   "ta": "இரண்டு தனித்தனி எலும்புகள் சந்திக்கும் புள்ளி மூட்டு எனப்படும், இது இயக்கத்தின் வகையைப் பொறுத்து நிலையான, சற்று நகரும் அல்லது நகரும் மூட்டுகளாக இருக்கலாம்.",
+   "probe_ta": "மண்டை ஓட்டில் உள்ள மூட்டுகள் ஏன் நகர முடியாது?",
+   "terms": [
+    "joint",
+    "bones",
+    "fixed"
+   ],
+   "evidence": "The point at which two separate bones meet is called a joint.",
+   "chunk_id": "en-c8-19.4-01",
+   "page": 222,
+   "evidence_score": 70.5
+  },
+  {
+   "id": "c8-19.4-i2",
+   "en": "Ligaments are short bands of tough fibrous connective tissues that connect one bone to another to form a joint, while tendons are elastic tissues that also play a key role in joint functioning.",
+   "ta": "இணைப்புத் திசுக்களால் ஆன குறுகிய கடினமான பட்டைகள் எலும்பை எலும்புடன் இணைத்து மூட்டை உருவாக்குகின்றன, இவை தசைநாண்கள் எனப்படும், மேலும் மீள் திசுக்களால் ஆன தசைநார்கள் மூட்டு செயல்பாட்டில் முக்கிய பங்கு வகிக்கின்றன.",
+   "probe_ta": "தசைநார்கள் மற்றும் தசைநாண்கள் மூட்டில் என்ன வேறுபாடு செய்கின்றன?",
+   "terms": [
+    "ligaments",
+    "tendons",
+    "connective tissues"
+   ],
+   "evidence": "Ligaments are short bands of tough fibrous connective tissues that function to connect one bone to another, forming the joint.",
+   "chunk_id": "en-c8-19.4-01",
+   "page": 222,
+   "evidence_score": 89.8
+  },
+  {
+   "id": "c8-19.4-i3",
+   "en": "Synovial joints have a cartilage-lined cavity filled with fluid, making them the most flexible type because the bones are not physically connected and can move freely.",
+   "ta": "குருத்தெலும்பால் வரிசையிடப்பட்ட குழியும் திரவமும் கொண்ட மூட்டுகள் சினோவியல் மூட்டுகள் எனப்படும், இவை எலும்புகள் நேரடியாக இணைக்கப்படாததால் மிகவும் நெகிழ்வானவை.",
+   "probe_ta": "சினோவியல் திரவம் மூட்டில் குறையும்போது என்ன நோய் வரும்?",
+   "terms": [
+    "synovial joint",
+    "cartilage",
+    "diarthrosis"
+   ],
+   "evidence": "These are the most Figure 19.7 Synovial joint in human flexible type of joint between bones, because the bones are not physically connected and can move more freely in relation to each other.",
+   "chunk_id": "en-c8-19.4-03",
+   "page": 223,
+   "evidence_score": 65.4
+  },
+  {
+   "id": "c8-19.4-i4",
+   "en": "Inflammation of joints usually results from friction of articulating cartilage or lack of synovial fluid, causing acute pain during movement, a condition referred to as arthritis.",
+   "ta": "மூட்டு குருத்தெலும்பின் உராய்வு அல்லது சினோவியல் திரவத்தின் பற்றாக்குறையால் மூட்டு வீக்கம் ஏற்படுகிறது, இதனால் நகரும்போது கடுமையான வலி ஏற்படும், இது மூட்டுவலி எனப்படும்.",
+   "probe_ta": "மூட்டுவலியால் நகரும்போது ஏன் கடுமையான வலி ஏற்படுகிறது?",
+   "terms": [
+    "arthritis",
+    "synovial fluid",
+    "friction"
+   ],
+   "evidence": "Inflammation of joints is a condition that usually results either due to friction of articulating cartilage or due to lack of synovial fluid in the joint.",
+   "chunk_id": "en-c8-19.4-03",
+   "page": 223,
+   "evidence_score": 79.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Joint",
+   "ta": "மூட்டு",
+   "source": "glossary"
+  },
+  {
+   "en": "Ligaments",
+   "ta": "தசைநார்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Tendons",
+   "ta": "தசைநாண்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Synovial joint",
+   "ta": "சினோவியல் மூட்டு",
+   "source": "llm"
+  },
+  {
+   "en": "Cartilage",
+   "ta": "குருத்தெலும்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Arthritis",
+   "ta": "மூட்டுவலி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-19.4-i1",
+   "ta": "மண்டை ஓட்டில் உள்ள மூட்டுகள் ஏன் நகர முடியாது?"
+  },
+  {
+   "idea_id": "c8-19.4-i2",
+   "ta": "தசைநார்கள் மற்றும் தசைநாண்கள் மூட்டில் என்ன வேறுபாடு செய்கின்றன?"
+  },
+  {
+   "idea_id": "c8-19.4-i3",
+   "ta": "சினோவியல் திரவம் மூட்டில் குறையும்போது என்ன நோய் வரும்?"
+  },
+  {
+   "idea_id": "c8-19.4-i4",
+   "ta": "மூட்டுவலியால் நகரும்போது ஏன் கடுமையான வலி ஏற்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-19-q03",
+   "text": "__________ joints are immovable. (a) Shoulder and arm (b) Knee and joint (c) Upper jaw and skull (d) Lower jaw and upper jaw",
+   "part": "Choose the best answer.",
+   "printed_page": 230
+  },
+  {
+   "id": "c8-19-q12",
+   "text": "The place where two bones meet is termed as __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-19-q18",
+   "text": "Hinge joint is slightly movable joint.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-19-q23",
+   "text": "Why is our backbone slightly moveable?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 4,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-19-q32",
+   "text": "Name the different types of joints? Give one example for each type.",
+   "part": "Answer briefly.",
+   "printed_page": 231
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-19.4-01",
+   "en-c8-19.4-02",
+   "en-c8-19.4-03",
+   "en-c8-19.4-04",
+   "en-c8-19.4-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c472610a1d0032b0bd15",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-19.2",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-18.3",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

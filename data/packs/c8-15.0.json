@@ -1,0 +1,90 @@
+{
+ "id": "c8-15.0",
+ "section_id": "c8-15.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.0",
+ "title_en": "Introduction",
+ "title_ta": "அன்றாட வாழ்வில் வேதியியல்",
+ "page": 166,
+ "pages": [
+  166
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.0-i1",
+   "en": "Chemistry is found in everything around us, including the air we breathe and the food we eat.",
+   "ta": "நாம் சுவாசிக்கும் காற்று, நாம் சாப்பிடும் உணவு மற்றும் அன்றாட வாழ்வில் பயன்படுத்தும் எல்லாவற்றிலும் வேதியியல் உள்ளது.",
+   "probe_ta": "ஆனா நம்ம உடம்புல வேதியியல் எப்படி இருக்கு?",
+   "terms": [
+    "chemistry",
+    "chemical compounds"
+   ],
+   "evidence": "But chemistry is beyond that.",
+   "chunk_id": "en-c8-15.0-01",
+   "page": 166,
+   "evidence_score": 70.8
+  },
+  {
+   "id": "c8-15.0-i2",
+   "en": "Hydrocarbons are the most important compounds that make up fossil fuels like petroleum, coal, and natural gas.",
+   "ta": "ஹைட்ரோகார்பன்கள் தான் பெட்ரோலியம், நிலக்கரி மற்றும் இயற்கை எரிவாயு போன்ற புதைபடிவ எரிபொருட்களை உருவாக்குகின்றன.",
+   "probe_ta": "இந்த ஹைட்ரோகார்பன்கள் எங்கிருந்து வருது?",
+   "terms": [
+    "hydrocarbons",
+    "fossil fuels"
+   ],
+   "evidence": "Among them, hydrocarbons are the most important one.",
+   "chunk_id": "en-c8-15.0-01",
+   "page": 166,
+   "evidence_score": 82.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "hydrocarbons",
+   "ta": "ஹைட்ரோகார்பன்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "fossil fuels",
+   "ta": "புதைபடிவ எரிபொருட்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.0-i1",
+   "ta": "ஆனா நம்ம உடம்புல வேதியியல் எப்படி இருக்கு?"
+  },
+  {
+   "idea_id": "c8-15.0-i2",
+   "ta": "இந்த ஹைட்ரோகார்பன்கள் எங்கிருந்து வருது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-15.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "863a284a78fe03f532ef",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

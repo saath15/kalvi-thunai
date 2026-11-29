@@ -1,0 +1,90 @@
+{
+ "id": "c9-8.0",
+ "section_id": "c9-8.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.0",
+ "title_en": "Introduction",
+ "title_ta": "ஒலியின் அறிமுகம்",
+ "page": 91,
+ "pages": [
+  91
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.0-i1",
+   "en": "Sound is a form of energy that produces the sensation of hearing in our ears, and all sounds are produced by vibrations of substances.",
+   "ta": "ஒலி என்பது ஆற்றலின் ஒரு வடிவம், இது நம் காதுகளில் கேட்கும் உணர்வை உருவாக்குகிறது, மேலும் அனைத்து ஒலிகளும் பொருட்களின் அதிர்வுகளால் உருவாகின்றன.",
+   "probe_ta": "ஒலி எப்படி உருவாகுதுன்னு தெரியுமா?",
+   "terms": [
+    "sound",
+    "energy",
+    "vibrations"
+   ],
+   "evidence": "But, all sounds are produced by vibrations of substances.",
+   "chunk_id": "en-c9-8.0-01",
+   "page": 91,
+   "evidence_score": 96.4
+  },
+  {
+   "id": "c9-8.0-i2",
+   "en": "These vibrations travel as disturbances in a medium and reach our ears as sound, and the human ear can hear only a particular range of frequency with a certain range of energy.",
+   "ta": "இந்த அதிர்வுகள் ஒரு ஊடகத்தில் இடையூறுகளாகப் பயணித்து நம் காதுகளை ஒலியாக அடைகின்றன, மேலும் மனிதக் காது குறிப்பிட்ட அதிர்வெண் மற்றும் ஆற்றல் வரம்பிற்குள் மட்டுமே ஒலியைக் கேட்க முடியும்.",
+   "probe_ta": "எல்லா ஒலியையும் நம்மால கேட்க முடியுமா?",
+   "terms": [
+    "frequency",
+    "medium"
+   ],
+   "evidence": "These vibrations travel as disturbances in a medium and reach our ears as sound.",
+   "chunk_id": "en-c9-8.0-01",
+   "page": 91,
+   "evidence_score": 99.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "sound",
+   "ta": "ஒலி",
+   "source": "llm"
+  },
+  {
+   "en": "vibrations",
+   "ta": "அதிர்வுகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.0-i1",
+   "ta": "ஒலி எப்படி உருவாகுதுன்னு தெரியுமா?"
+  },
+  {
+   "idea_id": "c9-8.0-i2",
+   "ta": "எல்லா ஒலியையும் நம்மால கேட்க முடியுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:01+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1b7d8a721fc0842c366d",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

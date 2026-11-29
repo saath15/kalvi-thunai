@@ -1,0 +1,55 @@
+{
+ "id": "c8-13.6",
+ "section_id": "c8-13.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Water",
+ "section_no": "13.6",
+ "title_en": "Controlling Water Pollution",
+ "title_ta": "",
+ "page": 151,
+ "pages": [
+  151
+ ],
+ "key_ideas": [],
+ "terms": [],
+ "probes": [],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-13-q11",
+   "text": "Sewage should be treated well before being discharged it into water bodies.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 153,
+   "unit_no": 13,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-13.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:33:18+00:00",
+  "prompt_version": 3,
+  "batched": true,
+  "source_hash": "439e32cf1b8cc35adf4f",
+  "dropped": [
+   {
+    "what": "section",
+    "reason": "model returned nothing for this section"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

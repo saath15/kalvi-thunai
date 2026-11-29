@@ -1,0 +1,280 @@
+{
+ "id": "c8-14.3",
+ "section_id": "c8-14.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids and Bases",
+ "section_no": "14.3",
+ "title_en": "Neutralisation Reaction",
+ "title_ta": "14.3 நடுநிலையாக்கல் வினை",
+ "page": 159,
+ "pages": [
+  159,
+  160
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-14.3-i1",
+   "en": "Neutralization is a chemical reaction where an acid and a base with different properties react to form salt and water.",
+   "ta": "வெவ்வேறு பண்புகளைக் கொண்ட அமிலம் மற்றும் காரம் வினைபுரிந்து உப்பு மற்றும் நீரை உருவாக்கும் வேதியியல் வினையே நடுநிலையாக்கல் ஆகும்.",
+   "probe_ta": "அமிலமும் காரமும் சேர்ந்தால் என்ன உருவாகும்?",
+   "terms": [
+    "neutralization",
+    "acid",
+    "base",
+    "salt"
+   ],
+   "evidence": "Thus neutralization is a chemical reaction in which an acid and a base react with each other to form salt and water.",
+   "chunk_id": "en-c8-14.3-01",
+   "page": 159,
+   "evidence_score": 80.2
+  },
+  {
+   "id": "c8-14.3-i2",
+   "en": "Hydrochloric acid produces H+ and Cl- ions, while sodium hydroxide produces Na+ and OH- ions, which combine to form sodium chloride and water.",
+   "ta": "ஹைட்ரோகுளோரிக் அமிலம் H+ மற்றும் Cl– அயனிகளையும், சோடியம் ஹைட்ராக்சைடு Na+ மற்றும் OH– அயனிகளையும் உருவாக்குகிறது; இவை இணைந்து சோடியம் குளோரைடு உப்பும் நீரும் உருவாகின்றன.",
+   "probe_ta": "அயனிகள் சேர்ந்து எப்படி உப்பு மற்றும் தண்ணீரை உருவாக்குகின்றன?",
+   "terms": [
+    "ions",
+    "hydrochloric acid",
+    "sodium hydroxide"
+   ],
+   "evidence": "When these ions combine together sodium chloride (NaCl) salt and water are produced.",
+   "chunk_id": "en-c8-14.3-01",
+   "page": 159,
+   "evidence_score": 64.8
+  },
+  {
+   "id": "c8-14.3-i3",
+   "en": "Other acids also produce their corresponding salts when they react with bases.",
+   "ta": "மற்ற அமிலங்களும் காரங்களுடன் வினைபுரியும் போது அவற்றின் உப்புகளை உருவாக்குகின்றன.",
+   "probe_ta": "மற்ற அமிலங்கள் காரங்களுடன் சேரும்போது என்ன கிடைக்கும்?",
+   "terms": [
+    "salts"
+   ],
+   "evidence": "Figure 14.5 Acid – Base reaction Similarly other acids also produce their salts when they react with bases.",
+   "chunk_id": "en-c8-14.3-01",
+   "page": 159,
+   "evidence_score": 90.1
+  },
+  {
+   "id": "c8-14.3-i4",
+   "en": "Formic acid injected by bees or red ants causes burning and pain, which is neutralized by applying calcium hydroxide.",
+   "ta": "தேனீ அல்லது எறும்பு கடித்தால் ஃபார்மிக் அமிலம் உடலில் செலுத்தப்பட்டு எரிச்சலையும் வலியையும் ஏற்படுத்துகிறது; இதனை கால்சியம் ஹைட்ராக்சைடு என்ற காரம் கொண்டு நடுநிலையாக்குகிறோம்.",
+   "probe_ta": "எறும்பு கடிக்கும்போது ஏற்படும் எரிச்சலை எப்படி சரிசெய்வது?",
+   "terms": [
+    "formic acid",
+    "calcium hydroxide"
+   ],
+   "evidence": "This acid cause burning sensation and pain.",
+   "chunk_id": "en-c8-14.3-03",
+   "page": 160,
+   "evidence_score": 60.5
+  },
+  {
+   "id": "c8-14.3-i5",
+   "en": "Tooth decay caused by acid formed from bacteria in the mouth is prevented by brushing with tooth powder or toothpaste containing weak bases.",
+   "ta": "வாயில் உள்ள பாக்டீரியாக்கள் உணவுத் துகள்களைச் சிதைத்து அமிலத்தை உருவாக்கி பல் சொத்தையை ஏற்படுத்துகின்றன; இதனை பலவீனமான காரங்கள் கொண்ட பற்பசை கொண்டு பல் துலக்குவதன் மூலம் நடுநிலையாக்கி பற்களை வலுவாக்குகிறோம்.",
+   "probe_ta": "பல் சொத்தையைத் தடுக்க ஏன் காரம் கலந்த பற்பசையைப் பயன்படுத்த வேண்டும்?",
+   "terms": [
+    "acid",
+    "base"
+   ],
+   "evidence": "When we brush with tooth powder or tooth paste containing weak bases, the acid gets neutralized.",
+   "chunk_id": "en-c8-14.3-03",
+   "page": 160,
+   "evidence_score": 76.4
+  },
+  {
+   "id": "c8-14.3-i6",
+   "en": "Excessive hydrochloric acid in the stomach causes burning, and antacids like aluminum and magnesium hydroxides are used to neutralize this acidity.",
+   "ta": "வயிற்றில் அதிகப்படியான ஹைட்ரோகுளோரிக் அமிலம் எரிச்சலை ஏற்படுத்துகிறது; இதனை நடுநிலையாக்க அலுமினியம் மற்றும் மெக்னீசியம் ஹைட்ராக்சைடுகள் போன்ற பலவீனமான அமிலநீக்கிகள் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "வயிற்று எரிச்சலுக்கு ஏன் அமிலநீக்கி கொடுக்கப்படுகிறது?",
+   "terms": [
+    "hydrochloric acid",
+    "antacid",
+    "aluminum hydroxide"
+   ],
+   "evidence": "In order to neutralize, antacids which are nothing but weak bases like aluminum and magnesium hydroxides are used.",
+   "chunk_id": "en-c8-14.3-04",
+   "page": 160,
+   "evidence_score": 67.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Neutralisation",
+   "ta": "நடுநிலையாக்கல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Acid",
+   "ta": "அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Base",
+   "ta": "காரம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Antacid",
+   "ta": "அமிலநீக்கி",
+   "source": "glossary"
+  },
+  {
+   "en": "Reaction",
+   "ta": "வினை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-14.3-i1",
+   "ta": "அமிலமும் காரமும் சேர்ந்தால் என்ன உருவாகும்?"
+  },
+  {
+   "idea_id": "c8-14.3-i2",
+   "ta": "அயனிகள் சேர்ந்து எப்படி உப்பு மற்றும் தண்ணீரை உருவாக்குகின்றன?"
+  },
+  {
+   "idea_id": "c8-14.3-i3",
+   "ta": "மற்ற அமிலங்கள் காரங்களுடன் சேரும்போது என்ன கிடைக்கும்?"
+  },
+  {
+   "idea_id": "c8-14.3-i4",
+   "ta": "எறும்பு கடிக்கும்போது ஏற்படும் எரிச்சலை எப்படி சரிசெய்வது?"
+  },
+  {
+   "idea_id": "c8-14.3-i5",
+   "ta": "பல் சொத்தையைத் தடுக்க ஏன் காரம் கலந்த பற்பசையைப் பயன்படுத்த வேண்டும்?"
+  },
+  {
+   "idea_id": "c8-14.3-i6",
+   "ta": "வயிற்று எரிச்சலுக்கு ஏன் அமிலநீக்கி கொடுக்கப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-14-q07",
+   "text": "Magnesium hydroxides are used for treating_______",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "acidity",
+    "head pain",
+    "teeth decay",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-14-q08",
+   "text": "Acid mixed with base forms ________",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 8,
+   "options": [
+    "salt and water",
+    "salt",
+    "water",
+    "No reaction"
+   ]
+  },
+  {
+   "id": "c8-14-q09",
+   "text": "We brush our teeth with tooth paste because it is __________ in nature.",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 9,
+   "options": [
+    "basic",
+    "acidic",
+    "Both a and b",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-14-q15",
+   "text": "Wasp sting contains __________",
+   "part": "Fill in the blanks.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-14-q29",
+   "text": "What is a neutralization reaction?",
+   "part": "Answer briefly.",
+   "printed_page": 165,
+   "unit_no": 14,
+   "part_no": 4,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-14-q33",
+   "text": "Explain the neutralization reactions in our daily life.",
+   "part": "Answer in detail",
+   "printed_page": 165,
+   "unit_no": 14,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-14-q36",
+   "text": "Heshna and Keerthi are friends. Keerthi’s teeth are white without caries, but Heshna has teeth with caries. Why? How is it formed?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 165,
+   "unit_no": 14,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-14.3-01",
+   "en-c8-14.3-02",
+   "en-c8-14.3-03",
+   "en-c8-14.3-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:44+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c2bfc501d8c24bda7e6a",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-14.1",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-14.2",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

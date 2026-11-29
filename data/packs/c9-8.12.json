@@ -1,0 +1,111 @@
+{
+ "id": "c9-8.12",
+ "section_id": "c9-8.12",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.12",
+ "title_en": "Structure of Human Ear",
+ "title_ta": "மனித காது அமைப்பம்",
+ "page": 98,
+ "pages": [
+  98,
+  99,
+  100
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.12-i1",
+   "en": "The outer ear, called the pinna, collects sound from the surroundings and passes it through the auditory canal to the eardrum.",
+   "ta": "வெளி காது, அதாவது pinna, சுற்றியுள்ள ஒலியை சேகரித்து auditory canal வழியாக அனுப்புகிறது.",
+   "probe_ta": "பின்னா எப்படி ஒலியை சேகரிக்குது?",
+   "terms": [
+    "pinna",
+    "auditory canal"
+   ],
+   "evidence": "It collects the sound from the surroundings.",
+   "chunk_id": "en-c9-8.12-01",
+   "page": 98,
+   "evidence_score": 86.4
+  },
+  {
+   "id": "c9-8.12-i2",
+   "en": "When compressions and rarefactions reach the eardrum, it vibrates inward and outward respectively, and these vibrations are amplified by three middle ear bones.",
+   "ta": "Compression மற்றும் rarefaction eardrum-ஐ அடையும் போது, அது உள்ளேயும் வெளியேயும் அதிர்வதால், நடு காதில் உள்ள மூன்று எலும்புகள் அந்த அதிர்வுகளை பல மடங்கு அதிகமாக்குகின்றன.",
+   "probe_ta": "eardrum எப்படி உள்ளேயும் வெளியேயும் நகரும்?",
+   "terms": [
+    "eardrum",
+    "compression",
+    "rarefaction",
+    "middle ear"
+   ],
+   "evidence": "In this way the eardrum vibrates.",
+   "chunk_id": "en-c9-8.12-01",
+   "page": 98,
+   "evidence_score": 75.8
+  },
+  {
+   "id": "c9-8.12-i3",
+   "en": "The middle ear transmits amplified pressure variations to the inner ear, where the cochlea converts them into electrical signals sent to the brain via the auditory nerve.",
+   "ta": "நடு காது இந்த அதிகமாக்கப்பட்ட அழுத்த மாற்றங்களை உள் காதுக்கு அனுப்புகிறது, அங்கு cochlea அவற்றை மின் சமிக்ஞைகளாக மாற்றி auditory nerve வழியாக மூளைக்கு அனுப்புகிறது.",
+   "probe_ta": "cochlea எப்படி ஒலியை மூளைக்கு அனுப்பும்?",
+   "terms": [
+    "cochlea",
+    "auditory nerve"
+   ],
+   "evidence": "The middle ear transmits the amplified pressure variations received from the sound wave to the inner ear.",
+   "chunk_id": "en-c9-8.12-01",
+   "page": 98,
+   "evidence_score": 80.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Pinna",
+   "ta": "பின்னா",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.12-i1",
+   "ta": "பின்னா எப்படி ஒலியை சேகரிக்குது?"
+  },
+  {
+   "idea_id": "c9-8.12-i2",
+   "ta": "eardrum எப்படி உள்ளேயும் வெளியேயும் நகரும்?"
+  },
+  {
+   "idea_id": "c9-8.12-i3",
+   "ta": "cochlea எப்படி ஒலியை மூளைக்கு அனுப்பும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.12-01",
+   "en-c9-8.12-02",
+   "en-c9-8.12-03",
+   "en-c9-8.12-04",
+   "en-c9-8.12-05",
+   "en-c9-8.12-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:02+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5218b8a63979ff706b1d",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

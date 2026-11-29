@@ -1,0 +1,110 @@
+{
+ "id": "c9-5.1",
+ "section_id": "c9-5.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.1",
+ "title_en": "Magnetic field (B)",
+ "title_ta": "காந்தப்புலம் (B)",
+ "page": 52,
+ "pages": [
+  52
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.1-i1",
+   "en": "Magnets have an invisible field all around them which attracts magnetic materials, and this magnetic field is the region around the magnet where its magnetic influence can be felt.",
+   "ta": "காந்தங்களைச் சுற்றி கண்ணுக்குத் தெரியாத ஒரு புலம் உள்ளது, அது காந்தப் பொருட்களை ஈர்க்கிறது, இந்த காந்தப்புலம் என்பது காந்தத்தைச் சுற்றியுள்ள பகுதி ஆகும், அங்கு அதன் காந்த தாக்கம் உணரப்படுகிறது.",
+   "probe_ta": "காகித கிளிப்புகள் ஏன் காந்தத்தை நோக்கி குதிக்கிறது?",
+   "terms": [
+    "Magnetic field"
+   ],
+   "evidence": "Thus, magnetic field is the region around the magnet where its magnetic influence can be felt.",
+   "chunk_id": "en-c9-5.1-01",
+   "page": 52,
+   "evidence_score": 98.4
+  },
+  {
+   "id": "c9-5.1-i2",
+   "en": "The magnetic field is denoted by B and its unit is Tesla, and its direction can be found by placing a small compass in the magnetic field.",
+   "ta": "காந்தப்புலம் B எனக் குறிக்கப்படுகிறது மற்றும் அதன் அலகு டெஸ்லா ஆகும், அதன் திசையை காந்தப்புலத்தில் ஒரு சிறிய திசைகாட்டியைக் கொண்டு காணலாம்.",
+   "probe_ta": "காந்தப்புலத்தோட திசையை எப்படி கண்டுபிடிக்கிறது?",
+   "terms": [
+    "Tesla"
+   ],
+   "evidence": "It is denoted by B and its unit is Tesla.",
+   "chunk_id": "en-c9-5.1-01",
+   "page": 52,
+   "evidence_score": 92.7
+  },
+  {
+   "id": "c9-5.1-i3",
+   "en": "The Earth produces its own magnetic field, which shields the earth's ozone layer from the solar wind and it is important for navigation also.",
+   "ta": "பூமி தன்னுடைய சொந்த காந்தப்புலத்தை உருவாக்குகிறது, அது பூமியின் ஓசோன் அடுக்கை சூரியக் காற்றிலிருந்து பாதுகாக்கிறது மற்றும் இது வழிசெலுத்தலுக்கும் முக்கியமானது.",
+   "probe_ta": "பூமியோட காந்தப்புலம் ஓசோன் அடுக்கை எப்படி காப்பாத்துது?",
+   "terms": [
+    "Magnetic field"
+   ],
+   "evidence": "The Earth produces its own magnetic field, which shields the earth's ozone layer from the solar wind and it is important for navigation also.",
+   "chunk_id": "en-c9-5.1-01",
+   "page": 52,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Magnetic field",
+   "ta": "காந்தப்புலம்",
+   "source": "llm"
+  },
+  {
+   "en": "Tesla",
+   "ta": "டெஸ்லா",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.1-i1",
+   "ta": "காகித கிளிப்புகள் ஏன் காந்தத்தை நோக்கி குதிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-5.1-i2",
+   "ta": "காந்தப்புலத்தோட திசையை எப்படி கண்டுபிடிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-5.1-i3",
+   "ta": "பூமியோட காந்தப்புலம் ஓசோன் அடுக்கை எப்படி காப்பாத்துது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:48+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f5c4e657590e8a4fbc98",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-5.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

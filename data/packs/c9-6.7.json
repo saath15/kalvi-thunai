@@ -1,0 +1,132 @@
+{
+ "id": "c9-6.7",
+ "section_id": "c9-6.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Light",
+ "section_no": "6.7",
+ "title_en": "Refraction of light",
+ "title_ta": "ஒளி விலகல்",
+ "page": 73,
+ "pages": [
+  73,
+  74
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-6.7-i1",
+   "en": "When light passes obliquely from one transparent medium to another of different optical density, it bends, and this is called refraction of light.",
+   "ta": "ஒளி ஒரு ஊடகத்திலிருந்து வேறுபட்ட ஒளியியல் அடர்த்தி கொண்ட மற்றொரு ஊடகத்திற்கு சாய்வாகச் செல்லும்போது வளைகிறது; இது ஒளி விலகல் எனப்படும்.",
+   "probe_ta": "ஒளி ஒரு ஊடகத்திலிருந்து மற்றொரு ஊடகத்திற்கு சாய்வாகச் செல்லும்போது என்ன நடக்கும்?",
+   "terms": [
+    "refraction of light",
+    "optical density"
+   ],
+   "evidence": "This activity explains the refraction of light.",
+   "chunk_id": "en-c9-6.7-01",
+   "page": 73,
+   "evidence_score": 73.2
+  },
+  {
+   "id": "c9-6.7-i2",
+   "en": "The deviation in the path of light is due to the change in velocity of light in the different medium.",
+   "ta": "ஒளியின் பாதையில் ஏற்படும் இந்த விலகலுக்கு காரணம், வெவ்வேறு ஊடகங்களில் ஒளியின் திசைவேகம் மாறுவதே ஆகும்.",
+   "probe_ta": "ஒளியின் பாதை ஏன் மாறுகிறது?",
+   "terms": [
+    "velocity of light"
+   ],
+   "evidence": "This deviation (change in direction) in the path of light is due to the change in velocity of light in the different medium.",
+   "chunk_id": "en-c9-6.7-01",
+   "page": 73,
+   "evidence_score": 95.0
+  },
+  {
+   "id": "c9-6.7-i3",
+   "en": "Velocity of light is more in a rarer medium than in a denser medium.",
+   "ta": "ஒளியின் திசைவேகம் அடர்த்தி குறைந்த (அரிதான) ஊடகத்தில் அதிகமாகவும், அடர்த்தி அதிகமான (அடர்ந்த) ஊடகத்தில் குறைவாகவும் இருக்கும்.",
+   "probe_ta": "ஒளியின் வேகம் எந்த ஊடகத்தில் அதிகம்?",
+   "terms": [
+    "rarer medium",
+    "denser medium"
+   ],
+   "evidence": "Velocity of light is more in a rarer medium (low optical density) than in a denser medium (high optical density). a plane transparent surface When a ray of light travels",
+   "chunk_id": "en-c9-6.7-01",
+   "page": 73,
+   "evidence_score": 81.5
+  },
+  {
+   "id": "c9-6.7-i4",
+   "en": "When light travels from a rarer medium to a denser medium, it bends towards the normal, and when it travels from a denser medium to a rarer medium, it bends away from the normal.",
+   "ta": "ஒளி அரிதான ஊடகத்திலிருந்து அடர்ந்த ஊடகத்திற்குச் செல்லும்போது செங்குத்து நோக்கி வளைகிறது; அடர்ந்த ஊடகத்திலிருந்து அரிதான ஊடகத்திற்குச் செல்லும்போது செங்குத்து விலகி வளைகிறது.",
+   "probe_ta": "ஒளி அரிதான ஊடகத்திலிருந்து அடர்ந்த ஊடகத்திற்குச் செல்லும்போது எந்தப் பக்கம் வளைகிறது?",
+   "terms": [
+    "normal"
+   ],
+   "evidence": "When a ray of light travels from an optically denser medium to an optically rarer medium it bends away from the normal.",
+   "chunk_id": "en-c9-6.7-01",
+   "page": 73,
+   "evidence_score": 82.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Refraction",
+   "ta": "ஒளி விலகல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-6.7-i1",
+   "ta": "ஒளி ஒரு ஊடகத்திலிருந்து மற்றொரு ஊடகத்திற்கு சாய்வாகச் செல்லும்போது என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c9-6.7-i2",
+   "ta": "ஒளியின் பாதை ஏன் மாறுகிறது?"
+  },
+  {
+   "idea_id": "c9-6.7-i3",
+   "ta": "ஒளியின் வேகம் எந்த ஊடகத்தில் அதிகம்?"
+  },
+  {
+   "idea_id": "c9-6.7-i4",
+   "ta": "ஒளி அரிதான ஊடகத்திலிருந்து அடர்ந்த ஊடகத்திற்குச் செல்லும்போது எந்தப் பக்கம் வளைகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-6.7-01",
+   "en-c9-6.7-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:54+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b2b776eb2ead47a911ef",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Snell’s law of refraction states that the incident ray, the refracted ray, and the normal all lie in the same plane, and the ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant.",
+    "reason": "no Latin-script terms",
+    "chunk_id": "en-c9-6.7-01"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-6.6",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

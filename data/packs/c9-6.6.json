@@ -1,0 +1,122 @@
+{
+ "id": "c9-6.6",
+ "section_id": "c9-6.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Light",
+ "section_no": "6.6",
+ "title_en": "Speed of light",
+ "title_ta": "ஒளியின் வேகம்",
+ "page": 73,
+ "pages": [
+  73
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-6.6-i1",
+   "en": "Galileo Galilee tried to measure the speed of light in the early seventeenth century.",
+   "ta": "பதினேழாம் நூற்றாண்டின் தொடக்கத்தில், இத்தாலிய விஞ்ஞானி Galileo Galilee ஒளியின் வேகத்தை அளவிட முயன்றார்.",
+   "probe_ta": "ஆரம்பத்தில் ஒளியின் வேகத்தை அளக்க முயன்றவர் யார்?",
+   "terms": [
+    "speed of light"
+   ],
+   "evidence": "In early seventeenth century, the Italian scientist Galileo Galilee (1564‒1642) tried to measure the speed of light.",
+   "chunk_id": "en-c9-6.6-01",
+   "page": 73,
+   "evidence_score": 69.8
+  },
+  {
+   "id": "c9-6.6-i2",
+   "en": "Ole Roemer first estimated the speed of light by observing a moon of Jupiter in 1665, estimating it to be about 220,000 km per second.",
+   "ta": "1665-ல், டேனிஷ் வானியலாளர் Ole Roemer வியாழன் கிரகத்தின் ஒரு நிலவை கவனித்து ஒளியின் வேகத்தை முதன்முதலில் மதிப்பிட்டார்; அது வினாடிக்கு சுமார் 220,000 கி.மீ என மதிப்பிடப்பட்டது.",
+   "probe_ta": "வியாழன் கிரகத்தின் நிலவை வைத்து ஒளியின் வேகத்தை முதலில் மதிப்பிட்டவர் யார்?",
+   "terms": [
+    "astronomer",
+    "Jupiter"
+   ],
+   "evidence": "He estimated the speed of light to be about 220,000 km per second.",
+   "chunk_id": "en-c9-6.6-01",
+   "page": 73,
+   "evidence_score": 80.0
+  },
+  {
+   "id": "c9-6.6-i3",
+   "en": "Armand Fizeau made the first land-based estimate of the speed of light in 1849.",
+   "ta": "1849-ல் Armand Fizeau நில அடிப்படையிலான முதல் ஒளியின் வேக மதிப்பீட்டை செய்தார்.",
+   "probe_ta": "நில அடிப்படையிலான முதல் ஒளியின் வேக மதிப்பீட்டை செய்தவர் யார்?",
+   "terms": [
+    "land based estimate"
+   ],
+   "evidence": "In 1849, the first land based estimate was made by Armand Fizeau.",
+   "chunk_id": "en-c9-6.6-01",
+   "page": 73,
+   "evidence_score": 60.3
+  },
+  {
+   "id": "c9-6.6-i4",
+   "en": "Today the speed of light in vacuum is known to be almost exactly 300,000 km per second.",
+   "ta": "இன்று வெற்றிடத்தில் ஒளியின் வேகம் ஏறக்குறைய சரியாக வினாடிக்கு 300,000 கி.மீ என அறியப்படுகிறது.",
+   "probe_ta": "வெற்றிடத்தில் ஒளியின் வேகம் இப்போது எவ்வளவு என அறியப்படுகிறது?",
+   "terms": [
+    "vacuum"
+   ],
+   "evidence": "Today the speed of light in vacuum is known to be almost exactly 300,000 km per second.",
+   "chunk_id": "en-c9-6.6-01",
+   "page": 73,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "speed of light",
+   "ta": "ஒளியின் வேகம்",
+   "source": "llm"
+  },
+  {
+   "en": "vacuum",
+   "ta": "வெற்றிடம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-6.6-i1",
+   "ta": "ஆரம்பத்தில் ஒளியின் வேகத்தை அளக்க முயன்றவர் யார்?"
+  },
+  {
+   "idea_id": "c9-6.6-i2",
+   "ta": "வியாழன் கிரகத்தின் நிலவை வைத்து ஒளியின் வேகத்தை முதலில் மதிப்பிட்டவர் யார்?"
+  },
+  {
+   "idea_id": "c9-6.6-i3",
+   "ta": "நில அடிப்படையிலான முதல் ஒளியின் வேக மதிப்பீட்டை செய்தவர் யார்?"
+  },
+  {
+   "idea_id": "c9-6.6-i4",
+   "ta": "வெற்றிடத்தில் ஒளியின் வேகம் இப்போது எவ்வளவு என அறியப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-6.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:54+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "47909432a3453399ad0a",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

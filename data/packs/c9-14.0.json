@@ -1,0 +1,116 @@
+{
+ "id": "c9-14.0",
+ "section_id": "c9-14.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids, Bases and Salts",
+ "section_no": "14.0",
+ "title_en": "Introduction",
+ "title_ta": "அமிலங்கள், காரங்கள் மற்றும் உப்புகள் அறிமுகம்",
+ "page": 162,
+ "pages": [
+  162
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-14.0-i1",
+   "en": "The physical world around us is made of a large number of chemicals, and acids, bases, and salts are mostly used in everyday life.",
+   "ta": "நம்மைச் சுற்றியுள்ள பௌதிக உலகம் பல வேதிப்பொருட்களால் ஆனது, அவற்றில் அமிலங்கள், காரங்கள் மற்றும் உப்புகள் அன்றாட வாழ்வில் அதிகம் பயன்படுகின்றன.",
+   "probe_ta": "பழச்சாறு, மருந்து, சோப்பு போன்றவற்றில் இந்த வேதிப்பொருட்கள் எப்படிப் பயன்படுகின்றன?",
+   "terms": [
+    "chemicals",
+    "acids",
+    "bases",
+    "salts"
+   ],
+   "evidence": "Out of such chemicals, acids, bases and salts are mostly used in everyday life.",
+   "chunk_id": "en-c9-14.0-01",
+   "page": 162,
+   "evidence_score": 91.6
+  },
+  {
+   "id": "c9-14.0-i2",
+   "en": "An acid is a compound capable of forming hydrogen ions (H+) in aqueous solution, whereas a base is a compound that forms hydroxyl ions (OH–) in solution.",
+   "ta": "நீர்க் கரைசலில் ஹைட்ரஜன் அயனிகளை (H+) உருவாக்கும் சேர்மம் அமிலம் ஆகும், அதே சமயம் ஹைட்ராக்சில் அயனிகளை (OH–) உருவாக்கும் சேர்மம் காரம் ஆகும்.",
+   "probe_ta": "அமிலமும் காரமும் தண்ணீரில் கலக்கும்போது என்ன புதிய அயனிகள் உருவாகின்றன?",
+   "terms": [
+    "acid",
+    "base",
+    "hydrogen ions",
+    "hydroxyl ions"
+   ],
+   "evidence": "An acid is a the compound which is capable of forming hydrogen ions (H+) in aqueous solution whereas a base is a compound HCl NaOH NaCl H+ Cl-Na+ Na+ OH-Cl-(a)",
+   "chunk_id": "en-c9-14.0-01",
+   "page": 162,
+   "evidence_score": 82.1
+  },
+  {
+   "id": "c9-14.0-i3",
+   "en": "When an acid and a base react with each other, a neutral product called salt is formed.",
+   "ta": "ஒரு அமிலமும் காரமும் ஒன்றுடன் ஒன்று வினைபுரியும்போது நடுநிலையான உப்பு என்ற பொருள் உருவாகிறது.",
+   "probe_ta": "அமிலமும் காரமும் சேர்ந்து வினைபுரியும்போது நடுநிலைப் பொருள் எப்படி உருவாகிறது?",
+   "terms": [
+    "neutral product",
+    "salt"
+   ],
+   "evidence": "When an acid and a base react with each other, a neutral product is formed which is called salt.",
+   "chunk_id": "en-c9-14.0-01",
+   "page": 162,
+   "evidence_score": 91.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "acids",
+   "ta": "அமிலங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "bases",
+   "ta": "காரங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "salts",
+   "ta": "உப்புகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-14.0-i1",
+   "ta": "பழச்சாறு, மருந்து, சோப்பு போன்றவற்றில் இந்த வேதிப்பொருட்கள் எப்படிப் பயன்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-14.0-i2",
+   "ta": "அமிலமும் காரமும் தண்ணீரில் கலக்கும்போது என்ன புதிய அயனிகள் உருவாகின்றன?"
+  },
+  {
+   "idea_id": "c9-14.0-i3",
+   "ta": "அமிலமும் காரமும் சேர்ந்து வினைபுரியும்போது நடுநிலைப் பொருள் எப்படி உருவாகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-14.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e44230aa0e50c3b22f43",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

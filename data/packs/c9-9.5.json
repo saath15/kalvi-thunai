@@ -1,0 +1,113 @@
+{
+ "id": "c9-9.5",
+ "section_id": "c9-9.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Universe",
+ "section_no": "9.5",
+ "title_en": "Kepler’s Laws",
+ "title_ta": "கெப்லரின் விதிகள்",
+ "page": 108,
+ "pages": [
+  108
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-9.5-i1",
+   "en": "Kepler proposed three laws of planetary motion based on the data collected by his mentor Tycho Brahe in the early 1600s.",
+   "ta": "கெப்லர் 1600-களோட ஆரம்பத்துல தன் வழிகாட்டி Tycho Brahe-வோட தரவுகளை வச்சு மூணு விதிகளை சொன்னார்.",
+   "probe_ta": "கெப்லர் ஏன் Tycho Brahe-வோட தரவுகளை வச்சு விதிகளை சொன்னார்?",
+   "terms": [
+    "planetary motion",
+    "laws"
+   ],
+   "evidence": "In the early 1600s, Johannes Kepler proposed three laws of planetary motion.",
+   "chunk_id": "en-c9-9.5-01",
+   "page": 108,
+   "evidence_score": 75.4
+  },
+  {
+   "id": "c9-9.5-i2",
+   "en": "All planets revolve around the Sun in elliptical orbits with the Sun at one of their foci, and the line connecting the planet and the Sun covers equal areas in equal intervals of time.",
+   "ta": "எல்லா கிரகங்களும் சூரியனை elliptical ஆர்பிட்ல சுத்தி வருது, சூரியன் ஒரு குவியத்துல இருக்கு, சமமான நேரத்துல சமமான பரப்பளவை கடக்கும்.",
+   "probe_ta": "கிரகங்கள் ஏன் சூரியனை elliptical ஆர்பிட்ல சுத்தி வருது?",
+   "terms": [
+    "elliptical orbits",
+    "foci"
+   ],
+   "evidence": "All planets revolve around the Sun in elliptical orbits with Sun at one of their foci.",
+   "chunk_id": "en-c9-9.5-01",
+   "page": 108,
+   "evidence_score": 95.3
+  },
+  {
+   "id": "c9-9.5-i3",
+   "en": "The square of the time period of revolution of a planet around the Sun is directly proportional to the cube of the distance between the Sun and the planets.",
+   "ta": "சூரியனை சுத்தி வர்ற ஒரு கிரகத்தோட time period-ஓட வர்க்கம், சூரியனுக்கும் கிரகத்துக்கும் இடையிலான தூரத்தோட கன அளவுக்கு நேர்த்தகவுல இருக்கு.",
+   "probe_ta": "time period-க்கும் தூரத்துக்கும் என்ன சம்பந்தம்?",
+   "terms": [
+    "time period",
+    "distance"
+   ],
+   "evidence": "Blue areas equal Faster Slower Figure 9.7 The Law of Equal Area The square of time period of revolution of a planet around the Sun is directly proportional to the cube of the distance between sun and the planets.",
+   "chunk_id": "en-c9-9.5-01",
+   "page": 108,
+   "evidence_score": 97.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "planetary motion",
+   "ta": "கோள் இயக்கம்",
+   "source": "llm"
+  },
+  {
+   "en": "elliptical orbits",
+   "ta": "நீள்வட்ட ஆர்பிட்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-9.5-i1",
+   "ta": "கெப்லர் ஏன் Tycho Brahe-வோட தரவுகளை வச்சு விதிகளை சொன்னார்?"
+  },
+  {
+   "idea_id": "c9-9.5-i2",
+   "ta": "கிரகங்கள் ஏன் சூரியனை elliptical ஆர்பிட்ல சுத்தி வருது?"
+  },
+  {
+   "idea_id": "c9-9.5-i3",
+   "ta": "time period-க்கும் தூரத்துக்கும் என்ன சம்பந்தம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-9.5-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "af1f4dfdf87ff9d382b6",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-9.2",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

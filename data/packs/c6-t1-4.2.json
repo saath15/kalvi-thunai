@@ -1,0 +1,291 @@
+{
+ "id": "c6-t1-4.2",
+ "section_id": "c6-t1-4.2",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "The World of Plants",
+ "section_no": "4.2",
+ "title_en": "Habitat",
+ "title_ta": "வாழிடம்",
+ "page": 59,
+ "pages": [
+  59,
+  60,
+  62,
+  63
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-4.2-i1",
+   "en": "A habitat is a dwelling place where every organism lives and reproduces, ranging from ocean depths to mountain tops.",
+   "ta": "வாழிடம் என்பது ஒவ்வொரு உயிரினமும் வாழவும் இனப்பெருக்கம் செய்யவும் தேவையான இடமாகும்; இது கடலின் ஆழத்திலிருந்து உயர்ந்த மலை உச்சி வரை காணப்படுகிறது.",
+   "probe_ta": "வாழிடம்னா என்ன?",
+   "terms": [
+    "habitat"
+   ],
+   "evidence": "What is a habitat?",
+   "chunk_id": "en-c6-t1-4.2-03",
+   "page": 60,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c6-t1-4.2-i2",
+   "en": "Aquatic habitats include fresh water habitats like rivers, lakes, and ponds, and marine water habitats like oceans, where plants such as water hyacinth and lotus float using air chambers in their stems and leaves.",
+   "ta": "நீர்வாழ் வாழிடங்களில் நன்னீர் வாழிடங்கள் (நதிகள், ஏரிகள், குளங்கள்) மற்றும் கடல்நீர் வாழிடங்கள் (பெருங்கடல்கள்) அடங்கும்; இவற்றில் நீர்வாழ் தாவரங்கள் தண்டு மற்றும் இலைகளில் உள்ள காற்று அறைகள் மூலம் மிதக்கின்றன.",
+   "probe_ta": "தாமரை செடி தண்ணில எப்படி மிதக்குது?",
+   "terms": [
+    "aquatic habitat",
+    "fresh water habitat",
+    "marine water habitat"
+   ],
+   "evidence": "Fresh water Habitat Rivers, lakes, ponds and pools are the fresh water habitats.",
+   "chunk_id": "en-c6-t1-4.2-03",
+   "page": 60,
+   "evidence_score": 78.8
+  },
+  {
+   "id": "c6-t1-4.2-i3",
+   "en": "Terrestrial habitats are found on land, including forests, grasslands, and deserts, as well as man-made habitats like farms, towns, and cities, making up about 28% of the world's habitats.",
+   "ta": "நிலவாழ் வாழிடங்கள் காடுகள், புல்வெளிகள், பாலைவனங்கள் மற்றும் மனிதனால் உருவாக்கப்பட்ட பண்ணைகள், நகரங்கள் போன்ற நிலப்பகுதிகளில் காணப்படுகின்றன; இவை உலகின் வாழிடங்களில் 28% ஆகும்.",
+   "probe_ta": "பாலைவன வாழிடம் எங்க இருக்கு?",
+   "terms": [
+    "Terrestrial habitats"
+   ],
+   "evidence": "It also includes man-made habitats like farms, towns and cities.",
+   "chunk_id": "en-c6-t1-4.2-07",
+   "page": 62,
+   "evidence_score": 84.4
+  },
+  {
+   "id": "c6-t1-4.2-i4",
+   "en": "Terrestrial habitats are classified into three types: forest, grassland, and desert, with deserts being the driest places on earth receiving less than 25cm of rainfall annually and covering at least 20% of the Earth.",
+   "ta": "நிலவாழ் வாழிடங்கள் காடு, புல்வெளி மற்றும் பாலைவனம் என மூன்று வகையாக பிரிக்கப்படுகின்றன; பாலைவனங்கள் பூமியின் வறண்ட இடங்கள், ஆண்டுக்கு 25cm-க்கும் குறைவான மழையைப் பெறுகின்றன, மேலும் பூமியின் 20% பகுதியை உள்ளடக்குகின்றன.",
+   "probe_ta": "பாலைவனத்துல செடிகள் எப்படி வளரும்?",
+   "terms": [
+    "Desert",
+    "Forest",
+    "Grassland"
+   ],
+   "evidence": "Deserts are the driest place on earth.",
+   "chunk_id": "en-c6-t1-4.2-09",
+   "page": 63,
+   "evidence_score": 86.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "Habitat",
+   "ta": "வாழிடம்",
+   "source": "llm"
+  },
+  {
+   "en": "Aquatic habitat",
+   "ta": "நீர்வாழ் வாழிடம்",
+   "source": "llm"
+  },
+  {
+   "en": "Fresh water habitat",
+   "ta": "நன்னீர் வாழிடம்",
+   "source": "llm"
+  },
+  {
+   "en": "Marine water habitat",
+   "ta": "கடல்நீர் வாழிடம்",
+   "source": "llm"
+  },
+  {
+   "en": "Terrestrial habitats",
+   "ta": "நிலவாழ் வாழிடங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Desert",
+   "ta": "பாலைவனம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-4.2-i1",
+   "ta": "வாழிடம்னா என்ன?"
+  },
+  {
+   "idea_id": "c6-t1-4.2-i2",
+   "ta": "தாமரை செடி தண்ணில எப்படி மிதக்குது?"
+  },
+  {
+   "idea_id": "c6-t1-4.2-i3",
+   "ta": "பாலைவன வாழிடம் எங்க இருக்கு?"
+  },
+  {
+   "idea_id": "c6-t1-4.2-i4",
+   "ta": "பாலைவனத்துல செடிகள் எப்படி வளரும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-4.0",
+   "reason": "Uses the basic concept of plants as living organisms that need a place to live.",
+   "evidence": "Each and every organism needs a place to live and reproduce.",
+   "chunk_id": "en-c6-t1-4.2-03",
+   "evidence_score": 65.4,
+   "title_en": "Introduction",
+   "class": 6,
+   "term": 1,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-4-q01",
+   "text": "Pond is an example of ____________ ecosystem.",
+   "part": "Choose the correct answer.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "marine",
+    "\u0007freshwater",
+    "deserts",
+    "mountain"
+   ]
+  },
+  {
+   "id": "c6-t1-4-q04",
+   "text": "The habitat of water hyacinth is",
+   "part": "Choose the correct answer.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "aquatic",
+    "terrestrial",
+    "desert",
+    "mountain"
+   ]
+  },
+  {
+   "id": "c6-t1-4-q08",
+   "text": "Aquatic habitat",
+   "part": "Choose the correct answer.",
+   "printed_page": 65
+  },
+  {
+   "id": "c6-t1-4-q09",
+   "text": "Terrestrial habitat  Adaptations are special features in plants which help them to survive in their habitat.  Tendril is a climbing organ of some weak stemmed plants.  Twiners have weak stem and they can not stand straight on their own.",
+   "part": "Choose the correct answer.",
+   "printed_page": 65
+  },
+  {
+   "id": "c6-t1-4-q10",
+   "text": "Earth's surface is covered by ____________ % of water.",
+   "part": "Fill in the blanks.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q11",
+   "text": "The driest places on the Earth are ____________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q15",
+   "text": "Plants can live without water.",
+   "part": "State True or False. If false, correct the statement.",
+   "printed_page": 65,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q18",
+   "text": "Mountain is an example for freshwater habitat.",
+   "part": "State True or False. If false, correct the statement.",
+   "printed_page": 66
+  },
+  {
+   "id": "c6-t1-4-q28",
+   "text": "Classify the plants on the basis of their habitats.",
+   "part": "Answer very briefly.",
+   "printed_page": 66
+  },
+  {
+   "id": "c6-t1-4-q29",
+   "text": "Mention few desert plants.",
+   "part": "Answer very briefly.",
+   "printed_page": 66
+  },
+  {
+   "id": "c6-t1-4-q30",
+   "text": "Define the term habitat.",
+   "part": "Answer very briefly.",
+   "printed_page": 66,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q34",
+   "text": "Distinguish between terrestrial and aquatic habitats.",
+   "part": "Answer briefly.",
+   "printed_page": 66
+  },
+  {
+   "id": "c6-t1-4-q37",
+   "text": "Complete the map by filling the blanks. Habitat Terrestrial Grass land",
+   "part": "Answer in detail.",
+   "printed_page": 66
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-4.2-01",
+   "en-c6-t1-4.2-02",
+   "en-c6-t1-4.2-03",
+   "en-c6-t1-4.2-04",
+   "en-c6-t1-4.2-05",
+   "en-c6-t1-4.2-06",
+   "en-c6-t1-4.2-07",
+   "en-c6-t1-4.2-08",
+   "en-c6-t1-4.2-09",
+   "en-c6-t1-4.2-10",
+   "en-c6-t1-4.2-11",
+   "en-c6-t1-4.2-12",
+   "en-c6-t1-4.2-13"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "cb56c1262dea34317671",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-4.1",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

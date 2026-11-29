@@ -1,0 +1,157 @@
+{
+ "id": "c8-15.3",
+ "section_id": "c8-15.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.3",
+ "title_en": "Other Gases",
+ "title_ta": "பிற எரிபொருள் வாயுக்கள்",
+ "page": 169,
+ "pages": [
+  169,
+  170
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.3-i1",
+   "en": "Producer gas is a gaseous mixture of carbon monoxide and nitrogen produced by passing air mixed with steam over red hot coke at 1100°C, and it is used as an industrial fuel for iron and steel manufacturing.",
+   "ta": "Producer gas என்பது கார்பன் மோனாக்சைடு மற்றும் நைட்ரஜன் கலந்த வாயுவாகும்; இது 1100°C வெப்பநிலையில் சிவப்பு சூடான coke மீது காற்று மற்றும் நீராவியை செலுத்துவதன் மூலம் உருவாக்கப்படுகிறது, மேலும் இது இரும்பு மற்றும் எஃகு உற்பத்தியில் industrial fuel ஆகப் பயன்படுகிறது.",
+   "probe_ta": "Producer gas எப்படி உருவாக்கப்படுகிறது?",
+   "terms": [
+    "producer gas",
+    "carbon monoxide",
+    "coke"
+   ],
+   "evidence": "It is used as an industrial fuel for iron and steel manufacturing.",
+   "chunk_id": "en-c8-15.3-01",
+   "page": 169,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-15.3-i2",
+   "en": "Coal gas is a gaseous mixture of carbon monoxide and hydrogen made by passing steam over incandescent coke at 1000°C, also called syngas, and it is used to synthesize methanol and simple hydrocarbons.",
+   "ta": "Coal gas என்பது கார்பன் மோனாக்சைடு மற்றும் ஹைட்ரஜன் கலந்த வாயுவாகும்; இது 1000°C வெப்பநிலையில் incandescent coke மீது நீராவியை செலுத்துவதன் மூலம் உருவாக்கப்படுகிறது, இது syngas எனவும் அழைக்கப்படுகிறது, மேலும் இது மெத்தனால் மற்றும் எளிய ஹைட்ரோகார்பன்களை உருவாக்கப் பயன்படுகிறது.",
+   "probe_ta": "Coal gas-ல் உள்ள முக்கிய வாயுக்கள் யாவை?",
+   "terms": [
+    "coal gas",
+    "syngas",
+    "carbon monoxide"
+   ],
+   "evidence": "Producer gas is a gaseous mixture of carbon monoxide and nitrogen.",
+   "chunk_id": "en-c8-15.3-01",
+   "page": 169,
+   "evidence_score": 86.6
+  },
+  {
+   "id": "c8-15.3-i3",
+   "en": "Bio-gas is a mixture of methane and carbon dioxide produced by the decomposition of plant and animal waste under anaerobic conditions, and it is an example of a renewable source of energy.",
+   "ta": "Bio-gas என்பது மீத்தேன் மற்றும் கார்பன் டை ஆக்சைடு கலந்த வாயுவாகும்; இது ஆக்ஸிஜன் இல்லாத நிலையில் தாவர மற்றும் விலங்கு கழிவுகள் சிதைவடைவதால் உருவாகிறது, மேலும் இது renewable source of energy-க்கு ஒரு எடுத்துக்காட்டு.",
+   "probe_ta": "Bio-gas எப்படி புதுப்பிக்கத்தக்க ஆற்றலாகக் கருதப்படுகிறது?",
+   "terms": [
+    "bio-gas",
+    "anaerobic",
+    "renewable source of energy"
+   ],
+   "evidence": "Bio-gas is a mixture of methane and carbon dioxide.",
+   "chunk_id": "en-c8-15.3-01",
+   "page": 169,
+   "evidence_score": 99.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "coal gas",
+   "ta": "நிலக்கரி வாயு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.3-i1",
+   "ta": "Producer gas எப்படி உருவாக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-15.3-i2",
+   "ta": "Coal gas-ல் உள்ள முக்கிய வாயுக்கள் யாவை?"
+  },
+  {
+   "idea_id": "c8-15.3-i3",
+   "ta": "Bio-gas எப்படி புதுப்பிக்கத்தக்க ஆற்றலாகக் கருதப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-15-q02",
+   "text": "Which is known as syn gas?",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 178,
+   "unit_no": 15,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Marsh gas",
+    "Water gas",
+    "Producer gas",
+    "Coal gas"
+   ]
+  },
+  {
+   "id": "c8-15-q06",
+   "text": "Producer gas is a mixture of _______ and _______",
+   "part": "Fill in the blanks.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q14",
+   "text": "Identify the gas known as syngas. Why is it called so?",
+   "part": "Answer briefly.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q21",
+   "text": "Explain the different types of fuel gases.",
+   "part": "Answer in detail.",
+   "printed_page": 179
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-15.3-01",
+   "en-c8-15.3-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:50+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "682dbbdcef625c26e9fc",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-15.1",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-11.3",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-11.1",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

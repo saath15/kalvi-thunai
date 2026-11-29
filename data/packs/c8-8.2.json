@@ -1,0 +1,264 @@
+{
+ "id": "c8-8.2",
+ "section_id": "c8-8.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Universe and Space Science",
+ "section_no": "8.2",
+ "title_en": "India’s Space Programmes",
+ "title_ta": "இந்திய விண்வெளித் திட்டங்கள்",
+ "page": 86,
+ "pages": [
+  86,
+  87,
+  88,
+  89
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-8.2-i1",
+   "en": "ISRO was formed in 1969 with the objective of developing space technology and its application for different needs of the nation.",
+   "ta": "விண்வெளி தொழில்நுட்பத்தையும் அதன் பயன்பாடுகளையும் நாட்டின் பல்வேறு தேவைகளுக்காக மேம்படுத்தும் நோக்கத்துடன் 1969 இல் இஸ்ரோ உருவாக்கப்பட்டது.",
+   "probe_ta": "இந்தியாவின் முதல் செயற்கைக்கோள் எது, எப்போது ஏவப்பட்டது?",
+   "terms": [
+    "ISRO",
+    "satellite"
+   ],
+   "evidence": "In 1969, Indian Space Research Organisation (ISRO) was formed with the objective of developing space technology and its application for different needs of the nation.",
+   "chunk_id": "en-c8-8.2-01",
+   "page": 86,
+   "evidence_score": 96.4
+  },
+  {
+   "id": "c8-8.2-i2",
+   "en": "Chandrayaan-1 was launched to study the Moon and it discovered the presence of water molecules in the lunar soil.",
+   "ta": "சந்திரயான்-1 நிலவைப் படிக்க ஏவப்பட்டது, மேலும் அது நிலவின் மண்ணில் நீர் மூலக்கூறுகள் இருப்பதை கண்டுபிடித்தது.",
+   "probe_ta": "சந்திரயான்-1 இன் முக்கிய கண்டுபிடிப்புகள் என்ன?",
+   "terms": [
+    "Chandrayaan-1",
+    "lunar soil"
+   ],
+   "evidence": "Figure 8.6 Chandrayaan - 1 a.",
+   "chunk_id": "en-c8-8.2-03",
+   "page": 86,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c8-8.2-i3",
+   "en": "Mangalyaan was India’s first interplanetary mission launched on 5th November 2013 and successfully placed in Mars orbit on 24th September 2014.",
+   "ta": "மங்கள்யான் இந்தியாவின் முதல் கோள் இடையேயான திட்டமாகும், இது 2013 நவம்பர் 5 அன்று ஏவப்பட்டு 2014 செப்டம்பர் 24 அன்று செவ்வாய் சுற்றுப்பாதையில் வெற்றிகரமாக வைக்கப்பட்டது.",
+   "probe_ta": "செவ்வாய் கிரகத்திற்குச் சென்ற இந்தியாவின் முதல் விண்கலம் எது?",
+   "terms": [
+    "Mars Orbiter Mission",
+    "interplanetary mission"
+   ],
+   "evidence": "It was successfully placed in the Mars orbit on 24th September 2014.",
+   "chunk_id": "en-c8-8.2-05",
+   "page": 87,
+   "evidence_score": 92.3
+  },
+  {
+   "id": "c8-8.2-i4",
+   "en": "Chandrayaan-3 was launched in 2023 to demonstrate safe landing and roving on the lunar South Pole region, with the Lander touching down successfully on 23rd August 2023.",
+   "ta": "சந்திரயான்-3 2023 இல் நிலவின் தென் துருவப் பகுதியில் பாதுகாப்பாக தரையிறங்குவதையும் சுற்றி வருவதையும் நிரூபிக்க ஏவப்பட்டது, லேண்டர் 2023 ஆகஸ்ட் 23 அன்று வெற்றிகரமாகத் தரையிறங்கியது.",
+   "probe_ta": "சந்திரயான்-3 இன் நோக்கம் என்ன?",
+   "terms": [
+    "Chandrayaan-3",
+    "South Pole"
+   ],
+   "evidence": "The goal of Chandrayaan-3 was to demonstrate the capability of safe landing and roving on the south pole region of the lunar surface.",
+   "chunk_id": "en-c8-8.2-11",
+   "page": 89,
+   "evidence_score": 71.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "satellite",
+   "ta": "செயற்கைக்கோள்",
+   "source": "llm"
+  },
+  {
+   "en": "lunar soil",
+   "ta": "நிலவின் மண்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-8.2-i1",
+   "ta": "இந்தியாவின் முதல் செயற்கைக்கோள் எது, எப்போது ஏவப்பட்டது?"
+  },
+  {
+   "idea_id": "c8-8.2-i2",
+   "ta": "சந்திரயான்-1 இன் முக்கிய கண்டுபிடிப்புகள் என்ன?"
+  },
+  {
+   "idea_id": "c8-8.2-i3",
+   "ta": "செவ்வாய் கிரகத்திற்குச் சென்ற இந்தியாவின் முதல் விண்கலம் எது?"
+  },
+  {
+   "idea_id": "c8-8.2-i4",
+   "ta": "சந்திரயான்-3 இன் நோக்கம் என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-8.1",
+   "reason": "This section builds on the definition of a rocket as a space vehicle to explain how satellites are launched into orbit.",
+   "evidence": "It crashed into the lunar surface.",
+   "chunk_id": "en-c8-8.2-11",
+   "evidence_score": 63.3,
+   "title_en": "Rockets",
+   "class": 8,
+   "term": null,
+   "chapter": 8
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-8-q02",
+   "text": "Mangalyaan was sent to ________.",
+   "part": "Choose the best answer.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Moon",
+    "Mars",
+    "Venus",
+    "Mercury"
+   ]
+  },
+  {
+   "id": "c8-8-q03",
+   "text": "Chandrayaan - 1 was launched on",
+   "part": "Choose the best answer.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "22nd October 2008",
+    "8th November 2008",
+    "22nd July 2019",
+    "22nd October 2019"
+   ]
+  },
+  {
+   "id": "c8-8-q04",
+   "text": "________ is called as Red planet.",
+   "part": "Choose the best answer.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ]
+  },
+  {
+   "id": "c8-8-q10",
+   "text": "Mars revolves around the Sun once in __________ days.",
+   "part": "Fill in the blanks.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-8-q11",
+   "text": "__________ is India’s first interplanetary mission.",
+   "part": "Fill in the blanks.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-8-q14",
+   "text": "Chandrayaan-1 was launched from Sriharikota.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-8-q15",
+   "text": "Mars is the smallest planet in the Solar system.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 92
+  },
+  {
+   "id": "c8-8-q20",
+   "text": "What are the objectives of Chandrayaan -1?",
+   "part": "Answer briefly.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-8-q21",
+   "text": "List out the objectives of Mangalyaan.",
+   "part": "Answer briefly.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-8-q24",
+   "text": "What are the achievements of Chandrayaan - 1?",
+   "part": "Answer in detail.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-8.2-01",
+   "en-c8-8.2-02",
+   "en-c8-8.2-03",
+   "en-c8-8.2-04",
+   "en-c8-8.2-05",
+   "en-c8-8.2-06",
+   "en-c8-8.2-07",
+   "en-c8-8.2-08",
+   "en-c8-8.2-09",
+   "en-c8-8.2-10",
+   "en-c8-8.2-11",
+   "en-c8-8.2-12"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ec9cbb11ac473c862586",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

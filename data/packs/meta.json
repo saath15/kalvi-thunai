@@ -1,0 +1,1 @@
+{"embedding_model": "e5", "embedding_model_name": "intfloat/multilingual-e5-small", "confidence": {"min_cos_with_overlap": 0.8, "min_cos_alone": 0.88}, "note": "Chosen by the retrieval eval (docs/eval.md). Read by the Docker build to pre-download the model."}

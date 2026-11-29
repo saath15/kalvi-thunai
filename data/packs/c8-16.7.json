@@ -1,0 +1,119 @@
+{
+ "id": "c8-16.7",
+ "section_id": "c8-16.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.7",
+ "title_en": "Virions",
+ "title_ta": "விரியான்கன்கள்",
+ "page": 184,
+ "pages": [
+  184
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.7-i1",
+   "en": "A virion is the complete virus particle consisting of an outer protein shell called a capsid and an inner core of nucleic acid.",
+   "ta": "விரியான் என்பது வெளிப்புற புரத உறையான காப்சிட் மற்றும் உள்ளே உள்ள நியூக்ளிக் அமில மையத்தைக் கொண்ட முழு வைரஸ் துகள் ஆகும்.",
+   "probe_ta": "ஒரு வைரஸ் செல்லுக்கு வெளியே இருந்தால் அது என்னவென்று அழைக்கப்படும்?",
+   "terms": [
+    "virion",
+    "capsid",
+    "nucleic acid"
+   ],
+   "evidence": "Virion is an entire virus particle consisting of an outer protein shell called a capsid and an inner core of nucleic acid (RNA or DNA).",
+   "chunk_id": "en-c8-16.7-01",
+   "page": 184,
+   "evidence_score": 93.5
+  },
+  {
+   "id": "c8-16.7-i2",
+   "en": "When a virus is found outside the cell, it is known as a virion and it has the capacity to infect living tissue.",
+   "ta": "வைரஸ் செல்லை விட்டு வெளியே இருக்கும்போது அது விரியான் எனப்படுகிறது, மேலும் அது உயிருள்ள திசுக்களை பாதிக்கும் திறன் கொண்டது.",
+   "probe_ta": "உயிருள்ள திசுக்களை பாதிக்கும் திறன் விரியானுக்கு எப்படி வருகிறது?",
+   "terms": [
+    "extracellular",
+    "virion"
+   ],
+   "evidence": "Virion has the capacity to infect the living tissue.",
+   "chunk_id": "en-c8-16.7-01",
+   "page": 184,
+   "evidence_score": 89.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "virion",
+   "ta": "விரியான்",
+   "source": "llm"
+  },
+  {
+   "en": "capsid",
+   "ta": "காப்சிட்",
+   "source": "llm"
+  },
+  {
+   "en": "nucleic acid",
+   "ta": "நியூக்ளிக் அமிலம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.7-i1",
+   "ta": "ஒரு வைரஸ் செல்லுக்கு வெளியே இருந்தால் அது என்னவென்று அழைக்கப்படும்?"
+  },
+  {
+   "idea_id": "c8-16.7-i2",
+   "ta": "உயிருள்ள திசுக்களை பாதிக்கும் திறன் விரியானுக்கு எப்படி வருகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-16.1",
+   "reason": "This section defines the complete virus particle, building on the prior introduction to viruses.",
+   "evidence": "Virion is an entire virus particle consisting of an outer protein shell called a capsid and an inner core of nucleic acid (RNA or DNA).",
+   "chunk_id": "en-c8-16.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Virus",
+   "class": 8,
+   "term": null,
+   "chapter": 16
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-16-q08",
+   "text": "The infecting virus particle found outside the host cell is _______.",
+   "part": "Fill in the blanks.",
+   "printed_page": 189,
+   "unit_no": 16,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-16.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "bc6ddf82f222f2984f0e",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

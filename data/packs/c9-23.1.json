@@ -1,0 +1,150 @@
+{
+ "id": "c9-23.1",
+ "section_id": "c9-23.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.1",
+ "title_en": "Horticulture",
+ "title_ta": "தோட்டக்கலை",
+ "page": 273,
+ "pages": [
+  273,
+  274,
+  275
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.1-i1",
+   "en": "Horticulture is a branch of agriculture dealing with the cultivation of fruits, vegetables, and ornamental plants, and it is both a science and an art.",
+   "ta": "தோட்டக்கலை என்பது பழங்கள், காய்கறிகள் மற்றும் அலங்காரத் தாவரங்களை வளர்க்கும் விவசாயத்தின் ஒரு பிரிவாகும், இது அறிவியலும் கலையும் ஆகும்.",
+   "probe_ta": "தோட்டக்கலை ஏன் அறிவியல் மற்றும் கலை இரண்டாகவும் கருதப்படுகிறது?",
+   "terms": [
+    "horticulture",
+    "ornamental plants"
+   ],
+   "evidence": "Horticulture is a branch of agriculture that deals with cultivation of fruits, vegetables, and ornamental plants.",
+   "chunk_id": "en-c9-23.1-01",
+   "page": 273,
+   "evidence_score": 93.8
+  },
+  {
+   "id": "c9-23.1-i2",
+   "en": "The four main classes of horticulture are Pomology, Olericulture, Floriculture, and Landscape gardening.",
+   "ta": "தோட்டக்கலையின் நான்கு முக்கிய பிரிவுகள் பழ வளர்ப்பு, காய்கறி வளர்ப்பு, மலர் வளர்ப்பு மற்றும் நிலப்பரப்பு தோட்டக்கலை ஆகும்.",
+   "probe_ta": "பழ வளர்ப்பு மற்றும் காய்கறி வளர்ப்பு ஆகியவற்றுக்கு என்ன வித்தியாசம்?",
+   "terms": [
+    "Pomology",
+    "Olericulture",
+    "Floriculture",
+    "Landscape gardening"
+   ],
+   "evidence": "There are four main classes of horticulture: (i) Pomology (fruit farming), (ii) Olericulture (vegetable farming), (iii) Floriculture (flower farming), (iv) Landscape gardening.",
+   "chunk_id": "en-c9-23.1-01",
+   "page": 273,
+   "evidence_score": 69.2
+  },
+  {
+   "id": "c9-23.1-i3",
+   "en": "Vegetable farming is classified into kitchen gardening, commercial gardening, and vegetable forcing.",
+   "ta": "காய்கறி வளர்ப்பு என்பது வீட்டுத் தோட்டம், வணிகத் தோட்டம் மற்றும் செயற்கை முறையில் வளர்த்தல் என மூன்று வகையாகப் பிரிக்கப்பட்டுள்ளது.",
+   "probe_ta": "வீட்டுத் தோட்டத்தில் என்னென்ன காய்கறிகள் வளர்க்கலாம்?",
+   "terms": [
+    "vegetable forcing",
+    "commercial gardening"
+   ],
+   "evidence": "Vegetable farming can be classified into: i) Kitchen or Nutrition gardening ii) Commercial gardening iii) Vegetable forcing.",
+   "chunk_id": "en-c9-23.1-01",
+   "page": 273,
+   "evidence_score": 75.0
+  },
+  {
+   "id": "c9-23.1-i4",
+   "en": "Floriculture is the art of cultivating flowering and ornamental plants for beauty, and it includes traditional flowers, cut flowers, and value-added products like essential oils.",
+   "ta": "மலர்க்கலை என்பது அழகுக்காக பூக்கள் மற்றும் அலங்காரத் தாவரங்களை வளர்க்கும் கலையாகும், இதில் பாரம்பரிய பூக்கள் மற்றும் அத்தியாவசிய எண்ணெய்கள் போன்ற மதிப்பு கூட்டப்பட்ட பொருட்களும் அடங்கும்.",
+   "probe_ta": "பூக்கள் அழகுக்காக மட்டுமா அல்லது வேறு எதற்காவது பயன்படுகிறதா?",
+   "terms": [
+    "Floriculture",
+    "essential oils"
+   ],
+   "evidence": "Floriculture is the art of cultivation of flowering and ornamental plants in garden for beauty or floristry.",
+   "chunk_id": "en-c9-23.1-02",
+   "page": 273,
+   "evidence_score": 85.3
+  },
+  {
+   "id": "c9-23.1-i5",
+   "en": "Landscape horticulture involves designing and constructing landscapes in homes and public areas to imitate natural scenery.",
+   "ta": "நிலப்பரப்பு தோட்டக்கலை என்பது வீடுகள் மற்றும் பொது இடங்களில் இயற்கையான காட்சிகளைப் போல வடிவமைத்து உருவாக்குவதாகும்.",
+   "probe_ta": "இயற்கை காட்சிகளைப் போல நிலப்பரப்பை ஏன் உருவாக்க வேண்டும்?",
+   "terms": [
+    "Landscape horticulture"
+   ],
+   "evidence": "Landscape horticulture is the study of designing and constructing landscapes in homes, business firms and public areas to imitate natural scenery Figure 23.6 Landscape gardening Organic manures are predominantly derived from plant debris, animal faeces and microbes.",
+   "chunk_id": "en-c9-23.1-03",
+   "page": 274,
+   "evidence_score": 79.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Olericulture",
+   "ta": "காய் கறி மற்றும் உணவுத்தாவரங்கழள வளரத்தல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.1-i1",
+   "ta": "தோட்டக்கலை ஏன் அறிவியல் மற்றும் கலை இரண்டாகவும் கருதப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-23.1-i2",
+   "ta": "பழ வளர்ப்பு மற்றும் காய்கறி வளர்ப்பு ஆகியவற்றுக்கு என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c9-23.1-i3",
+   "ta": "வீட்டுத் தோட்டத்தில் என்னென்ன காய்கறிகள் வளர்க்கலாம்?"
+  },
+  {
+   "idea_id": "c9-23.1-i4",
+   "ta": "பூக்கள் அழகுக்காக மட்டுமா அல்லது வேறு எதற்காவது பயன்படுகிறதா?"
+  },
+  {
+   "idea_id": "c9-23.1-i5",
+   "ta": "இயற்கை காட்சிகளைப் போல நிலப்பரப்பை ஏன் உருவாக்க வேண்டும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.1-01",
+   "en-c9-23.1-02",
+   "en-c9-23.1-03",
+   "en-c9-23.1-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2921738127c0c5f08ced",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-23.0",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

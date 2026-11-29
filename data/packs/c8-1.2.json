@@ -1,0 +1,487 @@
+{
+ "id": "c8-1.2",
+ "section_id": "c8-1.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.2",
+ "title_en": "International System of Units",
+ "title_ta": "பன்ன நாட்டு அலகு முறை",
+ "page": 2,
+ "pages": [
+  2,
+  3,
+  4,
+  5
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-1.2-i1",
+   "en": "Scientists chose seven physical quantities as Base Quantities and defined a Standard Unit to measure each one, known as Base Units or Fundamental Units.",
+   "ta": "அறிவியலாளர்கள் ஏழு இயற்பியல் அளவுகளை அடிப்படை அளவுகளாகத் தேர்ந்தெடுத்து, ஒவ்வொன்றையும் அளவிட நிலையான அலகை வரையறுத்தனர், இவை அடிப்படை அலகுகள் அல்லது அடிப்படை அலகுகள் என அறியப்படுகின்றன.",
+   "probe_ta": "SI முறையில் எத்தனை அடிப்படை அளவுகள் உள்ளன?",
+   "terms": [
+    "Base Quantities",
+    "Standard Unit",
+    "SI System"
+   ],
+   "evidence": "Scientists, chose seven physical quantities as ‘Base Quantities’ and defined a ‘Standard Unit’ to measure each one.",
+   "chunk_id": "en-c8-1.2-01",
+   "page": 2,
+   "evidence_score": 97.3
+  },
+  {
+   "id": "c8-1.2-i2",
+   "en": "Temperature is a physical quantity that expresses the degree of hotness or coldness of a substance.",
+   "ta": "வெப்பநிலை என்பது ஒரு பொருளின் சூடு அல்லது குளிர்ச்சியின் அளவை வெளிப்படுத்தும் இயற்பியல் அளவாகும்.",
+   "probe_ta": "வெப்பநிலை எப்படி சூடு அல்லது குளிர்ச்சியைக் குறிக்குது?",
+   "terms": [
+    "temperature",
+    "kelvin"
+   ],
+   "evidence": "Temperature is a physical quantity that expresses the degree of hotness or coldness of a substance.",
+   "chunk_id": "en-c8-1.2-04",
+   "page": 2,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-1.2-i3",
+   "en": "Flow of electric charges, in a particular direction is known as electric current, and its SI unit is ampere denoted as A.",
+   "ta": "ஒரு குறிப்பிட்ட திசையில் மின்சார மின்னூட்டங்களின் ஓட்டம் மின்சாரம் என அழைக்கப்படுகிறது, இதன் SI அலகு ஆம்பியர் (A) ஆகும்.",
+   "probe_ta": "மின்சாரம் எப்படி அளக்கப்படுகிறது?",
+   "terms": [
+    "electric current",
+    "ampere",
+    "coulomb"
+   ],
+   "evidence": "Flow of electric charges, in a particular direction is known as ‘electric current’.",
+   "chunk_id": "en-c8-1.2-06",
+   "page": 3,
+   "evidence_score": 98.2
+  },
+  {
+   "id": "c8-1.2-i4",
+   "en": "Amount of substance is a measure of the number of entities present in a substance, and it is measured in mole denoted as mol.",
+   "ta": "ஒரு பொருளில் உள்ள துகள்களின் எண்ணிக்கையை அளவிடும் அளவு, மோல் (mol) என்ற அலகில் அளவிடப்படுகிறது.",
+   "probe_ta": "ஒரு பொருளில் உள்ள அணுக்களை எப்படி கணக்கிடுவது?",
+   "terms": [
+    "amount of substance",
+    "mole",
+    "Avogadro Number"
+   ],
+   "evidence": "It is denoted as ‘mol’.",
+   "chunk_id": "en-c8-1.2-08",
+   "page": 3,
+   "evidence_score": 82.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "temperature",
+   "ta": "வெப்பநிலை",
+   "source": "llm"
+  },
+  {
+   "en": "electric current",
+   "ta": "மின்சாரம்",
+   "source": "llm"
+  },
+  {
+   "en": "amount of substance",
+   "ta": "பொருளின் அளவு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-1.2-i1",
+   "ta": "SI முறையில் எத்தனை அடிப்படை அளவுகள் உள்ளன?"
+  },
+  {
+   "idea_id": "c8-1.2-i2",
+   "ta": "வெப்பநிலை எப்படி சூடு அல்லது குளிர்ச்சியைக் குறிக்குது?"
+  },
+  {
+   "idea_id": "c8-1.2-i3",
+   "ta": "மின்சாரம் எப்படி அளக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c8-1.2-i4",
+   "ta": "ஒரு பொருளில் உள்ள அணுக்களை எப்படி கணக்கிடுவது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-1.0",
+   "reason": "This section builds on the introduction to measurement by introducing the SI system and its units.",
+   "evidence": "It is a SI uinit.",
+   "chunk_id": "en-c8-1.2-08",
+   "evidence_score": 66.7,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 1
+  },
+  {
+   "section_id": "c8-1.1",
+   "reason": "This section builds on the unit systems by explaining the SI system as a uniform system of units.",
+   "evidence": "So, they planned to follow a uniform system for taking the measurements.",
+   "chunk_id": "en-c8-1.2-01",
+   "evidence_score": 100.0,
+   "title_en": "Unit Systems",
+   "class": 8,
+   "term": null,
+   "chapter": 1
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-1-q01",
+   "text": "Which one the following systems of unit is the British System of unit?",
+   "part": "Choose the best answer.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "CGS",
+    "MKS",
+    "FPS",
+    "SI"
+   ]
+  },
+  {
+   "id": "c8-1-q02",
+   "text": "Electric current is a ______quantity",
+   "part": "Choose the best answer.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "base",
+    "supplementary",
+    "derived",
+    "professional"
+   ]
+  },
+  {
+   "id": "c8-1-q03",
+   "text": "SI unit of temperature is ______",
+   "part": "Choose the best answer.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "celsius",
+    "fahrenheit",
+    "kelvin",
+    "ampere"
+   ]
+  },
+  {
+   "id": "c8-1-q04",
+   "text": "Luminous intensity is the intensity of ______",
+   "part": "Choose the best answer.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "laser light",
+    "UV light",
+    "visible light",
+    "IR light"
+   ]
+  },
+  {
+   "id": "c8-1-q07",
+   "text": "The solid angle is measured in _______.",
+   "part": "Fill in the blanks.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-1-q08",
+   "text": "The coldness or hotness of a substance is expressed by _______.",
+   "part": "Fill in the blanks.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-1-q09",
+   "text": "_______ is used to measure electric current.",
+   "part": "Fill in the blanks.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-1-q10",
+   "text": "One mole of a substance contains _______ atoms or molecules.",
+   "part": "Fill in the blanks.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-1-q13",
+   "text": "The intersection of two straight lines gives us _______.",
+   "part": "Fill in the blanks.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 2,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-1-q14",
+   "text": "Temperature is a measure of total kinetic energy of the particles in a system.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-1-q15",
+   "text": "If one coulomb of charge is flowing in one minute, it is called ‘ampere’.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-1-q16",
+   "text": "Amount of substance gives the number of particles present in a substance.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-1-q17",
+   "text": "Intensity of light coming from a candle is approximately equal to one ‘candela’.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 9,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-1-q19",
+   "text": "Angle formed at the top of a cone is an example for ‘plane angle’.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-1-q21",
+   "text": "Assertion: The SI system of units is the suitable system for measurements. Reason: The SI unit of temperature is kelvin.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 5,
+   "q_no": 1,
+   "options": [
+    "\u0007Both assertion and reason are true and reason is the correct explanation of the assertion.",
+    "\u0007Both assertion and reason are true but reason is not the correct explanation of the assertion.",
+    "Assertion is true, but reason is false.",
+    "Both assertion and reason are false."
+   ]
+  },
+  {
+   "id": "c8-1-q22",
+   "text": "Assertion: Electric current, amount of substance, luminous intensity are the fundamental physical quantities. Reason: They are independent of each other.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 5,
+   "q_no": 2,
+   "options": [
+    "\u0007Both assertion and reason are true and reason is the correct explanation of the assertion.",
+    "\u0007Both assertion and reason are true but reason is not the correct explanation of the assertion.",
+    "Assertion is true, but reason is false.",
+    "Both assertion and reason are false."
+   ]
+  },
+  {
+   "id": "c8-1-q23",
+   "text": "Assertion: Radian is the unit of solid angle. Reason: One radian is the angle subtended at the centre of a circle by an arc of length equal to its radius.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 5,
+   "q_no": 3,
+   "options": [
+    "\u0007Both assertion and reason are true and reason is the correct explanation of the assertion.",
+    "\u0007Both assertion and reason are true but reason is not the correct explanation of the assertion.",
+    "Assertion is true, but reason is false.",
+    "Both assertion and reason are false."
+   ]
+  },
+  {
+   "id": "c8-1-q24",
+   "text": "How many base quantities are included in SI system?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-1-q25",
+   "text": "Give the name of the instrument used for the measurement of temperature.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-1-q26",
+   "text": "What is the SI unit of luminous intensity?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-1-q32",
+   "text": "Name the three scales of temperature.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-1-q33",
+   "text": "Define - Ampere.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-1-q34",
+   "text": "What is electric current?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 7,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-1-q35",
+   "text": "What do you mean by luminous intensity?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-1-q36",
+   "text": "Define - Mole.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 7,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-1-q37",
+   "text": "What are the differences between plane angle and solid angle?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 7,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-1-q38",
+   "text": "List out the base quantities with their units.",
+   "part": "Answer in detail.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 8,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-1-q40",
+   "text": "Your friend was absent to school yesterday. You are enquiring about his absence. He told that he had fever and it was measured to be 100oC. Is it possible to have 100oC fever? If he is wrong, try to make him understand.",
+   "part": "\u0007Higher Order Thinking Question.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 9,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-1.2-01",
+   "en-c8-1.2-02",
+   "en-c8-1.2-03",
+   "en-c8-1.2-04",
+   "en-c8-1.2-05",
+   "en-c8-1.2-06",
+   "en-c8-1.2-07",
+   "en-c8-1.2-08",
+   "en-c8-1.2-09",
+   "en-c8-1.2-10",
+   "en-c8-1.2-11",
+   "en-c8-1.2-12"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "be760fae56a9c852b41b",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

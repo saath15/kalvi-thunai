@@ -1,0 +1,65 @@
+{
+ "id": "c8-5.0",
+ "section_id": "c8-5.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.0",
+ "title_en": "Introduction",
+ "title_ta": "மின்சார அறிமுகம்",
+ "page": 46,
+ "pages": [
+  46
+ ],
+ "key_ideas": [],
+ "terms": [
+  {
+   "en": "electricity",
+   "ta": "மின்சாரம்",
+   "source": "llm"
+  },
+  {
+   "en": "atoms",
+   "ta": "அணுக்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-5.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6e9a40a4503de39125f3",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Atoms are composed of subatomic particles including protons, electrons, and neutrons, and the movement of electrons creates electric current.",
+    "reason": "no book sentence matches the idea (best partial_ratio 59 < 60)",
+    "chunk_id": "en-c8-5.0-01"
+   },
+   {
+    "what": "key_idea",
+    "en": "Electricity is a form of energy used to power various household appliances such as bulbs, fans, and refrigerators.",
+    "reason": "no book sentence matches the idea (best partial_ratio 53 < 60)",
+    "chunk_id": "en-c8-5.0-01"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "id": "c6-t1-6.2",
+ "section_id": "c6-t1-6.2",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Health and Hygiene",
+ "section_no": "6.2",
+ "title_en": "Health and Nutrients",
+ "title_ta": "ஆரோக்கியமும் ஊட்டச்சத்துக்களும்",
+ "page": 89,
+ "pages": [
+  89,
+  90,
+  91,
+  92
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-6.2-i1",
+   "en": "Health is a state of complete physical, mental and social well-being and not merely absence of diseases, and eating a healthy diet keeps you physically and mentally fit.",
+   "ta": "ஆரோக்கியம் என்பது முழுமையான உடல், மனம் மற்றும் சமூக நலனின் நிலையாகும், இது நோய் இல்லாத நிலை மட்டுமல்ல; ஆரோக்கியமான உணவு உடலையும் மனதையும் தகுதியாக வைத்திருக்கிறது.",
+   "probe_ta": "ஆரோக்கியமான உணவு உடலுக்கு என்ன செய்யும்?",
+   "terms": [
+    "healthy diet",
+    "well-being"
+   ],
+   "evidence": "Eating a healthy diet keeps you physically and mentally fit.",
+   "chunk_id": "en-c6-t1-6.2-01",
+   "page": 89,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c6-t1-6.2-i2",
+   "en": "A balanced diet contains sufficient amount of various nutrients to ensure good health, and it increases the capacity to work, gives good physical and mental health, increases the capacity to resist diseases, and helps in proper growth of the body.",
+   "ta": "சரிவிகித உணவில் பல்வேறு ஊட்டச்சத்துக்கள் போதுமான அளவில் உள்ளன, இது நல்ல ஆரோக்கியத்தை உறுதி செய்கிறது; இது வேலை செய்யும் திறனை அதிகரிக்கிறது, நல்ல உடல் மற்றும் மன ஆரோக்கியத்தை தருகிறது, நோய்களை எதிர்க்கும் திறனை அதிகரிக்கிறது மற்றும் உடலின் சரியான வளர்ச்சிக்கு உதவுகிறது.",
+   "probe_ta": "சரிவிகித உணவு ஏன் முக்கியம்?",
+   "terms": [
+    "balanced diet",
+    "nutrients"
+   ],
+   "evidence": "It helps in proper growth of the body.",
+   "chunk_id": "en-c6-t1-6.2-01",
+   "page": 89,
+   "evidence_score": 97.3
+  },
+  {
+   "id": "c6-t1-6.2-i3",
+   "en": "Malnutrition occurs when all the nutrients that the body needs are not obtained in the proper proportions from the diet, and it leads to deficiency diseases.",
+   "ta": "உடலுக்குத் தேவையான அனைத்து ஊட்டச்சத்துக்களும் சரியான விகிதத்தில் உணவில் கிடைக்காதபோது ஊட்டச்சத்துக் குறைவு ஏற்படுகிறது, இது குறைபாட்டு நோய்களுக்கு வழிவகுக்கிறது.",
+   "probe_ta": "சரியான உணவு கிடைக்காததால் என்ன நோய் வரும்?",
+   "terms": [
+    "malnutrition",
+    "deficiency diseases"
+   ],
+   "evidence": "Malnutrition occurs when all the nutrients that the body needs are not obtained in the proper proportions from the diet.",
+   "chunk_id": "en-c6-t1-6.2-03",
+   "page": 89,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c6-t1-6.2-i4",
+   "en": "Physical exercise is any bodily activity that enhances or maintains physical fitness and overall health and wellness, and proper amount of rest is essential for physical and mental health.",
+   "ta": "உடல் பயிற்சி என்பது உடல் தகுதியையும் ஒட்டுமொத்த ஆரோக்கியத்தையும் மேம்படுத்தும் அல்லது பராமரிக்கும் எந்தவொரு உடல் செயல்பாடும் ஆகும், மேலும் சரியான அளவு ஓய்வு உடல் மற்றும் மன ஆரோக்கியத்திற்கு அவசியம்.",
+   "probe_ta": "ஓய்வு ஏன் முக்கியம்?",
+   "terms": [
+    "physical exercise",
+    "rest"
+   ],
+   "evidence": "Proper amount of rest is essential for physical and mental health.",
+   "chunk_id": "en-c6-t1-6.2-08",
+   "page": 90,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c6-t1-6.2-i5",
+   "en": "Hygiene refers to conditions and practices that help to maintain health and prevent the spread of diseases, and it includes personal practices like bathing, washing hands, and keeping surfaces clean.",
+   "ta": "சுகாதாரம் என்பது ஆரோக்கியத்தைப் பராமரிக்கவும் நோய்கள் பரவுவதைத் தடுக்கவும் உதவும் நிலைமைகள் மற்றும் பழக்கங்களைக் குறிக்கிறது, இதில் குளிப்பது, கைகழுவுவது மற்றும் மேற்பரப்புகளை சுத்தமாக வைத்திருப்பது போன்ற தனிப்பட்ட பழக்கங்கள் அடங்கும்.",
+   "probe_ta": "சுகாதாரம் எப்படி நோய்களைத் தடுக்கிறது?",
+   "terms": [
+    "hygiene",
+    "pathogen-free"
+   ],
+   "evidence": "According to the World Health Organization (WHO), “hygiene refers to conditions and practices that help to maintain health and prevent the spread of diseases”. hygiene involves Personal those practices performed",
+   "chunk_id": "en-c6-t1-6.2-10",
+   "page": 91,
+   "evidence_score": 76.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Malnutrition",
+   "ta": "ஊட்டச்சத்துக் குறைவு",
+   "source": "glossary"
+  },
+  {
+   "en": "Deficiency",
+   "ta": "குறைபாட்டு",
+   "source": "glossary"
+  },
+  {
+   "en": "Balanced diet",
+   "ta": "சரிவிகித உணவு",
+   "source": "glossary"
+  },
+  {
+   "en": "Hygiene",
+   "ta": "சுகாதாரம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-6.2-i1",
+   "ta": "ஆரோக்கியமான உணவு உடலுக்கு என்ன செய்யும்?"
+  },
+  {
+   "idea_id": "c6-t1-6.2-i2",
+   "ta": "சரிவிகித உணவு ஏன் முக்கியம்?"
+  },
+  {
+   "idea_id": "c6-t1-6.2-i3",
+   "ta": "சரியான உணவு கிடைக்காததால் என்ன நோய் வரும்?"
+  },
+  {
+   "idea_id": "c6-t1-6.2-i4",
+   "ta": "ஓய்வு ஏன் முக்கியம்?"
+  },
+  {
+   "idea_id": "c6-t1-6.2-i5",
+   "ta": "சுகாதாரம் எப்படி நோய்களைத் தடுக்கிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-6.1",
+   "reason": "Builds on the nutrient types defined in the previous section to explain balanced diet and deficiency diseases.",
+   "evidence": "Malnutrition leads to deficiency diseases.",
+   "chunk_id": "en-c6-t1-6.2-03",
+   "evidence_score": 74.3,
+   "title_en": "Components of Food",
+   "class": 6,
+   "term": 1,
+   "chapter": 6
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-6-q11",
+   "text": "Malnutrition leads to _________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q12",
+   "text": "Iodine deficiency leads to ______ in adults.",
+   "part": "Fill in the blanks.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-6-q27",
+   "text": "Define balanced diet.",
+   "part": "Answer very briefly.",
+   "printed_page": 94,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-6.2-01",
+   "en-c6-t1-6.2-02",
+   "en-c6-t1-6.2-03",
+   "en-c6-t1-6.2-04",
+   "en-c6-t1-6.2-05",
+   "en-c6-t1-6.2-06",
+   "en-c6-t1-6.2-07",
+   "en-c6-t1-6.2-08",
+   "en-c6-t1-6.2-09",
+   "en-c6-t1-6.2-10",
+   "en-c6-t1-6.2-11",
+   "en-c6-t1-6.2-12"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5bff7c55c3d401ad4660",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

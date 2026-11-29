@@ -1,0 +1,233 @@
+{
+ "id": "c8-17.3",
+ "section_id": "c8-17.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.3",
+ "title_en": "Bryophytes",
+ "title_ta": "பிரையோஃபைட்டா",
+ "page": 196,
+ "pages": [
+  196,
+  197
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.3-i1",
+   "en": "Bryophytes are the primitive and simplest group of terrestrial and non-vascular cryptogams that live on land and in water, requiring water to complete their life cycle, and are called amphibians of the plant kingdom.",
+   "ta": "பிரையோஃபைட்டுகள் தாவர உலகின் பழமையான மற்றும் எளிய நிலப்பரப்பு மற்றும் வாஸ்குலர் அல்லாத கிரிப்டோகேம்கள்; இவை நிலத்திலும் நீரிலும் வாழ்கின்றன, இவற்றின் வாழ்க்கைச் சுழற்சியை முடிக்க நீர் அவசியம், எனவே இவை தாவர உலகின் நீர்நில வாழ்வன என அழைக்கப்படுகின்றன.",
+   "probe_ta": "பிரையோஃபைட்டுகள் ஏன் தாவர உலகின் நீர்நில வாழ்வன என்று அழைக்கப்படுகின்றன?",
+   "terms": [
+    "Bryophytes",
+    "cryptogams",
+    "non-vascular"
+   ],
+   "evidence": "Bryophytes are the primitive and simplest group of plants.",
+   "chunk_id": "en-c8-17.3-01",
+   "page": 196,
+   "evidence_score": 94.5
+  },
+  {
+   "id": "c8-17.3-i2",
+   "en": "Bryophytes exhibit distinct alternation of generations where the gametophyte generation is dominant and the sporophytic generation is small and dependent on the gametophytic generation.",
+   "ta": "பிரையோஃபைட்டுகளில் தனித்துவமான தலைமுறை மாற்றம் உள்ளது, இதில் கேமட்டோஃபைட் தலைமுறை ஆதிக்கம் செலுத்துகிறது மற்றும் ஸ்போரோஃபைட் தலைமுறை சிறியதாகவும் கேமட்டோஃபைட் தலைமுறையைச் சார்ந்தும் உள்ளது.",
+   "probe_ta": "பிரையோஃபைட்டுகளில் எந்த தலைமுறை பெரியதாகவும் ஆதிக்கம் செலுத்துவதாகவும் இருக்கும்?",
+   "terms": [
+    "alternation of generation",
+    "gametophyte",
+    "sporophyte"
+   ],
+   "evidence": "Gametophyte generation is dominant and sporophytic generation is small.",
+   "chunk_id": "en-c8-17.3-01",
+   "page": 196,
+   "evidence_score": 94.4
+  },
+  {
+   "id": "c8-17.3-i3",
+   "en": "Sexual reproduction in bryophytes is oogamous, involving well-developed sex organs antheridia that produce antherozoids and archegonia that contain an egg, where the antherozoid swims through water to fertilize the egg and form a diploid zygote.",
+   "ta": "பிரையோஃபைட்டுகளில் பாலின இனப்பெருக்கம் ஓகோமஸ் வகையைச் சேர்ந்தது; இதில் ஆந்த்ரிடியம் எனப்படும் ஆண் இன உறுப்பு ஆந்த்ரோசோய்டுகளை உருவாக்குகிறது மற்றும் ஆர்கோனியம் எனப்படும் பெண் இன உறுப்பு முட்டையைக் கொண்டுள்ளது, ஆந்த்ரோசோய்டு நீரின் உதவியுடன் நீந்திச் சென்று முட்டையை கருவுறச் செய்து இருமய சைகோட்டை உருவாக்குகிறது.",
+   "probe_ta": "ஆண் மற்றும் பெண் இன உறுப்புகள் என்னென்ன, கருவுறுதல் எப்படி நடக்கும்?",
+   "terms": [
+    "antheridia",
+    "archegonia",
+    "oogamous"
+   ],
+   "evidence": "It fertilizes the egg and forms zygote (2n).",
+   "chunk_id": "en-c8-17.3-01",
+   "page": 196,
+   "evidence_score": 77.3
+  },
+  {
+   "id": "c8-17.3-i4",
+   "en": "Bryophytes are classified into three classes: Hepaticopsida (Liverworts), Anthocerotopsida (Hornworts), and Bryopsida (Mosses), with lower forms having undifferentiated thallus gametophytes and higher forms having differentiated stem, leaf, and root-like parts with a protonemal stage.",
+   "ta": "பிரையோஃபைட்டுகள் மூன்று வகுப்புகளாகப் பிரிக்கப்படுகின்றன: ஹெபாட்டிக்opsida (லிவர்வார்ட்ஸ்), ஆந்தோசெரோடோப்சிடா (ஹார்ன்வார்ட்ஸ்), மற்றும் பிரையோப்சிடா (மோஸ்கள்); கீழ் வடிவங்களில் வேறுபடுத்தப்படாத தாலஸ் கேமட்டோஃபைட்டுகள் உள்ளன, உயர் வடிவங்களில் தண்டு, இலை மற்றும் வேர் போன்ற பகுதிகள் கொண்ட புரோட்டோனீமல் கட்டமும் உள்ளது.",
+   "probe_ta": "பிரையோஃபைட்டுகள் எத்தனை வகுப்புகளாகப் பிரிக்கப்படுகின்றன, புரோட்டோனீமல் கட்டம் எதில் இருக்கும்?",
+   "terms": [
+    "Hepaticopsida",
+    "Bryopsida",
+    "protonemal stage"
+   ],
+   "evidence": "Protonemal stage is absent.",
+   "chunk_id": "en-c8-17.3-02",
+   "page": 196,
+   "evidence_score": 77.3
+  },
+  {
+   "id": "c8-17.3-i5",
+   "en": "Bryophytes prevent soil erosion, Sphagnum can absorb large amounts of water and is used by gardeners in nurseries, and peat obtained from Sphagnum is a valuable fuel like coal.",
+   "ta": "பிரையோஃபைட்டுகள் மண் அரிப்பைத் தடுக்கின்றன; ஸ்பாகனம் அதிக அளவு நீரை உறிஞ்சக்கூடியது, எனவே தோட்டக்காரர்களால் நாற்றங்கால்களில் பயன்படுத்தப்படுகிறது; ஸ்பாகனத்திலிருந்து பெறப்படும் பீட் நிலக்கரி போன்ற மதிப்புமிக்க எரிபொருளாகும்.",
+   "probe_ta": "ஸ்பாகனம் நாற்றங்கால்களில் எப்படிப் பயன்படுகிறது, பீட் எதற்குப் பயன்படுகிறது?",
+   "terms": [
+    "soil erosion",
+    "peat",
+    "fuel"
+   ],
+   "evidence": "Bryophytes prevent soil erosion.",
+   "chunk_id": "en-c8-17.3-02",
+   "page": 196,
+   "evidence_score": 98.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Bryophytes",
+   "ta": "பிரையோஃபைட்டுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Rhizoid",
+   "ta": "ரைசாய்டு",
+   "source": "llm"
+  },
+  {
+   "en": "Gametophyte",
+   "ta": "கேமட்டோஃபைட்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.3-i1",
+   "ta": "பிரையோஃபைட்டுகள் ஏன் தாவர உலகின் நீர்நில வாழ்வன என்று அழைக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c8-17.3-i2",
+   "ta": "பிரையோஃபைட்டுகளில் எந்த தலைமுறை பெரியதாகவும் ஆதிக்கம் செலுத்துவதாகவும் இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-17.3-i3",
+   "ta": "ஆண் மற்றும் பெண் இன உறுப்புகள் என்னென்ன, கருவுறுதல் எப்படி நடக்கும்?"
+  },
+  {
+   "idea_id": "c8-17.3-i4",
+   "ta": "பிரையோஃபைட்டுகள் எத்தனை வகுப்புகளாகப் பிரிக்கப்படுகின்றன, புரோட்டோனீமல் கட்டம் எதில் இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-17.3-i5",
+   "ta": "ஸ்பாகனம் நாற்றங்கால்களில் எப்படிப் பயன்படுகிறது, பீட் எதற்குப் பயன்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q05",
+   "text": "Plants that prevent soil erosion are",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "algae",
+    "fungi",
+    "bryophytes",
+    "pteridophytes"
+   ]
+  },
+  {
+   "id": "c8-17-q18",
+   "text": "Xylem and phloem are absent in________ plants.",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 9,
+   "options": []
+  },
+  {
+   "id": "c8-17-q25",
+   "text": "All bryophytes are hydrophytes.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-17-q27",
+   "text": "Mosses are the well developed plant in bryophytes.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-17-q28",
+   "text": "The dominant phase of the bryophytes is sporophyte.",
+   "part": "�State true or false. If false, correct the statement.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 3,
+   "q_no": 9,
+   "options": []
+  },
+  {
+   "id": "c8-17-q38",
+   "text": "How many classes are there in bryophytes? What are they?",
+   "part": "�Answer briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-17.3-01",
+   "en-c8-17.3-02",
+   "en-c8-17.3-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:57+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "58d1a69d850366e46529",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-17.2",
+    "reason": "no sentence of this section supports the link (best 51 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-4.1",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

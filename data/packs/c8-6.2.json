@@ -1,0 +1,246 @@
+{
+ "id": "c8-6.2",
+ "section_id": "c8-6.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.2",
+ "title_en": "Propagation of Sound",
+ "title_ta": "ஒலி பரவுதல்",
+ "page": 61,
+ "pages": [
+  61,
+  62
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.2-i1",
+   "en": "Sound travels from one place to another and needs a medium like air to travel, as shown when sound from a mobile phone inside a bell jar becomes feebler as air is removed.",
+   "ta": "ஒலி ஒரு இடத்திலிருந்து மற்றொரு இடத்திற்குப் பயணிக்கிறது, அது பயணிக்க காற்று போன்ற ஊடகம் தேவைப்படுகிறது, வெற்றிடப் பம்ப் மூலம் காற்றை வெளியேற்றும்போது ஒலி மெலிவடைவது இதைக் காட்டுகிறது.",
+   "probe_ta": "காற்றை முழுவதுமாக வெளியேற்றிவிட்டால், ஒலி ஏன் கேட்காமல் போகிறது?",
+   "terms": [
+    "vacuum",
+    "medium"
+   ],
+   "evidence": "He is able to hear because your sound travels from one place to another.",
+   "chunk_id": "en-c8-6.2-01",
+   "page": 61,
+   "evidence_score": 70.3
+  },
+  {
+   "id": "c8-6.2-i2",
+   "en": "Sound travels in water and solids, and its speed is more in solids than in liquids and very less in gases.",
+   "ta": "ஒலி நீர் மற்றும் திடப்பொருட்களிலும் பயணிக்கிறது, அதன் வேகம் திரவங்களை விட திடப்பொருட்களில் அதிகமாகவும் வாயுக்களில் மிகவும் குறைவாகவும் இருக்கும்.",
+   "probe_ta": "தண்ணீரை விட இரும்பில் ஒலி வேகம் அதிகமாக இருக்குமா?",
+   "terms": [
+    "speed of sound"
+   ],
+   "evidence": "Sound travels in water and solids also.",
+   "chunk_id": "en-c8-6.2-03",
+   "page": 61,
+   "evidence_score": 93.3
+  },
+  {
+   "id": "c8-6.2-i3",
+   "en": "The speed of sound depends on the properties of the medium such as temperature, pressure, and humidity, increasing with temperature and humidity.",
+   "ta": "ஒலியின் வேகம் ஊடகத்தின் வெப்பநிலை, அழுத்தம் மற்றும் ஈரப்பதம் போன்ற பண்புகளைப் பொறுத்தது, வெப்பநிலை மற்றும் ஈரப்பதம் அதிகரிக்கும் போது வேகம் அதிகரிக்கிறது.",
+   "probe_ta": "கோடைகாலத்தில் காற்று ஈரப்பதமாக இருக்கும்போது ஒலி வேகம் அதிகமாக இருக்குமா?",
+   "terms": [
+    "temperature",
+    "humidity"
+   ],
+   "evidence": "Given, n = 5 Hz, v = 25 ms-1 v = nλ λ = v/n = 25/5 = 5 m The speed of sound depends on the properties of the medium through which it travels, like temperature, pressure and humidity.",
+   "chunk_id": "en-c8-6.2-06",
+   "page": 62,
+   "evidence_score": 74.8
+  },
+  {
+   "id": "c8-6.2-i4",
+   "en": "When a body vibrates, it displaces adjacent particles, exerting force on them in a continuing process until the sound reaches the ear, creating compressions and rarefactions.",
+   "ta": "ஒரு பொருள் அதிர்வுறும் போது, அதனுடன் தொடர்பில் உள்ள துகள்களை இடப்பெயர்ச்சி செய்து, அடுத்த துகளின் மீது விசையைச் செலுத்துகிறது, இந்தச் செயல் ஒலி காது வரை செல்லும் வரை தொடர்கிறது, இதனால் இறுக்கங்கள் மற்றும் தளர்ச்சிகள் உருவாகின்றன.",
+   "probe_ta": "ஒரு அதிர்வுறும் tuning fork காற்றை எப்படி முன்னும் பின்னும் தள்ளுகிறது?",
+   "terms": [
+    "compression",
+    "rarefaction"
+   ],
+   "evidence": "This process continues in the medium till the sound reaches the ear of the person.",
+   "chunk_id": "en-c8-6.2-09",
+   "page": 62,
+   "evidence_score": 67.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Frequency",
+   "ta": "அதிர்வெண்",
+   "source": "llm"
+  },
+  {
+   "en": "Wavelength",
+   "ta": "அலைநீளம்",
+   "source": "llm"
+  },
+  {
+   "en": "Speed",
+   "ta": "வேகம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.2-i1",
+   "ta": "காற்றை முழுவதுமாக வெளியேற்றிவிட்டால், ஒலி ஏன் கேட்காமல் போகிறது?"
+  },
+  {
+   "idea_id": "c8-6.2-i2",
+   "ta": "தண்ணீரை விட இரும்பில் ஒலி வேகம் அதிகமாக இருக்குமா?"
+  },
+  {
+   "idea_id": "c8-6.2-i3",
+   "ta": "கோடைகாலத்தில் காற்று ஈரப்பதமாக இருக்கும்போது ஒலி வேகம் அதிகமாக இருக்குமா?"
+  },
+  {
+   "idea_id": "c8-6.2-i4",
+   "ta": "ஒரு அதிர்வுறும் tuning fork காற்றை எப்படி முன்னும் பின்னும் தள்ளுகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-6.1",
+   "reason": "Uses the concept of vibration to explain how sound propagates through a medium",
+   "evidence": "These compressions and rarefactions produce the sound wave, which propagates through the medium.",
+   "chunk_id": "en-c8-6.2-09",
+   "evidence_score": 61.5,
+   "title_en": "Production of Sound",
+   "class": 8,
+   "term": null,
+   "chapter": 6
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-6-q01",
+   "text": "Sound waves travel very fast in",
+   "part": "Choose the best answer.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "air",
+    "metals",
+    "vacuum",
+    "liquids"
+   ]
+  },
+  {
+   "id": "c8-6-q16",
+   "text": "Assertion: When lightning strikes, the sound is heard a little after the flash is seen. Reason: The velocity of light is greater than that of the sound.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 4,
+   "q_no": 1,
+   "options": [
+    "Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "Both assertion and reason are true but reason is not the correct explanation of assertion.",
+    "Assertion is true but reason is false.",
+    "Assertion is false but reason is true. E. Both Assertion and reason are false."
+   ]
+  },
+  {
+   "id": "c8-6-q17",
+   "text": "Assertion: Two persons on the surface of moon cannot talk to each other. Reason: There is no atmosphere on moon.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 4,
+   "q_no": 2,
+   "options": [
+    "Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "Both assertion and reason are true but reason is not the correct explanation of assertion.",
+    "Assertion is true but reason is false.",
+    "Assertion is false but reason is true. E. Both Assertion and reason are false."
+   ]
+  },
+  {
+   "id": "c8-6-q19",
+   "text": "Give an example to show that light travels faster than sound?",
+   "part": "Answer briefly.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-6-q27",
+   "text": "Describe an experiment to show that sound cannot travel through vaccum.",
+   "part": "Answer in detail.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-6-q31",
+   "text": "Ruthvik and Ruha hear a gunshot 2 second after it is fired. How far away from the gun they are standing? (Speed of sound in air is equal to 330ms-1)",
+   "part": "Problems.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-6-q32",
+   "text": "A sound wave travels 2000 m in 8 s. What is the velocity of the sound?",
+   "part": "Problems.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-6-q33",
+   "text": "A wave with a frequency of 500 Hz is traveling at a speed of 200 ms-1. What is the wavelength?",
+   "part": "Problems.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-6.2-01",
+   "en-c8-6.2-02",
+   "en-c8-6.2-03",
+   "en-c8-6.2-04",
+   "en-c8-6.2-05",
+   "en-c8-6.2-06",
+   "en-c8-6.2-07",
+   "en-c8-6.2-08",
+   "en-c8-6.2-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7b56cb0cdbfc6fdd9387",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "c8-21.5",
+ "section_id": "c8-21.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Crop Production and Management",
+ "section_no": "21.5",
+ "title_en": "Bio-indicators",
+ "title_ta": "உயிரி – சுட்டிக்காட்டிகள்",
+ "page": 253,
+ "pages": [
+  253
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-21.5-i1",
+   "en": "A bio-indicator is any species or group of species whose function or status reveals the qualitative status of the environment.",
+   "ta": "உயிரியல் சுட்டிக்காட்டி என்பது எந்தவொரு உயிரினமும் அல்லது உயிரினக் குழுவும் ஆகும், அதன் செயல்பாடு அல்லது நிலை சுற்றுச்சூழலின் தரமான நிலையை வெளிப்படுத்துகிறது.",
+   "probe_ta": "காற்றின் தரத்தை எப்படி செடிகளால சொல்ல முடியும்?",
+   "terms": [
+    "bio-indicator",
+    "environment"
+   ],
+   "evidence": "A bio-indicator or biological indicator is any species or group of species whose function or status reveals the qualitative status of the environment.",
+   "chunk_id": "en-c8-21.5-01",
+   "page": 253,
+   "evidence_score": 98.0
+  },
+  {
+   "id": "c8-21.5-i2",
+   "en": "Lichen is a natural bio-indicator of climate change and air pollution, being a combination of an alga and a fungus in symbiotic association.",
+   "ta": "லைக்கன் என்பது காலநிலை மாற்றம் மற்றும் காற்று மாசுபாட்டின் இயற்கையான உயிரியல் சுட்டிக்காட்டியாகும், இது ஒரு பாசி மற்றும் பூஞ்சையின் கூட்டுவாழ்வு சங்கத்தில் உள்ள கலவையாகும்.",
+   "probe_ta": "லைக்கன் எப்படி காற்று மாசைக் கண்டுபிடிக்குது?",
+   "terms": [
+    "lichen",
+    "symbiotic association"
+   ],
+   "evidence": "Lichen is a natural bio-indicator of climate change and air pollution effect.",
+   "chunk_id": "en-c8-21.5-01",
+   "page": 253,
+   "evidence_score": 94.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Indicator",
+   "ta": "நிறங்காட்டி",
+   "source": "glossary"
+  },
+  {
+   "en": "Bio-indicator",
+   "ta": "உயிரியல் சுட்டிக்காட்டி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-21.5-i1",
+   "ta": "காற்றின் தரத்தை எப்படி செடிகளால சொல்ல முடியும்?"
+  },
+  {
+   "idea_id": "c8-21.5-i2",
+   "ta": "லைக்கன் எப்படி காற்று மாசைக் கண்டுபிடிக்குது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-21.2",
+   "reason": "This section builds on soil health and biological activities discussed in basic crop production.",
+   "evidence": "Bio-indicators of soil health give us information about soil structure, development, nutrient storage and biological activities.",
+   "chunk_id": "en-c8-21.5-01",
+   "evidence_score": 100.0,
+   "title_en": "Basic Practices of Crop Production",
+   "class": 8,
+   "term": null,
+   "chapter": 21
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-21-q16",
+   "text": "What is bio-indicator? How does it help human beings?",
+   "part": "Answer briefly.",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 4,
+   "q_no": 5,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-21.5-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "631376bfb540be867df0",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

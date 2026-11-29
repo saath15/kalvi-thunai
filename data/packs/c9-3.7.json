@@ -1,0 +1,153 @@
+{
+ "id": "c9-3.7",
+ "section_id": "c9-3.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.7",
+ "title_en": "Archimedes' Principle",
+ "title_ta": "ஆர்க்கிமிடிஸ் தத்துவம்",
+ "page": 34,
+ "pages": [
+  34
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.7-i1",
+   "en": "Archimedes' principle states that a body immersed in a fluid experiences a vertical upward buoyant force equal to the weight of the fluid it displaces.",
+   "ta": "Archimedes' principle படி, ஒரு திரவத்தில் மூழ்கிய பொருளின் மீது செயல்படும் மேல்நோக்கிய buoyant force, அது இடமாற்றம் செய்த திரவத்தின் எடைக்கு சமமாக இருக்கும்.",
+   "probe_ta": "திரவத்தில் மூழ்கிய பொருளின் மேல்நோக்கிய விசை எதற்கு சமமாக இருக்கும்?",
+   "terms": [
+    "Archimedes' principle",
+    "buoyant force"
+   ],
+   "evidence": "Archimedes principle states that ‘a body immersed in a fluid experiences a vertical upward buoyant force equal to the weight of the fluid it displaces’.",
+   "chunk_id": "en-c9-3.7-01",
+   "page": 34,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c9-3.7-i2",
+   "en": "When a body is partially or completely immersed in a fluid at rest, it experiences an upthrust equal to the weight of the fluid displaced by it.",
+   "ta": "ஒரு பொருள் திரவத்தில் பாதி அல்லது முழுமையாக மூழ்கியிருக்கும்போது, அது இடமாற்றம் செய்த திரவத்தின் எடைக்கு சமமான upthrust-ஐ அனுபவிக்கிறது.",
+   "probe_ta": "Upthrust என்பது இடமாற்றம் செய்யப்பட்ட திரவத்தின் எடையுடன் எவ்வாறு தொடர்புடையது?",
+   "terms": [
+    "upthrust",
+    "Archimedes' principle"
+   ],
+   "evidence": "When a body is partially or completely immersed in a fluid at rest, it experiences an upthrust which is equal to the weight of the fluid displaced by it.",
+   "chunk_id": "en-c9-3.7-01",
+   "page": 34,
+   "evidence_score": 93.8
+  },
+  {
+   "id": "c9-3.7-i3",
+   "en": "Due to the upthrust acting on the body, it apparently loses a part of its weight, and the apparent loss of weight is equal to the upthrust.",
+   "ta": "Upthrust செயல்படுவதால், பொருளின் apparent weight குறைகிறது, மேலும் இந்த apparent loss of weight upthrust-க்கு சமமாக இருக்கும்.",
+   "probe_ta": "பொருளின் apparent weight குறைவதற்கு காரணம் என்ன?",
+   "terms": [
+    "upthrust",
+    "apparent loss of weight"
+   ],
+   "evidence": "Due to the upthrust acting on the body, it apparently loses a part of its weight and the apparent loss of weight is equal to the upthrust.",
+   "chunk_id": "en-c9-3.7-01",
+   "page": 34,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c9-3.7-i4",
+   "en": "The apparent weight of an object equals its true weight in air minus the upthrust, which is the weight of the water displaced.",
+   "ta": "ஒரு பொருளின் apparent weight என்பது காற்றில் உள்ள அதன் true weight-லிருந்து upthrust-ஐ (இடமாற்றம் செய்யப்பட்ட நீரின் எடை) கழித்தால் கிடைக்கும் மதிப்புக்கு சமம்.",
+   "probe_ta": "apparent weight-ஐ எப்படி கணக்கிடுவது?",
+   "terms": [
+    "apparent weight",
+    "true weight"
+   ],
+   "evidence": "Apparent weight of an object = True weight of an object in air – Upthrust (weight of water displaced)",
+   "chunk_id": "en-c9-3.7-01",
+   "page": 34,
+   "evidence_score": 68.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Archimedes' principle",
+   "ta": "ஆர்க்கிமிடிஸ் தத்துவம்",
+   "source": "llm"
+  },
+  {
+   "en": "upthrust",
+   "ta": "மேல்நோக்கு விசை",
+   "source": "llm"
+  },
+  {
+   "en": "apparent loss of weight",
+   "ta": "தோற்ற எடை இழப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "true weight",
+   "ta": "உண்மையான எடை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.7-i1",
+   "ta": "திரவத்தில் மூழ்கிய பொருளின் மேல்நோக்கிய விசை எதற்கு சமமாக இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-3.7-i2",
+   "ta": "Upthrust என்பது இடமாற்றம் செய்யப்பட்ட திரவத்தின் எடையுடன் எவ்வாறு தொடர்புடையது?"
+  },
+  {
+   "idea_id": "c9-3.7-i3",
+   "ta": "பொருளின் apparent weight குறைவதற்கு காரணம் என்ன?"
+  },
+  {
+   "idea_id": "c9-3.7-i4",
+   "ta": "apparent weight-ஐ எப்படி கணக்கிடுவது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-3.4",
+   "reason": "States that Archimedes' principle is a consequence of Pascal's law",
+   "evidence": "Archimedes principle is the consequence of Pascal’s law.",
+   "chunk_id": "en-c9-3.7-01",
+   "evidence_score": 94.5,
+   "title_en": "Pascal's Law",
+   "class": 9,
+   "term": null,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b604a59b757a9470be4a",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-3.6",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

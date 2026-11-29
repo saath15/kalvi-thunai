@@ -1,0 +1,117 @@
+{
+ "id": "c8-16.0",
+ "section_id": "c8-16.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.0",
+ "title_en": "Introduction",
+ "title_ta": "நுண்ணுயிரிகள் அறிமுகம்",
+ "page": 180,
+ "pages": [
+  180
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.0-i1",
+   "en": "Microorganisms are too small to be seen with the naked eye and require a microscope to be observed.",
+   "ta": "இந்த நுண்ணுயிரிகளை வெறும் கண்ணால் பார்க்க முடியாது, மைக்ரோஸ்கோப் மூலம் தான் பார்க்க முடியும்.",
+   "probe_ta": "ஆனா வெறும் கண்ணால பாக்கும்போது இது கண்ணுக்குத் தெரியாத அளவுக்கு சின்னதா இருக்குமா?",
+   "terms": [
+    "microorganisms",
+    "microscope"
+   ],
+   "evidence": "Microorganisms are very small in size that they cannot be seen through naked eye.",
+   "chunk_id": "en-c8-16.0-01",
+   "page": 180,
+   "evidence_score": 71.9
+  },
+  {
+   "id": "c8-16.0-i2",
+   "en": "The science that studies microorganisms is called microbiology, and they are found in air, water, soil, and inside bodies.",
+   "ta": "நுண்ணுயிரிகளைப் பற்றிப் படிக்கும் அறிவியலுக்கு மைக்ரோபயாலஜி என்று பெயர், இவை காற்று, நீர், மண் மற்றும் உடலுக்குள்ளும் காணப்படுகின்றன.",
+   "probe_ta": "இந்த நுண்ணுயிரிகள் நம்ம உடலுக்குள்ளயும் இருக்குமா?",
+   "terms": [
+    "microbiology"
+   ],
+   "evidence": "The science that deals with the study of microorganisms is known as microbiology.",
+   "chunk_id": "en-c8-16.0-01",
+   "page": 180,
+   "evidence_score": 75.5
+  },
+  {
+   "id": "c8-16.0-i3",
+   "en": "Microorganisms remain inactive under unfavorable conditions and become active during favorable conditions, and they are grouped into five categories.",
+   "ta": "சாதகமற்ற சூழ்நிலைகளில் இவை செயலற்ற நிலையில் இருக்கும், சாதகமான சூழ்நிலைகளில் செயலில் இருக்கும், மேலும் இவற்றை ஐந்து வகைகளாகப் பிரிக்கலாம்.",
+   "probe_ta": "சாதகமான சூழ்நிலை வந்தா மட்டும் ஏன் இது ஆக்டிவ் ஆகுது?",
+   "terms": [
+    "favourable conditions"
+   ],
+   "evidence": "They remain inactive under unfavourable conditions and become active during favourable conditions.",
+   "chunk_id": "en-c8-16.0-01",
+   "page": 180,
+   "evidence_score": 92.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "microorganisms",
+   "ta": "நுண்ணுயிரிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "microbiology",
+   "ta": "மைக்ரோபயாலஜி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.0-i1",
+   "ta": "ஆனா வெறும் கண்ணால பாக்கும்போது இது கண்ணுக்குத் தெரியாத அளவுக்கு சின்னதா இருக்குமா?"
+  },
+  {
+   "idea_id": "c8-16.0-i2",
+   "ta": "இந்த நுண்ணுயிரிகள் நம்ம உடலுக்குள்ளயும் இருக்குமா?"
+  },
+  {
+   "idea_id": "c8-16.0-i3",
+   "ta": "சாதகமான சூழ்நிலை வந்தா மட்டும் ஏன் இது ஆக்டிவ் ஆகுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-16-q09",
+   "text": "Microorganism can be seen with the help of a _______.",
+   "part": "Fill in the blanks.",
+   "printed_page": 189,
+   "unit_no": 16,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-16.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "437edb164f3208678a39",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

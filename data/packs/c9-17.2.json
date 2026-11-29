@@ -1,0 +1,165 @@
+{
+ "id": "c9-17.2",
+ "section_id": "c9-17.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Animal Kingdom",
+ "section_no": "17.2",
+ "title_en": "Invertebrata",
+ "title_ta": "முதுகெலும்பற்றவை",
+ "page": 202,
+ "pages": [
+  202,
+  203,
+  204
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-17.2-i1",
+   "en": "Porifera, or sponges, are multicellular, non-motile aquatic organisms with a cellular grade of organization, a perforated body with ostia, and a canal system for water circulation.",
+   "ta": "Porifera அல்லது ஸ்பாஞ்சுகள், செல்லுலார் தரம் கொண்ட பல செல், நகராத நீர்வாழ் உயிரினங்கள் ஆகும், இவற்றின் உடலில் ostia எனப்படும் துளைகள் உள்ளன, மற்றும் நீர் சுழற்சிக்கான கால்வாய் அமைப்பு உள்ளது.",
+   "probe_ta": "ஸ்பாஞ்சுகளின் உடலமைப்பு எப்படி இருக்கும்?",
+   "terms": [
+    "Porifera",
+    "ostia"
+   ],
+   "evidence": "They exhibit cellular grade of organization.",
+   "chunk_id": "en-c9-17.2-01",
+   "page": 202,
+   "evidence_score": 77.3
+  },
+  {
+   "id": "c9-17.2-i2",
+   "en": "Coelenterates are multicellular, radially symmetrical, diploblastic aquatic animals with a tissue grade of organization, a body wall with ectoderm, endoderm, and mesoglea, and stinging cells called cnidoblasts.",
+   "ta": "Coelenterates என்பவை திசு தரம் கொண்ட, ஆர சமசசீர உள்ள, ஈரடுககு விலங்குகள் ஆகும், இவற்றின் உடல் சுவர் புறஅடுககு, அ்கஅடுககு மற்றும் ேடு அடுககு ஆகியவற்றால் ஆனது, மேலும் cnidoblast எனப்படும் கொட்டும் செல்களைக் கொண்டுள்ளன.",
+   "probe_ta": "coelenterates-ன் உடல் சுவர் எத்தனை அடுக்குகளைக் கொண்டது?",
+   "terms": [
+    "Coelenterata",
+    "diploblastic",
+    "cnidoblast"
+   ],
+   "evidence": "They are multicellular, radially symmetrical animals, with tissue grade of organization.",
+   "chunk_id": "en-c9-17.2-01",
+   "page": 202,
+   "evidence_score": 72.7
+  },
+  {
+   "id": "c9-17.2-i3",
+   "en": "Platyhelminthes are bilaterally symmetrical, triploblastic, acoelomate parasitic animals with suckers and hooks for attachment, and excretion occurs through specialized flame cells.",
+   "ta": "Platyhelminthes என்பவை இரு பக்கச சமசசீர, மூடுககு, உடற்குழி இல்லாத ஒட்டுண்ணிகள் ஆகும், இவை ஒட்டிக்கொள்ள உறிஞ்சிகள் மற்றும் கொக்கிகளைக் கொண்டுள்ளன, மேலும் கழிவு நீக்கம் சுடர க்சல் எனப்படும் சிறப்பு செல்களால் நிகழ்கிறது.",
+   "probe_ta": "தட்டைப்புழுக்கள் எப்படி ஒட்டுண்ணியாக வாழ்கின்றன?",
+   "terms": [
+    "Platyhelminthes",
+    "flame cells"
+   ],
+   "evidence": "Excretion occurs by specialized cells called flame cells.",
+   "chunk_id": "en-c9-17.2-01",
+   "page": 202,
+   "evidence_score": 79.2
+  },
+  {
+   "id": "c9-17.2-i4",
+   "en": "Aschelminthes or round worms are bilaterally symmetrical, triploblastic animals with a pseudocoelom, existing as free-living soil forms or parasites, and they cause diseases like elephantiasis and ascariasis in humans.",
+   "ta": "Aschelminthes அல்லது உருளைப்புழுக்கள் என்பவை இரு பக்கச சமசசீர, மூடுககு விலங்குகள் ஆகும், இவை உடற்குழி போல உள்ள அமைப்பைக் கொண்டுள்ளன, இவை மண்ணில் சுதந்திரமாக வாழும் அல்லது ஒட்டுண்ணியாக வாழும், மேலும் மனிதர்களில் யானைக்கால் நோய் மற்றும் ஆஸ்காரிசிஸ் போன்ற நோய்களை ஏற்படுத்துகின்றன.",
+   "probe_ta": "உருளைப்புழுக்களால் மனிதர்களுக்கு வரும் நோய்கள் யாவை?",
+   "terms": [
+    "Aschelminthes",
+    "pseudocoelom"
+   ],
+   "evidence": "They exist as free-living soil forms or as parasites.",
+   "chunk_id": "en-c9-17.2-02",
+   "page": 202,
+   "evidence_score": 86.8
+  },
+  {
+   "id": "c9-17.2-i5",
+   "en": "Annelida or segmented worms are the first true coelomate animals with organ-system grade of organization, externally divided into segments called metameres, and they have setae and parapodia as locomotor organs.",
+   "ta": "Annelida அல்லது கூறுப்புழுக்கள் என்பவை உறுப்பு-அமைப்பு தரம் கொண்ட, உண்மையான உடற்குழி உள்ள முதல் விலங்குகள் ஆகும், இவை வெளிப்புறமாக metameres எனப்படும் கூறுகளாகப் பிரிக்கப்பட்டுள்ளன, மேலும் இயங்கு உறுப்புகளாக setae மற்றும் parapodia ஆகியவற்றைக் கொண்டுள்ளன.",
+   "probe_ta": "கூறுப்புழுக்களின் உடல் எப்படிப் பிரிக்கப்பட்டுள்ளது?",
+   "terms": [
+    "Annelida",
+    "metameres"
+   ],
+   "evidence": "Setae and parapodia are locomotor organs.",
+   "chunk_id": "en-c9-17.2-02",
+   "page": 202,
+   "evidence_score": 96.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Porifera",
+   "ta": "துளைக்கவிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Coelenterata",
+   "ta": "குடலிறக்கிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Platyhelminthes",
+   "ta": "தட்டைப்புழுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Aschelminthes",
+   "ta": "உருளைப்புழுக்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-17.2-i1",
+   "ta": "ஸ்பாஞ்சுகளின் உடலமைப்பு எப்படி இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-17.2-i2",
+   "ta": "coelenterates-ன் உடல் சுவர் எத்தனை அடுக்குகளைக் கொண்டது?"
+  },
+  {
+   "idea_id": "c9-17.2-i3",
+   "ta": "தட்டைப்புழுக்கள் எப்படி ஒட்டுண்ணியாக வாழ்கின்றன?"
+  },
+  {
+   "idea_id": "c9-17.2-i4",
+   "ta": "உருளைப்புழுக்களால் மனிதர்களுக்கு வரும் நோய்கள் யாவை?"
+  },
+  {
+   "idea_id": "c9-17.2-i5",
+   "ta": "கூறுப்புழுக்களின் உடல் எப்படிப் பிரிக்கப்பட்டுள்ளது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-17.2-01",
+   "en-c9-17.2-02",
+   "en-c9-17.2-03",
+   "en-c9-17.2-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "92ad43516649d880a9d4",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-17.1",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

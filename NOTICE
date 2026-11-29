@@ -1,0 +1,18 @@
+Kalvi Thunai - content notice
+
+The topic packs in data/packs/ and the topic index in data/topics.json are derived from the
+Tamil Nadu State Board science textbooks for Classes 6 to 10, published by the Government of
+Tamil Nadu (State Council of Educational Research and Training, Tamil Nadu Textbook and
+Educational Services Corporation). They are used here for non-commercial educational purposes.
+
+The packs hold key ideas written in our own words, short evidence quotes of one sentence or
+less with printed page references, and references to the books' own exercise questions with
+their printed numbers and answer options. The
+textbook PDFs, their full text and the full exercise lists are not redistributed in this repository: the search index is
+rebuilt locally by the administrator from copies of the books.
+
+No licence is claimed for the textbooks or their content. All rights in the textbooks remain with
+their owners.
+
+Tamil key ideas, probes and stories in the packs were drafted by a language model from the cited
+textbook passages and must be proofread by a Tamil-speaking teacher before classroom use.

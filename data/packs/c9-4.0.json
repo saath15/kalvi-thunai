@@ -1,0 +1,145 @@
+{
+ "id": "c9-4.0",
+ "section_id": "c9-4.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Electric Charge and Electric Current",
+ "section_no": "4.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 39,
+ "pages": [
+  39
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-4.0-i1",
+   "en": "Electric charge is a fundamental property of all matter, similar to mass and length.",
+   "ta": "நிறை மற்றும் நீளம் போல, மின்சுமை என்பது அனைத்துப் பருப்பொருட்களின் அடிப்படைப் பண்பாகும்.",
+   "probe_ta": "நிறை மற்றும் நீளம் போல மின்சுமையும் எல்லாப் பொருளிலும் இருக்குமா?",
+   "terms": [
+    "electric charge"
+   ],
+   "evidence": "Like mass and length, electric charge also is a fundamental property of all matter.",
+   "chunk_id": "en-c9-4.0-01",
+   "page": 39,
+   "evidence_score": 79.7
+  },
+  {
+   "id": "c9-4.0-i2",
+   "en": "Matter is made up of atoms and molecules, and atoms contain electrons, protons, and neutrons.",
+   "ta": "பருப்பொருள் அணுக்கள் மற்றும் மூலக்கூறுகளால் ஆனது, அணுக்களில் எலக்ட்ரான்கள், புரோட்டான்கள் மற்றும் நியூட்ரான்கள் உள்ளன.",
+   "probe_ta": "அணுவுக்குள் எலக்ட்ரானும் புரோட்டானும் எங்கே இருக்கும்?",
+   "terms": [
+    "atoms",
+    "molecules"
+   ],
+   "evidence": "We know that matter is made up of atoms and molecules.",
+   "chunk_id": "en-c9-4.0-01",
+   "page": 39,
+   "evidence_score": 85.1
+  },
+  {
+   "id": "c9-4.0-i3",
+   "en": "Electrons have a negative charge, protons have a positive charge, and neutrons have no charge.",
+   "ta": "எலக்ட்ரான்களுக்கு எதிர்மின்சுமையும், புரோட்டான்களுக்கு நேர்மின்சுமையும் உண்டு, நியூட்ரான்களுக்கு மின்சுமை இல்லை.",
+   "probe_ta": "நியூட்ரான்களுக்கு மின்சுமை இருக்காதா?",
+   "terms": [
+    "electrons",
+    "protons",
+    "neutrons"
+   ],
+   "evidence": "By nature, electrons and protons have negative and positive charge respectively and neutrons do not have charge.",
+   "chunk_id": "en-c9-4.0-01",
+   "page": 39,
+   "evidence_score": 70.8
+  },
+  {
+   "id": "c9-4.0-i4",
+   "en": "An electric current consists of moving electric charges, and electricity is an important modern energy source.",
+   "ta": "மின்சார மின்னோட்டம் என்பது நகரும் மின்சுமைகளைக் கொண்டது, இது நவீன காலத்தில் முக்கியமான ஆற்றல் மூலமாகும்.",
+   "probe_ta": "மின்சார மின்னோட்டம் எப்படி உருவாகும்?",
+   "terms": [
+    "electric current",
+    "electricity"
+   ],
+   "evidence": "An electric current consists of moving electric charges.",
+   "chunk_id": "en-c9-4.0-01",
+   "page": 39,
+   "evidence_score": 99.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "electric charge",
+   "ta": "மின்சுமை",
+   "source": "llm"
+  },
+  {
+   "en": "electric current",
+   "ta": "மின்சார மின்னோட்டம்",
+   "source": "llm"
+  },
+  {
+   "en": "atoms",
+   "ta": "அணுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "electrons",
+   "ta": "எலக்ட்ரான்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "protons",
+   "ta": "புரோட்டான்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "neutrons",
+   "ta": "நியூட்ரான்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-4.0-i1",
+   "ta": "நிறை மற்றும் நீளம் போல மின்சுமையும் எல்லாப் பொருளிலும் இருக்குமா?"
+  },
+  {
+   "idea_id": "c9-4.0-i2",
+   "ta": "அணுவுக்குள் எலக்ட்ரானும் புரோட்டானும் எங்கே இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-4.0-i3",
+   "ta": "நியூட்ரான்களுக்கு மின்சுமை இருக்காதா?"
+  },
+  {
+   "idea_id": "c9-4.0-i4",
+   "ta": "மின்சார மின்னோட்டம் எப்படி உருவாகும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-4.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c86d45af06c84033fd9e",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

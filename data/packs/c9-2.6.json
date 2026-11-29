@@ -1,0 +1,103 @@
+{
+ "id": "c9-2.6",
+ "section_id": "c9-2.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.6",
+ "title_en": "Equations of Motion",
+ "title_ta": "இயக்கச் சமன்பாடுகள்",
+ "page": 19,
+ "pages": [
+  19,
+  20
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.6-i1",
+   "en": "Newton gave three equations that relate displacement, velocity, acceleration and time of an object under motion.",
+   "ta": "நியூட்டன் இயக்கத்தில் உள்ள ஒரு பொருளின் இடப்பெயர்ச்சி, திசைவேகம், முடுக்கம் மற்றும் நேரம் ஆகியவற்றை தொடர்புபடுத்தும் மூன்று சமன்பாடுகளை அளித்தார்.",
+   "probe_ta": "இந்த மூன்று சமன்பாடுகளும் எந்தெந்த அளவுகளை இணைக்கின்றன?",
+   "terms": [
+    "equations of motion"
+   ],
+   "evidence": "These equations relate displacement, velocity, acceleration and time of an object under motion.",
+   "chunk_id": "en-c9-2.6-01",
+   "page": 19,
+   "evidence_score": 94.7
+  },
+  {
+   "id": "c9-2.6-i2",
+   "en": "The first equation of motion is v = u + at, derived from the change in velocity with time on a velocity-time graph.",
+   "ta": "முதல் இயக்கச் சமன்பாடு v = u + at ஆகும், இது திசைவேக-நேர வரைபடத்தில் திசைவேகத்தின் மாற்றத்திலிருந்து பெறப்படுகிறது.",
+   "probe_ta": "திசைவேக-நேர வரைபடத்தில் முடுக்கம் எவ்வாறு கணக்கிடப்படுகிறது?",
+   "terms": [
+    "first equation of motion"
+   ],
+   "evidence": "know that, AB = DC First equation of motion By definition, Acceleration = Change in velocity / Time = (Final velocity – Initial velocity)/Time = (OC – OD) / OE",
+   "chunk_id": "en-c9-2.6-01",
+   "page": 19,
+   "evidence_score": 66.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Acceleration",
+   "ta": "முடுக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.6-i1",
+   "ta": "இந்த மூன்று சமன்பாடுகளும் எந்தெந்த அளவுகளை இணைக்கின்றன?"
+  },
+  {
+   "idea_id": "c9-2.6-i2",
+   "ta": "திசைவேக-நேர வரைபடத்தில் முடுக்கம் எவ்வாறு கணக்கிடப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-2.4",
+   "reason": "Relies on the definitions of speed, velocity, and acceleration to derive the equations",
+   "evidence": "These equations relate displacement, velocity, acceleration and time of an object under motion.",
+   "chunk_id": "en-c9-2.6-01",
+   "evidence_score": 60.3,
+   "title_en": "Speed, Velocity and",
+   "class": 9,
+   "term": null,
+   "chapter": 2
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.6-01",
+   "en-c9-2.6-02",
+   "en-c9-2.6-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:31+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5461427542158e781081",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-2.3",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

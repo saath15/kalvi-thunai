@@ -1,0 +1,165 @@
+{
+ "id": "c6-t1-4.3",
+ "section_id": "c6-t1-4.3",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "The World of Plants",
+ "section_no": "4.3",
+ "title_en": "Plant Adaptations and Modifications",
+ "title_ta": "தாவர தகவமைப்புகளும் மாற்றங்களும்",
+ "page": 63,
+ "pages": [
+  63,
+  64,
+  65
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-4.3-i1",
+   "en": "Adaptations are special features in plants that help them survive in their habitats over a long period, such as tendrils for climbing and thorns for defense.",
+   "ta": "தகவமைப்புகள் என்பவை தாவரங்கள் தங்கள் வாழிடங்களில் நீண்ட காலம் வாழ உதவும் சிறப்பு அம்சங்களாகும்; ஏறுவதற்கு பற்றுக்கம்பிகளும் (tendrils), பாதுகாப்பிற்காக முட்களும் (thorns) இதற்கு உதாரணம்.",
+   "probe_ta": "பருத்தி கொடி எப்படி ஏறுது?",
+   "terms": [
+    "Adaptations",
+    "tendrils",
+    "thorns"
+   ],
+   "evidence": "Adaptations are special features in plants which help them to survive in the habitats they live over a long period.",
+   "chunk_id": "en-c6-t1-4.3-01",
+   "page": 63,
+   "evidence_score": 89.4
+  },
+  {
+   "id": "c6-t1-4.3-i2",
+   "en": "Tendrils are twining climbing organs of weak-stemmed plants like peas and bitter gourd that coil around a support to help the plant climb.",
+   "ta": "பற்றுக்கம்பிகள் என்பவை பட்டாணி மற்றும் பாகற்காய் போன்ற பலவீனமான தண்டு கொண்ட தாவரங்களின் ஏறும் உறுப்புகளாகும்; இவை ஆதரவைச் சுற்றி வளைந்து செடி ஏற உதவுகின்றன.",
+   "probe_ta": "பற்றுக்கம்பி எந்த செடியில இருக்கும்?",
+   "terms": [
+    "Tendril",
+    "Twiners"
+   ],
+   "evidence": "Tendril is a twining climbing organ of some weak stemmed plants like peas and bitter gourd.",
+   "chunk_id": "en-c6-t1-4.3-01",
+   "page": 63,
+   "evidence_score": 92.7
+  },
+  {
+   "id": "c6-t1-4.3-i3",
+   "en": "Some plants have weak stems and must climb on supports to survive, while leaves of some plants are modified into sharp pointed structures called thorns or spines for defense, as seen in Agave, Opuntia, and Bougainvillea.",
+   "ta": "சில தாவரங்கள் பலவீனமான தண்டுகளைக் கொண்டு ஆதரவில் ஏற வேண்டியுள்ளது; மற்றவற்றில் இலைகள் பாதுகாப்புக்காக முள் அல்லது முட்களாக (thorns or spines) மாற்றப்பட்டுள்ளன, எடுத்துக்காட்டாக அகேவ், ஆப்பன்க்டியா மற்றும் பௌகெய்ன்வில்லியா.",
+   "probe_ta": "கள்ளிச்செடியில இலை எப்படி இருக்கு?",
+   "terms": [
+    "thorns",
+    "spines",
+    "defense"
+   ],
+   "evidence": "Some plants have weak stems.",
+   "chunk_id": "en-c6-t1-4.3-03",
+   "page": 64,
+   "evidence_score": 98.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Adaptation",
+   "ta": "தகவமைப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Tendril",
+   "ta": "பற்றுக்கம்பி",
+   "source": "glossary"
+  },
+  {
+   "en": "Twiners",
+   "ta": "தழுவுகொடி",
+   "source": "glossary"
+  },
+  {
+   "en": "Thorns",
+   "ta": "முள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-4.3-i1",
+   "ta": "பருத்தி கொடி எப்படி ஏறுது?"
+  },
+  {
+   "idea_id": "c6-t1-4.3-i2",
+   "ta": "பற்றுக்கம்பி எந்த செடியில இருக்கும்?"
+  },
+  {
+   "idea_id": "c6-t1-4.3-i3",
+   "ta": "கள்ளிச்செடியில இலை எப்படி இருக்கு?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-4.1",
+   "reason": "Uses the definitions of stem and leaf parts to explain modifications like tendrils and thorns.",
+   "evidence": "In this section, Let us study about some adaptations like tendrils, twiners and thorns.",
+   "chunk_id": "en-c6-t1-4.3-01",
+   "evidence_score": 62.7,
+   "title_en": "Plant forms and functions",
+   "class": 6,
+   "term": 1,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-4-q19",
+   "text": "Root is modified into spines.",
+   "part": "State True or False. If false, correct the statement.",
+   "printed_page": 66,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-4-q32",
+   "text": "Why do we call jasmine plant, a twiner?",
+   "part": "Answer briefly.",
+   "printed_page": 66
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-4.3-01",
+   "en-c6-t1-4.3-02",
+   "en-c6-t1-4.3-03",
+   "en-c6-t1-4.3-04",
+   "en-c6-t1-4.3-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ca768c0a7de5c6e074bf",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-4.0",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-4.2",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

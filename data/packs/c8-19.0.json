@@ -1,0 +1,79 @@
+{
+ "id": "c8-19.0",
+ "section_id": "c8-19.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Movements in Animals",
+ "section_no": "19.0",
+ "title_en": "Introduction",
+ "title_ta": "விலங்குகளின் இயக்கங்கள் அறிமுகம்",
+ "page": 218,
+ "pages": [
+  218
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-19.0-i1",
+   "en": "Animals use different body parts like legs, wings, fins, and the whole body to move from place to place.",
+   "ta": "விலங்குகள் இடத்திலிருந்து இடத்திற்கு நகர கால்கள், இறக்கைகள், துடுப்புகள் மற்றும் முழு உடலையும் பயன்படுத்துகின்றன.",
+   "probe_ta": "பாம்பு எப்படி கால்கள் இல்லாமல் நகரும்?",
+   "terms": [
+    "locomotion",
+    "appendages"
+   ],
+   "evidence": "There are different ways how animals move from place to place.",
+   "chunk_id": "en-c8-19.0-01",
+   "page": 218,
+   "evidence_score": 68.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "appendages",
+   "ta": "துணை உறுப்புகள்",
+   "source": "llm"
+  },
+  {
+   "en": "locomotion",
+   "ta": "இடப்பெயர்வு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-19.0-i1",
+   "ta": "பாம்பு எப்படி கால்கள் இல்லாமல் நகரும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-19.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7e202c2c4560bc9b24f7",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Humans and other living beings show many internal movements like blinking eyes and breathing even when staying in one place.",
+    "reason": "no book sentence matches the idea (best partial_ratio 56 < 60)",
+    "chunk_id": "en-c8-19.0-01"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

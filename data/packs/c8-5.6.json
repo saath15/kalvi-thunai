@@ -1,0 +1,225 @@
+{
+ "id": "c8-5.6",
+ "section_id": "c8-5.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.6",
+ "title_en": "Lightning and Thunder",
+ "title_ta": "மின்னல் மற்றும் இடி",
+ "page": 51,
+ "pages": [
+  51,
+  52
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-5.6-i1",
+   "en": "Rubbing your foot on a carpet and touching a doorknob causes a shock because electrons are quickly pulled to the positively charged knob.",
+   "ta": "கார்பெட் தரையில் காலை தேய்த்துவிட்டு கதவு கைப்பிடியைத் தொடும்போது ஏற்படும் அதிர்ச்சி, நேர்மறை மின்னூட்டம் கொண்ட கைப்பிடிக்கு எலக்ட்ரான்கள் வேகமாக இழுக்கப்படுவதால் ஏற்படுகிறது.",
+   "probe_ta": "கார்பெட் தரையில் கால் தேய்த்தால் மட்டும் ஏன் கைக்கு அதிர்ச்சி வருது?",
+   "terms": [
+    "discharge",
+    "electrons"
+   ],
+   "evidence": "Discharge occurs when electrons on the hand are quickly pulled to the positively charged doorknob.",
+   "chunk_id": "en-c8-5.6-02",
+   "page": 51,
+   "evidence_score": 80.5
+  },
+  {
+   "id": "c8-5.6-i2",
+   "en": "During a thunderstorm, rapidly moving air carries small ice crystals upward and small water drops downward, causing the upper cloud to become positively charged and the lower part negatively charged.",
+   "ta": "இடியுடன் கூடிய மழையின் போது, வேகமாக மேல்நோக்கி நகரும் காற்று சிறிய பனிக்கட்டிகளை மேல்நோக்கியும், சிறிய நீர் துளிகளை கீழ்நோக்கியும் கொண்டு செல்கிறது; இதனால் மேகத்தின் மேல் பகுதி நேர்மின்னூட்டமும் கீழ் பகுதி எதிர்மின்னூட்டமும் பெறுகிறது.",
+   "probe_ta": "மேகத்தின் மேல் பகுதி எப்படி நேர்மின்னூட்டமாகவும் கீழ் பகுதி எதிர்மின்னூட்டமாகவும் மாறுது?",
+   "terms": [
+    "ice crystals",
+    "water drops"
+   ],
+   "evidence": "So the upper part of the cloud is positively charged and the lower part of the cloud is negatively charged.",
+   "chunk_id": "en-c8-5.6-02",
+   "page": 51,
+   "evidence_score": 78.5
+  },
+  {
+   "id": "c8-5.6-i3",
+   "en": "The extreme heating from lightning causes air to expand explosively fast and then contract, creating a shock wave that becomes the booming sound known as thunder.",
+   "ta": "மின்னலால் ஏற்படும் தீவிர வெப்பம் காற்றை மிக வேகமாக விரிவடையச் செய்து பின்னர் சுருங்கச் செய்கிறது; இந்த விரிவாக்கமும் சுருக்கமும் அதிர்ச்சி அலையை உருவாக்கி இடி என்ற சத்தமாக மாறுகிறது.",
+   "probe_ta": "மின்னல் அடிக்கும்போது இடி சத்தம் ஏன் கேட்குது?",
+   "terms": [
+    "shock wave",
+    "thunder"
+   ],
+   "evidence": "This extreme heating causes the air to expand explosively fast and then they contract.",
+   "chunk_id": "en-c8-5.6-03",
+   "page": 51,
+   "evidence_score": 82.6
+  },
+  {
+   "id": "c8-5.6-i4",
+   "en": "During lightning and thunder, one should avoid standing in the ground or open spaces and squat to make oneself as small as possible, while staying inside a car is safe because it acts as a shield.",
+   "ta": "மின்னல் மற்றும் இடியின் போது திறந்தவெளியில் நிற்பதைத் தவிர்க்க வேண்டும்; குப்புறக் குந்தி உடலைச் சிறியதாக மாற்றிக்கொள்ள வேண்டும், காரின் உள்ளே இருப்பது பாதுகாப்பானது ஏனெனில் கார் ஒரு கவசமாகச் செயல்பட்டு மின்புலத்திலிருந்து பாதுகாக்கிறது.",
+   "probe_ta": "இடியின் போது திறந்தவெளியில் நிற்பது ஏன் ஆபத்து?",
+   "terms": [
+    "electric field",
+    "shield"
+   ],
+   "evidence": "You should make yourself as small as possible by squating.",
+   "chunk_id": "en-c8-5.6-03",
+   "page": 51,
+   "evidence_score": 72.4
+  },
+  {
+   "id": "c8-5.6-i5",
+   "en": "Electrical earthing is the process of transferring the discharge of electrical energy directly to the earth with the help of a low-resistance wire to prevent shocks if insulation fails.",
+   "ta": "மின் சாதனங்களின் காப்பு உறை பழுதடைந்தால் அதிர்ச்சி ஏற்படுவதைத் தடுக்க, குறைந்த மின்தடை கொண்ட வயரின் உதவியுடன் மின் ஆற்றலின் வெளியேற்றத்தை நேரடியாக பூமிக்கு மாற்றும் செயல்முறை மின் புவித்தொடுப்பு எனப்படும்.",
+   "probe_ta": "மின் சாதனங்களில் புவித்தொடுப்பு வயர் எதற்காக இணைக்கப்படுது?",
+   "terms": [
+    "earthing",
+    "low-resistance wire"
+   ],
+   "evidence": "Electrical earthing can be defined as the process of transferring the discharge of electrical energy directly to the earth with the help of low-resistance wire.",
+   "chunk_id": "en-c8-5.6-04",
+   "page": 52,
+   "evidence_score": 94.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "discharge",
+   "ta": "வெளியேற்றம்",
+   "source": "llm"
+  },
+  {
+   "en": "electric field",
+   "ta": "மின்புலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "earthing",
+   "ta": "புவித்தொடுப்பு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-5.6-i1",
+   "ta": "கார்பெட் தரையில் கால் தேய்த்தால் மட்டும் ஏன் கைக்கு அதிர்ச்சி வருது?"
+  },
+  {
+   "idea_id": "c8-5.6-i2",
+   "ta": "மேகத்தின் மேல் பகுதி எப்படி நேர்மின்னூட்டமாகவும் கீழ் பகுதி எதிர்மின்னூட்டமாகவும் மாறுது?"
+  },
+  {
+   "idea_id": "c8-5.6-i3",
+   "ta": "மின்னல் அடிக்கும்போது இடி சத்தம் ஏன் கேட்குது?"
+  },
+  {
+   "idea_id": "c8-5.6-i4",
+   "ta": "இடியின் போது திறந்தவெளியில் நிற்பது ஏன் ஆபத்து?"
+  },
+  {
+   "idea_id": "c8-5.6-i5",
+   "ta": "மின் சாதனங்களில் புவித்தொடுப்பு வயர் எதற்காக இணைக்கப்படுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-5-q08",
+   "text": "______ is a device that protects building from lightning strike.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 57,
+   "unit_no": 5,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-5-q20",
+   "text": "One should not use an umbrella while crossing an open field during thunderstorm.",
+   "part": "\u0007Give reason for the following.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-5-q21",
+   "text": "Assertion: People struck by lightning receive a severe electrical shock. Reason: Lightning carries very high voltage.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 6,
+   "q_no": 1,
+   "options": [
+    "Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "Both assertion and reason are true and reason is not the correct explanation of assertion.",
+    "Assertion is true but reason is false.",
+    "Assertion is false but reason is true."
+   ]
+  },
+  {
+   "id": "c8-5-q22",
+   "text": "Assertion: It is safer to stand under a tall tree during lightning. Reason: It will make you the target for lightning.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 6,
+   "q_no": 2,
+   "options": [
+    "Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "Both assertion and reason are true and reason is not the correct explanation of assertion.",
+    "Assertion is true but reason is false.",
+    "Assertion is false but reason is true."
+   ]
+  },
+  {
+   "id": "c8-5-q24",
+   "text": "What is earthing?",
+   "part": "Answer briefly.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 7,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-5-q31",
+   "text": "How lightning takes place?",
+   "part": "Answer in detail.",
+   "printed_page": 58,
+   "unit_no": 5,
+   "part_no": 8,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-5.6-01",
+   "en-c8-5.6-02",
+   "en-c8-5.6-03",
+   "en-c8-5.6-04",
+   "en-c8-5.6-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2d249b83be272ba924d5",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

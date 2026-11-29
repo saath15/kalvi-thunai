@@ -1,0 +1,111 @@
+{
+ "id": "c8-18.3",
+ "section_id": "c8-18.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Life",
+ "section_no": "18.3",
+ "title_en": "Tissues",
+ "title_ta": "திசுக்கள்",
+ "page": 207,
+ "pages": [
+  207
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-18.3-i1",
+   "en": "Tissues are groups of cells that have a similar structure and act together to perform a specific function, and they are of two types: simple tissues made up of cells of the same type and complex tissues made up of different kinds of cells.",
+   "ta": "திசுக்கள் ஒரே மாதிரியான அமைப்பைக் கொண்ட மற்றும் ஒரு குறிப்பிட்ட செயல்பாட்டைச் செய்ய ஒன்றாகச் செயல்படும் செல்களின் குழுக்கள் ஆகும், இவை இரண்டு வகைப்படும்: ஒரே வகையான செல்களால் ஆன எளிய திசுக்கள் மற்றும் வெவ்வேறு வகையான செல்களால் ஆன சிக்கலான திசுக்கள்.",
+   "probe_ta": "எளிய திசு மற்றும் சிக்கலான திசுவுக்கு இடையே உள்ள வேறுபாடு என்ன?",
+   "terms": [
+    "tissues",
+    "simple tissues",
+    "complex tissues"
+   ],
+   "evidence": "Tissues are groups of cells that have a similar structure and act together to perform a specific function.",
+   "chunk_id": "en-c8-18.3-01",
+   "page": 207,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c8-18.3-i2",
+   "en": "Depending on their structure and function, tissues can be classified into four types: epithelial tissue for protection, muscular tissue for movements and locomotion, connective tissue for binding different structures of the body, and nervous tissue for conduction of nerve impulses.",
+   "ta": "அவை கட்டமைப்பு மற்றும் செயல்பாட்டின் அடிப்படையில் நான்கு வகைகளாக பிரிக்கப்படுகின்றன: பாதுகாப்பிற்கான புறணி திசு, இயக்கம் மற்றும் இடப்பெயர்ச்சிக்கான தசை திசு, உடலின் வெவ்வேறு கட்டமைப்புகளைப் பிணைப்பதற்கான இணைப்பு திசு, மற்றும் நரம்பு தூண்டுதல்களைக் கடத்துவதற்கான நரம்பு திசு.",
+   "probe_ta": "விலங்கு திசுக்கள் எத்தனை அடிப்படை வகைகளாக பிரிக்கப்பட்டுள்ளன?",
+   "terms": [
+    "epithelial tissue",
+    "muscular tissue",
+    "connective tissue",
+    "nervous tissue"
+   ],
+   "evidence": "Nervous tissue for conduction of nerve impulses.",
+   "chunk_id": "en-c8-18.3-01",
+   "page": 207,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "tissues",
+   "ta": "திசுக்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-18.3-i1",
+   "ta": "எளிய திசு மற்றும் சிக்கலான திசுவுக்கு இடையே உள்ள வேறுபாடு என்ன?"
+  },
+  {
+   "idea_id": "c8-18.3-i2",
+   "ta": "விலங்கு திசுக்கள் எத்தனை அடிப்படை வகைகளாக பிரிக்கப்பட்டுள்ளன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-18.2",
+   "reason": "This section defines tissues as a group of cells, which directly builds upon the definition of cells provided in the previous section.",
+   "evidence": "Tissues are groups of cells that have a similar structure and act together to perform a specific function.",
+   "chunk_id": "en-c8-18.3-01",
+   "evidence_score": 61.1,
+   "title_en": "Cells",
+   "class": 8,
+   "term": null,
+   "chapter": 18
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-18-q19",
+   "text": "State different types of tissues.",
+   "part": "Answer very briefly.",
+   "printed_page": 216,
+   "unit_no": 18,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-18.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "cad56861eb18a0ccc9f4",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "id": "c8-16.9",
+ "section_id": "c8-16.9",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.9",
+ "title_en": "Harmful Microorganisms",
+ "title_ta": "தீங்கு தரும் நுண்ணுயிரிகள்",
+ "page": 187,
+ "pages": [
+  187,
+  188
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.9-i1",
+   "en": "Some microorganisms are harmful pathogens that cause diseases in plants, animals, and humans, entering the body through skin cuts, mouth, or nose, with viruses spreading through air via droplets from sneezes.",
+   "ta": "சில நுண்ணுயிரிகள் தாவரங்கள், விலங்குகள் மற்றும் மனிதர்களுக்கு நோய்களை ஏற்படுத்தும் pathogens ஆகும், இவை தோல் வெட்டுக்கள், வாய் அல்லது மூக்கு வழியாக உடலுக்குள் நுழைந்து நோய்களை ஏற்படுத்துகின்றன, வைரஸ்கள் நோயாளி தும்மும்போது காற்றில் பரவும் துளிகள் மூலம் பரவுகின்றன.",
+   "probe_ta": "வைரஸ்கள் காற்றில் எப்படி பரவுகின்றன?",
+   "terms": [
+    "pathogens"
+   ],
+   "evidence": "A few microorganisms are harmful to plants, animals and humans.",
+   "chunk_id": "en-c8-16.9-01",
+   "page": 187,
+   "evidence_score": 68.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Pathogens",
+   "ta": "நோய்க்கிருமிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Diseases",
+   "ta": "நோய்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.9-i1",
+   "ta": "வைரஸ்கள் காற்றில் எப்படி பரவுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-16-q05",
+   "text": "Common cold in human is caused by ______.",
+   "part": "Choose the best answer.",
+   "printed_page": 189,
+   "unit_no": 16,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "plasmodium",
+    "influenza",
+    "vibrio cholera",
+    "aphthovirus"
+   ]
+  },
+  {
+   "id": "c8-16-q11",
+   "text": "Disease causing microorganisms are called pathogens.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 189,
+   "unit_no": 16,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-16-q12",
+   "text": "Female anopheles mosquito is a carrier of dengue virus.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 3,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-16-q13",
+   "text": "Chicken pox is a communicable disease.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 3,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-16-q14",
+   "text": "Citrus canker is transmitted by insects.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-16-q16",
+   "text": "\u0007Assertion: Malaria is caused by Protozoa. Reason: The disease is transmitted by mosquito.",
+   "part": "\u0007Answer the following questions.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-16-q25",
+   "text": "What are pathogens?",
+   "part": "Answer briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-16-q26",
+   "text": "How disease causing microorganisms enter into human beings?",
+   "part": "Answer briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 7,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-16-q30",
+   "text": "Write a short note on common human diseases caused by microorganisms.",
+   "part": "Answer in detail.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 8,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-16.9-01",
+   "en-c8-16.9-02",
+   "en-c8-16.9-03",
+   "en-c8-16.9-04",
+   "en-c8-16.9-05",
+   "en-c8-16.9-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "cb82e9cf129e23b544a0",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Plant diseases include citrus canker caused by Xanthomonas axonopodis bacteria transmitted through air and water, and potato blight caused by Phytophthora infestans fungi transmitted through air, treated with bactericides and fungicides.",
+    "reason": "no book sentence matches the idea (best partial_ratio 56 < 60)",
+    "chunk_id": "en-c8-16.9-02"
+   },
+   {
+    "what": "key_idea",
+    "en": "Animal diseases include anthrax caused by Bacillus anthracis bacteria through contaminated soil and food, and foot and mouth disease caused by Aphthovirus through air and animal vectors, prevented by vaccines.",
+    "reason": "no book sentence matches the idea (best partial_ratio 58 < 60)",
+    "chunk_id": "en-c8-16.9-04"
+   },
+   {
+    "what": "key_idea",
+    "en": "Human diseases include tuberculosis caused by Mycobacterium tuberculosis through air and sputum, cholera by Vibrio cholera through flies and contaminated food and water, common cold by influenza virus through air, rabies by Rhabdoviridae virus through animal bite, amoebic dysentery by Entamoeba histolytica through food water and flies, and malaria by Plasmodium through female Anopheles mosquito, with specific preventive measures and treatments.",
+    "reason": "no book sentence matches the idea (best partial_ratio 54 < 60)",
+    "chunk_id": "en-c8-16.9-06"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-16.2",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-16.5",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "id": "c8-8.1",
+ "section_id": "c8-8.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Universe and Space Science",
+ "section_no": "8.1",
+ "title_en": "Rockets",
+ "title_ta": "ராக்கெட்டுகள்",
+ "page": 83,
+ "pages": [
+  83,
+  84,
+  85,
+  86
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-8.1-i1",
+   "en": "A rocket is a space vehicle with a very powerful engine designed to carry people or equipment beyond Earth and out into space.",
+   "ta": "ராக்கெட் என்பது பூமியைத் தாண்டி விண்வெளிக்கு மனிதர்களையும் உபகரணங்களையும் கொண்டு செல்ல வடிவமைக்கப்பட்ட ஒரு சக்திவாய்ந்த இயந்திரம் கொண்ட விண்வெளி வாகனம் ஆகும்.",
+   "probe_ta": "ராக்கெட்டில் இருக்கும் நான்கு முக்கிய அமைப்புகள் யாவை?",
+   "terms": [
+    "space vehicle",
+    "propulsion system"
+   ],
+   "evidence": "A rocket is a space vehicle with a very powerful engine designed to carry people or equipment beyond Earth and out into the space.",
+   "chunk_id": "en-c8-8.1-02",
+   "page": 84,
+   "evidence_score": 97.6
+  },
+  {
+   "id": "c8-8.1-i2",
+   "en": "A propellant is a chemical substance that undergoes combustion to produce pressurized gases whose energy moves the rocket against gravitational force.",
+   "ta": "எரிபொருள் என்பது எரிந்து அழுத்தப்பட்ட வாயுக்களை உருவாக்கி, ஈர்ப்பு விசையை எதிர்த்து ராக்கெட்டை நகர்த்தும் ஆற்றலைத் தரும் ஒரு வேதியியல் பொருள் ஆகும்.",
+   "probe_ta": "திரவ மற்றும் திட எரிபொருட்களுக்கு இடையே உள்ள வித்தியாசம் என்ன?",
+   "terms": [
+    "propellant",
+    "combustion"
+   ],
+   "evidence": "A propellant is a chemical substance that can undergo combustion to produce pressurized gases whose energy is utilized to move a rocket against the gravitational force of attraction.",
+   "chunk_id": "en-c8-8.1-04",
+   "page": 84,
+   "evidence_score": 84.8
+  },
+  {
+   "id": "c8-8.1-i3",
+   "en": "According to Newton’s third law, as gas is released downward, the rocket moves upward due to equal and opposite reaction.",
+   "ta": "நியூட்டனின் மூன்றாம் விதிப்படி, வாயு கீழ்நோக்கி வெளியேறும்போது, சமமான மற்றும் எதிர் வினை காரணமாக ராக்கெட் மேல்நோக்கி நகர்கிறது.",
+   "probe_ta": "ராக்கெட் மேல்நோக்கி எப்படிப் பறக்கிறது?",
+   "terms": [
+    "reaction"
+   ],
+   "evidence": "As the gas is released downward, the rocket will move upward.",
+   "chunk_id": "en-c8-8.1-05",
+   "page": 85,
+   "evidence_score": 83.6
+  },
+  {
+   "id": "c8-8.1-i4",
+   "en": "Multistage rockets are used because high velocity cannot be developed by a single rocket and it would burn due to air friction at Earth's surface.",
+   "ta": "ஒரே ராக்கெட்டால் அதிக வேகத்தை உருவாக்க முடியாது மற்றும் பூமியின் மேற்பரப்பில் காற்று உராய்வால் அது எரிந்துவிடும் என்பதால் பலகட்ட ராக்கெட்டுகள் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "ஒரே ராக்கெட்டால் ஏன் விண்வெளிக்குச் செல்ல முடியாது?",
+   "terms": [
+    "multistage rockets",
+    "air friction"
+   ],
+   "evidence": "So, multistage rockets are used.",
+   "chunk_id": "en-c8-8.1-06",
+   "page": 86,
+   "evidence_score": 91.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "propellant",
+   "ta": "எரிபொருள்",
+   "source": "glossary"
+  },
+  {
+   "en": "propulsion",
+   "ta": "உந்துவிசை",
+   "source": "glossary"
+  },
+  {
+   "en": "space probe",
+   "ta": "விண்வெளி ஆய்வுக்கலம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-8.1-i1",
+   "ta": "ராக்கெட்டில் இருக்கும் நான்கு முக்கிய அமைப்புகள் யாவை?"
+  },
+  {
+   "idea_id": "c8-8.1-i2",
+   "ta": "திரவ மற்றும் திட எரிபொருட்களுக்கு இடையே உள்ள வித்தியாசம் என்ன?"
+  },
+  {
+   "idea_id": "c8-8.1-i3",
+   "ta": "ராக்கெட் மேல்நோக்கி எப்படிப் பறக்கிறது?"
+  },
+  {
+   "idea_id": "c8-8.1-i4",
+   "ta": "ஒரே ராக்கெட்டால் ஏன் விண்வெளிக்குச் செல்ல முடியாது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-8-q05",
+   "text": "Which of the following is the working principle of rockets?",
+   "part": "Choose the best answer.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "Newton’s first law",
+    "Newton’s second law",
+    "Newton’s third law",
+    "All of the above"
+   ]
+  },
+  {
+   "id": "c8-8-q06",
+   "text": "Cryogenic fuels are stored at",
+   "part": "Choose the best answer.",
+   "printed_page": 92,
+   "unit_no": 8,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "room temperature",
+    "low temperature",
+    "very low temperature",
+    "very high temperature"
+   ]
+  },
+  {
+   "id": "c8-8-q16",
+   "text": "PSLV and GSLV are India’s popular satellites.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-8-q17",
+   "text": "The propellant of a rocket is only in the form of solids.",
+   "part": "\u0007Say true or false. If false, correct the statement.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-8-q22",
+   "text": "What are cryogenic fuels?",
+   "part": "Answer briefly.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 5,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-8-q25",
+   "text": "Explain the parts of a rocket.",
+   "part": "Answer in detail.",
+   "printed_page": 93,
+   "unit_no": 8,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-8.1-01",
+   "en-c8-8.1-02",
+   "en-c8-8.1-03",
+   "en-c8-8.1-04",
+   "en-c8-8.1-05",
+   "en-c8-8.1-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "28002e6b16bb7e22ff99",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-8.0",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

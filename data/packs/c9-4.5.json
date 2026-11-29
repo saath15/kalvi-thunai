@@ -1,0 +1,131 @@
+{
+ "id": "c9-4.5",
+ "section_id": "c9-4.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Electric Charge and Electric Current",
+ "section_no": "4.5",
+ "title_en": "Types of current",
+ "title_ta": "4.5 மின்னோட்டத்தின் வகைகள்",
+ "page": 46,
+ "pages": [
+  46,
+  47
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-4.5-i1",
+   "en": "Direct current (dc) is due to the unidirectional flow of electric charges, typically from the negative to the positive terminal of a battery.",
+   "ta": "நேர் மின்னோட்டம் (dc) என்பது மின்சுமைகளின் ஒரே திசைப் பாய்வினால் ஏற்படுகிறது, இது பொதுவாக மின்கலத்தின் எதிர்மின்வாயில் இருந்து நேர்மின்வாயை நோக்கிப் பாயும்.",
+   "probe_ta": "நேர் மின்னோட்டம் எந்த திசையில் பாயும்?",
+   "terms": [
+    "direct current",
+    "battery"
+   ],
+   "evidence": "The dc is due to the unidirectional flow of electric charges.",
+   "chunk_id": "en-c9-4.5-01",
+   "page": 46,
+   "evidence_score": 95.1
+  },
+  {
+   "id": "c9-4.5-i2",
+   "en": "Alternating current (ac) varies sinusoidally with time, and its frequency is the number of complete cycles per second because the terminal potential varies between high and low alternately.",
+   "ta": "மாறு மின்னோட்டம் (ac) காலத்தைப் பொறுத்து சைன் அலை போல மாறுபடும், மேலும் அதன் அதிர்வெண் என்பது ஒரு வினாடியில் அது கடக்கும் முழு சுழற்சிகளின் எண்ணிக்கையாகும், ஏனெனில் முனைய மின்னழுத்தம் மாற்றி மாற்றி உயர்ந்து குறையும்.",
+   "probe_ta": "மாறு மின்னோட்டத்தில் எலக்ட்ரான்கள் ஒரே திசையில் போகுமா?",
+   "terms": [
+    "alternating current",
+    "frequency"
+   ],
+   "evidence": "The alternating current varies sinusoidally with time.",
+   "chunk_id": "en-c9-4.5-01",
+   "page": 46,
+   "evidence_score": 90.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "direct current",
+   "ta": "கேர மின்காந்தம்",
+   "source": "glossary"
+  },
+  {
+   "en": "alternating current",
+   "ta": "மாறு மின்காந்தம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-4.5-i1",
+   "ta": "நேர் மின்னோட்டம் எந்த திசையில் பாயும்?"
+  },
+  {
+   "idea_id": "c9-4.5-i2",
+   "ta": "மாறு மின்னோட்டத்தில் எலக்ட்ரான்கள் ஒரே திசையில் போகுமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-4.0",
+   "reason": "Builds on the introduction's basic definition of electric current.",
+   "evidence": "Battery is one of the sources for dc current.",
+   "chunk_id": "en-c9-4.5-01",
+   "evidence_score": 60.0,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 4
+  },
+  {
+   "section_id": "c9-4.1",
+   "reason": "Uses the concept of potential difference and charge flow from electric charges.",
+   "evidence": "The dc is due to the unidirectional flow of electric charges.",
+   "chunk_id": "en-c9-4.5-01",
+   "evidence_score": 63.5,
+   "title_en": "Electric charges",
+   "class": 9,
+   "term": null,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-4.5-01",
+   "en-c9-4.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "7eb287b2356dfbb7b596",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Domestic supply is ac, which can be converted to dc using a rectifier and to ac from dc using an inverter, and transformers can vary ac voltage for long-distance transmission with negligible energy loss.",
+    "reason": "no book sentence matches the idea (best partial_ratio 59 < 60)",
+    "chunk_id": "en-c9-4.5-02"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.3",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.4",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

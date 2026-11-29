@@ -1,0 +1,134 @@
+{
+ "id": "c9-8.7",
+ "section_id": "c9-8.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.7",
+ "title_en": "Echo",
+ "title_ta": "எதிரொலி",
+ "page": 96,
+ "pages": [
+  96,
+  97
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.7-i1",
+   "en": "When we shout or clap near a suitable reflecting surface like a tall building or mountain, we hear the same sound again a little later, which is called an echo.",
+   "ta": "நாம் ஒரு உயரமான கட்டிடம் அல்லது மலை போன்ற பொருத்தமான எதிரொலிக்கும் மேற்பரப்புக்கு அருகில் கத்தும்போது அல்லது கைதட்டும்போது, அதே ஒலி சிறிது நேரம் கழித்து மீண்டும் கேட்கிறது, இது எதிரொலி என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "மலைக்கு அருகில் கத்தும்போது ஒலி ஏன் மீண்டும் கேட்கிறது?",
+   "terms": [
+    "echo"
+   ],
+   "evidence": "When we shout or clap near a suitable reflecting surface such as a tall building or a mountain, we will hear the same sound again a little later.",
+   "chunk_id": "en-c9-8.7-01",
+   "page": 96,
+   "evidence_score": 93.2
+  },
+  {
+   "id": "c9-8.7-i2",
+   "en": "The sensation of sound persists in the brain for about 0.1s, so the time interval between the original and reflected sound must be at least 0.1s to hear a distinct echo.",
+   "ta": "ஒலியின் உணர்வு மூளையில் சுமார் 0.1 விநாடிகள் நீடிக்கிறது, எனவே தெளிவான எதிரொலியைக் கேட்க அசல் ஒலிக்கும் எதிரொலிக்கும் இடையிலான நேர இடைவெளி குறைந்தது 0.1 விநாடிகளாக இருக்க வேண்டும்.",
+   "probe_ta": "தெளிவான எதிரொலி கேட்க எவ்வளவு நேரம் இடைவெளி தேவை?",
+   "terms": [
+    "echo"
+   ],
+   "evidence": "The sensation of sound persists in our brain for about 0.1s.",
+   "chunk_id": "en-c9-8.7-01",
+   "page": 96,
+   "evidence_score": 94.1
+  },
+  {
+   "id": "c9-8.7-i3",
+   "en": "At a speed of 340 m/s, the total distance covered by sound to the obstacle and back must be at least 34 m, making the minimum distance of the obstacle from the source 17 m.",
+   "ta": "ஒலியின் திழ்சகவ்கம் 340 m/s எனில், ஒலி உருவாக்கப்பட்ட இடத்திலிருந்து எதிரொலிக்கும் மேற்பரப்புக்கும் திரும்பி வரும் மொத்த தூரம் குறைந்தது 34 m ஆக இருக்க வேண்டும், எனவே ஒலி மூலத்திலிருந்து தடையின் குறைந்தபட்ச தூரம் 17 m ஆக இருக்க வேண்டும்.",
+   "probe_ta": "17 மீட்டர் தூரம் ஏன் குறைந்தபட்ச தூரமாக கணக்கிடப்படுகிறது?",
+   "terms": [
+    "speed of sound"
+   ],
+   "evidence": "Thus, for hearing distinct echoes, the minimum distance of the obstacle from the source of sound must be half of this distance i.e.",
+   "chunk_id": "en-c9-8.7-01",
+   "page": 96,
+   "evidence_score": 63.6
+  },
+  {
+   "id": "c9-8.7-i4",
+   "en": "Echoes may be heard more than once due to successive or multiple reflections, and the roaring of thunder is due to successive reflections of sound from clouds at different heights and the land.",
+   "ta": "தொடர்ச்சியான அல்லது பல எதிரொலிப்புகள் காரணமாக எதிரொலிகள் ஒன்றுக்கு மேற்பட்ட முறை கேட்கப்படலாம், மேலும் இடி இரைச்சல் வெவ்வேறு உயரங்களில் உள்ள மேகங்கள் மற்றும் நிலத்திலிருந்து ஒலி தொடர்ச்சியாக எதிரொலிப்பதால் ஏற்படுகிறது.",
+   "probe_ta": "இடி இரைச்சல் ஏன் பல முறை கேட்கிறது?",
+   "terms": [
+    "echo"
+   ],
+   "evidence": "Echoes may be heard more than once due to successive or multiple reflections.",
+   "chunk_id": "en-c9-8.7-01",
+   "page": 96,
+   "evidence_score": 99.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "echo",
+   "ta": "எதிரொலி",
+   "source": "llm"
+  },
+  {
+   "en": "Velocity",
+   "ta": "திழ்சகவ்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.7-i1",
+   "ta": "மலைக்கு அருகில் கத்தும்போது ஒலி ஏன் மீண்டும் கேட்கிறது?"
+  },
+  {
+   "idea_id": "c9-8.7-i2",
+   "ta": "தெளிவான எதிரொலி கேட்க எவ்வளவு நேரம் இடைவெளி தேவை?"
+  },
+  {
+   "idea_id": "c9-8.7-i3",
+   "ta": "17 மீட்டர் தூரம் ஏன் குறைந்தபட்ச தூரமாக கணக்கிடப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-8.7-i4",
+   "ta": "இடி இரைச்சல் ஏன் பல முறை கேட்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.7-01",
+   "en-c9-8.7-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:07+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2fdc1e16d0ad97985779",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.6",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.5",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

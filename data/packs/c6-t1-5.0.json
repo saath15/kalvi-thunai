@@ -1,0 +1,89 @@
+{
+ "id": "c6-t1-5.0",
+ "section_id": "c6-t1-5.0",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "The World of Animals",
+ "section_no": "5.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 69,
+ "pages": [
+  69
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-5.0-i1",
+   "en": "Students from The National School, Nallur, went on a field trip to the village of Anaikkadu and observed various natural features like ponds, streams, green fields, and coconut trees.",
+   "ta": "நள்ளூர் நேஷனல் ஸ்கூல் மாணவர்கள் ஆனைகாடு கிராமத்திற்கு களப்பயணம் சென்றனர்; அங்கு குட்டைகள், நீரோடைகள், பசுமையான வயல்கள் மற்றும் தேங்காய் மரங்களை அவர்கள் பார்த்தனர்.",
+   "probe_ta": "ஆனைகாடு கிராமத்தில் மாணவர்கள் என்னென்ன இயற்கை அமைப்புகளைப் பார்த்தார்கள்?",
+   "terms": [
+    "field trip",
+    "village"
+   ],
+   "evidence": "The National School, Nallur, organised a field trip to a nearby village called Anaikkadu.",
+   "chunk_id": "en-c6-t1-5.0-01",
+   "page": 69,
+   "evidence_score": 76.4
+  },
+  {
+   "id": "c6-t1-5.0-i2",
+   "en": "During the trip, students observed birds building a nest, butterflies near flowers, a frog leaping between lotus leaves, and a short-tailed rabbit.",
+   "ta": "பயணத்தின் போது மாணவர்கள் பறவைகள் கூடு கட்டுவதையும், பூக்களுக்கு அருகில் பட்டாம்பூச்சிகள் பறப்பதையும், தாமரை இலைகளில் தவளை குதிப்பதையும், குறுகிய வால் முயலையும் பார்த்தனர்.",
+   "probe_ta": "மாணவர்கள் அந்த கிராமத்தில் எந்தெந்த விலங்குகளைப் பார்த்தார்கள்?",
+   "terms": [
+    "nest",
+    "butterfly"
+   ],
+   "evidence": "One of them saw two birds building a nest.",
+   "chunk_id": "en-c6-t1-5.0-01",
+   "page": 69,
+   "evidence_score": 66.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "field trip",
+   "ta": "களப்பயணம்",
+   "source": "llm"
+  },
+  {
+   "en": "village",
+   "ta": "கிராமம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-5.0-i1",
+   "ta": "ஆனைகாடு கிராமத்தில் மாணவர்கள் என்னென்ன இயற்கை அமைப்புகளைப் பார்த்தார்கள்?"
+  },
+  {
+   "idea_id": "c6-t1-5.0-i2",
+   "ta": "மாணவர்கள் அந்த கிராமத்தில் எந்தெந்த விலங்குகளைப் பார்த்தார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-5.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:45+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ae7abd746ab1264d0545",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

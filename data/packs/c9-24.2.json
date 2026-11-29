@@ -1,0 +1,135 @@
+{
+ "id": "c9-24.2",
+ "section_id": "c9-24.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 24,
+ "chapter_title": "Environmental Science",
+ "section_no": "24.2",
+ "title_en": "Adaptations of Plants",
+ "title_ta": "தாவரங்களின் தகவமைப்புகள்",
+ "page": 294,
+ "pages": [
+  294
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-24.2-i1",
+   "en": "Any feature of an organism or its part that enables it to exist under conditions of its habitat is called adaptation, and based on water availability, plants are classified as hydrophytes, xerophytes and mesophytes.",
+   "ta": "ஒரு உயிரினம் அல்லது அதன் பகுதியின் அம்சம் அதன் வாழ்விடத்தின் நிலைமைகளின் கீழ் வாழ உதவுவது தகவமைப்பு எனப்படும், மேலும் நீர் கிடைப்பதை பொறுத்து தாவரங்கள் நீரவாழ்த் தாவரங்கள், வறண்ட நிலத்தாவரங்கள் மற்றும் நடுத்தர நிலத்தாவரங்கள் என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "தாவரங்களை எப்படி மூன்று வகையாகப் பிரிக்கிறார்கள்?",
+   "terms": [
+    "adaptation",
+    "hydrophytes"
+   ],
+   "evidence": "Any feature of an organism or its part that enables it to exist under conditions of its habitat is called adaptation.",
+   "chunk_id": "en-c9-24.2-01",
+   "page": 294,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c9-24.2-i2",
+   "en": "Hydrophytes grow in or near water and have poorly developed or absent roots, reduced plant bodies, narrow submerged leaves, and floating leaves with long stalks, while air chambers provide buoyancy.",
+   "ta": "நீரவாழ்த் தாவரங்கள் நீர் அல்லது நீர் அருகே வளர்கின்றன, மேலும் இவை மோசமாக வளர்ந்த அல்லது இல்லாத வேர்கள், குறைக்கப்பட்ட தாவர உடல்கள், குறுகிய மூழ்கிய இலைகள் மற்றும் நீண்ட காம்பு கொண்ட மிதக்கும் இலைகளைக் கொண்டுள்ளன, அதே சமயம் காற்று அறைகள் மிதக்கும் தன்மையை வழங்குகின்றன.",
+   "probe_ta": "நீரில் வாழும் தாவரங்கள் எப்படி மிதக்கின்றன?",
+   "terms": [
+    "hydrophytes"
+   ],
+   "evidence": "They have well developed roots.",
+   "chunk_id": "en-c9-24.2-02",
+   "page": 294,
+   "evidence_score": 67.7
+  },
+  {
+   "id": "c9-24.2-i3",
+   "en": "Xerophytes grow in dry habitats, develop well-developed deep roots to absorb water, store water in succulent tissues, have small leaves with waxy coating or modified leaves into spines, and complete their life cycle quickly when moisture is available.",
+   "ta": "வறண்ட நிலத்தாவரங்கள் வறண்ட வாழ்விடங்களில் வளர்கின்றன, நீரை உறிஞ்சுவதற்கு நன்கு வளர்ந்த ஆழமான வேர்களை உருவாக்குகின்றன, சதைப்பற்றுள்ள திசுக்களில் நீரை சேமிக்கின்றன, மெழுகு பூச்சு கொண்ட சிறிய இலைகள் அல்லது முட்களாக மாற்றப்பட்ட இலைகளைக் கொண்டுள்ளன, மேலும் போதுமான ஈரப்பதம் கிடைக்கும் போது குறுகிய காலத்தில் தங்கள் வாழ்க்கை சுழற்சியை முடிக்கின்றன.",
+   "probe_ta": "வறண்ட பகுதிகளில் வாழும் தாவரங்கள் நீரை எப்படி சேமிக்கின்றன?",
+   "terms": [
+    "xerophytes"
+   ],
+   "evidence": "They have small sized leaves with waxy coating. e.g.",
+   "chunk_id": "en-c9-24.2-02",
+   "page": 294,
+   "evidence_score": 75.0
+  },
+  {
+   "id": "c9-24.2-i4",
+   "en": "Mesophytes are common land plants growing in neither too wet nor too dry conditions, with well-developed roots, straight branched stems, broad thin leaves, waxy cuticle to trap moisture, and stomata that close in extreme heat and wind to prevent transpiration.",
+   "ta": "நடுத்தர நிலத்தாவரங்கள் மிகவும் ஈரப்பதமான அல்லது வறண்ட அல்லாத நிலைமைகளில் வளரும் பொதுவான நிலத் தாவரங்களாகும், இவை நன்கு வளர்ந்த வேர்கள், நேரான கிளைத்த தண்டுகள், அகலமான மெல்லிய இலைகள், ஈரப்பதத்தைப் பிடிக்க மெழுகு பூச்சு மற்றும் அதிக வெப்பம் மற்றும் காற்றில் நீராவிப்போக்கைத் தடுக்க மூடு இலைத்துளைகளைக் கொண்டுள்ளன.",
+   "probe_ta": "நடுத்தர நிலத்தாவரங்கள் அதிக வெப்பத்தில் எப்படித் தங்கள் நீரை இழக்காமல் இருக்கின்றன?",
+   "terms": [
+    "mesophytes",
+    "transpiration"
+   ],
+   "evidence": "Leaves have stomata which close in extreme heat and wind to prevent transpiration.",
+   "chunk_id": "en-c9-24.2-02",
+   "page": 294,
+   "evidence_score": 88.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Hydrophytes",
+   "ta": "நீரவாழ்த் தாவரங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Xerophytes",
+   "ta": "வறண்ட நிலத்தாவரங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Stomata",
+   "ta": "இழலத்துழள",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-24.2-i1",
+   "ta": "தாவரங்களை எப்படி மூன்று வகையாகப் பிரிக்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-24.2-i2",
+   "ta": "நீரில் வாழும் தாவரங்கள் எப்படி மிதக்கின்றன?"
+  },
+  {
+   "idea_id": "c9-24.2-i3",
+   "ta": "வறண்ட பகுதிகளில் வாழும் தாவரங்கள் நீரை எப்படி சேமிக்கின்றன?"
+  },
+  {
+   "idea_id": "c9-24.2-i4",
+   "ta": "நடுத்தர நிலத்தாவரங்கள் அதிக வெப்பத்தில் எப்படித் தங்கள் நீரை இழக்காமல் இருக்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-24.2-01",
+   "en-c9-24.2-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "162419eb0d5b5eaa2799",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-24.0",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

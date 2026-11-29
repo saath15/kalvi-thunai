@@ -1,0 +1,132 @@
+{
+ "id": "c9-8.8",
+ "section_id": "c9-8.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.8",
+ "title_en": "Reverberation",
+ "title_ta": "எதிரமுைக்கம்",
+ "page": 97,
+ "pages": [
+  97
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.8-i1",
+   "en": "A sound created in a big hall persists by repeated reflection from the walls until it is reduced to a value where it is no longer audible.",
+   "ta": "ஒரு பெரிய மண்டபத்தில் உருவாக்கப்படும் ஒலி சுவர்களிலிருந்து மீண்டும் மீண்டும் எதிரொலிப்பதன் மூலம் அது கேட்க முடியாத அளவுக்கு குறையும் வரை நீடிக்கிறது.",
+   "probe_ta": "பெரிய மண்டபத்தில் ஒலி ஏன் நீண்ட நேரம் கேட்கிறது?",
+   "terms": [
+    "reverberation"
+   ],
+   "evidence": "A sound created in a big hall will persist by repeated reflection from the walls until it is reduced to a value where it is no longer audible.",
+   "chunk_id": "en-c9-8.8-01",
+   "page": 97,
+   "evidence_score": 96.4
+  },
+  {
+   "id": "c9-8.8-i2",
+   "en": "The repeated reflection that results in this persistence of sound is called reverberation, and excessive reverberation in an auditorium or big hall is highly undesirable.",
+   "ta": "இந்த ஒலி நீடிப்பிற்கு காரணமான தொடர்ச்சியான எதிரொலிப்பு எதிரமுைக்கம் என்று அழைக்கப்படுகிறது, மேலும் ஒரு மண்டபம் அல்லது பெரிய அரங்கத்தில் அதிகப்படியான எதிரமுைக்கம் மிகவும் விரும்பத்தகாதது.",
+   "probe_ta": "மண்டபத்தில் எதிரமுைக்கம் அதிகமாக இருந்தால் என்ன ஆகும்?",
+   "terms": [
+    "reverberation"
+   ],
+   "evidence": "The repeated reflection that results in this persistence of sound is called reverberation.",
+   "chunk_id": "en-c9-8.8-01",
+   "page": 97,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c9-8.8-i3",
+   "en": "To reduce reverberation, the roof and walls of the auditorium are covered with sound absorbing materials like compressed fiberboard, flannel cloths, rough plaster, and draperies.",
+   "ta": "எதிரமுைக்கத்தைக் குறைக்க, மண்டபத்தின் கூரை மற்றும் சுவர்கள் சுருக்கப்பட்ட ஃபைபர் போர்டு, ஃபிளானல் துணிகள், சொரசொரப்பான பிளாஸ்டர் மற்றும் திரைச்சீலைகள் போன்ற ஒலி உறிஞ்சும் பொருட்களால் மூடப்படுகின்றன.",
+   "probe_ta": "மண்டபத்தில் எதிரமுைக்கத்தை குறைக்க என்ன பயன்படுத்துகிறார்கள்?",
+   "terms": [
+    "reverberation"
+   ],
+   "evidence": "To reduce reverberation, the roof and walls of the auditorium are generally covered with sound absorbing materials like compressed fiberboard, flannel cloths, rough plaster and draperies.",
+   "chunk_id": "en-c9-8.8-01",
+   "page": 97,
+   "evidence_score": 94.4
+  },
+  {
+   "id": "c9-8.8-i4",
+   "en": "There is a separate branch in physics called acoustics which takes these aspects of sound into account while designing auditoria, opera halls, and theaters.",
+   "ta": "இயற்பியலில் ஒலி தொடர்பான இந்த அம்சங்களைக் கருத்தில் கொண்டு மண்டபங்கள், ஓபரா ஹால்கள் மற்றும் தியேட்டர்களை வடிவமைக்கும் போது அக்கௌஸ்டிக்ஸ் என்ற தனி கிளை உள்ளது.",
+   "probe_ta": "அக்கௌஸ்டிக்ஸ் என்பது எதைப் பற்றிய படிப்பு?",
+   "terms": [
+    "acoustics"
+   ],
+   "evidence": "There is a separate branch in physics called acoustics which takes these aspects of sound in to account while designing auditoria, opera halls, theaters etc.",
+   "chunk_id": "en-c9-8.8-01",
+   "page": 97,
+   "evidence_score": 98.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Reverberation",
+   "ta": "எதிரமுைக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "surface",
+   "ta": "கமற்பரபு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.8-i1",
+   "ta": "பெரிய மண்டபத்தில் ஒலி ஏன் நீண்ட நேரம் கேட்கிறது?"
+  },
+  {
+   "idea_id": "c9-8.8-i2",
+   "ta": "மண்டபத்தில் எதிரமுைக்கம் அதிகமாக இருந்தால் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-8.8-i3",
+   "ta": "மண்டபத்தில் எதிரமுைக்கத்தை குறைக்க என்ன பயன்படுத்துகிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-8.8-i4",
+   "ta": "அக்கௌஸ்டிக்ஸ் என்பது எதைப் பற்றிய படிப்பு?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.8-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:07+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "80cc2bc3a9bd6dfeffc3",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.6",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.7",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

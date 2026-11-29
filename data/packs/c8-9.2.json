@@ -1,0 +1,375 @@
+{
+ "id": "c8-9.2",
+ "section_id": "c8-9.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Matter around Us",
+ "section_no": "9.2",
+ "title_en": "Metals and Non-metals",
+ "title_ta": "உலோகங்களும் அலோகங்களும்",
+ "page": 96,
+ "pages": [
+  96,
+  97,
+  98
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-9.2-i1",
+   "en": "Elements are classified into metals, non-metals, and metalloids based on their properties, where metalloids exhibit properties of both metals and non-metals.",
+   "ta": "தனிமங்கள் அவற்றின் பண்புகளின் அடிப்படையில் உலோகங்கள், அலோகங்கள் மற்றும் உலோகப்போலிகள் என வகைப்படுத்தப்படுகின்றன; உலோகப்போலிகள் உலோகங்கள் மற்றும் அலோகங்கள் இரண்டின் பண்புகளையும் கொண்டுள்ளன.",
+   "probe_ta": "உலோகங்களுக்கும் அலோகங்களுக்கும் நடுவில் இருக்கும் தனிமங்களை என்னவென்று சொல்வார்கள்?",
+   "terms": [
+    "metals",
+    "non-metals",
+    "metalloids"
+   ],
+   "evidence": "Elements are classified into metals, non-metals, and metalloids based on their properties.",
+   "chunk_id": "en-c8-9.2-01",
+   "page": 96,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c8-9.2-i2",
+   "en": "Metals are generally solid, shiny, hard, dense, have high melting and boiling points, and are malleable, ductile, good conductors of heat and electricity, and sonorous.",
+   "ta": "உலோகங்கள் பொதுவாக திட நிலையில் இருக்கும், பளபளப்பாக, கடினமாக, அதிக அடர்த்தி கொண்டவையாக இருக்கும்; அவற்றை மெல்லிய தகடுகளாக அடிக்கலாம், கம்பிகளாக இழுக்கலாம், வெப்பம் மற்றும் மின்சாரத்தை நன்றாகக் கடத்தும், மேலும் அடிக்கும்போது ஒலி எழுப்பும் தன்மை கொண்டவை.",
+   "probe_ta": "உலோகங்களை அடித்து மெல்லிய தகடாக மாற்ற முடியுமா?",
+   "terms": [
+    "malleability",
+    "ductility",
+    "conductors",
+    "sonorous"
+   ],
+   "evidence": "Non-metals are non sonorous.",
+   "chunk_id": "en-c8-9.2-04",
+   "page": 98,
+   "evidence_score": 62.2
+  },
+  {
+   "id": "c8-9.2-i3",
+   "en": "Non-metals occur as solids, liquids, or gases at normal temperature, are generally soft, have a dull appearance, low density, low melting and boiling points, are non-malleable, non-ductile, bad conductors of electricity, and are non-sonorous.",
+   "ta": "அலோகங்கள் சாதாரண வெப்பநிலையில் திட, திரவ அல்லது வாயு நிலையில் காணப்படுகின்றன; பொதுவாக மென்மையானவை, மங்கலான தோற்றம் கொண்டவை, குறைந்த அடர்த்தி கொண்டவை, குறைந்த உருகுநிலை மற்றும் கொதிநிலை கொண்டவை, தகடுகளாகவோ கம்பிகளாகவோ மாற்ற முடியாதவை, மின்சாரத்தை மோசமாகக் கடத்துபவை, மற்றும் அடிக்கும்போது ஒலி எழுப்பாதவை.",
+   "probe_ta": "அலோகங்கள் மின்சாரத்தை நன்றாகக் கடத்துமா?",
+   "terms": [
+    "non-metals",
+    "density",
+    "melting point",
+    "boiling point"
+   ],
+   "evidence": "Some of the properties and uses of non-metals are given below. ¾ Non-metals occur as solids, liquids or ¾ gases at normal temperature.",
+   "chunk_id": "en-c8-9.2-03",
+   "page": 97,
+   "evidence_score": 65.7
+  },
+  {
+   "id": "c8-9.2-i4",
+   "en": "Metalloids are solids at room temperature, can form alloys with other metals, and some like silicon and germanium act as electrical conductors under specific conditions, making them semiconductors.",
+   "ta": "உலோகப்போலிகள் அறை வெப்பநிலையில் திட நிலையில் இருக்கும், மற்ற உலோகங்களுடன் கலப்புலோகங்களை உருவாக்கலாம்; சிலிக்கான் மற்றும் ஜெர்மானியம் போன்றவை குறிப்பிட்ட நிலைகளில் மின்சாரத்தைக் கடத்தும் திறன் கொண்டவை என்பதால் அவை அரைக்கடத்திகள் (semiconductors) என அழைக்கப்படுகின்றன.",
+   "probe_ta": "சிலிக்கான் ஒரு உலோகமா அல்லது அலோகமா?",
+   "terms": [
+    "metalloids",
+    "semiconductors",
+    "alloys"
+   ],
+   "evidence": "Metalloids are solids at room temperature. ¾ ¾ They can form alloys with other metals. ¾ ¾ Some metalloids, such as silicon and ¾ germanium, can act as electrical conductors",
+   "chunk_id": "en-c8-9.2-07",
+   "page": 98,
+   "evidence_score": 85.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "metals",
+   "ta": "உலோகங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "non-metals",
+   "ta": "அலோகங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "metalloids",
+   "ta": "உலோகப்போலிகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-9.2-i1",
+   "ta": "உலோகங்களுக்கும் அலோகங்களுக்கும் நடுவில் இருக்கும் தனிமங்களை என்னவென்று சொல்வார்கள்?"
+  },
+  {
+   "idea_id": "c8-9.2-i2",
+   "ta": "உலோகங்களை அடித்து மெல்லிய தகடாக மாற்ற முடியுமா?"
+  },
+  {
+   "idea_id": "c8-9.2-i3",
+   "ta": "அலோகங்கள் மின்சாரத்தை நன்றாகக் கடத்துமா?"
+  },
+  {
+   "idea_id": "c8-9.2-i4",
+   "ta": "சிலிக்கான் ஒரு உலோகமா அல்லது அலோகமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-9.1",
+   "reason": "Builds on the definition of elements to classify them into metals, non-metals, and metalloids.",
+   "evidence": "Elements are classified into metals, non-metals, and metalloids based on their properties.",
+   "chunk_id": "en-c8-9.2-01",
+   "evidence_score": 75.6,
+   "title_en": "Elements",
+   "class": 8,
+   "term": null,
+   "chapter": 9
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-9-q01",
+   "text": "The liquid metal used in thermometers is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 101,
+   "unit_no": 9,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "copper",
+    "mercury",
+    "silver",
+    "gold"
+   ]
+  },
+  {
+   "id": "c8-9-q05",
+   "text": "\u0007A form of non-metal which has high ductility is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 101,
+   "unit_no": 9,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "nitrogen",
+    "oxygen",
+    "chlorine",
+    "carbon"
+   ]
+  },
+  {
+   "id": "c8-9-q06",
+   "text": "\u0007The property which allows the metals to be hammered into their sheets is ___________",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 101,
+   "unit_no": 9,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "ductility",
+    "malleability",
+    "conductivity",
+    "shining strength"
+   ]
+  },
+  {
+   "id": "c8-9-q07",
+   "text": "The non-metal which conducts electric current is",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 101,
+   "unit_no": 9,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "carbon",
+    "oxygen",
+    "aluminium",
+    "sulphur Some non-metals are sulphur, carbon, oxygen etc. ¾ ¾ Elements which have the properties of metal and non-metals are called metalloids. Some examples are arsenic, germanium etc. ¾ ¾ On being hit, metals produce a typical sound. They are said to be sonorous.This property is being made used in making temple bells. ¾ ¾ The easiest way to represent the element and to write the chemical formula is using symbols. Science"
+   ]
+  },
+  {
+   "id": "c8-9-q08",
+   "text": "Pencil lead contains",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 1,
+   "q_no": 8,
+   "options": [
+    "graphite",
+    "diamond",
+    "aluminium",
+    "sulphur"
+   ]
+  },
+  {
+   "id": "c8-9-q10",
+   "text": "The element which possesses the character of both metals and non metals are called __________",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-9-q12",
+   "text": "\u0007Melting point of most metal is __________ than non-metal.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-9-q14",
+   "text": "What is ductility?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-9-q17",
+   "text": "Which non-metal is essential for our life and all living beings?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-9-q18",
+   "text": "Why are bells made of metals?",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-9-q20",
+   "text": "Give two examples for metalloids.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-9-q22",
+   "text": "Write three properties of metalloids.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 9,
+   "options": []
+  },
+  {
+   "id": "c8-9-q23",
+   "text": "Can you store pickle in an aluminium utensil? Give reason.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-9-q24",
+   "text": "Tabulate the differences between metals and non-metals.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-9-q25",
+   "text": "Why are utensils made up of aluminium and brass?",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 5,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-9-q28",
+   "text": "Name six common non-metals and write their symbols.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 5,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-9-q30",
+   "text": "Name the metals that are used in jewellery.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 5,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-9-q32",
+   "text": "Give reasons for the following. (a) Aluminum foils are used to wrap food items. (b) Immersion rods for heating liquids are made up of metallic substances. (c) Sodium and potassium are stored in kerosene. (d) Mercury is used in thermometers.",
+   "part": "\u0007Given reason.",
+   "printed_page": 102
+  },
+  {
+   "id": "c8-9-q33",
+   "text": "Why wires cannot be drawn from materials such as stone or wood?",
+   "part": "\u0007Given reason.",
+   "printed_page": 103,
+   "unit_no": 9,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-9.2-01",
+   "en-c8-9.2-02",
+   "en-c8-9.2-03",
+   "en-c8-9.2-04",
+   "en-c8-9.2-05",
+   "en-c8-9.2-06",
+   "en-c8-9.2-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "81789491152a5e6470e2",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Metals like iron, copper, silver, gold, mercury, and aluminium have specific uses such as making bridges, electrical wires, coins, thermometers, and aerospace components.",
+    "reason": "no book sentence matches the idea (best partial_ratio 54 < 60)",
+    "chunk_id": "en-c8-9.2-03"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

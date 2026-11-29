@@ -1,0 +1,157 @@
+{
+ "id": "c6-t1-5.1",
+ "section_id": "c6-t1-5.1",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "The World of Animals",
+ "section_no": "5.1",
+ "title_en": "Biodiversity",
+ "title_ta": "பல்லுயிர் பெருக்கம்",
+ "page": 69,
+ "pages": [
+  69,
+  70,
+  71
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-5.1-i1",
+   "en": "Biodiversity is the variety and variability among living organisms and the habitats in which they live, including diverse ecosystems like deserts, forests, mountains, lakes, rivers, and agricultural fields.",
+   "ta": "பல்லுயிர் பெருக்கம் என்பது உயிரினங்கள் மற்றும் அவை வாழும் வாழ்விடங்களுக்கிடையேயான வகைகளும் மாறுபாடுகளும் ஆகும்; இதில் பாலைவனங்கள், காடுகள், மலைகள், ஏரிகள், ஆறுகள் மற்றும் விவசாய நிலங்கள் போன்ற பல்வேறு சுற்றுச்சூழல் அமைப்புகள் அடங்கும்.",
+   "probe_ta": "பல்லுயிர் பெருக்கம் என்றால் என்ன, அதில் எந்தெந்த சுற்றுச்சூழல் அமைப்புகள் வரும்?",
+   "terms": [
+    "biodiversity",
+    "ecosystem"
+   ],
+   "evidence": "Biodiversity may be defined as the variety and variability among living organisms and the habitats in which they live.",
+   "chunk_id": "en-c6-t1-5.1-01",
+   "page": 69,
+   "evidence_score": 92.7
+  },
+  {
+   "id": "c6-t1-5.1-i2",
+   "en": "Living creatures, including humans, form a biotic community that interacts with non-living things such as air, water, and soil, which form an abiotic community.",
+   "ta": "உயிரினங்கள் மனிதர்கள் உட்பட ஒரு biotic community ஆக உருவாகி, காற்று, நீர், மண் போன்ற உயிரற்ற விஷயங்களுடன் biotic community ஆக இணைந்து செயல்படுகின்றன.",
+   "probe_ta": "biotic community மற்றும் abiotic community இடையே உள்ள வித்தியாசம் என்ன?",
+   "terms": [
+    "biotic community",
+    "abiotic community"
+   ],
+   "evidence": "In each ecosystem, living creatures, including humans, form a community interacting with one another and with other animals, plants, air, water and soil around them.",
+   "chunk_id": "en-c6-t1-5.1-01",
+   "page": 69,
+   "evidence_score": 69.3
+  },
+  {
+   "id": "c6-t1-5.1-i3",
+   "en": "An organism's living or dwelling place is known as its habitat, and animals like fishes and crabs live only in water while elephants, tigers, and camels live on land.",
+   "ta": "ஒரு உயிரினத்தின் வாழும் இடம் வாழ்விடம் எனப்படும்; மீன்கள் மற்றும் நண்டுகள் தண்ணீரில் மட்டுமே வாழும், அதே சமயம் யானைகள், புலிகள் மற்றும் ஒட்டகங்கள் நிலத்தில் வாழும்.",
+   "probe_ta": "வாழ்விடம் என்றால் என்ன, எந்த விலங்குகள் தண்ணீரில் வாழும்?",
+   "terms": [
+    "habitat"
+   ],
+   "evidence": "Fishes and crabs live only in water while many animals like elephants, tigers and camels live on land.",
+   "chunk_id": "en-c6-t1-5.1-01",
+   "page": 69,
+   "evidence_score": 89.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "biodiversity",
+   "ta": "பல்லுயிர் பெருக்கம்",
+   "source": "llm"
+  },
+  {
+   "en": "ecosystem",
+   "ta": "சுற்றுச்சூழல் அமைப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "biotic community",
+   "ta": "உயிரைச் சார்ந்த சமூகம்",
+   "source": "glossary"
+  },
+  {
+   "en": "abiotic community",
+   "ta": "உயிருள்ள சமூகம்",
+   "source": "glossary"
+  },
+  {
+   "en": "habitat",
+   "ta": "வாழ்விடம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-5.1-i1",
+   "ta": "பல்லுயிர் பெருக்கம் என்றால் என்ன, அதில் எந்தெந்த சுற்றுச்சூழல் அமைப்புகள் வரும்?"
+  },
+  {
+   "idea_id": "c6-t1-5.1-i2",
+   "ta": "biotic community மற்றும் abiotic community இடையே உள்ள வித்தியாசம் என்ன?"
+  },
+  {
+   "idea_id": "c6-t1-5.1-i3",
+   "ta": "வாழ்விடம் என்றால் என்ன, எந்த விலங்குகள் தண்ணீரில் வாழும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-5-q10",
+   "text": "Water bodies, deserts, mountains are called .",
+   "part": "Fill in the blanks.",
+   "printed_page": 77
+  },
+  {
+   "id": "c6-t1-5-q14",
+   "text": "Habitat is a living or dwelling place of an organism.",
+   "part": "\u0007State True or False. If false, write the correct statement.",
+   "printed_page": 78
+  },
+  {
+   "id": "c6-t1-5-q15",
+   "text": "The geographical features and environmental conditions on earth remain same from one place to other.",
+   "part": "\u0007State True or False. If false, write the correct statement.",
+   "printed_page": 78
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-5.1-01",
+   "en-c6-t1-5.1-02",
+   "en-c6-t1-5.1-03",
+   "en-c6-t1-5.1-04",
+   "en-c6-t1-5.1-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:45+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "fe952947e3ff2b087d35",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-5.0",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-4.2",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

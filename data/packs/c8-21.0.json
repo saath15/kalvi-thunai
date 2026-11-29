@@ -1,0 +1,90 @@
+{
+ "id": "c8-21.0",
+ "section_id": "c8-21.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Crop Production and Management",
+ "section_no": "21.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 244,
+ "pages": [
+  244
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-21.0-i1",
+   "en": "Green plants make their own food using a process called photosynthesis, and humans and animals depend on plants for food.",
+   "ta": "பச்சைத் தாவரங்கள் ஒளிச்சேர்க்கை மூலம் தங்கள் உணவை தாங்களே தயாரித்துக்கொள்கின்றன, மேலும் மனிதர்களும் விலங்குகளும் நேரடியாகவோ மறைமுகமாகவோ தாவரங்களைச் சார்ந்துள்ளன.",
+   "probe_ta": "ஆனா செடிகளால மட்டும் ஏன் உணவை தயாரிக்க முடியுது, விலங்களால ஏன் முடியாது?",
+   "terms": [
+    "photosynthesis",
+    "organisms"
+   ],
+   "evidence": "Green plants make their own food using a process called photosynthesis.",
+   "chunk_id": "en-c8-21.0-01",
+   "page": 244,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c8-21.0-i2",
+   "en": "To provide food for a larger population, proper planning, management, and distribution of food is needed.",
+   "ta": "பெரிய மக்கள் தொகைக்கு உணவளிக்க, உணவின் உற்பத்தி, சரியான திட்டமிடல், மேலாண்மை மற்றும் விநியோகம் தேவைப்படுகிறது.",
+   "probe_ta": "எதிர்கால தலைமுறைக்கு வளங்களை எப்படி பாதுகாத்து விவசாயம் செய்யணும்?",
+   "terms": [
+    "distribution",
+    "management"
+   ],
+   "evidence": "In order to provide food for a larger population, production, proper planning, management and distribution of food is needed.",
+   "chunk_id": "en-c8-21.0-01",
+   "page": 244,
+   "evidence_score": 88.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Crop production",
+   "ta": "பயிர்ப் பெருக்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Agriculture",
+   "ta": "வேளாண் மை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-21.0-i1",
+   "ta": "ஆனா செடிகளால மட்டும் ஏன் உணவை தயாரிக்க முடியுது, விலங்களால ஏன் முடியாது?"
+  },
+  {
+   "idea_id": "c8-21.0-i2",
+   "ta": "எதிர்கால தலைமுறைக்கு வளங்களை எப்படி பாதுகாத்து விவசாயம் செய்யணும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-21.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "36f4b25ceda346e4d2ff",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

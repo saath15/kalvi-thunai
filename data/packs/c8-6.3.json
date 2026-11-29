@@ -1,0 +1,137 @@
+{
+ "id": "c8-6.3",
+ "section_id": "c8-6.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.3",
+ "title_en": "Sound Waves",
+ "title_ta": "ஒலி அலைகள்",
+ "page": 63,
+ "pages": [
+  63
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.3-i1",
+   "en": "In wave motion, only energy is transferred, not the particles, which merely move up and down about their mean position.",
+   "ta": "அலை இயக்கத்தில் ஆற்றல் மட்டுமே கடத்தப்படுகிறது, துகள்கள் அவற்றின் சராசரி நிலையிலிருந்து மேல்நோக்கியும் கீழ்நோக்கியும் மட்டுமே நகரும்.",
+   "probe_ta": "தண்ணீரில் கல்லை வீசும்போது அலைகள் பரவினாலும், தண்ணீர் துகள்கள் ஏன் விலகிச் செல்வதில்லை?",
+   "terms": [
+    "mechanical wave"
+   ],
+   "evidence": "Instead they merely move up and down about their mean position.",
+   "chunk_id": "en-c8-6.3-01",
+   "page": 63,
+   "evidence_score": 90.6
+  },
+  {
+   "id": "c8-6.3-i2",
+   "en": "A transverse wave has particles vibrating perpendicular to the direction of propagation and is produced only in solids and liquids.",
+   "ta": "குறுக்கு அலைகளில் துகள்கள் அலை செல்லும் திசைக்கு செங்குத்தாக அதிர்வுறும், இவை திட மற்றும் திரவப் பொருட்களில் மட்டுமே உருவாகும்.",
+   "probe_ta": "காற்றிலும் குறுக்கு அலைகள் உருவாகுமா?",
+   "terms": [
+    "transverse wave"
+   ],
+   "evidence": "Transverse waves are produced only in solids and liquids.",
+   "chunk_id": "en-c8-6.3-02",
+   "page": 63,
+   "evidence_score": 82.0
+  },
+  {
+   "id": "c8-6.3-i3",
+   "en": "A longitudinal wave has particles vibrating parallel to the direction of propagation and is produced in solids, liquids, and gases.",
+   "ta": "நீள அலைகளில் துகள்கள் அலை செல்லும் திசைக்கு இணையாக அதிர்வுறும், இவை திட, திரவ மற்றும் வாயுப் பொருட்களில் உருவாகும்.",
+   "probe_ta": "ஒலி அலைகள் எந்த வகையான அலைகள்?",
+   "terms": [
+    "longitudinal wave"
+   ],
+   "evidence": "Longitudinal waves are produced in solids, liquids and also in gases.",
+   "chunk_id": "en-c8-6.3-02",
+   "page": 63,
+   "evidence_score": 75.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Transverse wave",
+   "ta": "குறுக்கு அலை",
+   "source": "glossary"
+  },
+  {
+   "en": "Longitudinal wave",
+   "ta": "நெட்டலை",
+   "source": "glossary"
+  },
+  {
+   "en": "Mechanical wave",
+   "ta": "எந்திரவியல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.3-i1",
+   "ta": "தண்ணீரில் கல்லை வீசும்போது அலைகள் பரவினாலும், தண்ணீர் துகள்கள் ஏன் விலகிச் செல்வதில்லை?"
+  },
+  {
+   "idea_id": "c8-6.3-i2",
+   "ta": "காற்றிலும் குறுக்கு அலைகள் உருவாகுமா?"
+  },
+  {
+   "idea_id": "c8-6.3-i3",
+   "ta": "ஒலி அலைகள் எந்த வகையான அலைகள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-6-q11",
+   "text": "The vibrations of a simple pendulum are also known as __________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-6-q12",
+   "text": "Sound travels in the form of _________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 69,
+   "unit_no": 6,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-6.3-01",
+   "en-c8-6.3-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6ff16b894aff6c5ad0e4",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-6.2",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

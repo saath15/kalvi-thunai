@@ -1,0 +1,91 @@
+{
+ "id": "c8-14.0",
+ "section_id": "c8-14.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids and Bases",
+ "section_no": "14.0",
+ "title_en": "Introduction",
+ "title_ta": "அமிலங்கள் மற்றும் காரங்கள் அறிமுகம்",
+ "page": 155,
+ "pages": [
+  155
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-14.0-i1",
+   "en": "Substances like tamarind and lemon are sour and classified as acidic, while substances like sodium bicarbonate and soap are bitter and classified as basic.",
+   "ta": "புளிப்புச் சுவை உள்ள பொருட்கள் அமிலங்கள் என்றும், கசப்புச் சுவை உள்ள பொருட்கள் காரங்கள் என்றும் சொல்லப்படுகின்றன.",
+   "probe_ta": "ஆனா சோப்பு ஏன் கசப்பா இருக்கு? அது காரமா?",
+   "terms": [
+    "acid",
+    "base"
+   ],
+   "evidence": "Some substances like sodium bicarbonate and soap are bitter in taste.",
+   "chunk_id": "en-c8-14.0-01",
+   "page": 155,
+   "evidence_score": 88.4
+  },
+  {
+   "id": "c8-14.0-i2",
+   "en": "Acids and bases are important classifications of chemical compounds that play a significant role in every field of science and various products.",
+   "ta": "அமிலங்களும் காரங்களும் முக்கியமான வேதியியல் சேர்மங்கள், இவை அறிவியலின் எல்லா துறைகளிலும் முக்கிய பங்கு வகிக்கின்றன.",
+   "probe_ta": "அமிலங்களும் காரங்களும் எங்கெலாம் பயன்படுது?",
+   "terms": [
+    "chemical compounds",
+    "acid",
+    "base"
+   ],
+   "evidence": "Acids and bases are one of the important classifications of chemical compounds, which play a significant role in every field of science.",
+   "chunk_id": "en-c8-14.0-01",
+   "page": 155,
+   "evidence_score": 92.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "acid",
+   "ta": "அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "base",
+   "ta": "காரம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-14.0-i1",
+   "ta": "ஆனா சோப்பு ஏன் கசப்பா இருக்கு? அது காரமா?"
+  },
+  {
+   "idea_id": "c8-14.0-i2",
+   "ta": "அமிலங்களும் காரங்களும் எங்கெலாம் பயன்படுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-14.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "71874e0d12664c63ee6b",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

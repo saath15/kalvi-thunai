@@ -1,0 +1,165 @@
+{
+ "id": "c9-21.1",
+ "section_id": "c9-21.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Nutrition and Health",
+ "section_no": "21.1",
+ "title_en": "Classes of Nutrients",
+ "title_ta": "ஊட்டச்சத்துக்களின் வகைகள்",
+ "page": 247,
+ "pages": [
+  247,
+  248
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-21.1-i1",
+   "en": "Nutrients are classified into major groups including carbohydrates, proteins, fats, vitamins, and minerals.",
+   "ta": "ஊட்டச்சத்துக்கள் கார்போஹைட்ரேட்டுகள், புரதங்கள், கொழுப்புகள், வைட்டமின்கள் மற்றும் தாதுக்கள் என முக்கிய குழுக்களாக வகைப்படுத்தப்பட்டுள்ளன.",
+   "probe_ta": "ஊட்டச்சத்துக்கள் எத்தனை முக்கிய குழுக்களாக பிரிக்கப்பட்டுள்ளன?",
+   "terms": [
+    "nutrients",
+    "carbohydrates",
+    "proteins",
+    "fats"
+   ],
+   "evidence": "Nutrients are classified into the following major groups as given below. � � Carbohydrates � � Proteins � � Fats � � Vitamins � � Minerals Carbohydrates are organic compounds composed of carbon, hydrogen and oxygen.",
+   "chunk_id": "en-c9-21.1-01",
+   "page": 247,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c9-21.1-i2",
+   "en": "Carbohydrates are organic compounds of carbon, hydrogen and oxygen that provide the chief source of energy to the body, and are classified based on the number of sugar molecules into monosaccharide, disaccharide and polysaccharide.",
+   "ta": "கார்போஹைட்ரேட்டுகள் கார்பன், ஹைட்ரஜன் மற்றும் ஆக்ஸிஜனால் ஆன கரிம சேர்மங்கள்; இவை உடலுக்கு முக்கிய ஆற்றல் மூலத்தை வழங்குகின்றன, மேலும் சர்க்கரை மூலக்கூறுகளின் எண்ணிக்கையின் அடிப்படையில் மோனோசாக்கரைடு, டைசாக்கரைடு மற்றும் பாலிசாக்கரைடுகளாக வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "கார்போஹைட்ரேட்டுகளின் வகைகள் எதனால் பிரிக்கப்படுகின்றன?",
+   "terms": [
+    "carbohydrates",
+    "monosaccharide",
+    "disaccharide",
+    "polysaccharide"
+   ],
+   "evidence": "Carbohydrate is an essential nutrient which provides the chief source of energy to the body.",
+   "chunk_id": "en-c9-21.1-01",
+   "page": 247,
+   "evidence_score": 71.7
+  },
+  {
+   "id": "c9-21.1-i3",
+   "en": "Proteins are essential nutrients and building blocks of the body, made of amino acids, and essential amino acids must be obtained from the diet.",
+   "ta": "புரதங்கள் உடலின் வளர்ச்சி மற்றும் செல்களின் பழுதுபார்ப்புக்கு தேவையான அத்தியாவசிய ஊட்டச்சத்துக்கள் மற்றும் கட்டமைப்புத் தொகுதிகள் ஆகும்; இவை அமினோ அமிலங்களால் ஆனவை, மேலும் அத்தியாவசிய அமினோ அமிலங்களை உணவிலிருந்து பெற வேண்டும்.",
+   "probe_ta": "புரதங்கள் ஏன் உடலின் கட்டமைப்புத் தொகுதிகள் எனப்படுகின்றன?",
+   "terms": [
+    "proteins",
+    "amino acids"
+   ],
+   "evidence": "Proteins are the essential nutrients and also the building blocks of the body.",
+   "chunk_id": "en-c9-21.1-01",
+   "page": 247,
+   "evidence_score": 90.1
+  },
+  {
+   "id": "c9-21.1-i4",
+   "en": "Vitamins are vital nutrients required in minute quantities to perform specific physiological and biochemical functions, and Dr. Funk introduced the term vitamin.",
+   "ta": "வைட்டமின்கள் குறிப்பிட்ட உடலியல் மற்றும் உயிர்வேதியியல் செயல்பாடுகளைச் செய்ய மிகச்சிறிய அளவுகளில் தேவைப்படும் முக்கிய ஊட்டச்சத்துக்கள் ஆகும், மேலும் டாக்டர் ஃபங்க் வைட்டமின் என்ற சொல்லை அறிமுகப்படுத்தினார்.",
+   "probe_ta": "வைட்டமின்கள் எவ்வளவு அளவில் உடலுக்குத் தேவைப்படுகின்றன?",
+   "terms": [
+    "vitamins",
+    "physiological functions"
+   ],
+   "evidence": "Funk introduced the term vitamin.",
+   "chunk_id": "en-c9-21.1-01",
+   "page": 247,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-21.1-i5",
+   "en": "Minerals are inorganic substances required as essential nutrients to perform various biological functions, constituting teeth, bones, tissues, blood, muscle and nerve cells.",
+   "ta": "தாதுக்கள் உயிரினங்கள் வாழ்க்கைக்கு தேவையான பல்வேறு உயிரியல் செயல்பாடுகளைச் செய்ய தேவைப்படும் கனிமப் பொருட்கள் ஆகும்; இவை பற்கள், எலும்புகள், திசுக்கள், இரத்தம், தசை மற்றும் நரம்பு செல்களின் கூறுகளாக உள்ளன.",
+   "probe_ta": "தாதுக்கள் எந்தெந்த உடல் உறுப்புகளில் உள்ளன?",
+   "terms": [
+    "minerals",
+    "inorganic substances"
+   ],
+   "evidence": "Minerals are inorganic substances required as an essential nutrient by organisms to perform various biological functions necessary for life.",
+   "chunk_id": "en-c9-21.1-02",
+   "page": 248,
+   "evidence_score": 86.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Carbohydrates",
+   "ta": "கார்போஹைட்ரேட்டுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Proteins",
+   "ta": "புரதங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Vitamins",
+   "ta": "வைட்டமின்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Minerals",
+   "ta": "தாதுக்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-21.1-i1",
+   "ta": "ஊட்டச்சத்துக்கள் எத்தனை முக்கிய குழுக்களாக பிரிக்கப்பட்டுள்ளன?"
+  },
+  {
+   "idea_id": "c9-21.1-i2",
+   "ta": "கார்போஹைட்ரேட்டுகளின் வகைகள் எதனால் பிரிக்கப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-21.1-i3",
+   "ta": "புரதங்கள் ஏன் உடலின் கட்டமைப்புத் தொகுதிகள் எனப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-21.1-i4",
+   "ta": "வைட்டமின்கள் எவ்வளவு அளவில் உடலுக்குத் தேவைப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-21.1-i5",
+   "ta": "தாதுக்கள் எந்தெந்த உடல் உறுப்புகளில் உள்ளன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-21.1-01",
+   "en-c9-21.1-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "980a15e54b5c19aad2f9",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-21.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

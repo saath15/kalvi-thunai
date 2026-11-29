@@ -1,0 +1,134 @@
+{
+ "id": "c6-t1-3.0",
+ "section_id": "c6-t1-3.0",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Matter Around Us",
+ "section_no": "3.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 35,
+ "pages": [
+  35
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-3.0-i1",
+   "en": "Matter is defined as anything that occupies space and has mass, and it exists in three major states: solid, liquid, and gas.",
+   "ta": "பொருள் என்பது இடத்தை அடைத்துக்கொண்டு நிறையைக் கொண்ட எந்தவொரு பொருளாகும், மேலும் இது திட, திரவ, வாயு ஆகிய மூன்று முக்கிய நிலைகளில் காணப்படுகிறது.",
+   "probe_ta": "பொருளுக்கு நிறை இருக்கிறது என்று எப்படிச் சொல்வது?",
+   "terms": [
+    "matter",
+    "mass",
+    "states"
+   ],
+   "evidence": "Matter is defined as anything that occupies space and has mass.",
+   "chunk_id": "en-c6-t1-3.0-01",
+   "page": 35,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c6-t1-3.0-i2",
+   "en": "Matter is made of atoms, which are the smallest particles of matter and cannot be seen with the naked eye or a standard microscope.",
+   "ta": "பொருள் அணுக்களால் ஆனது, இவை மிகச்சிறிய துகள்கள் என்பதால் நமது கண்களாலோ அல்லது சாதாரண மைக்ரோஸ்கோப்பாலோ இவற்றைப் பார்க்க முடியாது.",
+   "probe_ta": "அணுக்களைப் பார்க்க சாதாரண மைக்ரோஸ்கோப் போதுமா?",
+   "terms": [
+    "atoms",
+    "particles"
+   ],
+   "evidence": "Matter is made of atoms.",
+   "chunk_id": "en-c6-t1-3.0-01",
+   "page": 35,
+   "evidence_score": 97.9
+  },
+  {
+   "id": "c6-t1-3.0-i3",
+   "en": "Atomic resolution Microscope (ARM) and Tunnelling Electron Microscope (TEM) are technologies that use electricity to map and identify the structure of atoms.",
+   "ta": "Atomic resolution Microscope (ARM) மற்றும் Tunnelling Electron Microscope (TEM) ஆகிய தொழில்நுட்பங்கள் மின்சாரத்தைப் பயன்படுத்தி அணுக்களின் அமைப்பை வரைபடமாக்குகின்றன.",
+   "probe_ta": "அணுக்களின் அமைப்பைக் கண்டுபிடிக்க என்ன கருவி பயன்படுகிறது?",
+   "terms": [
+    "Atomic resolution Microscope",
+    "Tunnelling Electron Microscope"
+   ],
+   "evidence": "Science has come up with a technology to identify the structure of atoms by using Atomic resolution Microscope (ARM) and Tunnelling Electron Microscope (TEM) which use electricity to map atoms.",
+   "chunk_id": "en-c6-t1-3.0-01",
+   "page": 35,
+   "evidence_score": 81.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "matter",
+   "ta": "பொருள்",
+   "source": "llm"
+  },
+  {
+   "en": "atoms",
+   "ta": "அணுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-3.0-i1",
+   "ta": "பொருளுக்கு நிறை இருக்கிறது என்று எப்படிச் சொல்வது?"
+  },
+  {
+   "idea_id": "c6-t1-3.0-i2",
+   "ta": "அணுக்களைப் பார்க்க சாதாரண மைக்ரோஸ்கோப் போதுமா?"
+  },
+  {
+   "idea_id": "c6-t1-3.0-i3",
+   "ta": "அணுக்களின் அமைப்பைக் கண்டுபிடிக்க என்ன கருவி பயன்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-3-q08",
+   "text": "Matter is made up of",
+   "part": "Fill in the blanks.",
+   "printed_page": 50,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q29",
+   "text": "Define the term matter.",
+   "part": "Answer very briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-3.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1374eb5b8225634d9c98",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

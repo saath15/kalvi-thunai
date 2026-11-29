@@ -1,0 +1,122 @@
+{
+ "id": "c9-22.3",
+ "section_id": "c9-22.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.3",
+ "title_en": "Microbes and Diseases",
+ "title_ta": "நுண்ணுயிரிகளும் நோய்களும்",
+ "page": 262,
+ "pages": [
+  262,
+  263
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.3-i1",
+   "en": "Disease is an impairment of the normal state of a living organism that disturbs vital functions, and it can be categorized by occurrence, infectiousness, pathogen type, and transmitting agent.",
+   "ta": "நோய் என்பது உயிரினத்தின் இயல்பான நிலையில் ஏற்படும் கோளாறு; இது பரவும் விதம், தொற்று தன்மை, நோய்க்கிருமி வகை மற்றும் கடத்தும் முறை ஆகியவற்றின் அடிப்படையில் வகைப்படுத்தப்படுகிறது.",
+   "probe_ta": "நோய் எப்படி வகைப்படுத்தப்படுகிறது?",
+   "terms": [
+    "disease",
+    "pathogen"
+   ],
+   "evidence": "Disease can be categorized based on: i.",
+   "chunk_id": "en-c9-22.3-01",
+   "page": 262,
+   "evidence_score": 69.2
+  },
+  {
+   "id": "c9-22.3-i2",
+   "en": "Infectious diseases are communicable and caused by external pathogenic organisms like bacteria, viruses, vectors, and parasites, while non-infectious diseases are non-communicable and caused by internal factors.",
+   "ta": "தொற்று நோய்கள் வெளிப்புற நோய்க்கிருமிகளால் பரவக்கூடியவை; தொற்று அல்லாத நோய்கள் உள் உறுப்புக் கோளாறுகள், மரபணு, ஹார்மோன் ஏற்றத்தாழ்வு போன்றவற்றால் ஏற்படுபவை.",
+   "probe_ta": "தொற்று நோய்க்கும் தொற்று அல்லாத நோய்க்கும் உள்ள வித்தியாசம் என்ன?",
+   "terms": [
+    "infectious diseases",
+    "non-infectious diseases"
+   ],
+   "evidence": "Infectious diseases are communicable diseases.",
+   "chunk_id": "en-c9-22.3-02",
+   "page": 262,
+   "evidence_score": 90.5
+  },
+  {
+   "id": "c9-22.3-i3",
+   "en": "Pathogens cause disease through tissue damage, such as tuberculosis bacteria damaging lung cells, and through toxin secretion, where poisonous substances lead to tissue damage and disease.",
+   "ta": "நோய்க்கிருமிகள் திசுக்களை அழிப்பதன் மூலமும், நச்சுகளைச் சுரப்பதன் மூலமும் நோயை உண்டாக்குகின்றன; எடுத்துக்காட்டாக, காசநோய் பாக்டீரியா நுரையீரல் செல்களை அழிக்கிறது.",
+   "probe_ta": "நோய்க்கிருமிகள் எப்படி நோயை உருவாக்குகின்றன?",
+   "terms": [
+    "tissue damage",
+    "toxin secretion"
+   ],
+   "evidence": "Pathogens cause disease in two ways.",
+   "chunk_id": "en-c9-22.3-03",
+   "page": 263,
+   "evidence_score": 82.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Disease",
+   "ta": "நோய்",
+   "source": "llm"
+  },
+  {
+   "en": "Pathogen",
+   "ta": "நோய்க்கிருமி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.3-i1",
+   "ta": "நோய் எப்படி வகைப்படுத்தப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-22.3-i2",
+   "ta": "தொற்று நோய்க்கும் தொற்று அல்லாத நோய்க்கும் உள்ள வித்தியாசம் என்ன?"
+  },
+  {
+   "idea_id": "c9-22.3-i3",
+   "ta": "நோய்க்கிருமிகள் எப்படி நோயை உருவாக்குகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-22.1",
+   "reason": "Relies on knowing what bacteria and viruses are to explain pathogens causing disease",
+   "evidence": "Pathogens cause disease in two ways.",
+   "chunk_id": "en-c9-22.3-02",
+   "evidence_score": 72.1,
+   "title_en": "Microbes and their Types",
+   "class": 9,
+   "term": null,
+   "chapter": 22
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.3-01",
+   "en-c9-22.3-02",
+   "en-c9-22.3-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6ef000be28a7e6f9c4df",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

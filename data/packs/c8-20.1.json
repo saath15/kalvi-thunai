@@ -1,0 +1,251 @@
+{
+ "id": "c8-20.1",
+ "section_id": "c8-20.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.1",
+ "title_en": "Adolescence and Puberty",
+ "title_ta": "வளர் இளம் பருவம் மற்றும் பருவமடைதல்",
+ "page": 232,
+ "pages": [
+  232,
+  233
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.1-i1",
+   "en": "The term adolescence is derived from the Latin word ‘adolescere’ meaning ‘to grow’ or ‘grow to maturity’.",
+   "ta": "adolescence என்ற சொல் லத்தீன் வார்த்தையான ‘adolescere’ என்பதிலிருந்து உருவானது, இதன் பொருள் ‘வளர்வது’ அல்லது ‘முதிர்ச்சிக்கு வளர்வது’ ஆகும்.",
+   "probe_ta": "adolescence என்ற வார்த்தையின் தோற்றம் என்ன?",
+   "terms": [
+    "adolescence",
+    "Latin word"
+   ],
+   "evidence": "The term adolescence is derived from the Latin word ‘adolescere’ meaning ‘to grow’ or ‘grow to maturity’.",
+   "chunk_id": "en-c8-20.1-01",
+   "page": 232,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.1-i2",
+   "en": "During this period changes occur in height, weight, sex organs, muscle mass as well as in brain structure and function.",
+   "ta": "இந்த காலகட்டத்தில் உயரம், எடை, இனப்பெருக்க உறுப்புகள், தசை நிறை மற்றும் மூளை அமைப்பு மற்றும் செயல்பாடு ஆகியவற்றில் மாற்றங்கள் நிகழ்கின்றன.",
+   "probe_ta": "இந்த மாற்றங்கள் உடலில் எங்கு எங்கு நிகழ்கின்றன?",
+   "terms": [
+    "sex organs",
+    "muscle mass"
+   ],
+   "evidence": "During this period changes occur in height, weight, sex organs, muscle mass as well as in brain structure and function.",
+   "chunk_id": "en-c8-20.1-01",
+   "page": 232,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.1-i3",
+   "en": "Biologically it is a physical transition marked by the onset of puberty and termination of physical growth in an individual.",
+   "ta": "உயிரியல் ரீதியாக இது பருவமடைதலின் தொடக்கம் மற்றும் ஒரு தனிநபரின் உடல் வளர்ச்சியின் முடிவால் குறிக்கப்படும் ஒரு உடல் ரீதியான transition ஆகும்.",
+   "probe_ta": "பருவமடைதல் என்பது எதைக் குறிக்கிறது?",
+   "terms": [
+    "puberty",
+    "physical transition"
+   ],
+   "evidence": "Biologically it is a physical transition marked by the onset of puberty and termination of physical growth in an individual.",
+   "chunk_id": "en-c8-20.1-01",
+   "page": 232,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.1-i4",
+   "en": "The average age for the onset of puberty is 10 - 11 for girls and 12 - 13 for boys.",
+   "ta": "பருவமடைதலின் தொடக்கத்திற்கான சராசரி வயது பெண்களில் 10-11 வரையிலும் ஆண்களில் 12-13 வரையிலும் ஆகும்.",
+   "probe_ta": "பருவமடைதல் பொதுவாக எந்த வயதில் தொடங்குகிறது?",
+   "terms": [
+    "onset of puberty"
+   ],
+   "evidence": "The average age for the onset of puberty is 10 - 11 for girls and 12 - 13 for boys.",
+   "chunk_id": "en-c8-20.1-01",
+   "page": 232,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "puberty",
+   "ta": "பருவமடைதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "testosterone",
+   "ta": "டெஸ்டோஸ்டிரோன்",
+   "source": "llm"
+  },
+  {
+   "en": "estrogen",
+   "ta": "ஈஸ்ட்ரோஜன்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.1-i1",
+   "ta": "adolescence என்ற வார்த்தையின் தோற்றம் என்ன?"
+  },
+  {
+   "idea_id": "c8-20.1-i2",
+   "ta": "இந்த மாற்றங்கள் உடலில் எங்கு எங்கு நிகழ்கின்றன?"
+  },
+  {
+   "idea_id": "c8-20.1-i3",
+   "ta": "பருவமடைதல் என்பது எதைக் குறிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-20.1-i4",
+   "ta": "பருவமடைதல் பொதுவாக எந்த வயதில் தொடங்குகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-20-q01",
+   "text": "Adolescence is the period of life between _____________ years of age.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "10 to 16",
+    "11 to 17",
+    "13 to 19",
+    "11 to 20"
+   ]
+  },
+  {
+   "id": "c8-20-q02",
+   "text": "The period at which an organism attains sexual maturity is called _____________.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "puberty",
+    "adolescence",
+    "growth",
+    "maturity"
+   ]
+  },
+  {
+   "id": "c8-20-q03",
+   "text": "During puberty, the region below the waist become wider in _____________.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "boys",
+    "girls",
+    "Both a and b",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-20-q05",
+   "text": "Many adolescent boys and girls get pimples on face, due to the secretions of _________ gland.",
+   "part": "Choose the best answer.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "sweat",
+    "sebaceous",
+    "sweat and sebaceous",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-20-q21",
+   "text": "There is a sudden increase in the height of both boys and girls during puberty.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 241,
+   "unit_no": 20,
+   "part_no": 3,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-20-q26",
+   "text": "What is adolescence?",
+   "part": "Answer briefly.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-20-q27",
+   "text": "List out the changes which occur during puberty.",
+   "part": "Answer briefly.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-20-q33",
+   "text": "How is adolescence differ from childhood?",
+   "part": "Answer briefly.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 5,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-20-q34",
+   "text": "What are the physical changes that occur in boys and girls during adolescence?",
+   "part": "Answer in detail.",
+   "printed_page": 242,
+   "unit_no": 20,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-20.1-01",
+   "en-c8-20.1-02",
+   "en-c8-20.1-03",
+   "en-c8-20.1-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "25400f1b10c2efab3c1e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-20.0",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

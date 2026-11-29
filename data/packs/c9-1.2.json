@@ -1,0 +1,108 @@
+{
+ "id": "c9-1.2",
+ "section_id": "c9-1.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.2",
+ "title_en": "SI System of Units",
+ "title_ta": "SI அளவை முறை",
+ "page": 2,
+ "pages": [
+  2
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.2-i1",
+   "en": "The SI system of units is the modernized and improved form of previous systems, accepted in almost all countries, based on fundamental units from which derived units are obtained.",
+   "ta": "SI அளவை முறை என்பது முந்தைய அளவை முறைகளின் நவீனப்படுத்தப்பட்ட மற்றும் மேம்படுத்தப்பட்ட வடிவமாகும், இது ஏறக்குறைய எல்லா நாடுகளிலும் ஏற்றுக்கொள்ளப்பட்டுள்ளது, அடிப்படை அலகுகளிலிருந்து பெறப்பட்ட அலகுகள் பெறப்படுகின்றன.",
+   "probe_ta": "SI முறை ஏன் எல்லா நாடுகளிலும் ஏற்றுக்கொள்ளப்பட்டது?",
+   "terms": [
+    "SI system of units",
+    "fundamental units",
+    "derived units"
+   ],
+   "evidence": "SI system of units is the modernised and improved form of the previous system of units.",
+   "chunk_id": "en-c9-1.2-01",
+   "page": 2,
+   "evidence_score": 88.5
+  },
+  {
+   "id": "c9-1.2-i2",
+   "en": "There are seven fundamental units in the SI system, also known as base units, which are given in Table 1.2.",
+   "ta": "SI முறையில் ஏழு அடிப்படை அலகுகள் உள்ளன, இவை அடிப்படை அலகுகள் என்றும் அழைக்கப்படுகின்றன, இவை Table 1.2 இல் கொடுக்கப்பட்டுள்ளன.",
+   "probe_ta": "SI முறையில் எத்தனை அடிப்படை அலகுகள் உள்ளன?",
+   "terms": [
+    "base units",
+    "fundamental units"
+   ],
+   "evidence": "There are seven fundamental units in the SI system of units.",
+   "chunk_id": "en-c9-1.2-01",
+   "page": 2,
+   "evidence_score": 91.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "SI system of units",
+   "ta": "SI அளவை முறை",
+   "source": "llm"
+  },
+  {
+   "en": "Base unit",
+   "ta": "அடிப்படை அலகு",
+   "source": "llm"
+  },
+  {
+   "en": "Derived unit",
+   "ta": "பெறப்பட்ட அலகு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.2-i1",
+   "ta": "SI முறை ஏன் எல்லா நாடுகளிலும் ஏற்றுக்கொள்ளப்பட்டது?"
+  },
+  {
+   "idea_id": "c9-1.2-i2",
+   "ta": "SI முறையில் எத்தனை அடிப்படை அலகுகள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.2-01",
+   "en-c9-1.2-02",
+   "en-c9-1.2-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "510c0d96d751a8376c41",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.1",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": "c8-20.0",
+ "section_id": "c8-20.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 20,
+ "chapter_title": "Reaching the Age of Adolescence",
+ "section_no": "20.0",
+ "title_en": "Introduction",
+ "title_ta": "வளர் இளம் பருவம் அறிமுகம்",
+ "page": 232,
+ "pages": [
+  232
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-20.0-i1",
+   "en": "Growing up is a natural process that takes place in all living organisms, leading to maturity which is the ability to respond to a particular environment.",
+   "ta": "எல்லா உயிரினங்களும் இயற்கையாகவே வளர்கின்றன, இது ஒரு குறிப்பிட்ட சூழலுக்கு பதிலளிக்கும் திறனை முதிர்ச்சி என உருவாக்குகிறது.",
+   "probe_ta": "இந்த முதிர்ச்சி எப்படி ஒரு உயிரினத்தின் வளர்ச்சியை பாதிக்கிறது?",
+   "terms": [
+    "maturity",
+    "living organisms"
+   ],
+   "evidence": "Growing up is a natural process that takes place in all living organisms.",
+   "chunk_id": "en-c8-20.0-01",
+   "page": 232,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c8-20.0-i2",
+   "en": "These series of changes are called development, and different phases of human development are called developmental stages.",
+   "ta": "இந்த தொடர்ச்சியான மாற்றங்கள் வளர்ச்சி என அழைக்கப்படுகின்றன, மனித வளர்ச்சியின் வெவ்வேறு கட்டங்கள் வளர்ச்சி நிலைகள் எனப்படுகின்றன.",
+   "probe_ta": "மனித வளர்ச்சியில் உள்ள வெவ்வேறு கட்டங்கள் என்னென்ன?",
+   "terms": [
+    "development",
+    "developmental stages"
+   ],
+   "evidence": "Different phases of human development are called developmental stages.",
+   "chunk_id": "en-c8-20.0-01",
+   "page": 232,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.0-i3",
+   "en": "Among all these stages, adolescence is the most crucial and significant period in an individual’s life.",
+   "ta": "இந்த எல்லா நிலைகளிலும், adolescence என்பது ஒரு தனிநபரின் வாழ்வில் மிகவும் முக்கியமான மற்றும் குறிப்பிடத்தக்க காலகட்டமாகும்.",
+   "probe_ta": "adolescence காலம் ஏன் மிகவும் முக்கியமானது?",
+   "terms": [
+    "adolescence"
+   ],
+   "evidence": "Among all these stages, adolescence is the most crucial and significant period in an individual’s life.",
+   "chunk_id": "en-c8-20.0-01",
+   "page": 232,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-20.0-i4",
+   "en": "It is the period of transition from childhood to adulthood, which starts at the age of about 13 and ends at the age of 19 (commonly known as teenage).",
+   "ta": "இது குழந்தைப் பருவத்திலிருந்து முதிர்ச்சிக்கு மாறும் காலம், இது சுமார் 13 வயதில் தொடங்கி 19 வயதில் (பொதுவாக teenage என அழைக்கப்படுகிறது) முடிகிறது.",
+   "probe_ta": "இந்த transition காலம் எந்த வயதில் தொடங்குகிறது?",
+   "terms": [
+    "transition",
+    "teenage"
+   ],
+   "evidence": "It is the period of transition from childhood to adulthood.",
+   "chunk_id": "en-c8-20.0-01",
+   "page": 232,
+   "evidence_score": 99.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "maturity",
+   "ta": "முதிர்ச்சி",
+   "source": "glossary"
+  },
+  {
+   "en": "development",
+   "ta": "வளர்ச்சி",
+   "source": "llm"
+  },
+  {
+   "en": "adolescence",
+   "ta": "வளர் இளம் பருவம்",
+   "source": "glossary"
+  },
+  {
+   "en": "teenage",
+   "ta": "டீனேஜ்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-20.0-i1",
+   "ta": "இந்த முதிர்ச்சி எப்படி ஒரு உயிரினத்தின் வளர்ச்சியை பாதிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-20.0-i2",
+   "ta": "மனித வளர்ச்சியில் உள்ள வெவ்வேறு கட்டங்கள் என்னென்ன?"
+  },
+  {
+   "idea_id": "c8-20.0-i3",
+   "ta": "adolescence காலம் ஏன் மிகவும் முக்கியமானது?"
+  },
+  {
+   "idea_id": "c8-20.0-i4",
+   "ta": "இந்த transition காலம் எந்த வயதில் தொடங்குகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-20.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "138f3d9ff4a0ca94d4c3",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

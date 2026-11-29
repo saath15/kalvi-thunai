@@ -1,0 +1,143 @@
+{
+ "id": "c8-12.9",
+ "section_id": "c8-12.9",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.9",
+ "title_en": "Laws of chemical combinations",
+ "title_ta": "வேதி இணைவு விதிகள்",
+ "page": 134,
+ "pages": [
+  134,
+  135
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.9-i1",
+   "en": "The law of conservation of mass, stated by Lavoisier in 1774, states that during any chemical change, the total mass of the products is equal to the total mass of the reactants, meaning mass can neither be created nor destroyed.",
+   "ta": "1774 இல் லாவோசியரால் கூறப்பட்ட நிறை பாதுகாப்பு விதி, எந்தவொரு வேதி மாற்றத்தின் போதும் விளைபொருட்களின் மொத்த நிறை வினைபடு பொருட்களின் மொத்த நிறைக்குச் சமம் என்று கூறுகிறது, அதாவது நிறையை உருவாக்கவோ அழிக்கவோ முடியாது.",
+   "probe_ta": "நிறை பாதுகாப்பு விதியை யார் கூறினார்?",
+   "terms": [
+    "law of conservation of mass"
+   ],
+   "evidence": "It states that during any chemical change, the total mass of the products is equal to the total mass of the reactants.",
+   "chunk_id": "en-c8-12.9-01",
+   "page": 134,
+   "evidence_score": 97.5
+  },
+  {
+   "id": "c8-12.9-i2",
+   "en": "The law of constant proportion, proposed by Joseph Proust in 1779, states that in a pure chemical compound, the elements are always present in definite proportions by mass.",
+   "ta": "1779 இல் ஜோசப் புரோஸ்ட்டால் முன்மொழியப்பட்ட மாறாத விகித விதி, ஒரு தூய வேதியியல் சேர்மத்தில் தனிமங்கள் எப்போதும் நிறை அடிப்படையில் நிலையான விகிதத்தில் உள்ளன என்று கூறுகிறது.",
+   "probe_ta": "மாறாத விகித விதியை முன்மொழிந்தவர் யார்?",
+   "terms": [
+    "law of constant proportion"
+   ],
+   "evidence": "He states that in a pure chemical compound the elements are always present in definite proportions by mass.",
+   "chunk_id": "en-c8-12.9-04",
+   "page": 135,
+   "evidence_score": 98.6
+  },
+  {
+   "id": "c8-12.9-i3",
+   "en": "Water obtained from different sources like rain, well, sea, and river always consists of hydrogen and oxygen in the ratio 1:8 by mass.",
+   "ta": "மழை, கிணறு, கடல் மற்றும் ஆறு போன்ற வெவ்வேறு மூலங்களிலிருந்து பெறப்படும் நீர் எப்போதும் ஹைட்ரஜன் மற்றும் ஆக்ஸிஜன் ஆகியவற்றை நிறை அடிப்படையில் 1:8 என்ற விகிதத்தில் கொண்டுள்ளது.",
+   "probe_ta": "வெவ்வேறு இடங்களில் கிடைக்கும் நீர் ஒரே விகிதத்தில் இருக்குமா?",
+   "terms": [
+    "proportion"
+   ],
+   "evidence": "For example, water obtained from different sources like rain, well, sea, and river will always consist of the same two elements hydrogen and oxygen, in the ratio 1:8 by mass.",
+   "chunk_id": "en-c8-12.9-04",
+   "page": 135,
+   "evidence_score": 79.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "glossary"
+  },
+  {
+   "en": "proportion",
+   "ta": "விகிதம்",
+   "source": "glossary"
+  },
+  {
+   "en": "law of conservation of mass",
+   "ta": "நிறை பாதுகாப்பு விதி",
+   "source": "llm"
+  },
+  {
+   "en": "law of constant proportion",
+   "ta": "மாறாத விகித விதி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.9-i1",
+   "ta": "நிறை பாதுகாப்பு விதியை யார் கூறினார்?"
+  },
+  {
+   "idea_id": "c8-12.9-i2",
+   "ta": "மாறாத விகித விதியை முன்மொழிந்தவர் யார்?"
+  },
+  {
+   "idea_id": "c8-12.9-i3",
+   "ta": "வெவ்வேறு இடங்களில் கிடைக்கும் நீர் ஒரே விகிதத்தில் இருக்குமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-12-q07",
+   "text": "State the law of conservation of mass.",
+   "part": "Answer briefly.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q08",
+   "text": "State the law of constant proportions.",
+   "part": "Answer briefly.",
+   "printed_page": 137
+  },
+  {
+   "id": "c8-12-q20",
+   "text": "Ruthresh, Hari, Kanishka and Thahera collected different samples of water from a well, a pond, a river and underground water. All these samples were sent to a testing laboratory. The test result showed the ratio of hydrogen to oxygen as 1:8.",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 137
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-12.9-01",
+   "en-c8-12.9-02",
+   "en-c8-12.9-03",
+   "en-c8-12.9-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:44+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6a9c21f2aa94dcd3120f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-12.1",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

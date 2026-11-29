@@ -1,0 +1,192 @@
+{
+ "id": "c9-18.1",
+ "section_id": "c9-18.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Tissues",
+ "section_no": "18.1",
+ "title_en": "Plant Tissues",
+ "title_ta": "தாவர திசுக்கள்",
+ "page": 210,
+ "pages": [
+  210,
+  211,
+  212,
+  213,
+  214
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-18.1-i1",
+   "en": "Plant tissues are classified into two main types: Meristems (Meristematic tissues) and Permanent tissues.",
+   "ta": "தாவர திசுக்கள் மெரிஸ்டெம் மற்றும் நிரந்தர திசுக்கள் என இரண்டு வகையாகப் பிரிக்கப்படுகின்றன.",
+   "probe_ta": "தாவரங்களில் வளர்ச்சி எங்கு நடக்கிறது என்பதை முடிவு செய்வது எது?",
+   "terms": [
+    "Meristems",
+    "Permanent tissues"
+   ],
+   "evidence": "Meristems or Meristematic tissues. ii.",
+   "chunk_id": "en-c9-18.1-01",
+   "page": 210,
+   "evidence_score": 81.6
+  },
+  {
+   "id": "c9-18.1-i2",
+   "en": "Meristematic tissues are groups of immature cells capable of undergoing cell division, found in zones where growth can take place, and they are living cells with small, oval or round shapes, thin walls, dense cytoplasm, large nuclei, small vacuoles, and they undergo mitotic division without storing food.",
+   "ta": "மெரிஸ்டெம் திசுக்கள் பிரிபடக்கூடிய முதிர்ச்சியடையாத செல்களின் குழுவாகும்; இவை மெல்லிய சுவர், அடர்த்தியான சைட்டோபிளாசம், பெரிய உட்கரு கொண்ட உயிருள்ள செல்கள்.",
+   "probe_ta": "மெரிஸ்டெம் செல்கள் ஏன் உணவைச் சேமிப்பதில்லை?",
+   "terms": [
+    "Meristematic tissues",
+    "mitotic cell division"
+   ],
+   "evidence": "Meristematic tissues are group of immature cells that are capable of undergoing cell division.",
+   "chunk_id": "en-c9-18.1-01",
+   "page": 210,
+   "evidence_score": 93.9
+  },
+  {
+   "id": "c9-18.1-i3",
+   "en": "Based on their position in the plant, meristems are of three types: Apical meristem (found at growing points to increase length), Intercalary meristem (found at the base of leaves or internodes), and Lateral meristem (arranged parallel to cause thickness).",
+   "ta": "அமைவிடத்தின் அடிப்படையில் மெரிஸ்டெம்கள் உச்சி, இடைநிலை மற்றும் பக்கவாட்டு மெரிஸ்டெம் என மூன்று வகைப்படும்.",
+   "probe_ta": "தாவரத்தின் தடிமன் அதிகரிக்க எந்த மெரிஸ்டெம் காரணமாகிறது?",
+   "terms": [
+    "Apical meristem",
+    "Intercalary meristem",
+    "Lateral meristem"
+   ],
+   "evidence": "d) They undergo mitotic cell division. e) They do not store food materials. position On the basis of their position in the plant, meristems are of three types: Apical meristem,",
+   "chunk_id": "en-c9-18.1-01",
+   "page": 210,
+   "evidence_score": 62.5
+  },
+  {
+   "id": "c9-18.1-i4",
+   "en": "Permanent tissues are those in which growth has stopped, and they are of two types: simple tissues (homogenous, e.g., Parenchyma, Collenchyma, Sclerenchyma) and complex tissues (made of more than one type of cells working together, e.g., xylem and phloem).",
+   "ta": "நிரந்தர திசுக்கள் வளர்ச்சி நின்றவை; இவை எளிய திசுக்கள் மற்றும் கூட்டுத் திசுக்கள் என இருவகைப்படும்.",
+   "probe_ta": "எளிய திசுக்களுக்கும் கூட்டுத் திசுக்களுக்கும் என்ன வேறுபாடு?",
+   "terms": [
+    "Permanent tissues",
+    "simple tissue",
+    "complex tissue"
+   ],
+   "evidence": "Permanent tissues are those in which, growth has stopped either completely or for the time being.",
+   "chunk_id": "en-c9-18.1-02",
+   "page": 211,
+   "evidence_score": 77.9
+  },
+  {
+   "id": "c9-18.1-i5",
+   "en": "Xylem is a complex tissue that conducts water and mineral nutrients upward from root to leaves, gives mechanical support, and is composed of xylem tracheids, xylem fibres, xylem vessels, and xylem parenchyma.",
+   "ta": "ஸைலம் என்பது வேரிலிருந்து இலைகளுக்கு நீரை மேல்நோக்கி கடத்தும் கூட்டுத் திசு ஆகும்.",
+   "probe_ta": "ஸைலத்தில் உள்ள குழாய்கள் எப்படி ஒரு தண்ணீர் பைப் போலத் தோன்றுகின்றன?",
+   "terms": [
+    "Xylem",
+    "tracheids",
+    "vessels"
+   ],
+   "evidence": "Xylem is composed of: (i) xylem tracheids (ii) xylem fibres (iii) xylem vessels and (iv) xylem parenchyma.",
+   "chunk_id": "en-c9-18.1-04",
+   "page": 212,
+   "evidence_score": 84.7
+  },
+  {
+   "id": "c9-18.1-i6",
+   "en": "Phloem is a complex tissue consisting of sieve elements, companion cells, phloem fibres, and phloem parenchyma, and its main function is the translocation of food from leaves to storage organs of the plants.",
+   "ta": "புளுயம் என்பது இலைகளிலிருந்து சேமிப்பு உறுப்புகளுக்கு உணவைக் கடத்தும் கூட்டுத் திசு ஆகும்.",
+   "probe_ta": "புளுயத்தில் உள்ள சல்லடைத் தட்டுகள் எதற்கு உதவுகின்றன?",
+   "terms": [
+    "Phloem",
+    "sieve elements",
+    "translocation"
+   ],
+   "evidence": "The main function of sieve tubes is translocation of food, from leaves to the storage organs of the plants.",
+   "chunk_id": "en-c9-18.1-05",
+   "page": 212,
+   "evidence_score": 88.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Meristem",
+   "ta": "மெரிஸ்டெம்",
+   "source": "llm"
+  },
+  {
+   "en": "Permanent tissue",
+   "ta": "நிழலத்த திசுக்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Xylem",
+   "ta": "ஸைலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Phloem",
+   "ta": "புளுயம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-18.1-i1",
+   "ta": "தாவரங்களில் வளர்ச்சி எங்கு நடக்கிறது என்பதை முடிவு செய்வது எது?"
+  },
+  {
+   "idea_id": "c9-18.1-i2",
+   "ta": "மெரிஸ்டெம் செல்கள் ஏன் உணவைச் சேமிப்பதில்லை?"
+  },
+  {
+   "idea_id": "c9-18.1-i3",
+   "ta": "தாவரத்தின் தடிமன் அதிகரிக்க எந்த மெரிஸ்டெம் காரணமாகிறது?"
+  },
+  {
+   "idea_id": "c9-18.1-i4",
+   "ta": "எளிய திசுக்களுக்கும் கூட்டுத் திசுக்களுக்கும் என்ன வேறுபாடு?"
+  },
+  {
+   "idea_id": "c9-18.1-i5",
+   "ta": "ஸைலத்தில் உள்ள குழாய்கள் எப்படி ஒரு தண்ணீர் பைப் போலத் தோன்றுகின்றன?"
+  },
+  {
+   "idea_id": "c9-18.1-i6",
+   "ta": "புளுயத்தில் உள்ள சல்லடைத் தட்டுகள் எதற்கு உதவுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-18.1-01",
+   "en-c9-18.1-02",
+   "en-c9-18.1-03",
+   "en-c9-18.1-04",
+   "en-c9-18.1-05",
+   "en-c9-18.1-06",
+   "en-c9-18.1-07",
+   "en-c9-18.1-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "dd84e0c90b9ed6a66a4f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-18.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

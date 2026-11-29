@@ -1,0 +1,152 @@
+{
+ "id": "c8-1.6",
+ "section_id": "c8-1.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.6",
+ "title_en": "Rounding off",
+ "title_ta": "முழுமையாக்கல்",
+ "page": 8,
+ "pages": [
+  8
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-1.6-i1",
+   "en": "Calculators produce results with too many digits, so those results must be rounded off.",
+   "ta": "கணக்கீட்டு கருவி கொடுக்கும் விடை அதிகமான இலக்கங்களைக் கொண்டிருக்கும், அதனால் அதைப் முழுமையாக்க வேண்டும்.",
+   "probe_ta": "கணக்கிடும் கருவி கொடுக்கும் விடை ஏன் அதிகமான இலக்கங்களைக் கொண்டிருக்கும்?",
+   "terms": [
+    "calculator",
+    "rounding off"
+   ],
+   "evidence": "Hence, the result containing more digits should be rounded off.",
+   "chunk_id": "en-c8-1.6-01",
+   "page": 8,
+   "evidence_score": 61.2
+  },
+  {
+   "id": "c8-1.6-i2",
+   "en": "If the next digit is less than 5, the last kept digit stays the same.",
+   "ta": "அடுத்த இலக்கம் 5-ஐ விடக் குறைவாக இருந்தால், கடைசியாக வைத்துக்கொள்ளும் இலக்கத்தை அப்படியே விட வேண்டும்.",
+   "probe_ta": "அடுத்த இலக்கம் 5-ஐ விடக் குறைவாக இருந்தால் என்ன செய்வது?",
+   "terms": [
+    "digit"
+   ],
+   "evidence": "Leave it the same, if the next digit is less than 5.",
+   "chunk_id": "en-c8-1.6-01",
+   "page": 8,
+   "evidence_score": 76.2
+  },
+  {
+   "id": "c8-1.6-i3",
+   "en": "If the next digit is 5 or greater than 5, the last kept digit must be increased by one.",
+   "ta": "அடுத்த இலக்கம் 5 அல்லது 5-ஐ விட அதிகமாக இருந்தால், கடைசியாக வைத்துக்கொள்ளும் இலக்கத்தை ஒன்றால் அதிகரிக்க வேண்டும்.",
+   "probe_ta": "அடுத்த இலக்கம் 5-ஐ விட அதிகமாக இருந்தால் என்ன செய்ய வேண்டும்?",
+   "terms": [
+    "decimal places"
+   ],
+   "evidence": "Increase it by one, if the next digit is 5 or greater than 5.",
+   "chunk_id": "en-c8-1.6-01",
+   "page": 8,
+   "evidence_score": 79.2
+  },
+  {
+   "id": "c8-1.6-i4",
+   "en": "Rounding off 1.864 to two decimal places gives 1.86 because the next digit is less than 5.",
+   "ta": "1.864 என்ற எண்ணை இரண்டு தசம இடங்களுக்கு முழுமையாக்கினால் 1.86 கிடைக்கும், ஏனெனில் அடுத்த இலக்கம் 5-ஐ விடக் குறைவு.",
+   "probe_ta": "1.864-ஐ இரண்டு தசம இடங்களுக்கு முழுமையாக்கினால் ஏன் 1.86 வருகிறது?",
+   "terms": [
+    "decimal places"
+   ],
+   "evidence": "Round off the number 1.864 to two decimal places.",
+   "chunk_id": "en-c8-1.6-01",
+   "page": 8,
+   "evidence_score": 83.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Calculator",
+   "ta": "கணக்கிடும் கருவி",
+   "source": "glossary"
+  },
+  {
+   "en": "Calculator",
+   "ta": "கணிப்பான்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-1.6-i1",
+   "ta": "கணக்கிடும் கருவி கொடுக்கும் விடை ஏன் அதிகமான இலக்கங்களைக் கொண்டிருக்கும்?"
+  },
+  {
+   "idea_id": "c8-1.6-i2",
+   "ta": "அடுத்த இலக்கம் 5-ஐ விடக் குறைவாக இருந்தால் என்ன செய்வது?"
+  },
+  {
+   "idea_id": "c8-1.6-i3",
+   "ta": "அடுத்த இலக்கம் 5-ஐ விட அதிகமாக இருந்தால் என்ன செய்ய வேண்டும்?"
+  },
+  {
+   "idea_id": "c8-1.6-i4",
+   "ta": "1.864-ஐ இரண்டு தசம இடங்களுக்கு முழுமையாக்கினால் ஏன் 1.86 வருகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-1.5",
+   "reason": "This section builds on the idea of approximation because it applies rounding to calculator results.",
+   "evidence": "The result given by a calculator has too many digits.",
+   "chunk_id": "en-c8-1.6-01",
+   "evidence_score": 100.0,
+   "title_en": "Approximation",
+   "class": 8,
+   "term": null,
+   "chapter": 1
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-1-q20",
+   "text": "The number 4.582 can be rounded off as 4.58.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 10,
+   "unit_no": 1,
+   "part_no": 3,
+   "q_no": 7,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-1.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5cef42c4b369ab16d469",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Rounding off 1.868 to two decimal places gives 1.87 because the next digit is more than 5.",
+    "reason": "duplicate of another idea"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

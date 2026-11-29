@@ -1,0 +1,129 @@
+{
+ "id": "c9-3.2",
+ "section_id": "c9-3.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.2",
+ "title_en": "Pressure in Fluids",
+ "title_ta": "திரவங்களில் அழுத்தம்",
+ "page": 27,
+ "pages": [
+  27,
+  28
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.2-i1",
+   "en": "All flowing substances, both liquids and gases, are called fluids, and like solids, fluids also have weight and therefore exert pressure.",
+   "ta": "பாய்ந்து செல்லும் அனைத்து பொருட்களும், திரவங்கள் மற்றும் வாயுக்கள் இரண்டும் திரவங்கள் என்று அழைக்கப்படுகின்றன, திடப்பொருட்களைப் போலவே திரவங்களும் எடையைக் கொண்டுள்ளன, எனவே அழுத்தத்தையும் செலுத்துகின்றன.",
+   "probe_ta": "திரவங்களுக்கு எடை இருக்குமா?",
+   "terms": [
+    "fluids",
+    "liquids",
+    "gases"
+   ],
+   "evidence": "Like solids, fluids also have weight and therefore exert pressure.",
+   "chunk_id": "en-c9-3.2-01",
+   "page": 27,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-3.2-i2",
+   "en": "When filled in a container, the pressure of the fluid is exerted in all directions and at all points of the fluid because the molecules of a fluid are in constant, rapid motion.",
+   "ta": "ஒரு கொள்கலனில் நிரப்பப்படும்போது, திரவத்தின் அழுத்தம் திரவத்தின் அனைத்து புள்ளிகளிலும் அனைத்து திசைகளிலும் செலுத்தப்படுகிறது, ஏனெனில் திரவத்தின் மூலக்கூறுகள் நிலையான, வேகமான இயக்கத்தில் உள்ளன.",
+   "probe_ta": "திரவ அழுத்தம் எந்த திசைகளில் செயல்படும்?",
+   "terms": [
+    "pressure",
+    "fluids"
+   ],
+   "evidence": "When filled in a container, the pressure of the fluid is exerted in all directions and at all points of the fluid.",
+   "chunk_id": "en-c9-3.2-01",
+   "page": 27,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c9-3.2-i3",
+   "en": "Pressure in a liquid at a point is determined by the depth of the liquid, the density of the liquid, and the acceleration due to gravity, and pressure in a liquid depends on depth only.",
+   "ta": "ஒரு திரவத்தில் ஒரு புள்ளியில் ஏற்படும் அழுத்தம் திரவத்தின் ஆழம், திரவத்தின் அடர்த்தி மற்றும் ஈர்ப்பு முடுக்கம் ஆகியவற்றால் தீர்மானிக்கப்படுகிறது, மேலும் திரவத்தில் அழுத்தம் ஆழத்தை மட்டுமே சார்ந்துள்ளது.",
+   "probe_ta": "ஆழம் அதிகமானால் அழுத்தம் அதிகமாகுமா?",
+   "terms": [
+    "depth",
+    "density",
+    "gravity"
+   ],
+   "evidence": "Thus, pressure in liquid depends on depth only.",
+   "chunk_id": "en-c9-3.2-04",
+   "page": 28,
+   "evidence_score": 92.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "fluids",
+   "ta": "திரவங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "pressure",
+   "ta": "அழுத்தம்",
+   "source": "llm"
+  },
+  {
+   "en": "depth",
+   "ta": "ஆழம்",
+   "source": "llm"
+  },
+  {
+   "en": "density",
+   "ta": "அடர்த்தி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.2-i1",
+   "ta": "திரவங்களுக்கு எடை இருக்குமா?"
+  },
+  {
+   "idea_id": "c9-3.2-i2",
+   "ta": "திரவ அழுத்தம் எந்த திசைகளில் செயல்படும்?"
+  },
+  {
+   "idea_id": "c9-3.2-i3",
+   "ta": "ஆழம் அதிகமானால் அழுத்தம் அதிகமாகுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.2-01",
+   "en-c9-3.2-02",
+   "en-c9-3.2-03",
+   "en-c9-3.2-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "310351419e9e2ce112cb",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-3.1",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

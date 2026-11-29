@@ -1,0 +1,122 @@
+{
+ "id": "c9-22.8",
+ "section_id": "c9-22.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.8",
+ "title_en": "Sexually Transmitted Diseases",
+ "title_ta": "22.8 பாலியல் மூலம் பரவும் நோய்கள்",
+ "page": 267,
+ "pages": [
+  267,
+  268
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.8-i1",
+   "en": "Some pathogens are transmitted by sexual contact from one partner to another and not by casual physical contact, and a few sexually transmitted diseases are AIDS, Gonorrhea, Genital warts, Genital herpes and Syphilis.",
+   "ta": "சில பாதிப்பு ஏற்படுத்தும் agent-கள் சாதாரண உடல் தொடர்பால் அல்லாமல், பாலியல் தொடர்பு மூலம் ஒருவரிடமிருந்து மற்றொருவருக்கு பரவுகின்றன; சில பாலியல் மூலம் பரவும் நோய்கள் AIDS, Gonorrhea, Genital warts, Genital herpes மற்றும் Syphilis ஆகும்.",
+   "probe_ta": "பாலியல் மூலம் பரவும் நோய்கள் எப்படி ஒருவரிடமிருந்து மற்றொருவருக்கு பரவுகிறது?",
+   "terms": [
+    "pathogens",
+    "sexually transmitted diseases"
+   ],
+   "evidence": "A few sexually transmitted diseases are AIDS, Gonorrhea, Genital warts, Genital herpes and Syphilis.",
+   "chunk_id": "en-c9-22.8-01",
+   "page": 267,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-22.8-i2",
+   "en": "AIDS is caused by the retrovirus (RNA virus) known as Human Immunodeficiency Virus (HIV), which attacks the white blood cells or lymphocytes and weakens the body’s immunity or self defence mechanism, and it is transmitted through sexual contact, blood contact, infected surgical equipments and maternal-foetal transmission.",
+   "ta": "AIDS என்பது retrovirus (RNA virus) ஆன Human Immunodeficiency Virus (HIV)-ஆல் வருகிறது, இது வெள்ளை இரத்த அணுக்கள் அல்லது lymphocytes-ஐ தாக்கி உடலின் immunity அல்லது சுய பாதுகாப்பு அமைப்பை பலவீனப்படுத்துகிறது; இது பாலியல் தொடர்பு, இரத்த தொடர்பு, பாதிக்கப்பட்ட அறுவை சிகிச்சை உபகரணங்கள் மற்றும் தாய்-கருவுறுதல் பரிமாற்றம் மூலம் பரவுகிறது.",
+   "probe_ta": "HIV வைரஸ் உடம்பில் எந்த செல்களை தாக்குகிறது?",
+   "terms": [
+    "HIV",
+    "retrovirus",
+    "lymphocytes"
+   ],
+   "evidence": "The virus attacks the white blood cells or lymphocytes and weakens the body’s immunity or self defence mechanism.",
+   "chunk_id": "en-c9-22.8-01",
+   "page": 267,
+   "evidence_score": 92.9
+  },
+  {
+   "id": "c9-22.8-i3",
+   "en": "Hepatitis B occurs due to infection of hepatitis-B virus (HBV), which damages the liver cells causing acute inflammation and cirrhosis of liver, and it is transferred from infected mother to babies or by sexual contact and also by contact with infected person’s secretions such as saliva, sweat, tears, breast milk and blood.",
+   "ta": "ஹெபடைடிஸ் பி என்பது hepatitis-B virus (HBV) தொற்றால் வருகிறது, இது கல்லீரல் செல்களை சேதப்படுத்தி கடுமையான வீக்கம் மற்றும் கல்லீரல் cirrhosis-ஐ ஏற்படுத்துகிறது; இது பாதிக்கப்பட்ட தாயிடமிருந்து குழந்தைக்கு அல்லது பாலியல் தொடர்பு மூலம் பரவுகிறது, மேலும் பாதிக்கப்பட்ட நபரின் சுரப்புகளான உமிழ்நீர், வியர்வை, கண்ணீர், தாய்ப்பால் மற்றும் இரத்தத்துடன் தொடர்பு கொள்வதன் மூலமும் பரவுகிறது.",
+   "probe_ta": "ஹெபடைடிஸ் பி வைரஸ் உடம்பில் எந்த உறுப்பை பாதிக்கிறது?",
+   "terms": [
+    "HBV",
+    "cirrhosis",
+    "hepatitis-B virus"
+   ],
+   "evidence": "It occurs due to infection of hepatitis-B virus (HBV).",
+   "chunk_id": "en-c9-22.8-02",
+   "page": 268,
+   "evidence_score": 94.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "AIDS",
+   "ta": "ஏஐடிஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "HIV",
+   "ta": "எச்.ஐ.வி",
+   "source": "llm"
+  },
+  {
+   "en": "HBV",
+   "ta": "ஹெபடைடிஸ் பி வைரஸ்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.8-i1",
+   "ta": "பாலியல் மூலம் பரவும் நோய்கள் எப்படி ஒருவரிடமிருந்து மற்றொருவருக்கு பரவுகிறது?"
+  },
+  {
+   "idea_id": "c9-22.8-i2",
+   "ta": "HIV வைரஸ் உடம்பில் எந்த செல்களை தாக்குகிறது?"
+  },
+  {
+   "idea_id": "c9-22.8-i3",
+   "ta": "ஹெபடைடிஸ் பி வைரஸ் உடம்பில் எந்த உறுப்பை பாதிக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.8-01",
+   "en-c9-22.8-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:53+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e277934e6cceeb5a1309",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.3",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

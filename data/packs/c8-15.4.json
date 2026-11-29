@@ -1,0 +1,190 @@
+{
+ "id": "c8-15.4",
+ "section_id": "c8-15.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Chemistry in Everyday Life",
+ "section_no": "15.4",
+ "title_en": "Coal",
+ "title_ta": "நிலக்கரி",
+ "page": 170,
+ "pages": [
+  170,
+  171,
+  172,
+  173
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-15.4-i1",
+   "en": "Coal is a fossil fuel that is a mixture of free carbon and carbon compounds containing hydrogen, oxygen, nitrogen, and sulphur, formed from giant ferns and mosses buried in soil that slowly decomposed into peat and then compressed into coal over time.",
+   "ta": "நிலக்கரி என்பது ஒரு fossil fuel ஆகும்; இது free carbon மற்றும் ஹைட்ரஜன், ஆக்ஸிஜன், நைட்ரஜன், சல்பர் கொண்ட கார்பன் சேர்மங்களின் கலவையாகும். இது 300 மில்லியன் ஆண்டுகளுக்கு முன் மண்ணில் புதைந்த பெரிய பெரணிகள் மற்றும் பாசிகளிலிருந்து தொடங்கி, மெதுவாக சிதைந்து peat ஆகி, பின்னர் அதிக வெப்பநிலை மற்றும் அழுத்தத்தால் நிலக்கரியாக மாறியது.",
+   "probe_ta": "பெரணிகள் எப்படி நிலக்கரியாக மாறின?",
+   "terms": [
+    "coal",
+    "fossil fuel",
+    "carbonization"
+   ],
+   "evidence": "It is a mixture of free carbon and compounds of carbon containing hydrogen, oxygen, nitrogen and sulphur.",
+   "chunk_id": "en-c8-15.4-01",
+   "page": 170,
+   "evidence_score": 88.6
+  },
+  {
+   "id": "c8-15.4-i2",
+   "en": "Coal is extracted by surface mining if the beds lie within 22 feet of the earth's surface, or by underground mining if the beds are found very deep inside the earth.",
+   "ta": "நிலக்கரி படுகைகள் பூமியின் மேற்பரப்பிலிருந்து 22 அடிக்குள் இருந்தால் top soil-ஐ அகற்றி மேற்பரப்பு சுரங்க முறை (surface mining) மூலமும், மிக ஆழத்தில் இருந்தால் நிலத்தடி சுரங்கங்கள் (underground mining) மூலமும் எடுக்கப்படுகிறது.",
+   "probe_ta": "நிலக்கரியை ஆழத்திற்கு ஏற்ப எப்படி எடுக்கிறார்கள்?",
+   "terms": [
+    "surface mining",
+    "underground mining"
+   ],
+   "evidence": "Figure 15.9 Surface mining of coal In some places, coal beds are found very deep inside the earth.",
+   "chunk_id": "en-c8-15.4-01",
+   "page": 170,
+   "evidence_score": 70.8
+  },
+  {
+   "id": "c8-15.4-i3",
+   "en": "Coal is classified into four main categories based on carbon content and heat energy: lignite, sub-bituminous, bituminous, and anthracite, with anthracite being the most desirable due to its high heat content.",
+   "ta": "நிலக்கரி கார்பன் அளவு மற்றும் வெப்ப ஆற்றலின் அடிப்படையில் நான்கு முக்கிய வகைகளாகப் பிரிக்கப்படுகிறது: lignite, sub-bituminous, bituminous மற்றும் anthracite; இவற்றில் anthracite அதிக வெப்ப உள்ளடக்கம் கொண்டதால் மிகவும் விரும்பத்தக்கது.",
+   "probe_ta": "எந்த வகை நிலக்கரி அதிக வெப்ப ஆற்றலைக் கொண்டுள்ளது?",
+   "terms": [
+    "lignite",
+    "anthracite",
+    "carbon content"
+   ],
+   "evidence": "They are lignite, sub bituminous, bituminous and anthracite.",
+   "chunk_id": "en-c8-15.4-02",
+   "page": 171,
+   "evidence_score": 86.7
+  },
+  {
+   "id": "c8-15.4-i4",
+   "en": "The destructive distillation of coal involves heating finely powdered coal in the absence of air to produce coke, coal tar, ammonia, and coal gas as main by-products.",
+   "ta": "நிலக்கரியின் destructive distillation என்பது காற்றற்ற நிலையில் நுண்ணிய நிலக்கரியைச் சூடாக்குவதன் மூலம் coke, coal tar, ammonia மற்றும் coal gas ஆகிய முக்கிய by-products-ஐ உருவாக்குவதாகும்.",
+   "probe_ta": "காற்றின்றி நிலக்கரியைச் சூடாக்கும்போது என்னென்ன பொருட்கள் கிடைக்கும்?",
+   "terms": [
+    "destructive distillation",
+    "coke",
+    "coal tar"
+   ],
+   "evidence": "At a particular temperature coal breaks down to produce coke, coal tar, ammonia and coal gas.",
+   "chunk_id": "en-c8-15.4-05",
+   "page": 172,
+   "evidence_score": 72.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "coal",
+   "ta": "நிலக்கரி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-15.4-i1",
+   "ta": "பெரணிகள் எப்படி நிலக்கரியாக மாறின?"
+  },
+  {
+   "idea_id": "c8-15.4-i2",
+   "ta": "நிலக்கரியை ஆழத்திற்கு ஏற்ப எப்படி எடுக்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-15.4-i3",
+   "ta": "எந்த வகை நிலக்கரி அதிக வெப்ப ஆற்றலைக் கொண்டுள்ளது?"
+  },
+  {
+   "idea_id": "c8-15.4-i4",
+   "ta": "காற்றின்றி நிலக்கரியைச் சூடாக்கும்போது என்னென்ன பொருட்கள் கிடைக்கும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-11.1",
+   "reason": "Defines oxygen which is required to explain the absence of air during destructive distillation.",
+   "evidence": "This process of heating coal in the absence of air is called destructive distillation of coal.",
+   "chunk_id": "en-c8-15.4-05",
+   "evidence_score": 70.8,
+   "title_en": "Oxygen",
+   "class": 8,
+   "term": null,
+   "chapter": 11
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-15-q04",
+   "text": "_____________ is the coal of superior quality.",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 178,
+   "unit_no": 15,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "Peat",
+    "Lignite",
+    "Bituminous",
+    "Anthracite Chemistry in Everyday Life"
+   ]
+  },
+  {
+   "id": "c8-15-q09",
+   "text": "Heating coal in the absence of air is called __________",
+   "part": "Fill in the blanks.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q10",
+   "text": "An example for fossil fuel is __________",
+   "part": "Fill in the blanks.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q15",
+   "text": "Anthracite is known as the highest grade coal. Give reason.",
+   "part": "Answer briefly.",
+   "printed_page": 179
+  },
+  {
+   "id": "c8-15-q19",
+   "text": "Explain the different types of coal.",
+   "part": "Answer in detail.",
+   "printed_page": 179
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-15.4-01",
+   "en-c8-15.4-02",
+   "en-c8-15.4-03",
+   "en-c8-15.4-04",
+   "en-c8-15.4-05",
+   "en-c8-15.4-06",
+   "en-c8-15.4-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:50+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "faad985d174501467f5e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-15.0",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

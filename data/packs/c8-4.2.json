@@ -1,0 +1,254 @@
+{
+ "id": "c8-4.2",
+ "section_id": "c8-4.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Heat",
+ "section_no": "4.2",
+ "title_en": "Transfer of Heat",
+ "title_ta": "வெப்பப் பரிமாற்றம்",
+ "page": 37,
+ "pages": [
+  37,
+  38
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-4.2-i1",
+   "en": "Heat is transferred from one part of a substance to another part in three ways depending on the state: conduction, convection, and radiation.",
+   "ta": "பொருளின் நிலையைப் பொறுத்து வெப்பம் மூன்று வழிகளில் கடத்தப்படுகிறது: கடத்துதல், வெப்பச்சலனம், வெப்பக்கதிர்வீச்சு.",
+   "probe_ta": "சூடான தண்ணீரில கரண்டி வெச்சா ஏன் மறுமுனை சூடாகுது?",
+   "terms": [
+    "Conduction",
+    "Convection",
+    "Radiation"
+   ],
+   "evidence": "Three ways of heat transfer are: Conduction Convection Radiation",
+   "chunk_id": "en-c8-4.2-01",
+   "page": 37,
+   "evidence_score": 72.6
+  },
+  {
+   "id": "c8-4.2-i2",
+   "en": "Conduction is the process of heat transfer in solids from the region of higher temperature to the region of lower temperature without the actual movement of atoms or molecules.",
+   "ta": "கடத்துதல் என்பது திடப்பொருட்களில் அதிக வெப்பநிலையிலிருந்து குறைந்த வெப்பநிலைக்கு அணுக்கள் நகராமல் வெப்பம் கடத்தப்படும் முறையாகும்.",
+   "probe_ta": "இரும்பு கம்பியைத் தொட்டா ஏன் சூடா இருக்கு?",
+   "terms": [
+    "conduction",
+    "insulators"
+   ],
+   "evidence": "Thus, we can define conduction as the process of heat transfer in solids from the region of higher temperature to the region of lower temperature without the actual movement of atoms or molecules.",
+   "chunk_id": "en-c8-4.2-03",
+   "page": 37,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c8-4.2-i3",
+   "en": "Convection is the form of heat transfer from places of high temperature to places of low temperature by the actual movement of molecules, taking place in liquids and gases.",
+   "ta": "வெப்பச்சலனம் என்பது மூலக்கூறுகள் நகர்வதன் மூலம் அதிக வெப்பநிலையிலிருந்து குறைந்த வெப்பநிலைக்கு வெப்பம் கடத்தப்படும் முறையாகும், இது திரவங்களிலும் வாயுக்களிலும் நடக்கும்.",
+   "probe_ta": "தண்ணீரைச் சூடாக்கும்போது மேல ஏன் சூடாகுது?",
+   "terms": [
+    "convection"
+   ],
+   "evidence": "Thus, the form of heat transfer from places of high temperature to places of low temperature by the actual movement of molecules is called convection.",
+   "chunk_id": "en-c8-4.2-05",
+   "page": 38,
+   "evidence_score": 88.7
+  },
+  {
+   "id": "c8-4.2-i4",
+   "en": "Radiation is the way of heat transfer from one place to another in the form of electromagnetic waves, which can transfer heat through empty space or vacuum, such as heat energy from the Sun reaching the Earth.",
+   "ta": "வெப்பக்கதிர்வீச்சு என்பது மின்காந்த அலைகளாக ஒரு இடத்திலிருந்து மற்றொரு இடத்திற்கு வெப்பம் கடத்தப்படும் முறையாகும், இது வெற்றிடம் வழியாகவும் கடத்தும், சூரியனிலிருந்து பூமிக்கு வரும் வெப்பம் இதற்கு உதாரணம்.",
+   "probe_ta": "வெயில்ல நின்னாலும் ஏன் சூடா இருக்கு, காத்து இல்லாமலே?",
+   "terms": [
+    "radiation",
+    "electromagnetic waves"
+   ],
+   "evidence": "Radiation is defined as the way of heat transfer from one place to another in the form of electromagnetic waves.",
+   "chunk_id": "en-c8-4.2-05",
+   "page": 38,
+   "evidence_score": 94.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Conduction",
+   "ta": "கடத்துதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Convection",
+   "ta": "வெப்பச்சலனம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Radiation",
+   "ta": "வெப்பக்கதிர்வீச்சு",
+   "source": "glossary"
+  },
+  {
+   "en": "Bad conductor",
+   "ta": "மினகடத்தாப் பொருள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-4.2-i1",
+   "ta": "சூடான தண்ணீரில கரண்டி வெச்சா ஏன் மறுமுனை சூடாகுது?"
+  },
+  {
+   "idea_id": "c8-4.2-i2",
+   "ta": "இரும்பு கம்பியைத் தொட்டா ஏன் சூடா இருக்கு?"
+  },
+  {
+   "idea_id": "c8-4.2-i3",
+   "ta": "தண்ணீரைச் சூடாக்கும்போது மேல ஏன் சூடாகுது?"
+  },
+  {
+   "idea_id": "c8-4.2-i4",
+   "ta": "வெயில்ல நின்னாலும் ஏன் சூடா இருக்கு, காத்து இல்லாமலே?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-4-q06",
+   "text": "Conduction is the way of heat transfer which takes place in a____________.",
+   "part": "Choose the best answer.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "solid",
+    "liquid",
+    "gas",
+    "All of them"
+   ]
+  },
+  {
+   "id": "c8-4-q16",
+   "text": "Convection is the process by which the thermal energy flows in solids.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-4-q19",
+   "text": "Assertion: Radiation is a form of heat transfer which takes place only in vacuum. Reason: The thermal energy is transferred from one part of a substance to another part without the actual movement of the atoms or molecules.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 5,
+   "q_no": 1,
+   "options": [
+    "Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "Both assertion and reason are true, but reason is not the correct explanation of assertion.",
+    "Assertion is true, but the reason is false.",
+    "Assertion is false, but the reason is true."
+   ]
+  },
+  {
+   "id": "c8-4-q21",
+   "text": "What are the applications of conduction in our daily life?",
+   "part": "Answer briefly.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-4-q23",
+   "text": "Name three types of heat transfer.",
+   "part": "Answer briefly.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-4-q24",
+   "text": "What is conduction?",
+   "part": "Answer briefly.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-4-q25",
+   "text": "Write a note on convection.",
+   "part": "Answer briefly.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 6,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-4-q31",
+   "text": "Why does the bottom of a lake not freeze in severe winter though the surface is all frozen?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 8,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-4-q32",
+   "text": "Which one of the following statements about thermal conductivity is correct? Give reason.",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 8,
+   "q_no": 2,
+   "options": [
+    "Steel > Wood > Water",
+    "Steel > Water > Wood",
+    "Water > Steel > Wood",
+    "Water > Wood > Steel"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-4.2-01",
+   "en-c8-4.2-02",
+   "en-c8-4.2-03",
+   "en-c8-4.2-04",
+   "en-c8-4.2-05",
+   "en-c8-4.2-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "0b93c7115a6be6bb5e55",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-4.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,366 @@
+{
+ "id": "c8-19.6",
+ "section_id": "c8-19.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Movements in Animals",
+ "section_no": "19.6",
+ "title_en": "Muscles",
+ "title_ta": "தசைகள்",
+ "page": 227,
+ "pages": [
+  227,
+  228
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-19.6-i1",
+   "en": "Muscles provide the means of all movements and cover the skeletal framework to give shape to the body.",
+   "ta": "தசைகள் உடலின் எல்லா அசைவுகளுக்கும் வழிவகுக்கின்றன, மேலும் எலும்புக்கூட்டை மூடி உடலுக்கு வடிவத்தைக் கொடுக்கின்றன.",
+   "probe_ta": "உடலில் தசைகள் இல்லாவிட்டால் என்ன ஆகும்?",
+   "terms": [
+    "muscles",
+    "skeletal framework"
+   ],
+   "evidence": "They cover the skeletal framework and also give shape to the body.",
+   "chunk_id": "en-c8-19.6-01",
+   "page": 227,
+   "evidence_score": 90.2
+  },
+  {
+   "id": "c8-19.6-i2",
+   "en": "Each muscle has a fixed end where it originates and a movable end that pulls another part, with the movable end forming a tough tendon attached to the bone.",
+   "ta": "ஒவ்வொரு தசையும் ஒரு நிலையான முனையையும் நகரும் முனையையும் கொண்டுள்ளது, நகரும் முனை எலும்பில் இணைக்கப்பட்ட தசைநார் எனப்படும் உறுதியான அமைப்பை உருவாக்குகிறது.",
+   "probe_ta": "தசையின் நகரும் முனை எப்படி எலும்போடு இணைகிறது?",
+   "terms": [
+    "tendon",
+    "contractile tissue"
+   ],
+   "evidence": "Each muscle usually has two ends - a fixed end where the muscle originates and a movable end which pulls some other part.",
+   "chunk_id": "en-c8-19.6-01",
+   "page": 227,
+   "evidence_score": 79.0
+  },
+  {
+   "id": "c8-19.6-i3",
+   "en": "When stimulated by a nerve the muscle contracts to become shorter and thicker and thus it pulls the bone at the movable end, and muscles can only contract and relax.",
+   "ta": "நரம்பால் தூண்டப்படும்போது தசை சுருங்கி குட்டையாகவும் தடிமனாகவும் ஆகி நகரும் முனையில் உள்ள எலும்பை இழுக்கிறது, தசைகள் சுருங்கவும் தளரவும் மட்டுமே முடியும்.",
+   "probe_ta": "தசைகள் ஏன் எலும்பை மீண்டும் பழைய இடத்திற்குத் தள்ள முடியாது?",
+   "terms": [
+    "nerve",
+    "contract",
+    "relax"
+   ],
+   "evidence": "When stimulated by a nerve the muscle contracts to become shorter and thicker and thus it pulls the bone at the movable end.",
+   "chunk_id": "en-c8-19.6-01",
+   "page": 227,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c8-19.6-i4",
+   "en": "Muscles often work in pairs which work against each other, called antagonistic pairs, such as biceps and triceps controlling the bending and straightening of the arm.",
+   "ta": "தசைகள் பெரும்பாலும் ஒன்றுக்கொன்று எதிராக வேலை செய்யும் ஜோடிகளாகச் செயல்படுகின்றன, இவை எதிரிணைப்புகள் எனப்படும், உதாரணமாக பைசெப்ஸ் மற்றும் ட்ரைசெப்ஸ் கை வளைப்பதையும் நேராக்குவதையும் கட்டுப்படுத்துகின்றன.",
+   "probe_ta": "பைசெப்ஸ் சுருங்கும் போது ட்ரைசெப்ஸ் என்ன செய்கிறது?",
+   "terms": [
+    "antagonistic pairs",
+    "biceps",
+    "triceps"
+   ],
+   "evidence": "These are called antagonistic pairs.",
+   "chunk_id": "en-c8-19.6-01",
+   "page": 227,
+   "evidence_score": 83.3
+  },
+  {
+   "id": "c8-19.6-i5",
+   "en": "Muscles found in higher vertebrates are of three types: Striated or skeletal muscles or voluntary muscles, Unstriated or smooth muscles or involuntary muscles, and Cardiac muscles.",
+   "ta": "உயர்ந்த முதுகெலும்பிகளில் தசைகள் மூன்று வகையாக உள்ளன: கோடுகள் உள்ள எலும்புத் தசைகள் அல்லது தானியங்கி தசைகள், கோடுகள் இல்லாத மென்மையான தசைகள் அல்லது தானாக இயலாத தசைகள், மற்றும் இதயத் தசைகள்.",
+   "probe_ta": "இதயத்தில் இருக்கும் தசை வகை எது?",
+   "terms": [
+    "skeletal muscles",
+    "smooth muscles",
+    "cardiac muscles"
+   ],
+   "evidence": "Muscles found in higher vertebrates are of three types: Striated or skeletal muscles or voluntary muscles Unstriated or smooth muscles or involuntary muscles Cardiac muscles Skeletal muscle Cardiac muscle Smooth",
+   "chunk_id": "en-c8-19.6-04",
+   "page": 228,
+   "evidence_score": 98.0
+  },
+  {
+   "id": "c8-19.6-i6",
+   "en": "Muscles move body parts by contracting and then relaxing, working in pairs of flexors and extensors where the flexor bends a limb at a joint and the extensor straightens it.",
+   "ta": "தசைகள் சுருங்கி பின்னர் தளர்வதன் மூலம் உடல் பாகங்களை நகர்த்துகின்றன, இவை வளைப்பிகள் மற்றும் நேர்ப்பிகளின் ஜோடிகளாக வேலை செய்கின்றன, வளைப்பி மூட்டில் உறுப்பை வளைக்கிறது, நேர்ப்பி அதை நேராக்குகிறது.",
+   "probe_ta": "முழங்கையை நேராக்க எந்தத் தசை சுருங்குகிறது?",
+   "terms": [
+    "flexors",
+    "extensors",
+    "joint"
+   ],
+   "evidence": "Muscles move body parts by contracting and then relaxing.",
+   "chunk_id": "en-c8-19.6-06",
+   "page": 228,
+   "evidence_score": 99.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "muscles",
+   "ta": "தசைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "tendon",
+   "ta": "தசைநார்",
+   "source": "llm"
+  },
+  {
+   "en": "skeletal muscles",
+   "ta": "எலும்புத் தசைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "smooth muscles",
+   "ta": "மென்மையான தசைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "cardiac muscles",
+   "ta": "இதயத் தசைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "flexors",
+   "ta": "வளைப்பிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "extensors",
+   "ta": "நேர்ப்பிகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-19.6-i1",
+   "ta": "உடலில் தசைகள் இல்லாவிட்டால் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c8-19.6-i2",
+   "ta": "தசையின் நகரும் முனை எப்படி எலும்போடு இணைகிறது?"
+  },
+  {
+   "idea_id": "c8-19.6-i3",
+   "ta": "தசைகள் ஏன் எலும்பை மீண்டும் பழைய இடத்திற்குத் தள்ள முடியாது?"
+  },
+  {
+   "idea_id": "c8-19.6-i4",
+   "ta": "பைசெப்ஸ் சுருங்கும் போது ட்ரைசெப்ஸ் என்ன செய்கிறது?"
+  },
+  {
+   "idea_id": "c8-19.6-i5",
+   "ta": "இதயத்தில் இருக்கும் தசை வகை எது?"
+  },
+  {
+   "idea_id": "c8-19.6-i6",
+   "ta": "முழங்கையை நேராக்க எந்தத் தசை சுருங்குகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-19.5",
+   "reason": "This section describes how muscles cover the skeletal framework and attach to bones, building on the skeleton system introduced earlier.",
+   "evidence": "They cover the skeletal framework and also give shape to the body.",
+   "chunk_id": "en-c8-19.6-01",
+   "evidence_score": 100.0,
+   "title_en": "Skeleton System",
+   "class": 8,
+   "term": null,
+   "chapter": 19
+  },
+  {
+   "section_id": "c8-19.4",
+   "reason": "The explanation of flexors and extensors bending and straightening limbs at a joint depends on the concept of joints.",
+   "evidence": "The flexor contracts to bend a limb at a joint.",
+   "chunk_id": "en-c8-19.6-06",
+   "evidence_score": 100.0,
+   "title_en": "Joints",
+   "class": 8,
+   "term": null,
+   "chapter": 19
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-19-q13",
+   "text": "__________ is attached to soft parts of the body like blood vessels, iris, bronchi and the skin.",
+   "part": "Fill in the blanks.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 2,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-19-q14",
+   "text": "__________ muscle makes pupil of eyes wider.",
+   "part": "Fill in the blanks.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 2,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-19-q19",
+   "text": "Cardiac muscle is a voluntary muscle.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-19-q20",
+   "text": "The flexor and extensor muscle of the arm are antagonistic muscles.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 230,
+   "unit_no": 19,
+   "part_no": 3,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-19-q26",
+   "text": "Define muscle.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 231,
+   "unit_no": 19,
+   "part_no": 4,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-19-q29",
+   "text": "What are antagonistic muscles? Give one example.",
+   "part": "Answer briefly.",
+   "printed_page": 231,
+   "unit_no": 19,
+   "part_no": 5,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-19-q36",
+   "text": "Write a short note on different types of muscles.",
+   "part": "Answer briefly.",
+   "printed_page": 231,
+   "unit_no": 1,
+   "part_no": 8,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [
+  {
+   "setting": "school garden",
+   "covers": [
+    "c8-19.6-i1",
+    "c8-19.6-i2",
+    "c8-19.6-i3",
+    "c8-19.6-i4"
+   ],
+   "sentences": [
+    {
+     "ta": "நமது school garden இல் நாம் தினமும் பல வேலைகளை செய்கிறோம்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "தசைகள் உடலின் எல்லா அசைவுகளுக்கும் வழிவகுக்கின்றன மற்றும் உடலுக்கு வடிவத்தைக் கொடுக்கின்றன.",
+     "idea_ids": [
+      "c8-19.6-i1"
+     ]
+    },
+    {
+     "ta": "ஒவ்வொரு தசையும் ஒரு நிலையான முனையையும் நகரும் முனையையும் கொண்டுள்ளது.",
+     "idea_ids": [
+      "c8-19.6-i2"
+     ]
+    },
+    {
+     "ta": "நகரும் முனை எலும்பில் இணைக்கப்பட்ட தசைநார் எனப்படும் உறுதியான அமைப்பை உருவாக்குகிறது.",
+     "idea_ids": [
+      "c8-19.6-i2"
+     ]
+    },
+    {
+     "ta": "நரம்பால் தூண்டப்படும்போது தசை சுருங்கி குட்டையாகவும் தடிமனாகவும் ஆகி நகரும் முனையில் உள்ள எலும்பை இழுக்கிறது.",
+     "idea_ids": [
+      "c8-19.6-i3"
+     ]
+    },
+    {
+     "ta": "தசைகள் சுருங்கவும் தளரவும் மட்டுமே முடியும் என்பதை நாம் நன்றாக புரிந்து கொள்ள வேண்டும்.",
+     "idea_ids": [
+      "c8-19.6-i3"
+     ]
+    },
+    {
+     "ta": "தசைகள் பெரும்பாலும் ஒன்றுக்கொன்று எதிராக வேலை செய்யும் ஜோடிகளாகச் செயல்படுகின்றன என்பதை இங்கு கவனிக்க வேண்டும்.",
+     "idea_ids": [
+      "c8-19.6-i4"
+     ]
+    },
+    {
+     "ta": "உதாரணமாக பைசெப்ஸ் மற்றும் ட்ரைசெப்ஸ் கை வளைப்பதையும் நேராக்குவதையும் கட்டுப்படுத்துகின்றன என்று சொல்லலாம்.",
+     "idea_ids": [
+      "c8-19.6-i4"
+     ]
+    },
+    {
+     "ta": "இந்த எளிய உண்மைகள் நமது உடலின் இயக்கத்தை எளிதாக விளக்குகின்றன என்று நினைக்கிறேன்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "எனவே மாணவர்கள் அனைவரும் இந்த பாடத்தை நன்றாக கற்றுக்கொள்ள வேண்டும் என்று நான் விரும்புகிறேன்.",
+     "idea_ids": []
+    }
+   ],
+   "word_count": 101,
+   "approved": false,
+   "approved_by": null,
+   "audio": null,
+   "id": "c8-19.6-s1",
+   "model": "sarvam-105b-conversations",
+   "provider": "sarvam",
+   "attempts": 1
+  }
+ ],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-19.6-01",
+   "en-c8-19.6-02",
+   "en-c8-19.6-03",
+   "en-c8-19.6-04",
+   "en-c8-19.6-05",
+   "en-c8-19.6-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6803a5ad86a8c7a0607a",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true,
+  "story_attempts": []
+ }
+}

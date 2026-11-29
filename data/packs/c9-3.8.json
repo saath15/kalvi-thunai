@@ -1,0 +1,147 @@
+{
+ "id": "c9-3.8",
+ "section_id": "c9-3.8",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Fluids",
+ "section_no": "3.8",
+ "title_en": "Laws of flotation",
+ "title_ta": "மிதப்பு விதிகள்",
+ "page": 35,
+ "pages": [
+  35,
+  36
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-3.8-i1",
+   "en": "The first law of flotation states that the weight of a floating body in a fluid is equal to the weight of the fluid displaced by the body.",
+   "ta": "மிதப்பு விதியின் முதல் விதிப்படி, திரவத்தில் மிதக்கும் பொருளின் எடை, அது இடமாற்றம் செய்த திரவத்தின் எடைக்கு சமமாக இருக்கும்.",
+   "probe_ta": "மிதக்கும் பொருளின் எடைக்கும் இடமாற்றம் செய்யப்பட்ட திரவத்தின் எடைக்கும் என்ன தொடர்பு?",
+   "terms": [
+    "laws of flotation",
+    "displaced"
+   ],
+   "evidence": "The weight of a floating body in a fluid is equal to the weight of the fluid displaced by the body.",
+   "chunk_id": "en-c9-3.8-01",
+   "page": 35,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-3.8-i2",
+   "en": "The second law of flotation states that the centre of gravity of the floating body and the centre of buoyancy are in the same vertical line.",
+   "ta": "இரண்டாவது விதிப்படி, மிதக்கும் பொருளின் centre of gravity மற்றும் centre of buoyancy ஆகியவை ஒரே செங்குத்து கோட்டில் இருக்கும்.",
+   "probe_ta": "மிதக்கும் பொருளின் centre of gravity மற்றும் centre of buoyancy எங்கே இருக்கும்?",
+   "terms": [
+    "centre of gravity",
+    "centre of buoyancy"
+   ],
+   "evidence": "The centre of gravity of the floating body and the centre of buoyancy are in the same vertical line.",
+   "chunk_id": "en-c9-3.8-01",
+   "page": 35,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-3.8-i3",
+   "en": "The point through which the force of buoyancy is supposed to act is known as the centre of buoyancy.",
+   "ta": "Buoyancy விசை செயல்படும் புள்ளி centre of buoyancy என அழைக்கப்படுகிறது.",
+   "probe_ta": "Buoyancy விசை செயல்படும் புள்ளிக்கு பெயர் என்ன?",
+   "terms": [
+    "centre of buoyancy",
+    "buoyancy"
+   ],
+   "evidence": "The point through which the force of buoyancy is supposed to act is known as centre of buoyancy.",
+   "chunk_id": "en-c9-3.8-01",
+   "page": 35,
+   "evidence_score": 95.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "laws of flotation",
+   "ta": "மிதப்பு விதிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "centre of gravity",
+   "ta": "ஈர்ப்பு மையம்",
+   "source": "llm"
+  },
+  {
+   "en": "centre of buoyancy",
+   "ta": "மிதப்பு மையம்",
+   "source": "llm"
+  },
+  {
+   "en": "buoyancy",
+   "ta": "மிதப்பு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-3.8-i1",
+   "ta": "மிதக்கும் பொருளின் எடைக்கும் இடமாற்றம் செய்யப்பட்ட திரவத்தின் எடைக்கும் என்ன தொடர்பு?"
+  },
+  {
+   "idea_id": "c9-3.8-i2",
+   "ta": "மிதக்கும் பொருளின் centre of gravity மற்றும் centre of buoyancy எங்கே இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-3.8-i3",
+   "ta": "Buoyancy விசை செயல்படும் புள்ளிக்கு பெயர் என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-3.7",
+   "reason": "Uses the concept of upthrust and weight of displaced fluid to state the laws of flotation",
+   "evidence": "Laws of flotation are: 1.",
+   "chunk_id": "en-c9-3.8-01",
+   "evidence_score": 81.0,
+   "title_en": "Archimedes' Principle",
+   "class": 9,
+   "term": null,
+   "chapter": 3
+  },
+  {
+   "section_id": "c9-3.6",
+   "reason": "Uses the concept of buoyant force to define centre of buoyancy",
+   "evidence": "Underwater volume Buoyancy Figure 3.14 Centre of buoyancy Flotation therapy uses water that contains Epsom salts rich in magnesium.",
+   "chunk_id": "en-c9-3.8-01",
+   "evidence_score": 63.9,
+   "title_en": "Buoyancy",
+   "class": 9,
+   "term": null,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-3.8-01",
+   "en-c9-3.8-02",
+   "en-c9-3.8-03",
+   "en-c9-3.8-04",
+   "en-c9-3.8-05",
+   "en-c9-3.8-06",
+   "en-c9-3.8-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f24c7e0fd5a552b22002",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

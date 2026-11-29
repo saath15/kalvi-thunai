@@ -1,0 +1,536 @@
+@import "tailwindcss";
+
+/*
+  Kalvi Thunai design tokens: Material 3 light roles from the seed #2E7D32, mapped onto the
+  shadcn/ui variable names so the copied primitives pick them up. Light theme only, by design.
+*/
+:root {
+  color-scheme: light;
+
+  /* M3 roles */
+  --m3-primary: #2e7d32;
+  --m3-on-primary: #ffffff;
+  --m3-primary-container: #b9f0b4;
+  --m3-on-primary-container: #002106;
+  --m3-secondary: #52634f;
+  --m3-secondary-container: #d5e8cf;
+  --m3-on-secondary-container: #101f10;
+  --m3-tertiary: #386569;
+  --m3-tertiary-container: #bcebef;
+  --m3-on-tertiary-container: #002022;
+  --m3-surface: #f7fbf2;
+  --m3-surface-low: #f1f5ec;
+  --m3-surface-mid: #ebefe6;
+  --m3-surface-high: #e5eae0;
+  --m3-on-surface: #181d17;
+  --m3-on-surface-variant: #424940;
+  --m3-outline: #72796f;
+  --m3-outline-variant: #c2c9bd;
+  --m3-error: #ba1a1a;
+  --m3-error-container: #ffdad6;
+  --m3-on-error-container: #410002;
+  --m3-amber: #c77700;
+  --m3-on-amber-container: #4a2800;
+  --m3-amber-container: #ffe2c2;
+
+  /* shadcn names */
+  --background: #ffffff;
+  --foreground: var(--m3-on-surface);
+  --card: #ffffff;
+  --card-foreground: var(--m3-on-surface);
+  --popover: #ffffff;
+  --popover-foreground: var(--m3-on-surface);
+  --primary: var(--m3-primary);
+  --primary-foreground: var(--m3-on-primary);
+  --secondary: var(--m3-secondary-container);
+  --secondary-foreground: var(--m3-on-secondary-container);
+  --muted: var(--m3-surface-mid);
+  --muted-foreground: var(--m3-on-surface-variant);
+  --accent: var(--m3-secondary-container);
+  --accent-foreground: var(--m3-on-secondary-container);
+  --destructive: var(--m3-error);
+  --destructive-foreground: #ffffff;
+  --border: var(--m3-outline-variant);
+  --input: var(--m3-outline-variant);
+  --ring: var(--m3-tertiary);
+  --radius: 1.25rem;
+
+  --shadow-soft: 0 10px 30px rgba(22, 70, 28, 0.1);
+  --shadow-lift: 0 18px 44px rgba(22, 70, 28, 0.18);
+  --ease-m3: cubic-bezier(0.2, 0, 0, 1);
+  --bar-h: 76px;
+
+  --font-latin: "Roboto Flex", Roboto, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-tamil: "Noto Sans Tamil", "Noto Sans Tamil UI", "Latha", "Nirmala UI", "Tamil Sangam MN", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-primary-container: var(--m3-primary-container);
+  --color-on-primary-container: var(--m3-on-primary-container);
+  --color-tertiary: var(--m3-tertiary);
+  --color-tertiary-container: var(--m3-tertiary-container);
+  --color-on-tertiary-container: var(--m3-on-tertiary-container);
+  --color-surface: var(--m3-surface);
+  --color-surface-low: var(--m3-surface-low);
+  --color-surface-mid: var(--m3-surface-mid);
+  --color-surface-high: var(--m3-surface-high);
+  --color-ink: var(--m3-on-surface);
+  --color-ink-2: var(--m3-on-surface-variant);
+  --color-outline: var(--m3-outline);
+  --color-outline-variant: var(--m3-outline-variant);
+  --color-error: var(--m3-error);
+  --color-error-container: var(--m3-error-container);
+  --color-on-error-container: var(--m3-on-error-container);
+  --color-amber: var(--m3-amber);
+  --color-amber-container: var(--m3-amber-container);
+  --color-on-amber-container: var(--m3-on-amber-container);
+
+  --font-sans: var(--font-latin);
+  --font-tamil: var(--font-tamil);
+
+  --radius-sm: calc(var(--radius) - 8px);
+  --radius-md: calc(var(--radius) - 4px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --shadow-soft: var(--shadow-soft);
+  --shadow-lift: var(--shadow-lift);
+  --ease-m3: var(--ease-m3);
+}
+
+/* ---------- base ---------- */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    border-color: var(--border);
+  }
+  html {
+    scroll-behavior: smooth;
+    scrollbar-color: #8fc98b transparent;
+    scrollbar-width: thin;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--m3-surface);
+    color: var(--foreground);
+    font-family: var(--font-latin);
+    font-size: 16px;
+    line-height: 1.5;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+  }
+  #root {
+    min-height: 100dvh;
+    overflow-x: clip;
+  }
+  /* Tamil script anywhere gets the Tamil face first. */
+  :lang(ta),
+  .ta {
+    font-family: var(--font-tamil);
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--m3-tertiary);
+    outline-offset: 3px;
+  }
+  h1,
+  h2,
+  h3 {
+    margin: 0;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  p {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* ---------- themed scrollbars (page and inner scrollers) ---------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#a6d9a2, #5fae5c);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--m3-primary);
+  background-clip: padding-box;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Horizontal scrollers (chips, slideshow) scroll inside themselves only. */
+.hscroll {
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+  min-width: 0;
+}
+.hscroll > * {
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+/* Side gutters that respect the notch. */
+.gutter {
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* Content padding so nothing hides under the floating bottom bar (phone only). */
+.pad-bottom-bar {
+  padding-bottom: calc(var(--bar-h) + 44px + env(safe-area-inset-bottom, 0px));
+}
+@media (min-width: 768px) {
+  .pad-bottom-bar {
+    padding-bottom: 40px;
+  }
+}
+
+/* ---------- orb ---------- */
+.orb-core {
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #c9f4c3 22%, #6cc46a 55%, #2e7d32 100%);
+  box-shadow:
+    0 0 0 10px rgba(46, 125, 50, 0.08),
+    0 18px 40px rgba(46, 125, 50, 0.28);
+  transition:
+    background 0.5s var(--ease-m3),
+    box-shadow 0.5s var(--ease-m3),
+    filter 0.5s var(--ease-m3);
+}
+.orb[data-state="idle"] .orb-core {
+  filter: saturate(0.55) brightness(1.04);
+  animation: kt-breathe 4.5s ease-in-out infinite;
+}
+.orb[data-state="listening"] .orb-core {
+  animation: kt-breathe 1.6s ease-in-out infinite;
+  box-shadow:
+    0 0 0 12px rgba(46, 125, 50, 0.12),
+    0 18px 44px rgba(46, 125, 50, 0.38);
+}
+.orb[data-state="thinking"] .orb-core {
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #d7f2cf 25%, #8ccf86 58%, #3f8a43 100%);
+  animation: kt-breathe 2.6s ease-in-out infinite;
+}
+.orb[data-state="speaking"] .orb-core {
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #c7f0e6 22%, #5fbfa5 55%, #2e7d6b 100%);
+}
+.orb[data-state="teaching"] .orb-core {
+  background: radial-gradient(circle at 35% 30%, #e9ffe6 0%, #8fd88a 20%, #2e7d32 58%, #0f4a17 100%);
+  box-shadow:
+    0 0 0 12px rgba(15, 74, 23, 0.14),
+    0 18px 48px rgba(15, 74, 23, 0.42);
+  animation: kt-breathe 2.2s ease-in-out infinite;
+}
+.orb-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 2px solid rgba(46, 125, 50, 0.25);
+  animation: kt-pulse 2.4s var(--ease-m3) infinite;
+  pointer-events: none;
+}
+.orb[data-state="idle"] .orb-ring {
+  animation-duration: 4.8s;
+  opacity: 0.5;
+}
+.orb[data-state="listening"] .orb-ring {
+  border-color: rgba(46, 125, 50, 0.45);
+  animation-duration: 1.4s;
+}
+.orb[data-state="teaching"] .orb-ring {
+  border-color: rgba(15, 74, 23, 0.4);
+}
+.orb-ring.r2 {
+  animation-delay: 1.2s;
+}
+.orb[data-state="listening"] .orb-ring.r2 {
+  animation-delay: 0.7s;
+}
+.wave-bar {
+  width: 6px;
+  border-radius: 6px;
+  background: linear-gradient(#7fd27b, var(--m3-primary));
+  animation: kt-wave 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+.linear-progress {
+  position: relative;
+  height: 4px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--m3-primary-container);
+}
+.linear-progress::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 40%;
+  border-radius: 4px;
+  background: var(--m3-primary);
+  animation: kt-indeterminate 1.4s var(--ease-m3) infinite;
+}
+
+@keyframes kt-breathe {
+  50% {
+    transform: scale(1.045);
+  }
+}
+@keyframes kt-pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.28);
+    opacity: 0;
+  }
+}
+@keyframes kt-wave {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+@keyframes kt-indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(260%);
+  }
+}
+@keyframes kt-rise {
+  0% {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-160px);
+    opacity: 0;
+  }
+}
+@keyframes kt-shake {
+  10%,
+  90% {
+    transform: translateX(-1px);
+  }
+  20%,
+  80% {
+    transform: translateX(3px);
+  }
+  30%,
+  50%,
+  70% {
+    transform: translateX(-6px);
+  }
+  40%,
+  60% {
+    transform: translateX(6px);
+  }
+}
+.shake {
+  animation: kt-shake 0.45s both;
+}
+.particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: #8fd88a;
+  opacity: 0;
+  animation: kt-rise 4s linear infinite;
+  pointer-events: none;
+}
+
+/* "Hearing you": the student started speaking (client VAD, before any caption). */
+.orb[data-hearing="true"] .orb-core {
+  animation: none;
+  transition: transform 0.08s linear, background 0.3s var(--ease-m3);
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #b8f0b0 20%, #4fb34c 55%, #1f6b2b 100%);
+  box-shadow:
+    0 0 0 14px rgba(46, 125, 50, 0.16),
+    0 18px 48px rgba(46, 125, 50, 0.45);
+}
+.orb[data-hearing="true"] .orb-ring {
+  border-color: rgba(46, 125, 50, 0.6);
+  animation-duration: 0.9s;
+}
+.caption-dots i {
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: var(--m3-outline);
+  animation: kt-dot 1.2s ease-in-out infinite;
+}
+.caption-dots i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.caption-dots i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes kt-dot {
+  0%,
+  80%,
+  100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+/* Thunai's face: a swirling green orb with one look per state. */
+.thunai-swirl {
+  background: conic-gradient(from 0deg, #2e7d32, #6cc46a, #b9f0b4, #3fa77a, #2e7d32);
+  box-shadow: 0 6px 16px rgba(46, 125, 50, 0.3), inset 0 -6px 12px rgba(15, 74, 23, 0.35);
+  animation: kt-swirl 9s linear infinite;
+  transition: transform 0.1s linear, filter 0.4s var(--ease-m3);
+}
+.thunai-glint {
+  inset: 18% 46% 52% 20%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0));
+}
+.thunai-face[data-state="idle"] .thunai-swirl {
+  filter: saturate(0.7) brightness(1.05);
+}
+.thunai-face[data-state="listening"] .thunai-swirl,
+.thunai-face[data-hearing="true"] .thunai-swirl {
+  animation-duration: 3s;
+}
+.thunai-face[data-state="thinking"] .thunai-swirl {
+  animation-duration: 1.4s;
+  filter: brightness(1.08);
+}
+.thunai-face[data-state="speaking"] .thunai-swirl {
+  animation: kt-swirl 2.4s linear infinite, kt-talk 0.5s ease-in-out infinite alternate;
+}
+.thunai-face[data-state="teaching"] .thunai-swirl {
+  background: conic-gradient(from 0deg, #0f4a17, #2e7d32, #6cc46a, #1f6b2b, #0f4a17);
+  animation-duration: 4s;
+}
+@keyframes kt-swirl {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes kt-talk {
+  from {
+    scale: 0.96;
+  }
+  to {
+    scale: 1.06;
+  }
+}
+.confetti {
+  position: absolute;
+  top: -12px;
+  width: 8px;
+  height: 14px;
+  border-radius: 2px;
+  animation: kt-fall 1.5s cubic-bezier(0.2, 0.6, 0.4, 1) forwards;
+}
+.confetti-0 { background: #2e7d32; }
+.confetti-1 { background: #6cc46a; }
+.confetti-2 { background: #c77700; }
+.confetti-3 { background: #386569; }
+.confetti-4 { background: #f0a43a; }
+.confetti-5 { background: #b9f0b4; }
+@keyframes kt-fall {
+  to {
+    transform: translateY(105vh) rotate(540deg);
+    opacity: 0.3;
+  }
+}
+
+/* Text size (Settings > Look), per device. */
+html[data-text-size="large"] body {
+  zoom: 1.08;
+}
+html[data-text-size="larger"] body {
+  zoom: 1.16;
+}
+
+/* Everything respects reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Evaluation banner (Evaluation.tsx): on laptops it is one 2rem line, so full-height screens below
+   it lose 2rem and a page that fits the screen still fits. Unlayered, so it wins over .min-h-dvh. */
+@media (min-width: 1024px) {
+  .eval-on .min-h-dvh {
+    min-height: calc(100dvh - 2rem);
+  }
+}
+/* Dark chart labels that sit across a coloured bar and its light track stay readable. */
+.halo {
+  text-shadow: 0 0 3px #ffffff, 0 0 2px #ffffff, 0 0 1px #ffffff;
+}

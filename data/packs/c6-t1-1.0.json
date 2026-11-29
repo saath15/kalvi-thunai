@@ -1,0 +1,122 @@
+{
+ "id": "c6-t1-1.0",
+ "section_id": "c6-t1-1.0",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurements",
+ "section_no": "1.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 2,
+ "pages": [
+  2
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-1.0-i1",
+   "en": "Measurement is the comparison of unknown quantities with known quantities, and it consists of a number and a unit.",
+   "ta": "தெரியாத அளவுகளை தெரிந்த அளவுகளுடன் ஒப்பிடுவதே அளவீடு ஆகும், இதில் ஒரு எண்ணும் ஒரு அலகுமும் இருக்கும்.",
+   "probe_ta": "அளவீட்டில் உள்ள இரண்டு பகுதிகள் என்ன?",
+   "terms": [
+    "measurement",
+    "unit"
+   ],
+   "evidence": "The comparison of unknown quantities with some known quantities is known as measurement.",
+   "chunk_id": "en-c6-t1-1.0-01",
+   "page": 2,
+   "evidence_score": 78.4
+  },
+  {
+   "id": "c6-t1-1.0-i2",
+   "en": "To perform tasks like measuring height or drawing border lines, we need measuring tools.",
+   "ta": "உயரத்தை அளப்பது அல்லது எல்லைக் கோடுகளை வரைவது போன்ற வேலைகளைச் செய்ய நமக்கு அளவிடும் கருவிகள் தேவை.",
+   "probe_ta": "கபாடி விளையாடும்போது எல்லைக் கோடுகளை வரைய எந்தக் கருவியைப் பயன்படுத்துவோம்?",
+   "terms": [
+    "measuring tools"
+   ],
+   "evidence": "To measure the quantities we need measuring tools.",
+   "chunk_id": "en-c6-t1-1.0-01",
+   "page": 2,
+   "evidence_score": 73.8
+  },
+  {
+   "id": "c6-t1-1.0-i3",
+   "en": "In this chapter, we will study in detail about length, mass, and time and the necessity to measure them.",
+   "ta": "இந்த அத்தியாயத்தில் நீளம், நிறை மற்றும் நேரம் ஆகியவற்றின் அளவீட்டின் அவசியத்தைப் பற்றி விரிவாகப் படிப்போம்.",
+   "probe_ta": "இந்த அத்தியாயத்தில் நாம் எதைப் பற்றி விரிவாகப் படிக்கப் போகிறோம்?",
+   "terms": [
+    "length",
+    "mass",
+    "time"
+   ],
+   "evidence": "In this chapter let’s study in detail about length, mass and time and the necessity to measure them.",
+   "chunk_id": "en-c6-t1-1.0-01",
+   "page": 2,
+   "evidence_score": 92.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "measurement",
+   "ta": "அளவீடு",
+   "source": "llm"
+  },
+  {
+   "en": "unit",
+   "ta": "அலகு",
+   "source": "glossary"
+  },
+  {
+   "en": "length",
+   "ta": "நீளம்",
+   "source": "llm"
+  },
+  {
+   "en": "mass",
+   "ta": "நிறை",
+   "source": "glossary"
+  },
+  {
+   "en": "time",
+   "ta": "நேரம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-1.0-i1",
+   "ta": "அளவீட்டில் உள்ள இரண்டு பகுதிகள் என்ன?"
+  },
+  {
+   "idea_id": "c6-t1-1.0-i2",
+   "ta": "கபாடி விளையாடும்போது எல்லைக் கோடுகளை வரைய எந்தக் கருவியைப் பயன்படுத்துவோம்?"
+  },
+  {
+   "idea_id": "c6-t1-1.0-i3",
+   "ta": "இந்த அத்தியாயத்தில் நாம் எதைப் பற்றி விரிவாகப் படிக்கப் போகிறோம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-1.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:36+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "dfbf25ae6c5e8eb291ce",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

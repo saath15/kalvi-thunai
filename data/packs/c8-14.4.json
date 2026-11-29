@@ -1,0 +1,347 @@
+{
+ "id": "c8-14.4",
+ "section_id": "c8-14.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 14,
+ "chapter_title": "Acids and Bases",
+ "section_no": "14.4",
+ "title_en": "Indicators",
+ "title_ta": "நிறங்காட்டிகள்",
+ "page": 161,
+ "pages": [
+  161,
+  162,
+  163
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-14.4-i1",
+   "en": "An indicator, or acid–base indicator, is a chemical substance that shows whether a solution is acidic or basic by changing its colour.",
+   "ta": "ஒரு நிறங்காட்டி என்பது ஒரு வேதிப்பொருள்; இது கரைசலின் அமில அல்லது காரத் தன்மையை நிற மாற்றம் மூலம் காட்டுகிறது.",
+   "probe_ta": "இந்த நிறங்காட்டி கரைசலோட தன்மையை எப்படி கண்டுபிடிக்கிறது?",
+   "terms": [
+    "indicator",
+    "acidic",
+    "basic"
+   ],
+   "evidence": "An indicator or acid– base indicator is a chemical substance which indicates the acidic or basic nature of a solution by suitable colour change.",
+   "chunk_id": "en-c8-14.4-01",
+   "page": 161,
+   "evidence_score": 75.4
+  },
+  {
+   "id": "c8-14.4-i2",
+   "en": "Indicators can be natural, obtained from natural resources such as litmus, turmeric juice, China rose petals, red cabbage, grape juice, and beetroot juice, or they can be synthetic.",
+   "ta": "நிறங்காட்டிகள் இயற்கை வளங்களிலிருந்து கிடைக்கும் லிட்மஸ், மஞ்சள் சாறு, சீனா ரோஜா இதழ்கள், சிவப்பு முட்டைக்கோஸ், திராட்சை சாறு, பீட்ரூட் சாறு போன்ற இயற்கை நிறங்காட்டிகளாகவோ அல்லது செயற்கை நிறங்காட்டிகளாகவோ இருக்கலாம்.",
+   "probe_ta": "இயற்கை வளங்களிலிருந்து கிடைக்கும் நிறங்காட்டிகளுக்கு சில உதாரணங்கள் என்ன?",
+   "terms": [
+    "natural indicator",
+    "synthetic indicator"
+   ],
+   "evidence": "Litmus, turmeric juice, China rose petals, red cabbage, grape juice and beetroot juice are the indicators obtained from natural resources.",
+   "chunk_id": "en-c8-14.4-01",
+   "page": 161,
+   "evidence_score": 82.5
+  },
+  {
+   "id": "c8-14.4-i3",
+   "en": "Turmeric indicator paper is prepared by mixing turmeric powder with a small amount of water to form a paste, applying it to blotting or filter paper, and drying it; it stays yellow in acidic solution and turns red in basic solution.",
+   "ta": "மஞ்சள் பொடியில் சிறிது தண்ணீர் சேர்த்து பேஸ்ட் செய்து, வடிகட்டித் தாள் அல்லது புளொட்டிங் தாளில் பூசி உலர்த்தினால் மஞ்சள் நிறங்காட்டித் தாள் கிடைக்கும்; அமிலக் கரைசலில் இது மஞ்சள் நிறத்திலேயே இருக்கும், காரக் கரைசலில் சிவப்பு நிறமாக மாறும்.",
+   "probe_ta": "மஞ்சள் நிறங்காட்டித் தாளை காரக் கரைசலில் போட்டால் என்ன நிறம் வரும்?",
+   "terms": [
+    "turmeric indicator"
+   ],
+   "evidence": "Figure 14.10 Turmeric indicator",
+   "chunk_id": "en-c8-14.4-01",
+   "page": 161,
+   "evidence_score": 73.5
+  },
+  {
+   "id": "c8-14.4-i4",
+   "en": "Hibiscus flowers soaked in warm water for 5 to 10 minutes form a solution that acts as an indicator, turning deep pink or deep red in acidic solution and green in basic solution.",
+   "ta": "வெதுவெதுப்பான நீரில் 5 முதல் 10 நிமிடங்கள் ஊறவைத்த செம்பருத்திப் பூக்கள் ஒரு கரைசலை உருவாக்குகின்றன; இது அமிலக் கரைசலில் அடர் இளஞ்சிவப்பு அல்லது அடர் சிவப்பு நிறமாகவும், காரக் கரைசலில் பச்சை நிறமாகவும் மாறும்.",
+   "probe_ta": "செம்பருத்தி கரைசலை அமிலத்தில் போட்டால் என்ன நிறம் வரும்?",
+   "terms": [
+    "hibiscus",
+    "acidic",
+    "basic"
+   ],
+   "evidence": "Some hibiscus flowers soaked in warm water for about 5 to 10 minutes forms a solution.",
+   "chunk_id": "en-c8-14.4-03",
+   "page": 162,
+   "evidence_score": 91.8
+  },
+  {
+   "id": "c8-14.4-i5",
+   "en": "Litmus is the most common laboratory indicator extracted from lichens, available as a solution or as strips on filter paper, and it is either red or blue; blue litmus turns red in acidic solution and red litmus turns blue in basic solution.",
+   "ta": "லிட்மஸ் என்பது பாசிகளிலிருந்து எடுக்கப்படும் மிகவும் பொதுவான இயற்கை நிறங்காட்டி; இது கரைசல் அல்லது வடிகட்டித் தாளில் உறிஞ்சப்பட்ட துண்டுகளாக கிடைக்கும், மேலும் இது சிவப்பு அல்லது நீல நிறத்தில் இருக்கும்; நீல லிட்மஸ் அமிலக் கரைசலில் சிவப்பு நிறமாகவும், சிவப்பு லிட்மஸ் காரக் கரைசலில் நீல நிறமாகவும் மாறும்.",
+   "probe_ta": "நீல லிட்மஸ் அமிலக் கரைசலில் எந்த நிறமாக மாறும்?",
+   "terms": [
+    "litmus",
+    "lichens"
+   ],
+   "evidence": "Blue litmus paper turns red in acidic solution and red litmus paper turns blue in the basic solution.",
+   "chunk_id": "en-c8-14.4-05",
+   "page": 162,
+   "evidence_score": 91.4
+  },
+  {
+   "id": "c8-14.4-i6",
+   "en": "Synthetic indicators such as phenolphthalein and methyl orange are prepared from artificial substances; phenolphthalein is colourless in acidic solution and turns pink in basic solution, while methyl orange turns red in acidic solution and yellow in basic solution.",
+   "ta": "செயற்கை நிறங்காட்டிகளான பினால்ப்தலீன் மற்றும் மெத்தில் ஆரஞ்சு ஆகியவை செயற்கை பொருட்களிலிருந்து தயாரிக்கப்படுகின்றன; பினால்ப்தலீன் அமிலக் கரைசலில் நிறமற்றதாகவும் காரக் கரைசலில் இளஞ்சிவப்பு நிறமாகவும் மாறும், மெத்தில் ஆரஞ்சு அமிலக் கரைசலில் சிவப்பு நிறமாகவும் காரக் கரைசலில் மஞ்சள் நிறமாகவும் மாறும்.",
+   "probe_ta": "பினால்ப்தலீன் காரக் கரைசலில் எந்த நிறமாக மாறும்?",
+   "terms": [
+    "synthetic indicator",
+    "phenolphthalein",
+    "methyl orange"
+   ],
+   "evidence": "It turns red in acidic solution and yellow in basic solution.",
+   "chunk_id": "en-c8-14.4-07",
+   "page": 162,
+   "evidence_score": 98.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Indicator",
+   "ta": "நிறங்காட்டி",
+   "source": "glossary"
+  },
+  {
+   "en": "Natural Indicator",
+   "ta": "இயற்கை நிறங்காட்டி",
+   "source": "glossary"
+  },
+  {
+   "en": "Acid",
+   "ta": "அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Base",
+   "ta": "காரம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-14.4-i1",
+   "ta": "இந்த நிறங்காட்டி கரைசலோட தன்மையை எப்படி கண்டுபிடிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-14.4-i2",
+   "ta": "இயற்கை வளங்களிலிருந்து கிடைக்கும் நிறங்காட்டிகளுக்கு சில உதாரணங்கள் என்ன?"
+  },
+  {
+   "idea_id": "c8-14.4-i3",
+   "ta": "மஞ்சள் நிறங்காட்டித் தாளை காரக் கரைசலில் போட்டால் என்ன நிறம் வரும்?"
+  },
+  {
+   "idea_id": "c8-14.4-i4",
+   "ta": "செம்பருத்தி கரைசலை அமிலத்தில் போட்டால் என்ன நிறம் வரும்?"
+  },
+  {
+   "idea_id": "c8-14.4-i5",
+   "ta": "நீல லிட்மஸ் அமிலக் கரைசலில் எந்த நிறமாக மாறும்?"
+  },
+  {
+   "idea_id": "c8-14.4-i6",
+   "ta": "பினால்ப்தலீன் காரக் கரைசலில் எந்த நிறமாக மாறும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-14.0",
+   "reason": "Uses the definitions of acid and base to explain how indicators show acidic or basic nature.",
+   "evidence": "An indicator or acid– base indicator is a chemical substance which indicates the acidic or basic nature of a solution by suitable colour change.",
+   "chunk_id": "en-c8-14.4-01",
+   "evidence_score": 62.0,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 14
+  },
+  {
+   "section_id": "c8-14.1",
+   "reason": "Refers to acidic solution when describing colour changes of indicators.",
+   "evidence": "In basic solution the colour changes from yellow to red.",
+   "chunk_id": "en-c8-14.4-01",
+   "evidence_score": 62.5,
+   "title_en": "Acids",
+   "class": 8,
+   "term": null,
+   "chapter": 14
+  },
+  {
+   "section_id": "c8-14.2",
+   "reason": "Refers to basic solution when describing colour changes of indicators.",
+   "evidence": "In basic solution the colour changes from yellow to red.",
+   "chunk_id": "en-c8-14.4-01",
+   "evidence_score": 66.1,
+   "title_en": "Bases",
+   "class": 8,
+   "term": null,
+   "chapter": 14
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-14-q03",
+   "text": "In acidic solutions blue litmus changes into ______ colour.",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "blue",
+    "green",
+    "red",
+    "white"
+   ]
+  },
+  {
+   "id": "c8-14-q10",
+   "text": "In basic solution turmeric indicator paper changes from yellow to __________",
+   "part": "Choose the best answer.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 1,
+   "q_no": 10,
+   "options": [
+    "blue",
+    "green",
+    "yellow",
+    "red"
+   ]
+  },
+  {
+   "id": "c8-14-q16",
+   "text": "Turmeric is used as a__________",
+   "part": "Fill in the blanks.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-14-q17",
+   "text": "In acidic solution the colour of the hibiscus indicator paper will change to _____",
+   "part": "Fill in the blanks.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 2,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-14-q23",
+   "text": "Hibiscus flower is an example for natural indicator.",
+   "part": "\u0007State true or false. If false, correct the statement.",
+   "printed_page": 164,
+   "unit_no": 14,
+   "part_no": 3,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-14-q28",
+   "text": "What is an indicator?",
+   "part": "Answer briefly.",
+   "printed_page": 164
+  },
+  {
+   "id": "c8-14-q34",
+   "text": "How will you prepare natural indicator from turmeric powder.",
+   "part": "Answer in detail",
+   "printed_page": 165,
+   "unit_no": 14,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [
+  {
+   "setting": "school garden",
+   "covers": [
+    "c8-14.4-i1",
+    "c8-14.4-i2",
+    "c8-14.4-i3"
+   ],
+   "sentences": [
+    {
+     "ta": "நமது பள்ளி தோட்டத்திற்கு வந்தோம்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "ஒரு indicator என்பது ஒரு வேதிப்பொருள்; இது கரைசலின் அமில அல்லது காரத் தன்மையை நிற மாற்றம் மூலம் காட்டுகிறது.",
+     "idea_ids": [
+      "c8-14.4-i1"
+     ]
+    },
+    {
+     "ta": "இவை இயற்கை வளங்களிலிருந்து கிடைக்கும் மஞ்சள் சாறு, சீனா ரோஜா இதழ்கள் போன்றவையாகவோ அல்லது செயற்கையாகவோ இருக்கலாம்.",
+     "idea_ids": [
+      "c8-14.4-i2"
+     ]
+    },
+    {
+     "ta": "மஞ்சள் பொடியில் சிறிது தண்ணீர் சேர்த்து paste செய்து blotting paper இல் பூசி உலர்த்தினால் மஞ்சள் நிறங்காட்டித் தாள் கிடைக்கும்.",
+     "idea_ids": [
+      "c8-14.4-i3"
+     ]
+    },
+    {
+     "ta": "அமிலக் கரைசலில் இது மஞ்சள் நிறத்திலேயே இருக்கும்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "ஆனால் காரக் கரைசலில் இது சிவப்பு நிறமாக மாறும்.",
+     "idea_ids": []
+    },
+    {
+     "ta": "இதை வைத்து நாம் எளிதாக பரிசோதனை செய்யலாம்.",
+     "idea_ids": []
+    }
+   ],
+   "word_count": 67,
+   "approved": false,
+   "approved_by": null,
+   "audio": null,
+   "id": "c8-14.4-s1",
+   "model": "sarvam-105b-conversations",
+   "provider": "sarvam",
+   "attempts": 1
+  }
+ ],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-14.4-01",
+   "en-c8-14.4-02",
+   "en-c8-14.4-03",
+   "en-c8-14.4-04",
+   "en-c8-14.4-05",
+   "en-c8-14.4-06",
+   "en-c8-14.4-07",
+   "en-c8-14.4-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:00+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "22fb042b25342f9f4e9c",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "story_attempts": []
+ }
+}

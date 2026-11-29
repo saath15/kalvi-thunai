@@ -1,0 +1,137 @@
+{
+ "id": "c6-t1-1.3",
+ "section_id": "c6-t1-1.3",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurements",
+ "section_no": "1.3",
+ "title_en": "Time",
+ "title_ta": "1.3 நேரம்",
+ "page": 8,
+ "pages": [
+  8,
+  9
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-1.3-i1",
+   "en": "Clocks are used to measure time, and you can also roughly measure the time elapsed by counting your pulse.",
+   "ta": "நேரத்தை அளக்க கடிகாரங்கள் பயன்படுத்தப்படுகின்றன, மேலும் நேர இடைவெளியை தோராயமாக அளக்க நாடித் துடிப்பை எண்ணலாம்.",
+   "probe_ta": "நேரத்தை அளக்க எந்தக் கருவியைப் பயன்படுத்துவோம்?",
+   "terms": [
+    "clocks",
+    "pulse"
+   ],
+   "evidence": "Clocks are used to measure time.",
+   "chunk_id": "en-c6-t1-1.3-01",
+   "page": 8,
+   "evidence_score": 98.4
+  },
+  {
+   "id": "c6-t1-1.3-i2",
+   "en": "In earlier days, people used sand clocks and sundials to measure the passage of time during the daytime.",
+   "ta": "முந்தைய காலங்களில் பகல் நேரத்தில் நேரத்தைக் கணக்கிட மணல் கடிகாரம் மற்றும் சூரிய கடிகாரம் பயன்படுத்தப்பட்டன.",
+   "probe_ta": "பழங்காலத்தில் நேரத்தை எப்படி அளந்தார்கள்?",
+   "terms": [
+    "sand clock",
+    "sundial"
+   ],
+   "evidence": "In the earlier days, people used sand clock and sundial to measure the passage of time during day time.",
+   "chunk_id": "en-c6-t1-1.3-03",
+   "page": 9,
+   "evidence_score": 94.2
+  },
+  {
+   "id": "c6-t1-1.3-i3",
+   "en": "Electronic clocks and stopwatches can be used to count even smaller durations of time.",
+   "ta": "இன்னும் சிறிய நேர இடைவெளிகளைக் கணக்கிட மின்னணு கடிகாரம் மற்றும் ஸ்டாப்வாட்ச் போன்ற கருவிகளைப் பயன்படுத்தலாம்.",
+   "probe_ta": "சிறிய நேர இடைவெளிகளை அளக்க என்ன கருவிகள் உள்ளன?",
+   "terms": [
+    "electronic clock",
+    "stopwatch"
+   ],
+   "evidence": "We can use electronic clock, stopwatch and other instruments to count even smaller durations of time.",
+   "chunk_id": "en-c6-t1-1.3-04",
+   "page": 9,
+   "evidence_score": 82.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "time",
+   "ta": "நேரம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-1.3-i1",
+   "ta": "நேரத்தை அளக்க எந்தக் கருவியைப் பயன்படுத்துவோம்?"
+  },
+  {
+   "idea_id": "c6-t1-1.3-i2",
+   "ta": "பழங்காலத்தில் நேரத்தை எப்படி அளந்தார்கள்?"
+  },
+  {
+   "idea_id": "c6-t1-1.3-i3",
+   "ta": "சிறிய நேர இடைவெளிகளை அளக்க என்ன கருவிகள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-1.1",
+   "reason": "Builds on the concept of standard units of measurement",
+   "evidence": "Clocks are used to measure time.",
+   "chunk_id": "en-c6-t1-1.3-01",
+   "evidence_score": 60.7,
+   "title_en": "Length",
+   "class": 6,
+   "term": 1,
+   "chapter": 1
+  },
+  {
+   "section_id": "c6-t1-1.2",
+   "reason": "Builds on the concept of standard units of measurement",
+   "evidence": "Clocks are used to measure time.",
+   "chunk_id": "en-c6-t1-1.3-01",
+   "evidence_score": 60.7,
+   "title_en": "Mass",
+   "class": 6,
+   "term": 1,
+   "chapter": 1
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-1.3-01",
+   "en-c6-t1-1.3-02",
+   "en-c6-t1-1.3-03",
+   "en-c6-t1-1.3-04",
+   "en-c6-t1-1.3-05",
+   "en-c6-t1-1.3-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:36+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ab1f89dd0a7075a430f6",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c6-t1-1.0",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

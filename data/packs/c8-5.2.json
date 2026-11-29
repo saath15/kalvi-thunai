@@ -1,0 +1,131 @@
+{
+ "id": "c8-5.2",
+ "section_id": "c8-5.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.2",
+ "title_en": "Charges",
+ "title_ta": "மின்துகள்கள்",
+ "page": 47,
+ "pages": [
+  47
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-5.2-i1",
+   "en": "Electric charge is the basic property of matter that causes objects to attract or repel each other, and it is carried by protons and electrons.",
+   "ta": "மின்துகள் என்பது பொருளின் அடிப்படைப் பண்பு, இது பொருட்களை ஈர்க்கவோ விரட்டவோ செய்கிறது, இது புரோட்டான் மற்றும் எலக்ட்ரான் மூலம் கடத்தப்படுகிறது.",
+   "probe_ta": "மின்துகள்கள் எப்படி ஈர்ப்பு அல்லது விலக்கலை ஏற்படுத்துது?",
+   "terms": [
+    "electric charge",
+    "repel"
+   ],
+   "evidence": "Charge or electric charge is the basic property of matter that causes objects to attract or repel each other.",
+   "chunk_id": "en-c8-5.2-01",
+   "page": 47,
+   "evidence_score": 94.7
+  },
+  {
+   "id": "c8-5.2-i2",
+   "en": "There are two types of charges, positive and negative, where protons carry positive charge and electrons carry negative charge, and unlike charges attract while like charges repel.",
+   "ta": "இரண்டு வகையான மின்துகள்கள் உள்ளன, நேர்மின் மற்றும் எதிர்மின், புரோட்டான் நேர்மின் சுமையையும் எலக்ட்ரான் எதிர்மின் சுமையையும் சுமக்கின்றன, எதிர் மின்னுகள் ஈர்க்கும், ஒத்த மின்னுகள் விலக்கும்.",
+   "probe_ta": "ஒரே மாதிரியான மின்துகள்கள் என்ன செய்யும்?",
+   "terms": [
+    "positive charge",
+    "negative charge"
+   ],
+   "evidence": "Protons carry positive charge and the electrons carry negative charge.",
+   "chunk_id": "en-c8-5.2-01",
+   "page": 47,
+   "evidence_score": 92.9
+  },
+  {
+   "id": "c8-5.2-i3",
+   "en": "Charge is measured in coulomb, and the smallest freely existing charge is the elementary charge with a value of 1.602 × 10-19 C, which is possessed equally by each proton and electron, making an atom electrically neutral.",
+   "ta": "மின்துகள் கூலும்பில் அளவிடப்படுகிறது, மிகச்சிறிய சுதந்திர மின்துகள் அடிப்படை மின்துகள், இதன் மதிப்பு 1.602 × 10-19 C, புரோட்டான் மற்றும் எலக்ட்ரான் சமமாக இருப்பதால் அணு மின்சுமையற்றது.",
+   "probe_ta": "அடிப்படை மின்துகளின் மதிப்பு என்ன?",
+   "terms": [
+    "coulomb",
+    "elementary charge"
+   ],
+   "evidence": "Its value is 1.602 × 10-19 C.",
+   "chunk_id": "en-c8-5.2-01",
+   "page": 47,
+   "evidence_score": 82.8
+  }
+ ],
+ "terms": [
+  {
+   "en": "charge",
+   "ta": "மின்துகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "positive charge",
+   "ta": "நேர்மின் சுமை",
+   "source": "llm"
+  },
+  {
+   "en": "negative charge",
+   "ta": "எதிர்மின் சுமை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-5.2-i1",
+   "ta": "மின்துகள்கள் எப்படி ஈர்ப்பு அல்லது விலக்கலை ஏற்படுத்துது?"
+  },
+  {
+   "idea_id": "c8-5.2-i2",
+   "ta": "ஒரே மாதிரியான மின்துகள்கள் என்ன செய்யும்?"
+  },
+  {
+   "idea_id": "c8-5.2-i3",
+   "ta": "அடிப்படை மின்துகளின் மதிப்பு என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-5.1",
+   "reason": "Builds on the subatomic particles (proton, electron, neutron) defined in the atom section to explain which carry charge.",
+   "evidence": "It is carried by the subatomic particles like protons and electrons.",
+   "chunk_id": "en-c8-5.2-01",
+   "evidence_score": 72.3,
+   "title_en": "Atom",
+   "class": 8,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-5.2-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d4cf2befaf4eb3869594",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-5.0",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

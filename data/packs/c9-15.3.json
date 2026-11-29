@@ -1,0 +1,169 @@
+{
+ "id": "c9-15.3",
+ "section_id": "c9-15.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.3",
+ "title_en": "Special Features of Carbon",
+ "title_ta": "கார்பனின் சிறப்பு அம்சங்கள்",
+ "page": 173,
+ "pages": [
+  173,
+  174,
+  175,
+  176,
+  177
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.3-i1",
+   "en": "The number of known carbon compounds is more than 5 million, and this is because carbon undergoes catenation to form long chain compounds.",
+   "ta": "தற்போது அறியப்பட்ட கார்பன் சேர்மங்களின் எண்ணிக்கை 5 மில்லியனுக்கும் அதிகமாகும், இதற்கு காரணம் கார்பன் சுய இணைப்பு (catenation) மூலம் நீண்ட சங்கிலி சேர்மங்களை உருவாக்குவதாகும்.",
+   "probe_ta": "கார்பனில் மட்டும் ஏன் இவ்வளவு அதிகமான சேர்மங்கள் உள்ளன?",
+   "terms": [
+    "catenation",
+    "carbon compounds"
+   ],
+   "evidence": "Carbon is the most common element which undergoes catenation and forms long chain compounds.",
+   "chunk_id": "en-c9-15.3-03",
+   "page": 174,
+   "evidence_score": 73.8
+  },
+  {
+   "id": "c9-15.3-i2",
+   "en": "Carbon has tetravalency because its outermost shell has four electrons and it needs four more electrons to complete its octet, so it shares four electrons to form four covalent bonds.",
+   "ta": "கார்பன் நான்கு இணைதிறன் (tetravalency) கொண்டது, ஏனெனில் அதன் வெளிக்கூட்டில் நான்கு எலக்ட்ரான்கள் உள்ளன, மேலும் எண்குறுதி விதியின்படி (Octet Rule) தனது எண்குறுதியை முடிக்க நான்கு எலக்ட்ரான்களைப் பகிர்கிறது, இதனால் நான்கு சகப்பிணைப்புகளை (covalent bonds) உருவாக்குகிறது.",
+   "probe_ta": "கார்பன் ஏன் நான்கு சகப்பிணைப்புகளை உருவாக்குகிறது?",
+   "terms": [
+    "tetravalency",
+    "covalent bond",
+    "Octet rule"
+   ],
+   "evidence": "It has four electrons in its outermost orbit.",
+   "chunk_id": "en-c9-15.3-04",
+   "page": 175,
+   "evidence_score": 71.1
+  },
+  {
+   "id": "c9-15.3-i3",
+   "en": "Isomerism is the phenomenon where the same molecular formula exhibits different structural arrangements, leading to different physical and chemical properties, as seen in compounds with formula C2H6O.",
+   "ta": "ஐசோமரிசம் என்பது ஒரே மூலக்கூறு வாய்ப்பாடு வெவ்வேறு கட்டமைப்பு அமைப்புகளைக் கொண்டு வெவ்வேறு இயற்பியல் மற்றும் வேதியியல் பண்புகளை வெளிப்படுத்தும் நிகழ்வாகும், எடுத்துக்காட்டாக C2H6O என்ற வாய்ப்பாடு கொண்ட சேர்மங்களில் காணப்படுகிறது.",
+   "probe_ta": "ஒரே வாய்ப்பாடு கொண்ட இரண்டு சேர்மங்கள் எப்படி வெவ்வேறு பண்புகளைக் கொண்டிருக்கும்?",
+   "terms": [
+    "isomerism",
+    "molecular formula"
+   ],
+   "evidence": "This phenomenon in which the same molecular formula may exhibit different structural arrangement is called isomerism.",
+   "chunk_id": "en-c9-15.3-06",
+   "page": 175,
+   "evidence_score": 80.3
+  },
+  {
+   "id": "c9-15.3-i4",
+   "en": "Allotropy is the property by which an element can exist in more than one form that are physically different and chemically similar, and carbon exists in crystalline forms like diamond and graphite, and amorphous forms like charcoal.",
+   "ta": "ஒவ்வாமை (allotropy) என்பது ஒரு தனிமம் இயற்பியல் ரீதியாக வேறுபட்டாலும் வேதியியல் ரீதியாக ஒத்திருக்கும் ஒன்றுக்கும் மேற்பட்ட வடிவங்களில் இருக்கக்கூடிய பண்பாகும், கார்பன் வைர மற்றும் கிராஃபைட் போன்ற படிக வடிவங்களிலும், கரி போன்ற படிகமற்ற வடிவங்களிலும் உள்ளது.",
+   "probe_ta": "கார்பன் ஒரே தனிமமாக இருந்து எப்படி வைரமாகவும் கரித்துண்டாகவும் இருக்க முடியும்?",
+   "terms": [
+    "allotropy",
+    "allotropes"
+   ],
+   "evidence": "Allotropy is a property by which an element can exist in more than one form that are physically different and chemically similar.",
+   "chunk_id": "en-c9-15.3-07",
+   "page": 176,
+   "evidence_score": 97.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "catenation",
+   "ta": "சுய இணைப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "tetravalency",
+   "ta": "நான்கு இணைதிறன்",
+   "source": "glossary"
+  },
+  {
+   "en": "covalent bond",
+   "ta": "சகப்பிணைப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "isomerism",
+   "ta": "ஐசோமரிசம்",
+   "source": "llm"
+  },
+  {
+   "en": "allotropy",
+   "ta": "ஒவ்வாமை",
+   "source": "glossary"
+  },
+  {
+   "en": "allotropes",
+   "ta": "புறகவற்றுழம வடிவம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.3-i1",
+   "ta": "கார்பனில் மட்டும் ஏன் இவ்வளவு அதிகமான சேர்மங்கள் உள்ளன?"
+  },
+  {
+   "idea_id": "c9-15.3-i2",
+   "ta": "கார்பன் ஏன் நான்கு சகப்பிணைப்புகளை உருவாக்குகிறது?"
+  },
+  {
+   "idea_id": "c9-15.3-i3",
+   "ta": "ஒரே வாய்ப்பாடு கொண்ட இரண்டு சேர்மங்கள் எப்படி வெவ்வேறு பண்புகளைக் கொண்டிருக்கும்?"
+  },
+  {
+   "idea_id": "c9-15.3-i4",
+   "ta": "கார்பன் ஒரே தனிமமாக இருந்து எப்படி வைரமாகவும் கரித்துண்டாகவும் இருக்க முடியும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.3-01",
+   "en-c9-15.3-02",
+   "en-c9-15.3-03",
+   "en-c9-15.3-04",
+   "en-c9-15.3-05",
+   "en-c9-15.3-06",
+   "en-c9-15.3-07",
+   "en-c9-15.3-08",
+   "en-c9-15.3-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:26+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e50b53d1d7a8c54d52ae",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-15.0",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-13.3",
+    "reason": "no sentence of this section supports the link (best 59 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

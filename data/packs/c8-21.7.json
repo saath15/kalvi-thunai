@@ -1,0 +1,155 @@
+{
+ "id": "c8-21.7",
+ "section_id": "c8-21.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Crop Production and Management",
+ "section_no": "21.7",
+ "title_en": "Foliar Sprays",
+ "title_ta": "இலையில் தெளிப்பு",
+ "page": 254,
+ "pages": [
+  254,
+  255
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-21.7-i1",
+   "en": "Foliar feeding is a technique of feeding plants by applying liquid fertilizer directly to their leaves.",
+   "ta": "இலையில் தெளிப்பு என்பது தாவரங்களுக்கு இலைகள் மீது நேரடியாக திரவ உரம் தெளித்து உணவளிக்கும் ஒரு நுட்பமாகும்.",
+   "probe_ta": "இலைகளில் உரம் தெளிக்கும்போது செடி எப்படி உறிஞ்சுகிறது?",
+   "terms": [
+    "Foliar feeding"
+   ],
+   "evidence": "Foliar feeding is a technique of feeding plants by applying liquid fertilizer directly to their leaves.",
+   "chunk_id": "en-c8-21.7-01",
+   "page": 254,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-21.7-i2",
+   "en": "Plants are able to absorb essential elements through the stomata in their leaves but total absorption takes place through epidermis.",
+   "ta": "தாவரங்கள் தங்கள் இலைகளில் உள்ள துவாரங்கள் வழியாக அத்தியாவசிய கூறுகளை உறிஞ்ச முடியும், ஆனால் மொத்த உறிஞ்சல் புறத்தோல் வழியாக நடைபெறுகிறது.",
+   "probe_ta": "இலைகளில் உரம் தெளிக்க சிறந்த நேரம் எது?",
+   "terms": [
+    "stomata"
+   ],
+   "evidence": "But total absorption takes place through epidermis.",
+   "chunk_id": "en-c8-21.7-01",
+   "page": 254,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-21.7-i3",
+   "en": "Panchgavya is a promoter with a combination of five products obtained from the cow, which includes cow dung, cow’s urine, milk, curd and ghee.",
+   "ta": "பஞ்சகவ்யா என்பது பசுவிலிருந்து கிடைக்கும் ஐந்து பொருட்களின் கலவையைக் கொண்ட ஒரு ஊக்குவிப்பாளர் ஆகும், இதில் பசு சாணம், பசுவின் சிறுநீர், பால், தயிர் மற்றும் நெய் ஆகியவை அடங்கும்.",
+   "probe_ta": "பஞ்சகவ்யாவை எப்படி தயாரிக்கலாம்?",
+   "terms": [
+    "Panchgavya"
+   ],
+   "evidence": "Panchgavya is a promoter with a combination of five products obtained from the cow, which includes cow dung, cow’s urine, milk, curd and ghee.",
+   "chunk_id": "en-c8-21.7-01",
+   "page": 254,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-21.7-i4",
+   "en": "Vermiwash is a liquid that is collected after the passage of water though a column of worm action.",
+   "ta": "வர்மிக்வாஷ் என்பது புழு செயல்பாட்டின் நெடுவரிசை வழியாக நீர் சென்ற பிறகு சேகரிக்கப்படும் ஒரு திரவமாகும்.",
+   "probe_ta": "வர்மிக்வாஷ் எதற்கு பயன்படுகிறது?",
+   "terms": [
+    "Vermiwash"
+   ],
+   "evidence": "Vermiwash is a liquid that is collected after the passage of water though a column of worm action.",
+   "chunk_id": "en-c8-21.7-02",
+   "page": 255,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Foliar feeding",
+   "ta": "இலையில் தெளிப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Panchgavya",
+   "ta": "பஞ்சகவ்யா",
+   "source": "llm"
+  },
+  {
+   "en": "Vermiwash",
+   "ta": "வர்மிக்வாஷ்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-21.7-i1",
+   "ta": "இலைகளில் உரம் தெளிக்கும்போது செடி எப்படி உறிஞ்சுகிறது?"
+  },
+  {
+   "idea_id": "c8-21.7-i2",
+   "ta": "இலைகளில் உரம் தெளிக்க சிறந்த நேரம் எது?"
+  },
+  {
+   "idea_id": "c8-21.7-i3",
+   "ta": "பஞ்சகவ்யாவை எப்படி தயாரிக்கலாம்?"
+  },
+  {
+   "idea_id": "c8-21.7-i4",
+   "ta": "வர்மிக்வாஷ் எதற்கு பயன்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-21-q05",
+   "text": "Which of the following is not present in Panchagavya?",
+   "part": "Choose the best answer",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "Cow dung",
+    "Cow’s urine",
+    "Curd",
+    "Sugar"
+   ]
+  },
+  {
+   "id": "c8-21-q14",
+   "text": "What is foliar spray?",
+   "part": "Answer briefly.",
+   "printed_page": 258,
+   "unit_no": 21,
+   "part_no": 4,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-21.7-01",
+   "en-c8-21.7-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:39+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "bcc7a9611db398eba0c7",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

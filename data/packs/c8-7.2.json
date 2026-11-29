@@ -1,0 +1,228 @@
+{
+ "id": "c8-7.2",
+ "section_id": "c8-7.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Magnetism",
+ "section_no": "7.2",
+ "title_en": "Magnetic Properties",
+ "title_ta": "காந்தப் பண்புகள்",
+ "page": 73,
+ "pages": [
+  73,
+  74
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-7.2-i1",
+   "en": "A magnet always attracts materials like iron, cobalt, and nickel.",
+   "ta": "ஒரு காந்தம் எப்போதும் இரும்பு, கோபால்ட் மற்றும் நிக்கல் போன்ற பொருட்களை ஈர்க்கும்.",
+   "probe_ta": "காந்தம் எந்தெந்தப் பொருட்களை ஈர்க்கும்?",
+   "terms": [
+    "attractive property"
+   ],
+   "evidence": "Attractive property Reflective property Directive property A magnet always attracts materials like iron, cobalt and nickel.",
+   "chunk_id": "en-c8-7.2-01",
+   "page": 73,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c8-7.2-i2",
+   "en": "The ends of a magnet where attraction is stronger are called poles, with one being the North Pole and the other the South Pole, and magnetic poles always exist in pairs.",
+   "ta": "காந்தத்தின் முனைகள் துருவங்கள் எனப்படும்; இதில் ஒன்று வட துருவம், மற்றொன்று தென் துருவம். காந்தத் துருவங்கள் எப்போதும் ஜோடியாகவே இருக்கும்.",
+   "probe_ta": "காந்தத்தின் முனைகளை என்னவென்று அழைப்பார்கள்?",
+   "terms": [
+    "poles",
+    "North Pole",
+    "South Pole"
+   ],
+   "evidence": "Magnetic poles always exist in pairs.",
+   "chunk_id": "en-c8-7.2-03",
+   "page": 73,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-7.2-i3",
+   "en": "Like poles repel each other, whereas unlike poles attract each other.",
+   "ta": "ஒரே மாதிரியான துருவங்கள் ஒன்றையொன்று விலக்கும்; வெவ்வேறு துருவங்கள் ஒன்றையொன்று ஈர்க்கும்.",
+   "probe_ta": "இரண்டு வட துருவங்களை அருகில் கொண்டு வந்தால் என்ன நடக்கும்?",
+   "terms": [
+    "like poles",
+    "unlike poles"
+   ],
+   "evidence": "Thread Paper Magnets stirrup This activity explains another property of a magnet that like poles repel each other i.e., a north pole repels another north pole and a south pole repels another south pole.",
+   "chunk_id": "en-c8-7.2-05",
+   "page": 74,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c8-7.2-i4",
+   "en": "A freely suspended bar magnet aligns itself in the geographic north-south direction, which is known as the directive property of a magnet.",
+   "ta": "சுதந்திரமாகக் தொங்கவிடப்பட்ட ஒரு பார்காந்தம் புவி வட-தென் திசையை நோக்கி நிற்கும்; இது காந்தத்தின் வழிகாட்டிப் பண்பு எனப்படும்.",
+   "probe_ta": "காந்தத்தை தொங்கவிட்டு விட்டால் அது எந்தத் திசையை நோக்கி நிற்கும்?",
+   "terms": [
+    "directive property",
+    "geographic north"
+   ],
+   "evidence": "The property of a magnet, by which it aligns itself along the geographic north-south direction, when it is freely suspended, is known as the directive property of a magnet.",
+   "chunk_id": "en-c8-7.2-07",
+   "page": 74,
+   "evidence_score": 78.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "attractive property",
+   "ta": "ஈர்க்கும் பண்பு",
+   "source": "llm"
+  },
+  {
+   "en": "directive property",
+   "ta": "வழிகாட்டிப் பண்பு",
+   "source": "llm"
+  },
+  {
+   "en": "geographic north",
+   "ta": "புவி வடமுனை",
+   "source": "glossary"
+  },
+  {
+   "en": "poles",
+   "ta": "துருவங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-7.2-i1",
+   "ta": "காந்தம் எந்தெந்தப் பொருட்களை ஈர்க்கும்?"
+  },
+  {
+   "idea_id": "c8-7.2-i2",
+   "ta": "காந்தத்தின் முனைகளை என்னவென்று அழைப்பார்கள்?"
+  },
+  {
+   "idea_id": "c8-7.2-i3",
+   "ta": "இரண்டு வட துருவங்களை அருகில் கொண்டு வந்தால் என்ன நடக்கும்?"
+  },
+  {
+   "idea_id": "c8-7.2-i4",
+   "ta": "காந்தத்தை தொங்கவிட்டு விட்டால் அது எந்தத் திசையை நோக்கி நிற்கும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-7-q01",
+   "text": "A magnet attracts __________.",
+   "part": "Choose the best answer.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "wooden materials",
+    "any metal",
+    "copper",
+    "iron and steel"
+   ]
+  },
+  {
+   "id": "c8-7-q03",
+   "text": "The south pole of a bar magnet and the north pole of a U-shaped magnet will __________.",
+   "part": "Choose the best answer.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "attract each other",
+    "repel each other",
+    "neither attract nor repel each other",
+    "None of the above"
+   ]
+  },
+  {
+   "id": "c8-7-q07",
+   "text": "The magnetic strength is __________ at the poles.",
+   "part": "Fill in the blanks.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-7-q08",
+   "text": "A magnet has __________ magnetic poles.",
+   "part": "Fill in the blanks.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-7-q11",
+   "text": "A freely suspended bar magnet is always pointing along the __________ north-south direction.",
+   "part": "Fill in the blanks.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-7-q12",
+   "text": "Assertion: Iron filings are concentrated more at the magnetic poles. Reason: The magnets are so sharp.",
+   "part": "\u0007Consider the statements given below and choose the correct option.",
+   "printed_page": 81,
+   "unit_no": 7,
+   "part_no": 4,
+   "q_no": 1,
+   "options": [
+    "Both assertion and reason are true and reason is the correct explanation of assertion.",
+    "Both assertion and reason are true, but reason is not the correct explanation of assertion.",
+    "Assertion is true, but reason is false.",
+    "Assertion is false, but reason is true."
+   ]
+  },
+  {
+   "id": "c8-7-q24",
+   "text": "Thamizh Dharaga and Sangamithirai were playing with a bar magnet. They put the magnet down and it broke into four pieces. How many poles will be there?",
+   "part": "\u0007Higher Order Thinking Questions.",
+   "printed_page": 82,
+   "unit_no": 7,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-7.2-01",
+   "en-c8-7.2-02",
+   "en-c8-7.2-03",
+   "en-c8-7.2-04",
+   "en-c8-7.2-05",
+   "en-c8-7.2-06",
+   "en-c8-7.2-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "848bc88f7a2751e1d219",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

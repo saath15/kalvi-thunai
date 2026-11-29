@@ -1,0 +1,147 @@
+{
+ "id": "c8-11.5",
+ "section_id": "c8-11.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 11,
+ "chapter_title": "Air",
+ "section_no": "11.5",
+ "title_en": "Acid rain",
+ "title_ta": "அமில மழை",
+ "page": 120,
+ "pages": [
+  120
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-11.5-i1",
+   "en": "Rain water is normally pure, but pollutants like nitrogen oxides and sulphur compounds released from factories, burning fossil fuels, and volcanic eruptions dissolve in it to form nitric and sulphuric acids, causing acid rain.",
+   "ta": "மழை நீர் பொதுவாக தூய்மையானது, ஆனால் தொழிற்சாலைகள், எரிபொருட்களை எரித்தல் மற்றும் எரிமலைகளிலிருந்து வரும் நைட்ரஜன் ஆக்சைடுகள் மற்றும் சல்பர் போன்ற மாசுகள் அதில் கரைந்து நைட்ரிக் அமிலம் மற்றும் சல்பூரிக் அமிலத்தை உருவாக்கி அமில மழையை ஏற்படுத்துகின்றன.",
+   "probe_ta": "மழை நீர் தூய்மையானது என்றால், அதில் அமிலம் எப்படி உருவாகிறது?",
+   "terms": [
+    "pollutants",
+    "nitric acid",
+    "sulphuric acid"
+   ],
+   "evidence": "sulphur (SO2, SO3) in the air released by factories, burning fossil fuels, eruption of volcanoes etc., dissolve in rain water and form nitric acid and sulphuric acid which adds up",
+   "chunk_id": "en-c8-11.5-01",
+   "page": 120,
+   "evidence_score": 70.8
+  },
+  {
+   "id": "c8-11.5-i2",
+   "en": "Acid rain has a pH less than 5.6, while the pH of pure rain water is around 5.6 because of the dissolution of atmospheric carbon dioxide in it.",
+   "ta": "அமில மழை 5.6 க்கும் குறைவான pH ஐக் கொண்டுள்ளது, ஆனால் தூய மழை நீரின் pH சுமார் 5.6 ஆகும், ஏனெனில் அதில் வளிமண்டல CO2 கரைவதால் இது நிகழ்கிறது.",
+   "probe_ta": "தூய மழை நீரின் pH மதிப்பு 5.6 ஆக இருந்தால், அமில மழை எப்படி உருவாகிறது?",
+   "terms": [
+    "pH",
+    "carbon dioxide"
+   ],
+   "evidence": "Acid rain has pH less than 5.6 whereas pH of pure rain water is around 5.6 due to dissolution of atmospheric CO2 in it.",
+   "chunk_id": "en-c8-11.5-01",
+   "page": 120,
+   "evidence_score": 84.9
+  },
+  {
+   "id": "c8-11.5-i3",
+   "en": "Acid rain irritates the eyes and skin of human beings.",
+   "ta": "அமில மழை மனிதர்களின் கண்கள் மற்றும் தோலை எரிச்சலடையச் செய்கிறது.",
+   "probe_ta": "அமில மழை மனிதர்களின் கண்களையும் தோலையும் எப்படி பாதிக்கிறது?",
+   "terms": [
+    "acid rain"
+   ],
+   "evidence": "Some of the consequences are given below. �It irritates eyes and skin of human beings.  �It inhibits germination and growth of  seedlings. �It changes the fertility of the",
+   "chunk_id": "en-c8-11.5-01",
+   "page": 120,
+   "evidence_score": 79.6
+  },
+  {
+   "id": "c8-11.5-i4",
+   "en": "Acid rain inhibits the germination and growth of seedlings, changes soil fertility, destroys plants and aquatic life, and causes corrosion of buildings and bridges.",
+   "ta": "இது முளைப்பு மற்றும் நாற்றுகளின் வளர்ச்சியைத் தடுக்கிறது, மண்ணின் வளத்தை மாற்றுகிறது, தாவரங்கள் மற்றும் நீர்வாழ் உயிரினங்களை அழிக்கிறது, மேலும் கட்டிடங்கள் மற்றும் பாலங்களில் துருப்பிடிப்பை ஏற்படுத்துகிறது.",
+   "probe_ta": "அமில மழை மண்ணின் வளத்தையும் நீர்வாழ் உயிரினங்களையும் எப்படி அழிக்கிறது?",
+   "terms": [
+    "germination",
+    "soil fertility",
+    "aquatic life"
+   ],
+   "evidence": "and skin of human beings.  �It inhibits germination and growth of  seedlings. �It changes the fertility of the soil, destroys  plants and aquatic life. �It causes corrosion",
+   "chunk_id": "en-c8-11.5-01",
+   "page": 120,
+   "evidence_score": 75.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "Acid rain",
+   "ta": "அமிலமழை",
+   "source": "glossary"
+  },
+  {
+   "en": "Acid",
+   "ta": "அமிலம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Fuel",
+   "ta": "எரிபொருள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Dissolution",
+   "ta": "கரைத்தல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-11.5-i1",
+   "ta": "மழை நீர் தூய்மையானது என்றால், அதில் அமிலம் எப்படி உருவாகிறது?"
+  },
+  {
+   "idea_id": "c8-11.5-i2",
+   "ta": "தூய மழை நீரின் pH மதிப்பு 5.6 ஆக இருந்தால், அமில மழை எப்படி உருவாகிறது?"
+  },
+  {
+   "idea_id": "c8-11.5-i3",
+   "ta": "அமில மழை மனிதர்களின் கண்களையும் தோலையும் எப்படி பாதிக்கிறது?"
+  },
+  {
+   "idea_id": "c8-11.5-i4",
+   "ta": "அமில மழை மண்ணின் வளத்தையும் நீர்வாழ் உயிரினங்களையும் எப்படி அழிக்கிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-11-q19",
+   "text": "What are the effects of acid rain? How can we prevent them?",
+   "part": "Answer in detail.",
+   "printed_page": 122,
+   "unit_no": 11,
+   "part_no": 5,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-11.5-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "3353a122349d8d7de438",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "id": "c9-19.3",
+ "section_id": "c9-19.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 19,
+ "chapter_title": "Plant Physiology",
+ "section_no": "19.3",
+ "title_en": "Photosynthesis",
+ "title_ta": "ஒளிச்சேர்க்கை",
+ "page": 228,
+ "pages": [
+  228
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-19.3-i1",
+   "en": "'Photo' means 'light' and 'synthesis' means 'to build', so photosynthesis literally means building up with the help of light.",
+   "ta": "'Photo' என்றால் 'ஒளி' என்றும் 'synthesis' என்றால் 'உருவாக்குதல்' என்றும் பொருள், எனவே ஒளிச்சேர்க்கை என்பது ஒளியின் உதவியுடன் உருவாக்குதல் எனப் பொருள்படும்.",
+   "probe_ta": "'ஒளிச்சேர்க்கை' என்ற வார்த்தைக்கு நேரடிப் பொருள் என்ன?",
+   "terms": [
+    "photosynthesis"
+   ],
+   "evidence": "‘Photo’ means ‘light’ and ‘synthesis’ means ‘to build’.",
+   "chunk_id": "en-c9-19.3-01",
+   "page": 228,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c9-19.3-i2",
+   "en": "During photosynthesis, light energy is converted into chemical energy, and green plants are autotrophic because they prepare their food through this process.",
+   "ta": "ஒளிச்சேர்க்கையின் போது, ஒளி ஆற்றல் வேதியியல் ஆற்றலாக மாற்றப்படுகிறது, மேலும் பச்சைத் தாவரங்கள் தற்சாரபு கொண்டவை, ஏனெனில் அவை இந்த செயல்முறையின் மூலம் தங்கள் உணவுப் பொருட்களைத் தயாரிக்கின்றன.",
+   "probe_ta": "தாவரங்கள் எப்படி தங்கள் உணவைத் தாங்களே தயாரிக்கின்றன?",
+   "terms": [
+    "autotrophic",
+    "chemical energy"
+   ],
+   "evidence": "During this process, the light energy is converted into chemical energy.",
+   "chunk_id": "en-c9-19.3-01",
+   "page": 228,
+   "evidence_score": 85.1
+  },
+  {
+   "id": "c9-19.3-i3",
+   "en": "The necessary things for photosynthesis are chlorophyll, water, carbon dioxide from the air, and sunlight.",
+   "ta": "ஒளிச்சேர்க்கைக்குத் தேவையானவை குளோரோபில், தண்ணீர், காற்றிலிருந்து கார்பன் டை ஆக்சைடு மற்றும் சூரிய ஒளி ஆகும்.",
+   "probe_ta": "இலைகளில் ஸ்டார்ச் இருப்பதை எப்படிச் சோதிப்பார்கள்?",
+   "terms": [
+    "chlorophyll",
+    "carbon dioxide"
+   ],
+   "evidence": "Carbon dioxide (from air) 4.",
+   "chunk_id": "en-c9-19.3-02",
+   "page": 228,
+   "evidence_score": 82.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Photosynthesis",
+   "ta": "ஒளிச்சேர்க்கை",
+   "source": "glossary"
+  },
+  {
+   "en": "Autotrophic",
+   "ta": "த்ற்சாரபு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-19.3-i1",
+   "ta": "'ஒளிச்சேர்க்கை' என்ற வார்த்தைக்கு நேரடிப் பொருள் என்ன?"
+  },
+  {
+   "idea_id": "c9-19.3-i2",
+   "ta": "தாவரங்கள் எப்படி தங்கள் உணவைத் தாங்களே தயாரிக்கின்றன?"
+  },
+  {
+   "idea_id": "c9-19.3-i3",
+   "ta": "இலைகளில் ஸ்டார்ச் இருப்பதை எப்படிச் சோதிப்பார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-19.3-01",
+   "en-c9-19.3-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "63fc679dd95be9488b5f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-19.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-19.1",
+    "reason": "no sentence of this section supports the link (best 56 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

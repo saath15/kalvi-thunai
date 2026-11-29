@@ -1,0 +1,206 @@
+{
+ "id": "c9-18.2",
+ "section_id": "c9-18.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Tissues",
+ "section_no": "18.2",
+ "title_en": "Animal Tissues",
+ "title_ta": "விலங்கு திசுக்கள்",
+ "page": 214,
+ "pages": [
+  214,
+  215,
+  216,
+  217,
+  218,
+  219
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-18.2-i1",
+   "en": "Animal tissues can be grouped into four basic types based on their structure and functions: Epithelial tissue, Connective tissue, Muscular tissue, and Nervous tissue.",
+   "ta": "விலங்கு திசுக்கள் நான்கு அடிப்படை வகைகளாகப் பிரிக்கப்படுகின்றன: புறப்படலத் திசு, இழணபபுத்திசு, தசையிசு மற்றும் நரம்பிழம்.",
+   "probe_ta": "விலங்கு திசுக்களில் எத்தனை அடிப்படை வகைகள் உள்ளன?",
+   "terms": [
+    "Epithelial tissue",
+    "Connective tissue",
+    "Muscular tissue",
+    "Nervous tissue"
+   ],
+   "evidence": "Compound tissue: A group of cells different in their structure and function but co-ordinate to perform a specific function Animal tissues can be grouped into four basic types on the basis of their structure and functions. a.",
+   "chunk_id": "en-c9-18.2-01",
+   "page": 214,
+   "evidence_score": 67.4
+  },
+  {
+   "id": "c9-18.2-i2",
+   "en": "Epithelial tissue is the simplest tissue composed of one or more layers of cells covering the external surface of the body and internal organs, arranged very close to each other with less extracellular material, and it generally lacks blood vessels.",
+   "ta": "புறப்படலத் திசு உடலின் வெளிப்புற மற்றும் உட்புற மேற்பரப்புகளை மூடும் எளிய திசுவாகும்.",
+   "probe_ta": "புறப்படலத் திசுவில் ஏன் ரத்த நாளங்கள் பொதுவாக இருப்பதில்லை?",
+   "terms": [
+    "Epithelial tissue",
+    "basement membrane"
+   ],
+   "evidence": "Nervous tissue It is the simplest tissue composed of one or more layers of cells covering the external surface of the body and internal organs.",
+   "chunk_id": "en-c9-18.2-01",
+   "page": 214,
+   "evidence_score": 93.3
+  },
+  {
+   "id": "c9-18.2-i3",
+   "en": "Connective tissue provides structural framework and support to different tissues forming organs, prevents organs from getting displaced by body movements, and is classified into connective tissue proper (Areolar and Adipose), supportive connective tissue (Cartilage and Bone), dense connective tissue (Tendons and Ligaments), and fluid connective tissue (Blood and Lymph).",
+   "ta": "இழணபபுத்திசு உறுப்புகளுக்கு கட்டமைப்பு ஆதரவை அளித்து நகர்வுகளால் இடமாற்றம் அடையாமல் பாதுகாக்கிறது.",
+   "probe_ta": "குருத்க்தலும்பு மற்றும் எலும்பு ஆகியவை ஏன் ஆதரவு இழணபபுத்திசுகளாகக் கருதப்படுகின்றன?",
+   "terms": [
+    "Connective tissue",
+    "matrix",
+    "cartilage",
+    "bone"
+   ],
+   "evidence": "It provides structural frame work and gives support to different tissues forming organs.",
+   "chunk_id": "en-c9-18.2-04",
+   "page": 215,
+   "evidence_score": 90.9
+  },
+  {
+   "id": "c9-18.2-i4",
+   "en": "Blood is a fluid connective tissue containing red blood cells (erythrocytes), white blood cells (leucocytes), and platelets in a fluid matrix called plasma, and it helps in the transport of nutrient substances, oxygen transport via haemoglobin, defense via leucocytes, and blood clotting via platelets.",
+   "ta": "இரத்தம் என்பது பிளாஸ்மா என்ற திரவ அணியில் சிவப்பு இரத்த அணுக்கள், வெள்ளை இரத்த அணுக்கள் மற்றும் தட்டணுக்களைக் கொண்ட இழணபபுத்திசு ஆகும்.",
+   "probe_ta": "வெள்ளை இரத்த அணுக்கள் உடலின் பாதுகாப்பில் எப்படி உதவுகின்றன?",
+   "terms": [
+    "Blood",
+    "erythrocytes",
+    "leucocytes",
+    "platelets"
+   ],
+   "evidence": "Blood Blood contains corpuscles which are red blood cells (erythrocytes), white blood cells (leucocytes) and platelets.",
+   "chunk_id": "en-c9-18.2-07",
+   "page": 217,
+   "evidence_score": 78.2
+  },
+  {
+   "id": "c9-18.2-i5",
+   "en": "Muscular tissues are made of muscle cells and form the major part of contractile tissue, composed of numerous myofibrils, and there are three main types: Skeletal muscle (voluntary, attached to bones, striated), Smooth muscle (involuntary, spindle shaped, non-striated, in internal organs), and Cardiac muscle (involuntary, rhythmic, in the heart, with intercalated discs).",
+   "ta": "தசையிசுக்கள் சுருங்கும் தன்மை கொண்டவை; இவை எலும்புத்தசை, மென்தசை மற்றும் இதயத்தசை என மூன்று வகைப்படும்.",
+   "probe_ta": "இதயத்தசை ஏன் தன்னிச்சையற்றதாகவும் தாளகதியாகவும் சுருங்குகிறது?",
+   "terms": [
+    "Muscular tissue",
+    "Skeletal muscle",
+    "Smooth muscle",
+    "Cardiac muscle"
+   ],
+   "evidence": "Muscular tissues are made of muscle cells and form the major part of contractile tissue.",
+   "chunk_id": "en-c9-18.2-08",
+   "page": 218,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c9-18.2-i6",
+   "en": "Nervous tissue comprises nerve cells or neurons, which are the longest cells of the body, and they have the ability to receive stimuli from within or outside the body and send signals to different parts, with dendrons, a cyton, and an axon as key structural parts.",
+   "ta": "நரம்பிழம் நரம்பு செல்களால் ஆனது; இவை தூண்டல்களைப் பெற்று சமிக்ஞைகளை அனுப்பும் திறன் கொண்டவை.",
+   "probe_ta": "நரம்பு செல்கள் ஏன் உடலின் மிக நீண்ட செல்களாகக் கருதப்படுகின்றன?",
+   "terms": [
+    "Nervous tissue",
+    "neurons",
+    "dendrons",
+    "axon"
+   ],
+   "evidence": "They are the longest cells of the body.",
+   "chunk_id": "en-c9-18.2-09",
+   "page": 218,
+   "evidence_score": 89.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Epithelial tissue",
+   "ta": "புறப்படலத் திசு",
+   "source": "llm"
+  },
+  {
+   "en": "Connective Tissue",
+   "ta": "இழணபபுத்திசு",
+   "source": "glossary"
+  },
+  {
+   "en": "Cartilage",
+   "ta": "குருத்க்தலும்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Cardiac muscle",
+   "ta": "இ்தயத்தழ்ச",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-18.2-i1",
+   "ta": "விலங்கு திசுக்களில் எத்தனை அடிப்படை வகைகள் உள்ளன?"
+  },
+  {
+   "idea_id": "c9-18.2-i2",
+   "ta": "புறப்படலத் திசுவில் ஏன் ரத்த நாளங்கள் பொதுவாக இருப்பதில்லை?"
+  },
+  {
+   "idea_id": "c9-18.2-i3",
+   "ta": "குருத்க்தலும்பு மற்றும் எலும்பு ஆகியவை ஏன் ஆதரவு இழணபபுத்திசுகளாகக் கருதப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-18.2-i4",
+   "ta": "வெள்ளை இரத்த அணுக்கள் உடலின் பாதுகாப்பில் எப்படி உதவுகின்றன?"
+  },
+  {
+   "idea_id": "c9-18.2-i5",
+   "ta": "இதயத்தசை ஏன் தன்னிச்சையற்றதாகவும் தாளகதியாகவும் சுருங்குகிறது?"
+  },
+  {
+   "idea_id": "c9-18.2-i6",
+   "ta": "நரம்பு செல்கள் ஏன் உடலின் மிக நீண்ட செல்களாகக் கருதப்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-18.2-01",
+   "en-c9-18.2-02",
+   "en-c9-18.2-03",
+   "en-c9-18.2-04",
+   "en-c9-18.2-05",
+   "en-c9-18.2-06",
+   "en-c9-18.2-07",
+   "en-c9-18.2-08",
+   "en-c9-18.2-09",
+   "en-c9-18.2-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:37+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "db334b8faeef2c6b0cff",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-18.0",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-18.1",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "id": "c8-3.2",
+ "section_id": "c8-3.2",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.2",
+ "title_en": "Terms related to Spherical Mirrors",
+ "title_ta": "கோளக ஆடிகள் தொடர்பான சொறகள்",
+ "page": 24,
+ "pages": [
+  24
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.2-i1",
+   "en": "The center of the sphere from which the spherical mirror is made is called the center of curvature and is denoted by the letter C.",
+   "ta": "கோளக ஆடல் உருவாக்கப்பட்ட கோளத்தின் மையத்தை வளைவு மையம் என்கிறோம்; இது வரைபடங்களில் C என்ற எழுத்தால் குறிக்கப்படுகிறது.",
+   "probe_ta": "வளைவு மையம் என்றால் என்ன?",
+   "terms": [
+    "center of curvature",
+    "C"
+   ],
+   "evidence": "It is denoted by the letter P.",
+   "chunk_id": "en-c8-3.2-01",
+   "page": 24,
+   "evidence_score": 93.1
+  },
+  {
+   "id": "c8-3.2-i2",
+   "en": "The geometric center of the spherical mirror is called the pole and is denoted by the letter P.",
+   "ta": "கோளக ஆடியின் வடிவியல் மையம் துருவம் எனப்படும்; இது வரைபடங்களில் P என்ற எழுத்தால் குறிக்கப்படுகிறது.",
+   "probe_ta": "துருவம் எங்கே அமைந்துள்ளது?",
+   "terms": [
+    "pole",
+    "P"
+   ],
+   "evidence": "It is denoted by the letter P.",
+   "chunk_id": "en-c8-3.2-01",
+   "page": 24,
+   "evidence_score": 96.6
+  },
+  {
+   "id": "c8-3.2-i3",
+   "en": "The distance between the center of the sphere and the vertex is called the radius of curvature and is shown by the letter R.",
+   "ta": "வளைவு மையம் மற்றும் உச்சிக்கு இடையிலான தூரம் வளைவு ஆரம் எனப்படும்; இது R என்ற எழுத்தால் குறிக்கப்படுகிறது.",
+   "probe_ta": "வளைவு ஆரம் எப்படி அளக்கப்படும்?",
+   "terms": [
+    "radius of curvature",
+    "vertex",
+    "R"
+   ],
+   "evidence": "It is the distance between the center of the sphere and the vertex.",
+   "chunk_id": "en-c8-3.2-01",
+   "page": 24,
+   "evidence_score": 94.5
+  },
+  {
+   "id": "c8-3.2-i4",
+   "en": "The line joining the pole and the center of curvature is the principal axis, and the point where reflected rays converge or appear to diverge is the principal focus, denoted by F.",
+   "ta": "துருவம் மற்றும் வளைவு மையத்தை இணைக்கும் கோடு முதன்மை அச்சு; பிரதிபலித்த கதிர்கள் குவியும் அல்லது விலகுவது போல் தோன்றும் புள்ளி முதன்மை குவியம் எனப்படும், இது F என்ற எழுத்தால் குறிக்கப்படுகிறது.",
+   "probe_ta": "முதன்மை குவியம் எங்கே இருக்கும்?",
+   "terms": [
+    "principal axis",
+    "principal focus",
+    "F"
+   ],
+   "evidence": "The line joining the pole of the mirror and its center of curvature is called principal axis.",
+   "chunk_id": "en-c8-3.2-01",
+   "page": 24,
+   "evidence_score": 84.5
+  },
+  {
+   "id": "c8-3.2-i5",
+   "en": "The distance between the pole and the principal focus is the focal length, and it is half of the radius of curvature.",
+   "ta": "துருவம் மற்றும் முதன்மை குவியத்திற்கு இடையிலான தூரம் குவியத் தொலைவு; இது வளைவு ஆரத்தின் பாதி ஆகும்.",
+   "probe_ta": "குவியத் தொலைவுக்கும் வளைவு ஆரத்திற்கும் என்ன தொடர்பு?",
+   "terms": [
+    "focal length",
+    "f",
+    "radius of curvature"
+   ],
+   "evidence": "The focal length is half of the radius of curvature.",
+   "chunk_id": "en-c8-3.2-01",
+   "page": 24,
+   "evidence_score": 85.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "center of curvature",
+   "ta": "வளைவு மையம்",
+   "source": "llm"
+  },
+  {
+   "en": "pole",
+   "ta": "துருவம்",
+   "source": "llm"
+  },
+  {
+   "en": "radius of curvature",
+   "ta": "வளைவு ஆரம்",
+   "source": "llm"
+  },
+  {
+   "en": "principal focus",
+   "ta": "முதன்மை குவியம்",
+   "source": "llm"
+  },
+  {
+   "en": "focal length",
+   "ta": "குவியத் தொலைவு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.2-i1",
+   "ta": "வளைவு மையம் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c8-3.2-i2",
+   "ta": "துருவம் எங்கே அமைந்துள்ளது?"
+  },
+  {
+   "idea_id": "c8-3.2-i3",
+   "ta": "வளைவு ஆரம் எப்படி அளக்கப்படும்?"
+  },
+  {
+   "idea_id": "c8-3.2-i4",
+   "ta": "முதன்மை குவியம் எங்கே இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-3.2-i5",
+   "ta": "குவியத் தொலைவுக்கும் வளைவு ஆரத்திற்கும் என்ன தொடர்பு?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-3.1",
+   "reason": "This section defines spherical mirrors which are introduced in the earlier mirrors section.",
+   "evidence": "It is the geometric centre of the spherical mirror.",
+   "chunk_id": "en-c8-3.2-01",
+   "evidence_score": 63.6,
+   "title_en": "Mirrors",
+   "class": 8,
+   "term": null,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-3-q04",
+   "text": "The imaginary line passing through the centre of curvature and pole of a spherical mirror is called",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "centre of curvature",
+    "pole",
+    "principal axis",
+    "radius curvature"
+   ]
+  },
+  {
+   "id": "c8-3-q05",
+   "text": "The distance from the pole to the focus is called",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "pole length",
+    "focal length",
+    "principal axis",
+    "None of the above"
+   ]
+  },
+  {
+   "id": "c8-3-q07",
+   "text": "If the focal length of a spherical mirror is 10 cm, what is the value of its radius of curvature?",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 1,
+   "q_no": 7,
+   "options": [
+    "10 cm",
+    "5 cm",
+    "20 cm",
+    "15 cm"
+   ]
+  },
+  {
+   "id": "c8-3-q09",
+   "text": "Geometric centre of the spherical mirror is ___________.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-3-q14",
+   "text": "Define focal length.",
+   "part": "Answer briefly.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 4,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-3-q23",
+   "text": "The radius of curvature of a spherical mirror is 25 cm. Find its focal length.",
+   "part": "Numerical problems.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-3.2-01",
+   "en-c8-3.2-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:34+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "87c36f30fe79a71b6113",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

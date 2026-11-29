@@ -1,0 +1,106 @@
+{
+ "id": "c9-15.4",
+ "section_id": "c9-15.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.4",
+ "title_en": "Physical properties of Carbon and its compounds",
+ "title_ta": "கார்பன் மற்றும் அதன் சேர்மங்களின் இயற்பியல் பண்புகள்",
+ "page": 177,
+ "pages": [
+  177
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.4-i1",
+   "en": "All allotropic forms of carbon are solids, whereas its compounds exist in solid, liquid and gaseous states.",
+   "ta": "கார்பனின் அனைத்து ஒவ்வாமை வடிவங்களும் திடப்பொருட்களாகும், ஆனால் அதன் சேர்மங்கள் திட, திரவ மற்றும் வாயு நிலைகளில் உள்ளன.",
+   "probe_ta": "கார்பனின் சேர்மங்கள் எந்தெந்த நிலைகளில் காணப்படுகின்றன?",
+   "terms": [
+    "allotropic forms",
+    "compounds"
+   ],
+   "evidence": "from soft powder to hard solid. � All the allotropic forms of carbon are solids whereas its compounds exist in solid, liquid and gaseous state. � Amorphous forms of carbon",
+   "chunk_id": "en-c9-15.4-01",
+   "page": 177,
+   "evidence_score": 96.3
+  },
+  {
+   "id": "c9-15.4-i2",
+   "en": "Carbon is insoluble in water and other common solvents, but some of its compounds like ethanol and carbon dioxide are soluble in water.",
+   "ta": "கார்பன் தண்ணீரில் மற்றும் பிற பொதுவான கரைப்பான்களில் கரையாது, ஆனால் எத்தனால் மற்றும் கார்பன் டை ஆக்சைடு போன்ற அதன் சில சேர்மங்கள் தண்ணீரில் கரையக்கூடியவை.",
+   "probe_ta": "கார்பன் தண்ணீரில் கரைகுமா?",
+   "terms": [
+    "carbon dioxide",
+    "solvents"
+   ],
+   "evidence": "But some of its compounds are soluble in water and other solvents. e.g., Ethanol, CO2 are soluble in water.",
+   "chunk_id": "en-c9-15.4-01",
+   "page": 177,
+   "evidence_score": 66.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "allotropic forms",
+   "ta": "ஒவ்வாமை வடிவங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "amorphous",
+   "ta": "படிகமற்ற",
+   "source": "glossary"
+  },
+  {
+   "en": "solvents",
+   "ta": "கரைப்பான்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.4-i1",
+   "ta": "கார்பனின் சேர்மங்கள் எந்தெந்த நிலைகளில் காணப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c9-15.4-i2",
+   "ta": "கார்பன் தண்ணீரில் கரைகுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:26+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "10a81c6b571516d15150",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Amorphous forms of carbon and graphite are almost black in colour and opaque, while diamond is transparent and shiny.",
+    "reason": "no book sentence matches the idea (best partial_ratio 52 < 60)",
+    "chunk_id": "en-c9-15.4-01"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-15.3",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

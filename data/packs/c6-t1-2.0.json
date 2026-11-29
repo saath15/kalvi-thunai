@@ -1,0 +1,63 @@
+{
+ "id": "c6-t1-2.0",
+ "section_id": "c6-t1-2.0",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Force and Motion",
+ "section_no": "2.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 15,
+ "pages": [
+  15
+ ],
+ "key_ideas": [],
+ "terms": [
+  {
+   "en": "push",
+   "ta": "தள்ளுதல்",
+   "source": "llm"
+  },
+  {
+   "en": "pull",
+   "ta": "இழுத்தல்",
+   "source": "llm"
+  },
+  {
+   "en": "motion",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-2.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d8563214f1e3d95d5350",
+  "dropped": [
+   {
+    "what": "key_idea",
+    "en": "Push or pull on an object causes it to move.",
+    "reason": "no book sentence matches the idea (best partial_ratio 54 < 60)",
+    "chunk_id": "en-c6-t1-2.0-01"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "c8-5.4",
+ "section_id": "c8-5.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Electricity",
+ "section_no": "5.4",
+ "title_en": "Flow of Charges",
+ "title_ta": "மின்துகள்களின் ஓடடம்",
+ "page": 49,
+ "pages": [
+  49
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-5.4-i1",
+   "en": "When two metallic spheres with different charges are connected by a wire, excess electrons flow from the negatively charged sphere to the positively charged sphere until the charges equalize.",
+   "ta": "இரண்டு உலோகக் கோளங்கள் கம்பியால் இணைக்கப்படும்போது, எதிர்மின் கோளத்திலிருந்து நேர்மின் கோளத்திற்கு அதிகப்படியான எலக்ட்ரான்கள் பாயும், சமநிலை வரும் வரை.",
+   "probe_ta": "இரண்டு கோளங்களை இணைத்தால் எலக்ட்ரான்கள் எந்தப் பக்கமாகப் பாயும்?",
+   "terms": [
+    "electric current",
+    "potential difference"
+   ],
+   "evidence": "When you connect them both with the help of a metallic wire, excess electrons from the negatively charged sphere will start flowing towards the positively charged sphere.",
+   "chunk_id": "en-c8-5.4-01",
+   "page": 49,
+   "evidence_score": 71.5
+  },
+  {
+   "id": "c8-5.4-i2",
+   "en": "Electrons flow from lower potential to higher potential, which is known as electric current, while conventional current is considered to be the flow of positive charges from higher potential to lower potential.",
+   "ta": "எலக்ட்ரான்கள் குறைந்த மின்னழுத்தத்திலிருந்து அதிக மின்னழுத்தத்திற்குப் பாயும், இது மின்சார மின்னோட்டம் எனப்படும், மரபு மின்னோட்டம் நேர்மின் சுமைகளின் உயர் மின்னழுத்தத்திலிருந்து குறைந்த மின்னழுத்தத்திற்குப் பாய்வதாகக் கருதப்பட்டது.",
+   "probe_ta": "மின்சார மின்னோட்டத்திற்கும் மரபு மின்னோட்டத்திற்கும் உள்ள வேறுபாடு என்ன?",
+   "terms": [
+    "conventional current",
+    "voltage"
+   ],
+   "evidence": "Hence, electrons flow from lower potential to higher potential.",
+   "chunk_id": "en-c8-5.4-01",
+   "page": 49,
+   "evidence_score": 93.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "electric current",
+   "ta": "மின்சார மின்னோட்டம்",
+   "source": "llm"
+  },
+  {
+   "en": "potential difference",
+   "ta": "மின்னழுத்த வேறுபாடு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-5.4-i1",
+   "ta": "இரண்டு கோளங்களை இணைத்தால் எலக்ட்ரான்கள் எந்தப் பக்கமாகப் பாயும்?"
+  },
+  {
+   "idea_id": "c8-5.4-i2",
+   "ta": "மின்சார மின்னோட்டத்திற்கும் மரபு மின்னோட்டத்திற்கும் உள்ள வேறுபாடு என்ன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-5.3",
+   "reason": "Builds on the concept of charge transfer to explain the flow of charges between objects.",
+   "evidence": "When you connect them both with the help of a metallic wire, excess electrons from the negatively charged sphere will start flowing towards the positively charged sphere.",
+   "chunk_id": "en-c8-5.4-01",
+   "evidence_score": 100.0,
+   "title_en": "Transfer of Charges",
+   "class": 8,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-5.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:42+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e63c026859869ae864ad",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

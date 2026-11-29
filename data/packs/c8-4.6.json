@@ -1,0 +1,163 @@
+{
+ "id": "c8-4.6",
+ "section_id": "c8-4.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Heat",
+ "section_no": "4.6",
+ "title_en": "Thermos flask (Vacuum flask)",
+ "title_ta": "வெப்பக் குடுவை",
+ "page": 41,
+ "pages": [
+  41
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-4.6-i1",
+   "en": "A thermos flask is an insulating storage vessel that keeps its content hotter or cooler than the surroundings for a longer time.",
+   "ta": "இது உள்ளடக்கத்தை சுற்றியுள்ளதை விட அதிக நேரம் சூடாகவோ அல்லது குளிராகவோ வைத்திருக்கும் ஒரு காப்புப் பாத்திரம்.",
+   "probe_ta": "வெற்றிடக் குடுவை உள்ளே இருக்கும் காபியை எப்படி அதிக நேரம் சூடாக வைத்திருக்கிறது?",
+   "terms": [
+    "insulating storage vessel",
+    "surroundings"
+   ],
+   "evidence": "The thermos flask (Vacuum flask) is an insulating storage vessel that keeps its content hotter or cooler than the surroundings for a longer time.",
+   "chunk_id": "en-c8-4.6-01",
+   "page": 41,
+   "evidence_score": 96.4
+  },
+  {
+   "id": "c8-4.6-i2",
+   "en": "The vacuum between the two walls prevents heat being transferred from the inside to the outside by conduction and convection.",
+   "ta": "இரண்டு சுவர்களுக்கு இடையிலான வெற்றிடம் உள்ளே இருந்து வெளியே வெப்பத்தை கடத்துதல் மற்றும் வெப்பச்சலனம் மூலம் மாறுவதை தடுக்கிறது.",
+   "probe_ta": "சுவர்களுக்கு நடுவில் உள்ள வெற்றிடம் வெப்பத்தை எப்படி கடத்துவதைத் தடுக்கிறது?",
+   "terms": [
+    "conduction",
+    "convection"
+   ],
+   "evidence": "The vacuum between the two walls prevents heat being transferred from the inside to the outside by conduction and convection.",
+   "chunk_id": "en-c8-4.6-01",
+   "page": 41,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-4.6-i3",
+   "en": "With very little air between the walls, there is almost no transfer of heat from the inner wall to the outer wall or vice versa.",
+   "ta": "சுவர்களுக்கு இடையே மிகக் குறைந்த காற்று இருப்பதால், உள் சுவரில் இருந்து வெளி சுவருக்கு வெப்ப மாற்றம் கிட்டத்தட்ட இல்லை.",
+   "probe_ta": "சுவர்களுக்கு நடுவில் காற்று குறைவாக இருந்தால் வெப்பம் மாறுமா?",
+   "terms": [
+    "heat transfer"
+   ],
+   "evidence": "coffee Outer casing of plastic Insulated or metal support Figure 4.6 Thermos flask With very little air between the walls, there is almost no transfer of heat from the inner",
+   "chunk_id": "en-c8-4.6-01",
+   "page": 41,
+   "evidence_score": 82.6
+  },
+  {
+   "id": "c8-4.6-i4",
+   "en": "The silvered walls reflect radiated heat back to the liquid in the bottle.",
+   "ta": "உட்புறம் வெள்ளி பூசப்பட்ட சுவர்கள் கதிர்வீச்சு வெப்பத்தை மீண்டும் பாட்டிலில் உள்ள திரவத்திற்கு பிரதிபலிக்கின்றன.",
+   "probe_ta": "வெள்ளி பூசப்பட்ட சுவர்கள் ஏன் வெப்பத்தை உள்ளே திருப்பி அனுப்புகின்றன?",
+   "terms": [
+    "radiated heat",
+    "silvered walls"
+   ],
+   "evidence": "The silvered walls reflect radiated heat back to the liquid in the bottle.",
+   "chunk_id": "en-c8-4.6-01",
+   "page": 41,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Vacuum flask",
+   "ta": "வெற்றிடக்குடுவை",
+   "source": "glossary"
+  },
+  {
+   "en": "Conduction",
+   "ta": "கடத்துதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Convection",
+   "ta": "வெப்பச்சலனம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-4.6-i1",
+   "ta": "வெற்றிடக் குடுவை உள்ளே இருக்கும் காபியை எப்படி அதிக நேரம் சூடாக வைத்திருக்கிறது?"
+  },
+  {
+   "idea_id": "c8-4.6-i2",
+   "ta": "சுவர்களுக்கு நடுவில் உள்ள வெற்றிடம் வெப்பத்தை எப்படி கடத்துவதைத் தடுக்கிறது?"
+  },
+  {
+   "idea_id": "c8-4.6-i3",
+   "ta": "சுவர்களுக்கு நடுவில் காற்று குறைவாக இருந்தால் வெப்பம் மாறுமா?"
+  },
+  {
+   "idea_id": "c8-4.6-i4",
+   "ta": "வெள்ளி பூசப்பட்ட சுவர்கள் ஏன் வெப்பத்தை உள்ளே திருப்பி அனுப்புகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-4.2",
+   "reason": "This section explains heat transfer mechanisms by conduction and convection, which are defined in the earlier section on Transfer of Heat.",
+   "evidence": "The vacuum between the two walls prevents heat being transferred from the inside to the outside by conduction and convection.",
+   "chunk_id": "en-c8-4.6-01",
+   "evidence_score": 100.0,
+   "title_en": "Transfer of Heat",
+   "class": 8,
+   "term": null,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-4-q18",
+   "text": "In a thermos flask, the silvered walls reflect and radiate the heat outside.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 3,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-4-q30",
+   "text": "Explain the working of thermos flask.",
+   "part": "Answer in detail.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-4.6-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f5f027cee18fa3225f71",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

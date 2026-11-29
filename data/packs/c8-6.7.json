@@ -1,0 +1,125 @@
+{
+ "id": "c8-6.7",
+ "section_id": "c8-6.7",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.7",
+ "title_en": "Mechanism of Human Ear",
+ "title_ta": "மனித காதுகள் செயல்படும் விதம்",
+ "page": 66,
+ "pages": [
+  66
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.7-i1",
+   "en": "The outer visible part of the human ear is the pinna, which is specially designed to gather sound from the environment.",
+   "ta": "மனிதக் காதின் வெளிப்பகுதியான பின்னா, சுற்றுப்புறத்திலிருந்து ஒலியைச் சேகரிக்க வடிவமைக்கப்பட்டுள்ளது.",
+   "probe_ta": "பின்னா ஏன் வளைந்த வடிவத்தில் இருக்கு?",
+   "terms": [
+    "pinna",
+    "ear canal"
+   ],
+   "evidence": "The outer and visible part of the human ear is called pinna (curved in shape).",
+   "chunk_id": "en-c8-6.7-01",
+   "page": 66,
+   "evidence_score": 80.6
+  },
+  {
+   "id": "c8-6.7-i2",
+   "en": "When a sound wave strikes the ear drum, the ossicles move inward and outward to create vibrations that are picked up by special cells in the inner ear.",
+   "ta": "ஒலி அலை செவிப்பறையைத் தாக்கும்போது, உள்ளெலும்புகள் உள்ளேயும் வெளியேயும் நகர்ந்து அதிர்வுகளை உருவாக்குகின்றன; இவை உள்ளெலும்பில் உள்ள சிறப்பு செல்களால் பிடிக்கப்படுகின்றன.",
+   "probe_ta": "செவிப்பறை அதிர்ந்த பிறகு சத்தம் மூளைக்கு எப்படிப் போகுது?",
+   "terms": [
+    "ossicles",
+    "vibrations"
+   ],
+   "evidence": "When the sound wave strikes the drum, the ossicles move inward and outward to create the vibrations.",
+   "chunk_id": "en-c8-6.7-01",
+   "page": 66,
+   "evidence_score": 93.4
+  },
+  {
+   "id": "c8-6.7-i3",
+   "en": "From the inner ear, the vibrations are sent to the brain as signals, and the brain perceives these signals as sounds.",
+   "ta": "உள்ளெலும்பிலிருந்து அதிர்வுகள் மூளைக்கு சிக்னல்களாக அனுப்பப்பட்டு, மூளை அவற்றை ஒலியாகப் புரிந்துகொள்கிறது.",
+   "probe_ta": "மூளை இந்த சிக்னல்களை எப்படி ஒலியாக மாற்றுகிறது?",
+   "terms": [
+    "signals"
+   ],
+   "evidence": "The brain perceives these signals as sounds.",
+   "chunk_id": "en-c8-6.7-01",
+   "page": 66,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "vibrations",
+   "ta": "அதிர்வுகள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.7-i1",
+   "ta": "பின்னா ஏன் வளைந்த வடிவத்தில் இருக்கு?"
+  },
+  {
+   "idea_id": "c8-6.7-i2",
+   "ta": "செவிப்பறை அதிர்ந்த பிறகு சத்தம் மூளைக்கு எப்படிப் போகுது?"
+  },
+  {
+   "idea_id": "c8-6.7-i3",
+   "ta": "மூளை இந்த சிக்னல்களை எப்படி ஒலியாக மாற்றுகிறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-6.6",
+   "reason": "This section builds on the concept of sound production by humans because it discusses how the ear picks up sound vibrations.",
+   "evidence": "Human ear picks up and interprets high frequency vibrations of air.",
+   "chunk_id": "en-c8-6.7-01",
+   "evidence_score": 100.0,
+   "title_en": "Sound produced by Humans",
+   "class": 8,
+   "term": null,
+   "chapter": 6
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-6-q30",
+   "text": "Describe the structure and function of the human ear?",
+   "part": "Answer in detail.",
+   "printed_page": 70,
+   "unit_no": 6,
+   "part_no": 6,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-6.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d106b6e55c85fd50f7d1",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "c9-1.9",
+ "section_id": "c9-1.9",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.9",
+ "title_en": "Accuracy in",
+ "title_ta": "துல்லியம் (Accuracy)",
+ "page": 10,
+ "pages": [
+  10,
+  11,
+  13
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.9-i1",
+   "en": "Accuracy in measurement represents how close a measurement comes to a true value, and it is important in engineering, physics, science, and daily life; faulty instruments and human error can lead to inaccurate values, which can be corrected by checking instruments and taking the average of repeated measurements.",
+   "ta": "துல்லியம் என்பது அளவீடு உண்மையான மதிப்புக்கு எவ்வளவு நெருக்கமாக உள்ளது என்பதைக் குறிக்கிறது; தவறான கருவிகள் மற்றும் மனிதப் பிழையால் தவறான மதிப்புகள் வரலாம்; கருவிகளைச் சரிபார்த்து பல முறை அளந்து சராசரி எடுத்தால் பிழையைத் திருத்தலாம்.",
+   "probe_ta": "தவறான அளவீட்டை எப்படிச் சரிசெய்வது?",
+   "terms": [
+    "accuracy",
+    "human error"
+   ],
+   "evidence": "Faulty instruments and human error can lead to inaccurate values.",
+   "chunk_id": "en-c9-1.9-01",
+   "page": 10,
+   "evidence_score": 98.5
+  },
+  {
+   "id": "c9-1.9-i2",
+   "en": "Fundamental quantities cannot be expressed in terms of any other physical quantities, such as length, mass, time, and temperature, while derived quantities can be expressed in terms of fundamental quantities, such as area, volume, and density.",
+   "ta": "அடிப்படை அளவைகள் வேறு எந்த அளவைகளிலும் வெளிப்படுத்த முடியாதவை (உ-ம்: நீளம், நிறை, நேரம்); பெறப்பட்ட அளவைகள் அடிப்படை அளவைகளில் வெளிப்படுத்தக்கூடியவை (உ-ம்: பரப்பு, கனஅளவு, அடர்த்தி).",
+   "probe_ta": "பரப்பு என்பது அடிப்படை அளவையா அல்லது பெறப்பட்ட அளவையா?",
+   "terms": [
+    "fundamental quantities",
+    "derived quantities"
+   ],
+   "evidence": "Example: Length, mass, time, temperature etc. � � Quantities which can be expressed in terms of fundamental quantities are called derived quantities.",
+   "chunk_id": "en-c9-1.9-01",
+   "page": 10,
+   "evidence_score": 75.2
+  },
+  {
+   "id": "c9-1.9-i3",
+   "en": "To find the length or thickness of smaller dimensions, Vernier caliper and Screw gauge are used, and the least count of the screw gauge is 0.01 mm while the least count of the Vernier caliper is 0.01 cm.",
+   "ta": "சிறிய அளவுகளைக் கண்டுபிடிக்க வெர்னியர் காலிப்பர் மற்றும் ஸ்க்ரூ காஜ் பயன்படுகின்றன; ஸ்க்ரூ காஜின் குறைந்தபட்ச அளவீடு 0.01 mm, வெர்னியர் காலிப்பரின் குறைந்தபட்ச அளவீடு 0.01 cm.",
+   "probe_ta": "ஸ்க்ரூ காஜின் குறைந்தபட்ச அளவீடு எவ்வளவு?",
+   "terms": [
+    "least count",
+    "Vernier caliper",
+    "Screw gauge"
+   ],
+   "evidence": "To find the length or thickness of smaller dimensions Vernier caliper and Screw gauge are used. � � Austronomical unit is the mean distance of the Sun from the center",
+   "chunk_id": "en-c9-1.9-02",
+   "page": 10,
+   "evidence_score": 81.2
+  },
+  {
+   "id": "c9-1.9-i4",
+   "en": "Common balance can measure mass accurately up to 5 g, and accuracy of physical balance is 10 mg.",
+   "ta": "பொதுவான பேலன்ஸ் 5 g வரை துல்லியமாக அளக்கும்; பிசிக்கல் பேலன்ஸின் துல்லியம் 10 mg ஆகும்.",
+   "probe_ta": "பிசிக்கல் பேலன்ஸ் எவ்வளவு துல்லியமாக அளக்கும்?",
+   "terms": [
+    "common balance",
+    "physical balance"
+   ],
+   "evidence": "Lease count of Vernier caliper is 0.01 cm. � � Common balance can measure mass accurately upto 5 g. � � Accuracy of physical balance is 10 mg.",
+   "chunk_id": "en-c9-1.9-02",
+   "page": 10,
+   "evidence_score": 95.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "accuracy",
+   "ta": "துல்லியம்",
+   "source": "llm"
+  },
+  {
+   "en": "fundamental quantities",
+   "ta": "அடிப்படை அளவைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "derived quantities",
+   "ta": "பெறப்பட்ட அளவைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "least count",
+   "ta": "மீசசிற்றளவு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.9-i1",
+   "ta": "தவறான அளவீட்டை எப்படிச் சரிசெய்வது?"
+  },
+  {
+   "idea_id": "c9-1.9-i2",
+   "ta": "பரப்பு என்பது அடிப்படை அளவையா அல்லது பெறப்பட்ட அளவையா?"
+  },
+  {
+   "idea_id": "c9-1.9-i3",
+   "ta": "ஸ்க்ரூ காஜின் குறைந்தபட்ச அளவீடு எவ்வளவு?"
+  },
+  {
+   "idea_id": "c9-1.9-i4",
+   "ta": "பிசிக்கல் பேலன்ஸ் எவ்வளவு துல்லியமாக அளக்கும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.9-01",
+   "en-c9-1.9-02",
+   "en-c9-1.9-03",
+   "en-c9-1.9-04",
+   "en-c9-1.9-05",
+   "en-c9-1.9-06",
+   "en-c9-1.9-07",
+   "en-c9-1.9-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:33+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d518dd0e357983e8f1b4",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.7",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.8",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "c8-6.0",
+ "section_id": "c8-6.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 6,
+ "chapter_title": "Sound",
+ "section_no": "6.0",
+ "title_en": "Introduction",
+ "title_ta": "ஒலியின் அறிமுகம்",
+ "page": 60,
+ "pages": [
+  60
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-6.0-i1",
+   "en": "Sound enables us to communicate with each other and animals also communicate with other members of their species with the help of sound.",
+   "ta": "ஒலி நம்மை ஒருவருக்கொருவர் தொடர்பு கொள்ள உதவுகிறது, மேலும் விலங்குகளும் தங்கள் இனத்தின் மற்ற உறுப்பினர்களுடன் ஒலியின் உதவியால் தொடர்பு கொள்கின்றன.",
+   "probe_ta": "ஆனா செடிக்குத் தண்ணீர் எங்கிருந்து வருது?",
+   "terms": [
+    "sound",
+    "communicate"
+   ],
+   "evidence": "Animals also communicate with other members of their species with the help of sound.",
+   "chunk_id": "en-c8-6.0-01",
+   "page": 60,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c8-6.0-i2",
+   "en": "In this lesson we will study about the production and propagation of sound, human voice system, hearing, noise pollution and the ways to control it.",
+   "ta": "இந்த பாடத்தில் ஒலி உருவாதல், பரவுதல், மனித குரல் அமைப்பு, கேட்டல், ஒலி மாசு மற்றும் அதைக் கட்டுப்படுத்தும் வழிகள் பற்றி படிப்போம்.",
+   "probe_ta": "ஒலி எப்படி உருவாகுதுன்னு இந்த பாடத்துல என்ன படிக்கப் போறோம்?",
+   "terms": [
+    "production",
+    "propagation",
+    "noise pollution"
+   ],
+   "evidence": "In this lesson we will study about the production and propagation of sound, human voice system, hearing, noise pollution and the ways to control it.",
+   "chunk_id": "en-c8-6.0-01",
+   "page": 60,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "sound",
+   "ta": "ஒலி",
+   "source": "llm"
+  },
+  {
+   "en": "noise pollution",
+   "ta": "ஒலி மாசு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-6.0-i1",
+   "ta": "ஆனா செடிக்குத் தண்ணீர் எங்கிருந்து வருது?"
+  },
+  {
+   "idea_id": "c8-6.0-i2",
+   "ta": "ஒலி எப்படி உருவாகுதுன்னு இந்த பாடத்துல என்ன படிக்கப் போறோம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-6.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1a70f98f25412d436d71",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

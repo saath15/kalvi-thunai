@@ -1,0 +1,389 @@
+{
+ "id": "c6-t1-3.6",
+ "section_id": "c6-t1-3.6",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Matter Around Us",
+ "section_no": "3.6",
+ "title_en": "Separation of Mixtures",
+ "title_ta": "கலவைகளைப் பிரித்தெடுத்தல்",
+ "page": 43,
+ "pages": [
+  43,
+  45,
+  46,
+  47,
+  48
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-3.6-i1",
+   "en": "The process of isolating and removing the components of a mixture to obtain a pure substance is called separation.",
+   "ta": "கலவையின் பகுதிகளைப் பிரித்து, தூய பொருளைப் பெறும் செயல்முறை பிரித்தெடுத்தல் எனப்படும்.",
+   "probe_ta": "காபியும் ஐஸ்கிரீமும் ஏன் பிரிக்கப்படாமல் அப்படியே பயன்படுத்தப்படுகின்றன?",
+   "terms": [
+    "separation",
+    "pure substance"
+   ],
+   "evidence": "The process by which the components of mixture are isolated and removed from each other to get pure substance is called separation.",
+   "chunk_id": "en-c6-t1-3.6-01",
+   "page": 43,
+   "evidence_score": 72.0
+  },
+  {
+   "id": "c6-t1-3.6-i2",
+   "en": "We separate mixtures to remove impurities, to extract a useful component, or to obtain a substance in a highly pure form.",
+   "ta": "அசுத்தங்கள், தீங்கு விளைவிக்கும் பொருட்கள் ஆகியவற்றை நீக்கவும், பயனுள்ள பகுதியை பிரிக்கவும், அல்லது மிகவும் தூய வடிவத்தில் பெறவும் கலவைகளைப் பிரிக்கிறோம்.",
+   "probe_ta": "அரிசியில் இருந்து கற்களை ஏன் பிரிக்க வேண்டும்?",
+   "terms": [
+    "impurities",
+    "extraction"
+   ],
+   "evidence": "When a substance has to be obtained in highly pure form.",
+   "chunk_id": "en-c6-t1-3.6-01",
+   "page": 43,
+   "evidence_score": 76.1
+  },
+  {
+   "id": "c6-t1-3.6-i3",
+   "en": "The choice of separation method depends on the properties of the mixture's components, such as particle size, shape, or physical state.",
+   "ta": "பிரிக்கும் முறையானது கலவையின் பொருட்களின் பண்புகளான துகள் அளவு, வடிவம் அல்லது திண்மம், நீர்மம், வாயு போன்ற நிலைகளைப் பொறுத்தது.",
+   "probe_ta": "தேநீரை வடிகட்டும்போது துகள் அளவை எப்படிப் பயன்படுத்துகிறார்கள்?",
+   "terms": [
+    "particle size",
+    "physical state"
+   ],
+   "evidence": "The separation method may be based on the particle’s size, shape or physical state – solids, liquids or gases.",
+   "chunk_id": "en-c6-t1-3.6-02",
+   "page": 43,
+   "evidence_score": 60.4
+  },
+  {
+   "id": "c6-t1-3.6-i4",
+   "en": "Filtration uses a strainer or sieve to separate larger solid particles from a liquid, allowing the clear liquid to pass through.",
+   "ta": "வடிகட்டுதல் முறையில், வடிகட்டி அல்லது சல்லடை மூலம் பெரிய திண்மத் துகள்களை நீக்கி, தெளிவான திரவம் மட்டும் கடந்து செல்ல அனுமதிக்கப்படுகிறது.",
+   "probe_ta": "சல்லடை வழியாகச் செல்லும் தெளிவான திரவத்திற்கு என்ன பெயர்?",
+   "terms": [
+    "filtration",
+    "strainer"
+   ],
+   "evidence": "Larger sized particles of tea leaves will be retained by the strainer while the clear liquid will pass through.",
+   "chunk_id": "en-c6-t1-3.6-03",
+   "page": 43,
+   "evidence_score": 68.1
+  },
+  {
+   "id": "c6-t1-3.6-i5",
+   "en": "Churning separates fine insoluble solids from a liquid by vigorous mixing, as when butter is collected from curds, and centrifugation similarly removes water from clothes in washing machines.",
+   "ta": "கடைதல் முறையில், தயிரில் இருந்து வெண்ணெய் பிரித்தெடுக்கப்படுவது போல, திண்மத்தை திரவத்திலிருந்து பிரிக்க வேகமாக கலக்கப்படுகிறது; துணிகளில் இருந்து தண்ணீரை வெளியேற்றும் முறை மையவிலக்கு எனப்படும்.",
+   "probe_ta": "துணிகளில் இருந்து தண்ணீரை வெளியேற்றும் முறைக்கு என்ன பெயர்?",
+   "terms": [
+    "churning",
+    "centrifugation"
+   ],
+   "evidence": "This method is called centrifugation.",
+   "chunk_id": "en-c6-t1-3.6-05",
+   "page": 45,
+   "evidence_score": 62.2
+  },
+  {
+   "id": "c6-t1-3.6-i6",
+   "en": "Handpicking, magnetic separation, sedimentation, decantation, and filtration are methods used to separate components based on visibility, magnetic properties, density, and particle size.",
+   "ta": "கைகளால் தேர்ந்தெடுத்தல், காந்தப் பிரிப்பு, படியவைத்தல், தெளியவைத்து இறுத்தல், மற்றும் வடிகட்டுதல் ஆகிய முறைகள் பொருட்கள் தெரியும் தன்மை, காந்தப் பண்பு, அடர்த்தி மற்றும் துகள் அளவை வைத்து பிரிக்கப் பயன்படுகின்றன.",
+   "probe_ta": "அரிசியில் உள்ள கற்களைக் கைகளால் தேர்ந்தெடுத்துப் பிரிக்கலாமா?",
+   "terms": [
+    "handpicking",
+    "magnetic separation",
+    "sedimentation",
+    "decantation"
+   ],
+   "evidence": "This is called sedimentation.",
+   "chunk_id": "en-c6-t1-3.6-06",
+   "page": 46,
+   "evidence_score": 65.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Components",
+   "ta": "பகுதிப்பொ ருட்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Extraction",
+   "ta": "பிரித்தெடுத்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Strainers",
+   "ta": "வடிகட்டி",
+   "source": "glossary"
+  },
+  {
+   "en": "Churning",
+   "ta": "கடைதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Threshing",
+   "ta": "கதிரடித்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Winnowing",
+   "ta": "தூற்றுதல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Sedimentation",
+   "ta": "படியவைத்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Decantation",
+   "ta": "தெளியவைத்து இறுத்தல்",
+   "source": "glossary"
+  },
+  {
+   "en": "Mixtures",
+   "ta": "கலழவ",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-3.6-i1",
+   "ta": "காபியும் ஐஸ்கிரீமும் ஏன் பிரிக்கப்படாமல் அப்படியே பயன்படுத்தப்படுகின்றன?"
+  },
+  {
+   "idea_id": "c6-t1-3.6-i2",
+   "ta": "அரிசியில் இருந்து கற்களை ஏன் பிரிக்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c6-t1-3.6-i3",
+   "ta": "தேநீரை வடிகட்டும்போது துகள் அளவை எப்படிப் பயன்படுத்துகிறார்கள்?"
+  },
+  {
+   "idea_id": "c6-t1-3.6-i4",
+   "ta": "சல்லடை வழியாகச் செல்லும் தெளிவான திரவத்திற்கு என்ன பெயர்?"
+  },
+  {
+   "idea_id": "c6-t1-3.6-i5",
+   "ta": "துணிகளில் இருந்து தண்ணீரை வெளியேற்றும் முறைக்கு என்ன பெயர்?"
+  },
+  {
+   "idea_id": "c6-t1-3.6-i6",
+   "ta": "அரிசியில் உள்ள கற்களைக் கைகளால் தேர்ந்தெடுத்துப் பிரிக்கலாமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-3.5",
+   "reason": "Uses the concept of mixtures and pure substances to explain why separation is needed.",
+   "evidence": "What is meant by separation?",
+   "chunk_id": "en-c6-t1-3.6-01",
+   "evidence_score": 64.3,
+   "title_en": "Pure Substances and Mixtures",
+   "class": 6,
+   "term": 1,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-3-q10",
+   "text": "\u0007Grains can be separated from their stalks by",
+   "part": "Fill in the blanks.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q11",
+   "text": "\u0007Chillies are removed from ‘Upma’ by method.",
+   "part": "Fill in the blanks.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q12",
+   "text": "\u0007The method employed to separate clay particles from water is",
+   "part": "Fill in the blanks.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q14",
+   "text": "Which among the following will get attracted to by magnet? (safety pins, pencil and rubber band)",
+   "part": "Fill in the blanks.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q18",
+   "text": "When pulses are washed with water before cooking, water is separated from them by filtration.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 3,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q19",
+   "text": "Strainer is a kind of sieve which is used to separate a liquid from solid.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 3,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q20",
+   "text": "Grain and husk can be separated by winnowing. b)",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 51
+  },
+  {
+   "id": "c6-t1-3-q22",
+   "text": "Butter from curd is separated by sedimentation.",
+   "part": "\u0007State True or False. If false, correct the statement.",
+   "printed_page": 51,
+   "unit_no": 3,
+   "part_no": 3,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q30",
+   "text": "\u0007How can husk or fine dust particles be separated from rice before cooking?",
+   "part": "Answer very briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q31",
+   "text": "\u0007Why do we separate mixtures?",
+   "part": "Answer very briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q33",
+   "text": "\u0007Define - Sedimentation.",
+   "part": "Answer very briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 6,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q37",
+   "text": "\u0007What method will you employ to separate cheese (paneer) from milk? Explain.",
+   "part": "Answer briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 7,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q38",
+   "text": "\u0007Look at the picture given below and explain the method of separation illustrated.",
+   "part": "Answer briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 7,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q39",
+   "text": "\u0007How can you separate a large quantity of tiny bits of paper mixed with pulses / dal?",
+   "part": "Answer briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 7,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q41",
+   "text": "Mr. Raghu returns home on a hot summer day and wants to have buttermilk. Mrs. Raghu has only curd. What can she do to get buttermilk? Explain",
+   "part": "Answer briefly.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 7,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q43",
+   "text": "\u0007Using suitable apparatus from your laboratory separate the mixture of chalk powder, mustard oil, water and coins. Draw a flow chart to show the separation process.",
+   "part": "Higher Order Thinking Questions.",
+   "printed_page": 52,
+   "unit_no": 3,
+   "part_no": 8,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-3-q45",
+   "text": "\u0007Malar’s mother was preparing to cook dinner. She accidentally mixed ground nuts with urad-dhal. Suggest a suitable method to separate the two substances so that Malar can have ground nuts to eat.",
+   "part": "Higher Order Thinking Questions.",
+   "printed_page": 53,
+   "unit_no": 3,
+   "part_no": 8,
+   "q_no": 4,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-3.6-01",
+   "en-c6-t1-3.6-02",
+   "en-c6-t1-3.6-03",
+   "en-c6-t1-3.6-04",
+   "en-c6-t1-3.6-05",
+   "en-c6-t1-3.6-06",
+   "en-c6-t1-3.6-07",
+   "en-c6-t1-3.6-08",
+   "en-c6-t1-3.6-09"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f7c1368e2ab355361b85",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

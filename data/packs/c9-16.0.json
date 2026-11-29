@@ -1,0 +1,101 @@
+{
+ "id": "c9-16.0",
+ "section_id": "c9-16.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Applied Chemistry",
+ "section_no": "16.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 185,
+ "pages": [
+  185
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-16.0-i1",
+   "en": "Food, medicines, cosmetics, dress materials and gold covering ornaments are some of the items used in our day to day life and all these are associated with chemistry.",
+   "ta": "நமது அன்றாட வாழ்க்கையில் பயன்படுத்தப்படும் உணவு, மருந்துகள், அழகுசாதனப் பொருட்கள், ஆடைப் பொருட்கள் மற்றும் தங்க ஆபரணங்கள் போன்றவை வேதியியலுடன் தொடர்புடையவை.",
+   "probe_ta": "இந்த பொருட்கள் எல்லாம் வேதியியலோடு எப்படி சம்பந்தப்பட்டிருக்கு?",
+   "terms": [
+    "synthetic",
+    "natural chemicals"
+   ],
+   "evidence": "Food, medicines, cosmetics, dress materials and gold covering ornaments are some of the items used in our day to day life.",
+   "chunk_id": "en-c9-16.0-01",
+   "page": 185,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c9-16.0-i2",
+   "en": "Chemists develop new chemical compounds, drugs, fertilizers and pesticides to solve real-world problems like diseases and low crop yield.",
+   "ta": "நோய்கள் மற்றும் குறைந்த பயிர் விளைச்சல் போன்ற நிஜ உலகப் பிரச்சனைகளைத் தீர்க்க, வேதியியலாளர்கள் புதிய வேதியியல் சேர்மங்கள், மருந்துகள், உரங்கள் மற்றும் பூச்சிக்கொல்லிகளை உருவாக்குகிறார்கள்.",
+   "probe_ta": "விவசாயிகளுக்கு உதவும் வகையில் வேதியியலாளர்கள் என்னென்ன புதிய விஷயங்களை உருவாக்குகிறார்கள்?",
+   "terms": [
+    "fertilizers",
+    "pesticides"
+   ],
+   "evidence": "When farmers suffered due to low crop yield and pest-related problems in crop field, chemists developed new chemical fertilizers and pesticides to combat these issues.",
+   "chunk_id": "en-c9-16.0-01",
+   "page": 185,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c9-16.0-i3",
+   "en": "The application of chemical principles and theories to various fields to achieve specific results or solve real-world problems is called applied chemistry.",
+   "ta": "குறிப்பிட்ட முடிவுகளை அடைய அல்லது நிஜ உலகப் பிரச்சனைகளைத் தீர்க்க வேதியியல் கோட்பாடுகள் மற்றும் தத்துவங்களை பல்வேறு துறைகளில் பயன்படுத்துவது applied chemistry என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "வேதியியல் கோட்பாடுகளைப் பயன்படுத்தி பிரச்சனைகளைத் தீர்ப்பதுக்கு என்ன பெயர் வைச்சிருக்காங்க?",
+   "terms": [
+    "applied chemistry"
+   ],
+   "evidence": "This is called applied chemistry.",
+   "chunk_id": "en-c9-16.0-01",
+   "page": 185,
+   "evidence_score": 95.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "applied chemistry",
+   "ta": "பயன் வேதியியல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-16.0-i1",
+   "ta": "இந்த பொருட்கள் எல்லாம் வேதியியலோடு எப்படி சம்பந்தப்பட்டிருக்கு?"
+  },
+  {
+   "idea_id": "c9-16.0-i2",
+   "ta": "விவசாயிகளுக்கு உதவும் வகையில் வேதியியலாளர்கள் என்னென்ன புதிய விஷயங்களை உருவாக்குகிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-16.0-i3",
+   "ta": "வேதியியல் கோட்பாடுகளைப் பயன்படுத்தி பிரச்சனைகளைத் தீர்ப்பதுக்கு என்ன பெயர் வைச்சிருக்காங்க?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-16.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4dbdde6ce957f8d1b79b",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

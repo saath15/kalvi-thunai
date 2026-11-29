@@ -1,0 +1,372 @@
+{
+ "id": "c6-t1-7.0",
+ "section_id": "c6-t1-7.0",
+ "book_id": "c06-sci-en-t1",
+ "class": 6,
+ "term": 1,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 7,
+ "chapter_title": "Computer - An Introduction",
+ "section_no": "7.0",
+ "title_en": "Computer - An Introduction",
+ "title_ta": "கணினி - ஒரு அறிமுகம்",
+ "page": 96,
+ "pages": [
+  96,
+  99
+ ],
+ "key_ideas": [
+  {
+   "id": "c6-t1-7.0-i1",
+   "en": "A computer is an electronic device that processes data and information according to our needs, and we can save the data.",
+   "ta": "கணினி என்பது நமது தேவைகளுக்கு ஏற்ப டேட்டா மற்றும் தகவல்களை process செய்யும் ஒரு எலக்ட்ரானிக் சாதனம் ஆகும், மேலும் நாம் டேட்டாவை சேமிக்கலாம்.",
+   "probe_ta": "கணினி டேட்டாவை எப்படி தகவலாக மாற்றுகிறது?",
+   "terms": [
+    "electronic device",
+    "data",
+    "information"
+   ],
+   "evidence": "Computer is an electronic device that processes the data and Information according to our needs.",
+   "chunk_id": "en-c6-t1-7.0-03",
+   "page": 96,
+   "evidence_score": 96.3
+  },
+  {
+   "id": "c6-t1-7.0-i2",
+   "en": "Charles Babbage designed an analogue computer in the 19th century and is known as the father of the computer, while Augusta Ada Lovelace is admired as the first programmer.",
+   "ta": "19 ஆம் நூற்றாண்டில் சார்லஸ் பாபேஜ் ஒரு அனலாக் கணினியை வடிவமைத்தார், அவர் கணினியின் தந்தை என்று அறியப்படுகிறார்; அகஸ்டா அடா லவ்லேஸ் முதல் நிரலர் என்று போற்றப்படுகிறார்.",
+   "probe_ta": "கணினியை கண்டுபிடித்தவர் யார் என்று சொல்ல முடியுமா?",
+   "terms": [
+    "analogue computer",
+    "father of computer",
+    "programmer"
+   ],
+   "evidence": "He is known as the father of computer.",
+   "chunk_id": "en-c6-t1-7.0-03",
+   "page": 96,
+   "evidence_score": 89.5
+  },
+  {
+   "id": "c6-t1-7.0-i3",
+   "en": "Before computers, people used a tool called abacus for calculations, and later they started using a device called a calculator.",
+   "ta": "கணினிகள் வருவதற்கு முன்பு மக்கள் கணக்கீடுகளுக்கு மணிச் சட்டம் (abacus) என்ற கருவியைப் பயன்படுத்தினர், பின்னர் கணிப்பான் (calculator) என்ற சாதனத்தைப் பயன்படுத்தத் தொடங்கினர்.",
+   "probe_ta": "கணினி வருவதற்கு முன்பு மக்கள் கணக்கு போட என்ன பயன்படுத்தினார்கள்?",
+   "terms": [
+    "abacus",
+    "calculator"
+   ],
+   "evidence": "Later, they started using a device called calculator for calculation.",
+   "chunk_id": "en-c6-t1-7.0-04",
+   "page": 96,
+   "evidence_score": 86.2
+  },
+  {
+   "id": "c6-t1-7.0-i4",
+   "en": "The five generations of computers used vacuum tubes, transistors, integrated circuits, microprocessors, and artificial intelligence respectively.",
+   "ta": "முதல் தலைமுறை கணினிகளில் vacuum tube, இரண்டாம் தலைமுறையில் transistor, மூன்றாம் தலைமுறையில் Integrated Circuit, நான்காம் தலைமுறையில் Micro processor, ஐந்தாம் தலைமுறையில் Artificial Intelligence ஆகியவை பயன்படுத்தப்பட்டன.",
+   "probe_ta": "முதல் தலைமுறை கணினியில் என்ன பயன்படுத்தப்பட்டது?",
+   "terms": [
+    "Vacuum tube",
+    "Transistor",
+    "Integrated Circuits",
+    "Micro processor"
+   ],
+   "evidence": "In the First generation computers, Vacuum tube was used.",
+   "chunk_id": "en-c6-t1-7.0-04",
+   "page": 96,
+   "evidence_score": 75.2
+  },
+  {
+   "id": "c6-t1-7.0-i5",
+   "en": "Data is the information that has to be processed and cannot be used directly by us, while information is a form of processed data.",
+   "ta": "டேட்டா என்பது process செய்யப்பட வேண்டிய தகவல், இதை நேரடியாகப் பயன்படுத்த முடியாது; தகவல் என்பது process செய்யப்பட்ட டேட்டாவின் ஒரு வடிவம்.",
+   "probe_ta": "டேட்டாவுக்கும் தகவலுக்கும் என்ன வித்தியாசம்?",
+   "terms": [
+    "data",
+    "information"
+   ],
+   "evidence": "Teacher: Information is a form of processed data.",
+   "chunk_id": "en-c6-t1-7.0-05",
+   "page": 96,
+   "evidence_score": 92.3
+  },
+  {
+   "id": "c6-t1-7.0-i6",
+   "en": "Software consists of commands or programs used in a computer, divided into operating software and application software, while hardware refers to the parts that help the software to work.",
+   "ta": "மென்பொருள் என்பது கணினியில் பயன்படுத்தப்படும் கட்டளைகள் அல்லது நிரல்களைக் குறிக்கிறது, இது Operating software மற்றும் Application software என இரண்டு வகையாகப் பிரிக்கப்படுகிறது; வன்பொருள் என்பது மென்பொருள் வேலை செய்ய உதவும் கணினியின் பாகங்களைக் குறிக்கிறது.",
+   "probe_ta": "மென்பொருளுக்கும் வன்பொருளுக்கும் என்ன தொடர்பு?",
+   "terms": [
+    "software",
+    "hardware",
+    "Operating software",
+    "Application software"
+   ],
+   "evidence": "Teacher: The commands or programs that are used in computer are called software.",
+   "chunk_id": "en-c6-t1-7.0-05",
+   "page": 96,
+   "evidence_score": 66.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Computer",
+   "ta": "கணினி",
+   "source": "glossary"
+  },
+  {
+   "en": "Abacus",
+   "ta": "மணிச் சட்டம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Calculator",
+   "ta": "கணிப்பான், கணக்கிடும் கருவி",
+   "source": "glossary"
+  },
+  {
+   "en": "Software",
+   "ta": "மென்பொருள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Hardware",
+   "ta": "வன்பொருள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Input device",
+   "ta": "உள்ளீடட்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Output device",
+   "ta": "கவளியீடட்கம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Artificial Intelligence",
+   "ta": "செயற்கை நுண்ணறிவு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c6-t1-7.0-i1",
+   "ta": "கணினி டேட்டாவை எப்படி தகவலாக மாற்றுகிறது?"
+  },
+  {
+   "idea_id": "c6-t1-7.0-i2",
+   "ta": "கணினியை கண்டுபிடித்தவர் யார் என்று சொல்ல முடியுமா?"
+  },
+  {
+   "idea_id": "c6-t1-7.0-i3",
+   "ta": "கணினி வருவதற்கு முன்பு மக்கள் கணக்கு போட என்ன பயன்படுத்தினார்கள்?"
+  },
+  {
+   "idea_id": "c6-t1-7.0-i4",
+   "ta": "முதல் தலைமுறை கணினியில் என்ன பயன்படுத்தப்பட்டது?"
+  },
+  {
+   "idea_id": "c6-t1-7.0-i5",
+   "ta": "டேட்டாவுக்கும் தகவலுக்கும் என்ன வித்தியாசம்?"
+  },
+  {
+   "idea_id": "c6-t1-7.0-i6",
+   "ta": "மென்பொருளுக்கும் வன்பொருளுக்கும் என்ன தொடர்பு?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c6-t1-7-q01",
+   "text": "Who is the father of computer?",
+   "part": "Choose the correct answer.",
+   "printed_page": 100,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 1,
+   "options": [
+    "Martin Luther King",
+    "Graham Bell",
+    "Charlie Chaplin",
+    "Charles Babbage"
+   ]
+  },
+  {
+   "id": "c6-t1-7-q02",
+   "text": "Which of the following is another form of computer?",
+   "part": "Choose the correct answer.",
+   "printed_page": 100,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Blackboard",
+    "Mobile",
+    "Radio",
+    "Book"
+   ]
+  },
+  {
+   "id": "c6-t1-7-q03",
+   "text": "When was the first computer introduced?",
+   "part": "Choose the correct answer.",
+   "printed_page": 100,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "1980",
+    "1947",
+    "1946",
+    "1985"
+   ]
+  },
+  {
+   "id": "c6-t1-7-q04",
+   "text": "Who is the computer’s first programmer?",
+   "part": "Choose the correct answer.",
+   "printed_page": 100,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "Lady Wellington",
+    "Augusta ado Lovelace",
+    "Mary Curie",
+    "Mary Comb"
+   ]
+  },
+  {
+   "id": "c6-t1-7-q05",
+   "text": "Pick out the odd one.",
+   "part": "Choose the correct answer.",
+   "printed_page": 100,
+   "unit_no": 7,
+   "part_no": 1,
+   "q_no": 5,
+   "options": [
+    "Calculator",
+    "Abacus",
+    "Flash card",
+    "Laptop"
+   ]
+  },
+  {
+   "id": "c6-t1-7-q06",
+   "text": "Data is information.",
+   "part": "Fill in the blanks.",
+   "printed_page": 100,
+   "unit_no": 7,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c6-t1-7-q07",
+   "text": "World’s first general purpose computer is",
+   "part": "Fill in the blanks.",
+   "printed_page": 100,
+   "unit_no": 7,
+   "part_no": 2,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c6-t1-7-q08",
+   "text": "Information is data.",
+   "part": "Fill in the blanks.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q09",
+   "text": "Fifth generation computer has intelligence",
+   "part": "Fill in the blanks.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q10",
+   "text": "is the device that uses Index number.",
+   "part": "Fill in the blanks.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q11",
+   "text": "Computer is an electronic device.",
+   "part": "State True or False.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q12",
+   "text": "Sir Isaac Newton invented computer.",
+   "part": "State True or False.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q13",
+   "text": "Computer can do calculations fast.",
+   "part": "State True or False.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q14",
+   "text": "What is a computer?",
+   "part": "Answer briefly.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q15",
+   "text": "Who are the pioneers / forerunners of computer?",
+   "part": "Answer briefly.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q16",
+   "text": "Write a short note on Data.",
+   "part": "Answer briefly.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q17",
+   "text": "Name any four input devices.",
+   "part": "Answer briefly.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q18",
+   "text": "Differentiate hardware and software.",
+   "part": "Answer briefly.",
+   "printed_page": 100
+  },
+  {
+   "id": "c6-t1-7-q19",
+   "text": "Explain in detail above the applications of computer.",
+   "part": "Answer in detail.",
+   "printed_page": 100
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c6-t1-7.0-01",
+   "en-c6-t1-7.0-02",
+   "en-c6-t1-7.0-03",
+   "en-c6-t1-7.0-04",
+   "en-c6-t1-7.0-05",
+   "en-c6-t1-7.0-06",
+   "en-c6-t1-7.0-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T18:01:48+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6395ec849416a6c3357e",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

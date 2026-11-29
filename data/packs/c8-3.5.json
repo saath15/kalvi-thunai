@@ -1,0 +1,194 @@
+{
+ "id": "c8-3.5",
+ "section_id": "c8-3.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.5",
+ "title_en": "Laws of Reflection",
+ "title_ta": "எதிரொளிப்பு விதிகள்",
+ "page": 26,
+ "pages": [
+  26,
+  27
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.5-i1",
+   "en": "When light falls on a shiny, polished, and smooth surface, it bounces back, and this bouncing back is called reflection.",
+   "ta": "ஒளி ஒரு பளபளப்பான, மென்மையான, பட்டை தீட்டப்பட்ட பரப்பின் மீது விழும்போது, அது திரும்பி வருவதை எதிரொளிப்பு என்கிறோம்.",
+   "probe_ta": "பளபளப்பான பரப்பின் மீது மட்டும் ஒளி ஏன் திரும்பி வருகிறது?",
+   "terms": [
+    "reflection",
+    "incident ray"
+   ],
+   "evidence": "A ray of light, falling on a body having a shiny, polished and smooth surface alone is bounced back.",
+   "chunk_id": "en-c8-3.5-01",
+   "page": 26,
+   "evidence_score": 74.7
+  },
+  {
+   "id": "c8-3.5-i2",
+   "en": "Reflection involves two rays: the incident ray that falls on the shiny surface, and the reflected ray that returns into the same medium.",
+   "ta": "எதிரொளிப்பில் இரண்டு கதிர்கள் உள்ளன: பளபளப்பான பரப்பின் மீது விழும் incident ray மற்றும் அதே ஊடகத்தில் திரும்பும் reflected ray.",
+   "probe_ta": "incident ray-க்கும் reflected ray-க்கும் உள்ள வித்தியாசம் என்ன?",
+   "terms": [
+    "incident ray",
+    "reflected ray"
+   ],
+   "evidence": "Reflection involves two rays: incident ray and reflected ray.",
+   "chunk_id": "en-c8-3.5-01",
+   "page": 26,
+   "evidence_score": 81.7
+  },
+  {
+   "id": "c8-3.5-i3",
+   "en": "An imaginary line perpendicular to the reflecting surface at the point where the light ray falls is called the normal.",
+   "ta": "ஒளிக்கதிர் விழும் புள்ளியில், எதிரொளிக்கும் பரப்பிற்கு செங்குத்தாக இருக்கும் கற்பனை கோட்டை normal என்கிறோம்.",
+   "probe_ta": "normal கோடு எப்போது வரையப்படும்?",
+   "terms": [
+    "normal"
+   ],
+   "evidence": "An imaginary line perpendicular to the reflecting surface, at the point of incidence of the light ray, is called the normal.",
+   "chunk_id": "en-c8-3.5-01",
+   "page": 26,
+   "evidence_score": 87.3
+  },
+  {
+   "id": "c8-3.5-i4",
+   "en": "The incident ray, the reflected ray, and the normal at the point of incidence all lie in the same plane.",
+   "ta": "ஒளி விழும் புள்ளியில் உள்ள incident ray, reflected ray மற்றும் normal ஆகியவை ஒரே தளத்தில் அமைகின்றன.",
+   "probe_ta": "இந்த மூன்று கதிர்களும் ஒரே தளத்தில் இல்லாவிட்டால் என்ன ஆகும்?",
+   "terms": [
+    "laws of reflection",
+    "plane"
+   ],
+   "evidence": "The laws of reflection are as follows: The incident ray, the reflected ray and the normal at the point of incidence, all lie in the same plane.",
+   "chunk_id": "en-c8-3.5-01",
+   "page": 26,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c8-3.5-i5",
+   "en": "The angle of incidence and the angle of reflection are always equal.",
+   "ta": "angle of incidence மற்றும் angle of reflection எப்போதும் சமமாக இருக்கும்.",
+   "probe_ta": "i மற்றும் r சமமாக இல்லாவிட்டால் பிரதிபலிப்பு சரியாக இருக்குமா?",
+   "terms": [
+    "angle of incidence",
+    "angle of reflection"
+   ],
+   "evidence": "The angle of incidence (i) and the angle of reflection (r) are always equal.",
+   "chunk_id": "en-c8-3.5-02",
+   "page": 27,
+   "evidence_score": 88.2
+  },
+  {
+   "id": "c8-3.5-i6",
+   "en": "Silver is the best reflector of light, so a thin layer of silver is deposited on plane glass sheets to make mirrors.",
+   "ta": "வெள்ளி ஒளியை சிறப்பாக எதிரொளிப்பதால், plane glass sheets மீது மெல்லிய வெள்ளி அடுக்கு பூசி கண்ணாடிகள் உருவாக்கப்படுகின்றன.",
+   "probe_ta": "கண்ணாடியை உருவாக்க வெள்ளியை மட்டும் ஏன் பயன்படுத்துகிறார்கள்?",
+   "terms": [
+    "reflector",
+    "plane glass"
+   ],
+   "evidence": "That is why a thin layer of silver is deposited on the side of materials like plane glass sheets, to make mirrors.",
+   "chunk_id": "en-c8-3.5-02",
+   "page": 27,
+   "evidence_score": 81.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "reflection",
+   "ta": "எதிரொளிப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "laws of reflection",
+   "ta": "எதிரொளிப்பு விதிகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "reflector",
+   "ta": "எதிரொளிப்பான்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.5-i1",
+   "ta": "பளபளப்பான பரப்பின் மீது மட்டும் ஒளி ஏன் திரும்பி வருகிறது?"
+  },
+  {
+   "idea_id": "c8-3.5-i2",
+   "ta": "incident ray-க்கும் reflected ray-க்கும் உள்ள வித்தியாசம் என்ன?"
+  },
+  {
+   "idea_id": "c8-3.5-i3",
+   "ta": "normal கோடு எப்போது வரையப்படும்?"
+  },
+  {
+   "idea_id": "c8-3.5-i4",
+   "ta": "இந்த மூன்று கதிர்களும் ஒரே தளத்தில் இல்லாவிட்டால் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c8-3.5-i5",
+   "ta": "i மற்றும் r சமமாக இல்லாவிட்டால் பிரதிபலிப்பு சரியாக இருக்குமா?"
+  },
+  {
+   "idea_id": "c8-3.5-i6",
+   "ta": "கண்ணாடியை உருவாக்க வெள்ளியை மட்டும் ஏன் பயன்படுத்துகிறார்கள்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-3-q12",
+   "text": "If the angle of incidence is 45°, then the angle of reflection is ________.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-3-q16",
+   "text": "State the laws of reflection.",
+   "part": "Answer briefly.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 4,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-3.5-01",
+   "en-c8-3.5-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "123b64cad8814747dd7f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-3.0",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

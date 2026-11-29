@@ -1,0 +1,226 @@
+{
+ "id": "c9-18.3",
+ "section_id": "c9-18.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Tissues",
+ "section_no": "18.3",
+ "title_en": "Cell Division",
+ "title_ta": "18.3 செல் பிரிவு",
+ "page": 219,
+ "pages": [
+  219,
+  220,
+  221,
+  222,
+  223
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-18.3-i1",
+   "en": "All living organisms start their life from a single cell, and all cells reproduce by division, which is called cell division.",
+   "ta": "அனைத்து உயிரினங்களும் ஒரு ஒற்றை செல்லிலிருந்து தங்கள் வாழ்வைத் தொடங்குகின்றன, மேலும் அனைத்து செல்களும் பிரிவின் மூலம் இனப்பெருக்கம் செய்கின்றன, இது செல் பிரிவு என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "ஒரு ஒற்றை செல் எப்படி ஒரு பெரிய உயிரினமாக மாறுகிறது?",
+   "terms": [
+    "cell division",
+    "daughter cells"
+   ],
+   "evidence": "Are you aware that all living organisms start their life from a single cell?",
+   "chunk_id": "en-c9-18.3-01",
+   "page": 219,
+   "evidence_score": 84.8
+  },
+  {
+   "id": "c9-18.3-i2",
+   "en": "The three types of cell division that occur in animal cells are Amitosis, Mitosis, and Meiosis.",
+   "ta": "விலங்கு செல்களில் நிகழும் மூன்று வகையான செல் பிரிவுகள் அமிட்டோசிஸ், மைட்டோசிஸ் மற்றும் மீயோசிஸ் ஆகும்.",
+   "probe_ta": "விலங்கு செல்களில் எத்தனை வகையான செல் பிரிவுகள் நிகழ்கின்றன?",
+   "terms": [
+    "Amitosis",
+    "Mitosis",
+    "Meiosis"
+   ],
+   "evidence": "The three types of cell division that occur in animal cells are: I.",
+   "chunk_id": "en-c9-18.3-01",
+   "page": 219,
+   "evidence_score": 97.7
+  },
+  {
+   "id": "c9-18.3-i3",
+   "en": "Mitosis is an equational division where a parent cell divides into two identical daughter cells with the same amount of DNA, chromosome number, and genes as the parent.",
+   "ta": "மைட்டோசிஸ் என்பது ஒரு சமன்பாட்டுப் பிரிவாகும், இதில் ஒரு தாய் செல் இரண்டு ஒரே மாதிரியான சேய் செல்களாகப் பிரிகிறது, ஒவ்வொன்றும் தாய் செல்லின் அதே அளவு DNA, குரோமோசோம் எண்ணிக்கை மற்றும் மரபணுக்களைக் கொண்டுள்ளன.",
+   "probe_ta": "மைட்டோசிஸ் பிரிவில் தாய் செல்லின் குரோமோசோம் எண்ணிக்கை மாறாமல் இருக்குமா?",
+   "terms": [
+    "equational division",
+    "chromosomes",
+    "genes"
+   ],
+   "evidence": "It is also called as equational division.",
+   "chunk_id": "en-c9-18.3-01",
+   "page": 219,
+   "evidence_score": 75.7
+  },
+  {
+   "id": "c9-18.3-i4",
+   "en": "Mitosis consists of two events: Karyokinesis, the division of the nucleus into two daughter nuclei, and Cytokinesis, the division of the cytoplasm into two daughter cells.",
+   "ta": "மைட்டோசிஸ் இரண்டு நிகழ்வுகளைக் கொண்டுள்ளது: கரியோகினேசிஸ், அதாவது உட்கரு இரண்டு சேய் உட்கருக்களாகப் பிரிவது, மற்றும் சைட்டோகினேசிஸ், அதாவது சைட்டோபிளாசம் இரண்டு சேய் செல்களாகப் பிரிவது.",
+   "probe_ta": "மைட்டோசிஸ் பிரிவில் உட்கரு பிரிவதற்கும் சைட்டோபிளாசம் பிரிவதற்கும் உள்ள வித்தியாசம் என்ன?",
+   "terms": [
+    "Karyokinesis",
+    "Cytokinesis"
+   ],
+   "evidence": "The division of the nucleus into two daughter nuclei is called Karyokinesis.",
+   "chunk_id": "en-c9-18.3-02",
+   "page": 220,
+   "evidence_score": 85.5
+  },
+  {
+   "id": "c9-18.3-i5",
+   "en": "Meiosis is a reduction division that produces sex cells or gametes, reducing the chromosome number from diploid (2n) to haploid (n) and producing four daughter cells from one parent cell.",
+   "ta": "மீயோசிஸ் என்பது பாலியல் செல்கள் அல்லது கேமட்களை உருவாக்கும் ஒரு ஒடுக்கப் பிரிவாகும், இது குரோமோசோம் எண்ணிக்கையை டிப்ளாய்டு (2n) இலிருந்து ஹாப்ளாய்டு (n) ஆகக் குறைத்து, ஒரு தாய் செல்லிலிருந்து நான்கு சேய் செல்களை உருவாக்குகிறது.",
+   "probe_ta": "மீயோசிஸ் பிரிவில் குரோமோசோம் எண்ணிக்கை பாதியாகக் குறைகிறது அல்லவா?",
+   "terms": [
+    "meiosis",
+    "gametes",
+    "haploid",
+    "diploid"
+   ],
+   "evidence": "Meiosis produces four daughter cells from a parent cell.",
+   "chunk_id": "en-c9-18.3-03",
+   "page": 220,
+   "evidence_score": 85.2
+  },
+  {
+   "id": "c9-18.3-i6",
+   "en": "Meiosis consists of two divisions, and the first division produces two haploid cells that are different from the parent cell in chromosome number, while the second division produces four haploid cells.",
+   "ta": "மீயோசிஸ் இரண்டு பிரிவுகளைக் கொண்டுள்ளது, முதல் பிரிவு இரண்டு ஹாப்ளாய்டு செல்களை உருவாக்குகிறது, அவை குரோமோசோம் எண்ணிக்கையில் தாய் செல்லிலிருந்து வேறுபட்டவை, இரண்டாவது பிரிவு நான்கு ஹாப்ளாய்டு செல்களை உருவாக்குகிறது.",
+   "probe_ta": "மீயோசிஸ் பிரிவில் மொத்தம் எத்தனை பிரிவுகள் உள்ளன?",
+   "terms": [
+    "meiosis",
+    "haploid"
+   ],
+   "evidence": "The daughter cells are similar to parent cell in the chromosome number (Homotypic).",
+   "chunk_id": "en-c9-18.3-05",
+   "page": 221,
+   "evidence_score": 65.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Cell division",
+   "ta": "செல் பிரிவு",
+   "source": "llm"
+  },
+  {
+   "en": "Amitosis",
+   "ta": "அமிட்டோசிஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "Mitosis",
+   "ta": "மைட்டோசிஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "Meiosis",
+   "ta": "மீயோசிஸ்",
+   "source": "glossary"
+  },
+  {
+   "en": "Karyokinesis",
+   "ta": "கரியோகினேசிஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "Cytokinesis",
+   "ta": "சைட்டோகினேசிஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "Diploid",
+   "ta": "டிப்ளாய்டு",
+   "source": "llm"
+  },
+  {
+   "en": "Haploid",
+   "ta": "ஹாப்ளாய்டு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-18.3-i1",
+   "ta": "ஒரு ஒற்றை செல் எப்படி ஒரு பெரிய உயிரினமாக மாறுகிறது?"
+  },
+  {
+   "idea_id": "c9-18.3-i2",
+   "ta": "விலங்கு செல்களில் எத்தனை வகையான செல் பிரிவுகள் நிகழ்கின்றன?"
+  },
+  {
+   "idea_id": "c9-18.3-i3",
+   "ta": "மைட்டோசிஸ் பிரிவில் தாய் செல்லின் குரோமோசோம் எண்ணிக்கை மாறாமல் இருக்குமா?"
+  },
+  {
+   "idea_id": "c9-18.3-i4",
+   "ta": "மைட்டோசிஸ் பிரிவில் உட்கரு பிரிவதற்கும் சைட்டோபிளாசம் பிரிவதற்கும் உள்ள வித்தியாசம் என்ன?"
+  },
+  {
+   "idea_id": "c9-18.3-i5",
+   "ta": "மீயோசிஸ் பிரிவில் குரோமோசோம் எண்ணிக்கை பாதியாகக் குறைகிறது அல்லவா?"
+  },
+  {
+   "idea_id": "c9-18.3-i6",
+   "ta": "மீயோசிஸ் பிரிவில் மொத்தம் எத்தனை பிரிவுகள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-18.2",
+   "reason": "Uses the term animal tissues to introduce the three types of cell division in animal cells.",
+   "evidence": "The three types of cell division that occur in animal cells are: I.",
+   "chunk_id": "en-c9-18.3-01",
+   "evidence_score": 84.5,
+   "title_en": "Animal Tissues",
+   "class": 9,
+   "term": null,
+   "chapter": 18
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-18.3-01",
+   "en-c9-18.3-02",
+   "en-c9-18.3-03",
+   "en-c9-18.3-04",
+   "en-c9-18.3-05",
+   "en-c9-18.3-06",
+   "en-c9-18.3-07",
+   "en-c9-18.3-08",
+   "en-c9-18.3-09",
+   "en-c9-18.3-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ba07f291d55c87d5cf36",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-18.1",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

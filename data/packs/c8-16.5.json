@@ -1,0 +1,165 @@
+{
+ "id": "c8-16.5",
+ "section_id": "c8-16.5",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 16,
+ "chapter_title": "Microorganisms",
+ "section_no": "16.5",
+ "title_en": "Protozoa",
+ "title_ta": "புரோட்டோசோவா",
+ "page": 183,
+ "pages": [
+  183,
+  184
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-16.5-i1",
+   "en": "A protozoan is a single-celled eukaryote included under the kingdom Protista, studied in protozoology, and found in ponds, oceans, moist soil, and the cells of plants and animals causing diseases.",
+   "ta": "புரோட்டோசோவான் என்பது ஒற்றை செல் கொண்ட eukaryote ஆகும், இது Protista பேரினத்தின் கீழ் சேர்க்கப்பட்டுள்ளது, புரோட்டோசோவாலஜி மூலம் ஆய்வு செய்யப்படுகிறது, மேலும் குளங்கள், பெருங்கடல்கள், ஈரமான மண் மற்றும் தாவரங்கள், விலங்குகளின் செல்களில் நோய்களை ஏற்படுத்தும் இடங்களில் காணப்படுகிறது.",
+   "probe_ta": "புரோட்டோசோவாக்கள் எந்தெந்த இடங்களில் வாழ்கின்றன?",
+   "terms": [
+    "eukaryote",
+    "Protista"
+   ],
+   "evidence": "They are included under the kingdom Protista.",
+   "chunk_id": "en-c8-16.5-01",
+   "page": 183,
+   "evidence_score": 88.9
+  },
+  {
+   "id": "c8-16.5-i2",
+   "en": "Protozoans have specialized organelles for movement, feeding, and other functions, and are classified into ciliates, flagellates, pseudopods, and sporozoans based on locomotion structures.",
+   "ta": "புரோட்டோசோவாக்களுக்கு இயக்கம், உணவு உட்கொள்ளல் மற்றும் பிற செயல்பாடுகளுக்குப் பயன்படும் சிறப்பு organelles உள்ளன, இவை cilia, flagella, pseudopodia ஆகியவற்றின் அடிப்படையில் ciliates, flagellates, pseudopods, sporozoans என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "புரோட்டோசோவாக்கள் எப்படி நகர்கின்றன?",
+   "terms": [
+    "ciliates",
+    "flagellates",
+    "pseudopods",
+    "sporozoans"
+   ],
+   "evidence": "Protozoans have specialized organelles.",
+   "chunk_id": "en-c8-16.5-01",
+   "page": 183,
+   "evidence_score": 98.7
+  },
+  {
+   "id": "c8-16.5-i3",
+   "en": "Amoeba is an irregular-shaped unicellular organism found in ponds, possessing a cell membrane, cytoplasm, and nucleus, and it moves and catches prey using pseudopodia, forming food vacuoles.",
+   "ta": "Amoeba என்பது குளங்களில் காணப்படும் ஒழுங்கற்ற வடிவம் கொண்ட ஒற்றை செல் உயிரினம், இது செல் சவ்வு, cytoplasm மற்றும் கரு ஆகியவற்றைக் கொண்டுள்ளது, இது pseudopodia மூலம் நகர்ந்து உணவைப் பிடித்து food vacuoles உருவாக்குகிறது.",
+   "probe_ta": "Amoeba எப்படி உணவை விழுங்குகிறது?",
+   "terms": [
+    "cell membrane",
+    "pseudopodia",
+    "food vacuoles"
+   ],
+   "evidence": "It has cell membrane, cytoplasm and nucleus.",
+   "chunk_id": "en-c8-16.5-03",
+   "page": 184,
+   "evidence_score": 90.9
+  },
+  {
+   "id": "c8-16.5-i4",
+   "en": "Amoeba has contractile vacuoles in its cytoplasm for excretion and reproduces by fission and sporulation.",
+   "ta": "Amoebாவின் cytoplasm-ல் கழிவுகளை வெளியேற்ற contractile vacuoles உள்ளன, இது fission மற்றும் sporulation மூலம் இனப்பெருக்கம் செய்கிறது.",
+   "probe_ta": "Amoeba-வில் கழிவுகளை வெளியேற்றும் உறுப்பு எது?",
+   "terms": [
+    "contractile vacuoles",
+    "fission",
+    "sporulation"
+   ],
+   "evidence": "Amoeba reproduces by means of fission and sporulation.",
+   "chunk_id": "en-c8-16.5-03",
+   "page": 184,
+   "evidence_score": 83.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "Protozoan",
+   "ta": "புரோட்டோசோவான்",
+   "source": "llm"
+  },
+  {
+   "en": "Eukaryote",
+   "ta": "உட்கரு கொண்ட உயிரினம்",
+   "source": "llm"
+  },
+  {
+   "en": "Pseudopodia",
+   "ta": "பொய் கால்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "Contractile vacuole",
+   "ta": "சுருங்கும் vacuole",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-16.5-i1",
+   "ta": "புரோட்டோசோவாக்கள் எந்தெந்த இடங்களில் வாழ்கின்றன?"
+  },
+  {
+   "idea_id": "c8-16.5-i2",
+   "ta": "புரோட்டோசோவாக்கள் எப்படி நகர்கின்றன?"
+  },
+  {
+   "idea_id": "c8-16.5-i3",
+   "ta": "Amoeba எப்படி உணவை விழுங்குகிறது?"
+  },
+  {
+   "idea_id": "c8-16.5-i4",
+   "ta": "Amoeba-வில் கழிவுகளை வெளியேற்றும் உறுப்பு எது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c6-t1-5.2",
+   "reason": "Builds on the concept of unicellular organisms to describe protozoans as single-celled eukaryotes.",
+   "evidence": "Protozoans have specialized organelles.",
+   "chunk_id": "en-c8-16.5-01",
+   "evidence_score": 61.5,
+   "title_en": "\u0007Unicellular and Multicellular Organisms",
+   "class": 6,
+   "term": 1,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-16-q20",
+   "text": "Write the names of any three protozoans.",
+   "part": "Answer very briefly.",
+   "printed_page": 190,
+   "unit_no": 16,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-16.5-01",
+   "en-c8-16.5-02",
+   "en-c8-16.5-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:51+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b202d0862af5c2bc1c30",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

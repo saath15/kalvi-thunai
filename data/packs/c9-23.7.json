@@ -1,0 +1,112 @@
+{
+ "id": "c9-23.7",
+ "section_id": "c9-23.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.7",
+ "title_en": "Aeroponics",
+ "title_ta": "23.7 ஏரோபோனிக்ஸ்",
+ "page": 278,
+ "pages": [
+  278
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.7-i1",
+   "en": "The aeroponic system is a high-tech type of hydroponic gardening where the growth medium is primarily air.",
+   "ta": "ஏரோபோனிக் சிஸ்டம் என்பது ஹைட்ரோபோனிக் தோட்டக்கலையின் ஒரு உயர் தொழில்நுட்ப வகை, இதில் வளரும் ஊடகம் பெரும்பாலும் காற்றாக இருக்கும்.",
+   "probe_ta": "இந்த முறையில் செடியின் வேர்கள் காற்றில் தொங்கினால் எப்படி வளரும்?",
+   "terms": [
+    "aeroponic system",
+    "hydroponic gardening"
+   ],
+   "evidence": "The aeroponic system is the high-tech type of hydroponic gardening.",
+   "chunk_id": "en-c9-23.7-01",
+   "page": 278,
+   "evidence_score": 96.2
+  },
+  {
+   "id": "c9-23.7-i2",
+   "en": "The roots hang in the air and are misted with nutrient solution at regular short intervals to prevent them from drying out rapidly.",
+   "ta": "வேர்கள் காற்றில் தொங்கி, ஊட்டச்சத்து கரைசலால் அடிக்கடி தெளிக்கப்படுகின்றன, ஏனெனில் தெளிப்பு நிறுத்தப்பட்டால் வேர்கள் வேகமாக காய்ந்துவிடும்.",
+   "probe_ta": "தெளிப்பு சுழற்சி தடைபட்டால் வேர்களுக்கு என்ன ஆகும்?",
+   "terms": [
+    "nutrient solution",
+    "misting"
+   ],
+   "evidence": "The roots hang in the air and are misted with nutrient solution.",
+   "chunk_id": "en-c9-23.7-01",
+   "page": 278,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c9-23.7-i3",
+   "en": "A short cycle timer controls the nutrient pump to run for a few seconds every couple of minutes.",
+   "ta": "ஒரு ஷார்ட் சைக்கிள் டைமர் ஊட்டச்சத்து பம்பை சில விநாடிகள் ஒவ்வொரு சில நிமிடங்களுக்கும் இயங்கச் செய்கிறது.",
+   "probe_ta": "பம்ப் ஏன் சில விநாடிகள் மட்டுமே இயங்க வேண்டும்?",
+   "terms": [
+    "timer",
+    "nutrient pump"
+   ],
+   "evidence": "A timer controls the nutrient pump much like other types of hydroponic systems, except that the aeroponic system needs a short cycle timer that runs the pump for a few seconds every couple of minutes.",
+   "chunk_id": "en-c9-23.7-01",
+   "page": 278,
+   "evidence_score": 84.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "aeroponic system",
+   "ta": "ஏரோபோனிக் சிஸ்டம்",
+   "source": "llm"
+  },
+  {
+   "en": "nutrient solution",
+   "ta": "ஊட்டச்சத்து கரைசல்",
+   "source": "llm"
+  },
+  {
+   "en": "Pump",
+   "ta": "இழறப்பான்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.7-i1",
+   "ta": "இந்த முறையில் செடியின் வேர்கள் காற்றில் தொங்கினால் எப்படி வளரும்?"
+  },
+  {
+   "idea_id": "c9-23.7-i2",
+   "ta": "தெளிப்பு சுழற்சி தடைபட்டால் வேர்களுக்கு என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-23.7-i3",
+   "ta": "பம்ப் ஏன் சில விநாடிகள் மட்டுமே இயங்க வேண்டும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.7-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:59+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "b3011531e08359680137",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

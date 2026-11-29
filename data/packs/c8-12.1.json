@@ -1,0 +1,147 @@
+{
+ "id": "c8-12.1",
+ "section_id": "c8-12.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.1",
+ "title_en": "Dalton’s Atomic Theory",
+ "title_ta": "டால்டனின் அணுக் கோட்பாடு",
+ "page": 124,
+ "pages": [
+  124,
+  125
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.1-i1",
+   "en": "John Dalton proposed a model of the atom known as Dalton’s atomic theory in 1808 based on his experiments.",
+   "ta": "ஜான் டால்டன் தனது சோதனைகளின் அடிப்படையில் 1808 ஆம் ஆண்டில் டால்டனின் அணுக் கோட்பாடு என்ற அணு மாதிரியை முன்மொழிந்தார்.",
+   "probe_ta": "டால்டன் தனது அணு கோட்பாட்டை எந்த வருடத்தில் முன்மொழிந்தார்?",
+   "terms": [
+    "Dalton's atomic theory"
+   ],
+   "evidence": "He proposed a model of atom known as Dalton’s atomic theory in 1808 based on his experiments.",
+   "chunk_id": "en-c8-12.1-01",
+   "page": 124,
+   "evidence_score": 95.7
+  },
+  {
+   "id": "c8-12.1-i2",
+   "en": "All matter is made up of extremely small particles called atoms, and atoms of the same element are identical in size, shape, mass, and properties.",
+   "ta": "அனைத்து பருப்பொருட்களும் அணுக்கள் எனப்படும் மிகச் சிறிய துகள்களால் ஆனவை, மேலும் ஒரே தனிமத்தின் அணுக்கள் அளவு, வடிவம், நிறை மற்றும் பண்புகளில் ஒரே மாதிரியானவை.",
+   "probe_ta": "ஒரே தனிமத்தின் அணுக்கள் அனைத்தும் ஒரே மாதிரியானவையா?",
+   "terms": [
+    "atoms"
+   ],
+   "evidence": "Atoms of the same element are identical in all aspects (size, shape, mass and properties).",
+   "chunk_id": "en-c8-12.1-01",
+   "page": 124,
+   "evidence_score": 91.0
+  },
+  {
+   "id": "c8-12.1-i3",
+   "en": "Atoms can neither be created nor destroyed, meaning an atom is indestructible.",
+   "ta": "அணுக்களை உருவாக்கவோ அழிக்கவோ முடியாது, அதாவது அணு பிளக்க முடியாதது (indestructible).",
+   "probe_ta": "அணுக்களை அழிக்க முடியுமா?",
+   "terms": [
+    "indestructible"
+   ],
+   "evidence": "Atoms can neither be created nor be destroyed. i.e., atom is indestructible.",
+   "chunk_id": "en-c8-12.1-01",
+   "page": 124,
+   "evidence_score": 86.8
+  },
+  {
+   "id": "c8-12.1-i4",
+   "en": "Atoms of different elements may combine with each other in a fixed simple ratio to form molecules, and an atom is the smallest particle of matter that takes part in a chemical reaction.",
+   "ta": "வெவ்வேறு தனிமங்களின் அணுக்கள் ஒன்றோடொன்று ஒரு நிலையான எளிய விகிதத்தில் இணைந்து மூலக்கூறுகளை உருவாக்குகின்றன, மேலும் அணு என்பது வேதிவினையில் பங்கேற்கும் பருப்பொருளின் மிகச்சிறிய துகள் ஆகும்.",
+   "probe_ta": "அணுக்கள் இணைந்து மூலக்கூறுகளை உருவாக்குமா?",
+   "terms": [
+    "molecules",
+    "chemical reaction"
+   ],
+   "evidence": "An atom is the smallest particle of matter that takes part in a chemical reaction.",
+   "chunk_id": "en-c8-12.1-01",
+   "page": 124,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "atoms",
+   "ta": "அணுக்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "molecules",
+   "ta": "மூலக்கூறுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "chemical reaction",
+   "ta": "வேதிவினை",
+   "source": "llm"
+  },
+  {
+   "en": "indestructible",
+   "ta": "பிளக்க முடியாத",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.1-i1",
+   "ta": "டால்டன் தனது அணு கோட்பாட்டை எந்த வருடத்தில் முன்மொழிந்தார்?"
+  },
+  {
+   "idea_id": "c8-12.1-i2",
+   "ta": "ஒரே தனிமத்தின் அணுக்கள் அனைத்தும் ஒரே மாதிரியானவையா?"
+  },
+  {
+   "idea_id": "c8-12.1-i3",
+   "ta": "அணுக்களை அழிக்க முடியுமா?"
+  },
+  {
+   "idea_id": "c8-12.1-i4",
+   "ta": "அணுக்கள் இணைந்து மூலக்கூறுகளை உருவாக்குமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-12-q01",
+   "text": "____________ is the smallest particle of an element.",
+   "part": "Fill in the blanks.",
+   "printed_page": 136
+  },
+  {
+   "id": "c8-12-q02",
+   "text": "An element is composed of ____________ atoms.",
+   "part": "Fill in the blanks.",
+   "printed_page": 137
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-12.1-01",
+   "en-c8-12.1-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:44+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1340fea28775626e7fd5",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

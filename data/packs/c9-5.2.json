@@ -1,0 +1,118 @@
+{
+ "id": "c9-5.2",
+ "section_id": "c9-5.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 5,
+ "chapter_title": "Magnetism and Electromagnetism",
+ "section_no": "5.2",
+ "title_en": "Magnetic Field Lines",
+ "title_ta": "காந்தப்புலக் கோடுகள்",
+ "page": 53,
+ "pages": [
+  53
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-5.2-i1",
+   "en": "A magnetic field line is a curve where the tangent at any point gives the direction of the magnetic field, and they start at the north pole and end at the south pole.",
+   "ta": "காந்தப்புலக் கோடு என்பது ஒரு வளைவு ஆகும், எந்தப் புள்ளியிலும் அதன் தொடுகோடு காந்தப்புலத்தின் திசையைக் கொடுக்கிறது, அவை வட துருவத்தில் தொடங்கி தென் துருவத்தில் முடிகின்றன.",
+   "probe_ta": "காந்தப்புலக் கோடுகள் எங்கிருந்து தொடங்கி எங்க முடிவடையும்?",
+   "terms": [
+    "Magnetic field line"
+   ],
+   "evidence": "They start at north pole and ends at south pole.",
+   "chunk_id": "en-c9-5.2-01",
+   "page": 53,
+   "evidence_score": 85.1
+  },
+  {
+   "id": "c9-5.2-i2",
+   "en": "Magnetic flux is the number of magnetic field lines passing through a given area, denoted by ϕ and its unit is weber (Wb).",
+   "ta": "காந்தப் பாயமானது ஒரு குறிப்பிட்ட பரப்பளவைக் கடந்து செல்லும் காந்தப்புலக் கோடுகளின் எண்ணிக்கை ஆகும், இது ϕ எனக் குறிக்கப்படுகிறது மற்றும் அதன் அலகு வெபர் (Wb) ஆகும்.",
+   "probe_ta": "காந்தப் பாயத்தோட அலகு என்ன?",
+   "terms": [
+    "Magnetic flux",
+    "Weber"
+   ],
+   "evidence": "It is denoted by ϕ and its unit is weber (Wb).",
+   "chunk_id": "en-c9-5.2-01",
+   "page": 53,
+   "evidence_score": 94.3
+  },
+  {
+   "id": "c9-5.2-i3",
+   "en": "Magnetic lines of force are closed, continuous curves extending through the body of the magnet, they never intersect, and the magnetic field strength is maximum at the poles than at the equator.",
+   "ta": "காந்த விசைக்கோடுகள் காந்தத்தின் உடற்பகுதி வழியாக நீளும் மூடிய, தொடர்ச்சியான வளைவுகள் ஆகும், அவை ஒருபோதும் வெட்டிக்கொள்ளாது, மேலும் காந்தப்புல வலிமை பூமத்திய ரேகையை விட துருவங்களில் அதிகமாக இருக்கும்.",
+   "probe_ta": "காந்த விசைக்கோடுகள் ஏன் ஒன்றையொன்று வெட்டிக்கொள்ளக் கூடாது?",
+   "terms": [
+    "Magnetic lines of force",
+    "Magnetic field strength"
+   ],
+   "evidence": "The Magnetic field strength will be maximum at the poles than at the equator.",
+   "chunk_id": "en-c9-5.2-01",
+   "page": 53,
+   "evidence_score": 95.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "Magnetic flux",
+   "ta": "காந்தப் பாயம்",
+   "source": "llm"
+  },
+  {
+   "en": "Weber",
+   "ta": "வெபர்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-5.2-i1",
+   "ta": "காந்தப்புலக் கோடுகள் எங்கிருந்து தொடங்கி எங்க முடிவடையும்?"
+  },
+  {
+   "idea_id": "c9-5.2-i2",
+   "ta": "காந்தப் பாயத்தோட அலகு என்ன?"
+  },
+  {
+   "idea_id": "c9-5.2-i3",
+   "ta": "காந்த விசைக்கோடுகள் ஏன் ஒன்றையொன்று வெட்டிக்கொள்ளக் கூடாது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-5.1",
+   "reason": "Uses the concept of magnetic field direction and region defined in the previous section.",
+   "evidence": "Figure 5.3 Magnetic flux The number of magnetic field lines crossing unit area kept normal to the direction of field lines is called magnetic flux density.",
+   "chunk_id": "en-c9-5.2-01",
+   "evidence_score": 60.2,
+   "title_en": "Magnetic field (B)",
+   "class": 9,
+   "term": null,
+   "chapter": 5
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-5.2-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:48+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6b7fc93b024c052a7e1b",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

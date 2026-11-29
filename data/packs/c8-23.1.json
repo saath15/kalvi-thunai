@@ -1,0 +1,130 @@
+{
+ "id": "c8-23.1",
+ "section_id": "c8-23.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Libre Office Calc",
+ "section_no": "23.1",
+ "title_en": "Spreadsheet",
+ "title_ta": "ஸ்ப்ரெட்ஷீட்",
+ "page": 276,
+ "pages": [
+  276
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-23.1-i1",
+   "en": "There are numerous applications possible using electronic spreadsheets, including payment of bills, income tax calculations, and invoices.",
+   "ta": "மின்னணு ஸ்ப்ரெட்ஷீட்களைப் பயன்படுத்தி பல பயன்பாடுகள் சாத்தியம், அவற்றில் கட்டணங்கள் செலுத்துதல், வருமான வரி கணக்கீடுகள் மற்றும் இன்வாய்ஸ்கள் ஆகியவை அடங்கும்.",
+   "probe_ta": "ஸ்ப்ரெட்ஷீட்-ஐ வைத்து என்னென்ன வேலைகள் செய்யலாம்?",
+   "terms": [
+    "electronic spreadsheets",
+    "applications"
+   ],
+   "evidence": "There are numerous applications possible using electronic spreadsheets.",
+   "chunk_id": "en-c8-23.1-01",
+   "page": 276,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c8-23.1-i2",
+   "en": "Calculations are automated through the built-in mathematical, financial and statistical functions in electronic spreadsheets.",
+   "ta": "மின்னணு ஸ்ப்ரெட்ஷீட்களில் உள்ளமைக்கப்பட்ட கணித, நிதி மற்றும் புள்ளிவிவர செயல்பாடுகள் மூலம் கணக்கீடுகள் தானியங்கி முறையில் செய்யப்படுகின்றன.",
+   "probe_ta": "கணக்கீடுகள் எப்படி தானாக நடக்கின்றன?",
+   "terms": [
+    "functions",
+    "calculations"
+   ],
+   "evidence": "Calculations are automated through the built-in mathematical, financial and statistical functions.",
+   "chunk_id": "en-c8-23.1-01",
+   "page": 276,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c8-23.1-i3",
+   "en": "Worksheet data can be viewed in the form of graphs or charts.",
+   "ta": "வொர்க்ஷீட் தரவை வரைபடங்கள் அல்லது சார்ட்டுகள் வடிவில் பார்க்கலாம்.",
+   "probe_ta": "தரவை வேறு எப்படி பார்க்கலாம்?",
+   "terms": [
+    "graphs",
+    "charts"
+   ],
+   "evidence": "Worksheet data can be viewed in the form of graphs or charts.",
+   "chunk_id": "en-c8-23.1-01",
+   "page": 276,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "electronic spreadsheets",
+   "ta": "மின்னணு ஸ்ப்ரெட்ஷீட்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "functions",
+   "ta": "செயல்பாடுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "graphs",
+   "ta": "வரைபடங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "charts",
+   "ta": "சார்ட்டுகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-23.1-i1",
+   "ta": "ஸ்ப்ரெட்ஷீட்-ஐ வைத்து என்னென்ன வேலைகள் செய்யலாம்?"
+  },
+  {
+   "idea_id": "c8-23.1-i2",
+   "ta": "கணக்கீடுகள் எப்படி தானாக நடக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-23.1-i3",
+   "ta": "தரவை வேறு எப்படி பார்க்கலாம்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-23.0",
+   "reason": "This section defines what a spreadsheet is, building on the introduction to Libre Office Calc and spreadsheets.",
+   "evidence": "There are numerous applications possible using electronic spreadsheets.",
+   "chunk_id": "en-c8-23.1-01",
+   "evidence_score": 60.3,
+   "title_en": "Introduction",
+   "class": 8,
+   "term": null,
+   "chapter": 23
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-23.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6d719e867ea5bb00f0ff",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

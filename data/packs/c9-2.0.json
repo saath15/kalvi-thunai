@@ -1,0 +1,86 @@
+{
+ "id": "c9-2.0",
+ "section_id": "c9-2.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 2,
+ "chapter_title": "Motion",
+ "section_no": "2.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 14,
+ "pages": [
+  14
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-2.0-i1",
+   "en": "Motion is the change in the position of an object with respect to its surrounding, and everything in the universe is in motion.",
+   "ta": "இயக்கம் என்பது ஒரு பொருளின் இடத்தை அதன் சுற்றுப்புறத்தைப் பொறுத்து மாற்றுவதாகும், மேலும் பிரபஞ்சத்தில் உள்ள அனைத்தும் இயக்கத்தில் உள்ளன.",
+   "probe_ta": "பூமி சூரியனைச் சுற்றி வருவதால், நகராதது போல் தோன்றும் பொருளும் உண்மையில் ஏன் நகர்கிறது?",
+   "terms": [
+    "motion",
+    "position"
+   ],
+   "evidence": "Everything in the universe is in motion.",
+   "chunk_id": "en-c9-2.0-01",
+   "page": 14,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-2.0-i2",
+   "en": "Motion is described in terms of distance, speed, acceleration and time.",
+   "ta": "இயக்கம் என்பது தூரம், வேகம், முடுக்கம் மற்றும் நேரம் ஆகியவற்றின் அடிப்படையில் விவரிக்கப்படுகிறது.",
+   "probe_ta": "இயக்கத்தை அளக்க எந்தெந்த அளவுகள் தேவை?",
+   "terms": [
+    "distance",
+    "speed",
+    "acceleration",
+    "time"
+   ],
+   "evidence": "Motion is described in terms of distance, speed, acceleration and time.",
+   "chunk_id": "en-c9-2.0-01",
+   "page": 14,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "Motion",
+   "ta": "இயக்கம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-2.0-i1",
+   "ta": "பூமி சூரியனைச் சுற்றி வருவதால், நகராதது போல் தோன்றும் பொருளும் உண்மையில் ஏன் நகர்கிறது?"
+  },
+  {
+   "idea_id": "c9-2.0-i2",
+   "ta": "இயக்கத்தை அளக்க எந்தெந்த அளவுகள் தேவை?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-2.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:31+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2ab7c0b1663cd71e3a47",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

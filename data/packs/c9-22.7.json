@@ -1,0 +1,115 @@
+{
+ "id": "c9-22.7",
+ "section_id": "c9-22.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "World of Microbes",
+ "section_no": "22.7",
+ "title_en": "Diseases Transmitted by Animals",
+ "title_ta": "22.7 விலங்குகள் மூலம் பரவும் நோய்கள்",
+ "page": 266,
+ "pages": [
+  266
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-22.7-i1",
+   "en": "Swine Flu first originated from pigs and is caused by a virus that affects pigs and has started infecting humans, spreading through air and affecting the respiratory system.",
+   "ta": "பன்றி காய்ச்சல் முதலில் பன்றிகளிலிருந்து வந்தது, இது பன்றிகளை பாதிக்கும் வைரஸால் வருகிறது, மனிதர்களையும் பாதிக்கத் தொடங்கியுள்ளது; இது காற்றின் மூலம் பரவி சுவாச மண்டலத்தை பாதிக்கிறது.",
+   "probe_ta": "பன்றி காய்ச்சல் எந்த விலங்கிலிருந்து முதலில் வந்தது?",
+   "terms": [
+    "Swine Flu",
+    "respiratory system",
+    "virus"
+   ],
+   "evidence": "Swine Flu first originated from pigs.",
+   "chunk_id": "en-c9-22.7-01",
+   "page": 266,
+   "evidence_score": 98.6
+  },
+  {
+   "id": "c9-22.7-i2",
+   "en": "Swine Flu is transmitted from person to person by inhalation or ingestion of droplets containing virus from people sneezing or coughing, and symptoms include fever, cough, nasal secretion, fatigue, headache, sore throat, rashes, body ache, chills, nausea, vomiting, diarrhoea and shortness of breath.",
+   "ta": "பன்றி காய்ச்சல் பாதிக்கப்பட்டவர்கள் தும்மும்போது அல்லது இருமும்போது வெளியேறும் வைரஸ் உள்ள droplets-ஐ சுவாசிப்பதன் அல்லது உள்ளிழுப்பதன் மூலம் ஒருவரிடமிருந்து மற்றொருவருக்கு பரவுகிறது; காய்ச்சல், இருமல், மூக்கு நீர் வடிதல், சோர்வு, தலைவலி, தொண்டை வலி, தடிப்புகள், உடல் வலி, குளிர், குமட்டல், வாந்தி, வயிற்றுப்போக்கு மற்றும் மூச்சுத் திணறல் ஆகியவை அறிகுறிகள்.",
+   "probe_ta": "பன்றி காய்ச்சல் ஒருவரிடமிருந்து மற்றொருவருக்கு எப்படி பரவுகிறது?",
+   "terms": [
+    "droplets",
+    "symptoms"
+   ],
+   "evidence": "It is transmitted from person to person by inhalation or ingestion of droplets containing virus from people sneezing or coughing.",
+   "chunk_id": "en-c9-22.7-01",
+   "page": 266,
+   "evidence_score": 97.7
+  },
+  {
+   "id": "c9-22.7-i3",
+   "en": "Avian influenza is a contagious bird disease caused by viruses, carried and spread by poultry, wild birds and pet birds, with an incubation period of 2-7 days, and people with close contact with infected birds or contaminated surfaces transmit this disease.",
+   "ta": "பறவைக் காய்ச்சல் என்பது வைரஸ்களால் வரும் ஒரு தொற்று பறவை நோய் ஆகும், இது கோழி வகைகள், காட்டுப் பறவைகள் மற்றும் செல்லப் பறவைகளால் பரவுகிறது, இதன் incubation period 2-7 நாட்கள்; பாதிக்கப்பட்ட பறவைகள் அல்லது அவற்றின் சுரப்புகளால் மாசுபட்ட இடங்களுடன் நெருங்கிய தொடர்பு கொண்டவர்கள் இந்த நோயை பரப்புகிறார்கள்.",
+   "probe_ta": "பறவைக் காய்ச்சல் எந்த பறவைகளால் பரவுகிறது?",
+   "terms": [
+    "Avian influenza",
+    "incubation period"
+   ],
+   "evidence": "Avian influenza is a contagious bird disease caused by viruses.",
+   "chunk_id": "en-c9-22.7-01",
+   "page": 266,
+   "evidence_score": 99.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Swine Flu",
+   "ta": "பன்றி காய்ச்சல்",
+   "source": "llm"
+  },
+  {
+   "en": "Avian influenza",
+   "ta": "பறவைக் காய்ச்சல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-22.7-i1",
+   "ta": "பன்றி காய்ச்சல் எந்த விலங்கிலிருந்து முதலில் வந்தது?"
+  },
+  {
+   "idea_id": "c9-22.7-i2",
+   "ta": "பன்றி காய்ச்சல் ஒருவரிடமிருந்து மற்றொருவருக்கு எப்படி பரவுகிறது?"
+  },
+  {
+   "idea_id": "c9-22.7-i3",
+   "ta": "பறவைக் காய்ச்சல் எந்த பறவைகளால் பரவுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-22.7-01",
+   "en-c9-22.7-02"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:53+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "50df9a2dfe92aa60e50b",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.6",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

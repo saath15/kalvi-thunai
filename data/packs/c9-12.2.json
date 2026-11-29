@@ -1,0 +1,123 @@
+{
+ "id": "c9-12.2",
+ "section_id": "c9-12.2",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Periodic Classification of Elements",
+ "section_no": "12.2",
+ "title_en": "Modern Periodic Table",
+ "title_ta": "நவீன காலமுறை அட்டவணை",
+ "page": 141,
+ "pages": [
+  141,
+  142,
+  144
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-12.2-i1",
+   "en": "Moseley proved that element properties depend on atomic number, not atomic mass, leading to the modern periodic table arranged by increasing atomic number.",
+   "ta": "மோஸ்லி தனிமங்களின் பண்புகள் அணு எண்ணைப் பொறுத்தது, அணு நிறையைப் பொறுத்தது அல்ல என்று நிரூபித்தார், இதனால் நவீன காலமுறை அட்டவணை அணு எண் அதிகரிக்கும் வரிசையில் அமைக்கப்பட்டது.",
+   "probe_ta": "நவீன காலமுறை அட்டவணையில் தனிமங்கள் எந்த வரிசையில் அடுக்கப்பட்டுள்ளன?",
+   "terms": [
+    "atomic number",
+    "modern periodic table"
+   ],
+   "evidence": "Consequently, the modern periodic table was prepared by arranging elements in the increasing order of their atomic number.",
+   "chunk_id": "en-c9-12.2-01",
+   "page": 141,
+   "evidence_score": 66.3
+  },
+  {
+   "id": "c9-12.2-i2",
+   "en": "The modern periodic law states that the chemical and physical properties of elements are periodic functions of their atomic numbers.",
+   "ta": "நவீன காலமுறை விதிப்படி, தனிமங்களின் வேதியியல் மற்றும் இயற்பியல் பண்புகள் அவற்றின் அணு எண்களின் காலமுறை சார்புகளாகும்.",
+   "probe_ta": "நவீன காலமுறை விதி என்ன கூறுகிறது?",
+   "terms": [
+    "modern periodic law"
+   ],
+   "evidence": "Hence, the modern periodic law can be stated as follows: “The chemical and physical properties of the elements are the periodic functions of their atomic numbers”.",
+   "chunk_id": "en-c9-12.2-01",
+   "page": 141,
+   "evidence_score": 82.7
+  },
+  {
+   "id": "c9-12.2-i3",
+   "en": "The modern periodic table has 18 groups and 7 periods, with elements placed in periods based on the number of shells in their atoms.",
+   "ta": "நவீன காலமுறை அட்டவணையில் 18 குரூப்புகளும் 7 பீரியடுகளும் உள்ளன, அணுக்களில் உள்ள ஷெல்களின் எண்ணிக்கையின் அடிப்படையில் தனிமங்கள் பீரியடுகளில் வைக்கப்படுகின்றன.",
+   "probe_ta": "நவீன காலமுறை அட்டவணையில் எத்தனை குரூப்புகளும் பீரியடுகளும் உள்ளன?",
+   "terms": [
+    "groups",
+    "periods",
+    "shells"
+   ],
+   "evidence": "There are seven periods in the periodic table. � � The elements are placed in periods based on the number of shells in their atoms. � � Vertical columns in",
+   "chunk_id": "en-c9-12.2-01",
+   "page": 141,
+   "evidence_score": 76.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "atomic number",
+   "ta": "அணு எண்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-12.2-i1",
+   "ta": "நவீன காலமுறை அட்டவணையில் தனிமங்கள் எந்த வரிசையில் அடுக்கப்பட்டுள்ளன?"
+  },
+  {
+   "idea_id": "c9-12.2-i2",
+   "ta": "நவீன காலமுறை விதி என்ன கூறுகிறது?"
+  },
+  {
+   "idea_id": "c9-12.2-i3",
+   "ta": "நவீன காலமுறை அட்டவணையில் எத்தனை குரூப்புகளும் பீரியடுகளும் உள்ளன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-12.1",
+   "reason": "Builds on the early concepts of grouping elements by atomic mass before introducing atomic number.",
+   "evidence": "The elements of group 2 are also metals.",
+   "chunk_id": "en-c9-12.2-04",
+   "evidence_score": 62.5,
+   "title_en": "Early Concepts of Classification of Elements",
+   "class": 9,
+   "term": null,
+   "chapter": 12
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-12.2-01",
+   "en-c9-12.2-02",
+   "en-c9-12.2-03",
+   "en-c9-12.2-04",
+   "en-c9-12.2-05",
+   "en-c9-12.2-06",
+   "en-c9-12.2-07",
+   "en-c9-12.2-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:17+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "da31423d8d9d598381d3",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

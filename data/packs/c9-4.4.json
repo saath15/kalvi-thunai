@@ -1,0 +1,139 @@
+{
+ "id": "c9-4.4",
+ "section_id": "c9-4.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Electric Charge and Electric Current",
+ "section_no": "4.4",
+ "title_en": "Effects of electric current",
+ "title_ta": "4.4 மின்சார மின்னோட்டத்தின் விளைவுகள்",
+ "page": 45,
+ "pages": [
+  45,
+  46
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-4.4-i1",
+   "en": "When current flows and is resisted, heat is produced because electrons suffer resistance; this conversion of electrical energy into heat is called Joule heating.",
+   "ta": "மின்னோட்டம் பாயும்போது அது எதிர்க்கப்படும்போது, எலக்ட்ரான்கள் எதிர்ப்பைச் சந்திப்பதால் வெப்பம் உருவாகிறது; இந்த மின் ஆற்றல் வெப்ப ஆற்றலாக மாறுவது ஜூல் வெப்பம் எனப்படும்.",
+   "probe_ta": "மின்கம்பி சூடாகக் காரணம் என்ன?",
+   "terms": [
+    "Joule heating",
+    "electric current"
+   ],
+   "evidence": "When the flow of current is ‘resisted’ generally heat is produced.",
+   "chunk_id": "en-c9-4.4-01",
+   "page": 45,
+   "evidence_score": 71.2
+  },
+  {
+   "id": "c9-4.4-i2",
+   "en": "Passing current through an electrolyte like copper sulphate solution causes chemical effects such as electroplating, where both electrons and positive ions conduct electricity, a process called electrolysis.",
+   "ta": "காப்பர் சல்பேட் கரைசல் போன்ற மின்பகு திரவத்தின் வழியாக மின்னோட்டம் பாயும்போது மின்வேதியியல் விளைவான மின்முலாம் பூசுதல் நிகழ்கிறது; இதில் எலக்ட்ரான்களும் நேர்மின் அயனிகளும் கடத்துகின்றன, இந்த செயல்முறை மின்னாற்பகுப்பு எனப்படும்.",
+   "probe_ta": "மின்னாற்பகுப்பு என்றால் என்ன?",
+   "terms": [
+    "electroplating",
+    "electrolyte",
+    "electrolysis"
+   ],
+   "evidence": "This is called as electroplating.",
+   "chunk_id": "en-c9-4.4-02",
+   "page": 45,
+   "evidence_score": 71.4
+  },
+  {
+   "id": "c9-4.4-i3",
+   "en": "Electric current produces a magnetic effect, creating a magnetic field perpendicular to the direction of current flow, as discovered by Oersted.",
+   "ta": "மின்சார மின்னோட்டம் காந்த விளைவை ஏற்படுத்துகிறது, இது மின்னோட்டத்தின் திசைக்குச் செங்குத்தாக ஒரு காந்தப்புலத்தை உருவாக்குகிறது, இதனை ஓஸ்டெட் கண்டுபிடித்தார்.",
+   "probe_ta": "மின்னோட்டம் பாயும்போது காந்தப்புலம் வருமா?",
+   "terms": [
+    "magnetic effect",
+    "magnetic field"
+   ],
+   "evidence": "They travel between brain and the organs through nervous system. electricity Figure 4.12 Direction of current and magnetic field develops a magnetic field perpendicular to the direction of the flow of current.",
+   "chunk_id": "en-c9-4.4-03",
+   "page": 46,
+   "evidence_score": 71.3
+  }
+ ],
+ "terms": [
+  {
+   "en": "electrolyte",
+   "ta": "மின்பகு திரவம்",
+   "source": "glossary"
+  },
+  {
+   "en": "electroplating",
+   "ta": "மின்முலாம் பூசுதல்",
+   "source": "llm"
+  },
+  {
+   "en": "magnetic effect",
+   "ta": "காந்த விளைவு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-4.4-i1",
+   "ta": "மின்கம்பி சூடாகக் காரணம் என்ன?"
+  },
+  {
+   "idea_id": "c9-4.4-i2",
+   "ta": "மின்னாற்பகுப்பு என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c9-4.4-i3",
+   "ta": "மின்னோட்டம் பாயும்போது காந்தப்புலம் வருமா?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-4.0",
+   "reason": "Relies on the introduction's definition of electric current.",
+   "evidence": "They travel between brain and the organs through nervous system. electricity Figure 4.12 Direction of current and magnetic field develops a magnetic field perpendicular to the direction of the flow of current.",
+   "chunk_id": "en-c9-4.4-03",
+   "evidence_score": 60.8,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-4.4-01",
+   "en-c9-4.4-02",
+   "en-c9-4.4-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:46+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "5159cf8236368d432b3a",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.1",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.3",
+    "reason": "no sentence of this section supports the link (best 58 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

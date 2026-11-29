@@ -1,0 +1,213 @@
+{
+ "id": "c8-22.6",
+ "section_id": "c8-22.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 22,
+ "chapter_title": "Conservation of Plants and Animals",
+ "section_no": "22.6",
+ "title_en": "Conservation",
+ "title_ta": "பாதுகாப்பு",
+ "page": 269,
+ "pages": [
+  269,
+  270,
+  271
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-22.6-i1",
+   "en": "Conservation means protecting and managing wildlife and natural resources like forests and water.",
+   "ta": "வனஉயிரி மற்றும் காடு, தண்ணீர் போன்ற இயற்கை வளங்களை பாதுகாத்து, நிர்வகிப்பது பாதுகாப்பு ஆகும்.",
+   "probe_ta": "எதிர்கால தலைமுறைக்கு ஏதாவது மிச்சம் வைக்க நாம இப்போ என்ன செய்யணும்?",
+   "terms": [
+    "Conservation",
+    "Wildlife",
+    "Natural resources"
+   ],
+   "evidence": "Conservation is the protection, preservation, management of wildlife and natural resource such as forest and water.",
+   "chunk_id": "en-c8-22.6-01",
+   "page": 269,
+   "evidence_score": 74.6
+  },
+  {
+   "id": "c8-22.6-i2",
+   "en": "In-situ conservation protects living resources within their natural ecosystem through protected areas like national parks and sanctuaries.",
+   "ta": "அவற்றின் இயற்கை சூழல் மண்டலத்திற்கு உள்ளேயே வாழும் வளங்களை பாதுகாப்பது உள்ளக பாதுகாப்பு ஆகும்.",
+   "probe_ta": "தேசிய பூங்காவுல மரம் வெட்டவோ விவசாயம் செய்யவோ அனுமதி இருக்கா?",
+   "terms": [
+    "In-situ conservation",
+    "Natural ecosystem",
+    "National parks"
+   ],
+   "evidence": "They are: In-situ conservation (within habitat) Ex-situ conservation (outside the habitat) It is nothing but conservation of living resources within the natural ecosystem in which they occur.",
+   "chunk_id": "en-c8-22.6-01",
+   "page": 269,
+   "evidence_score": 66.7
+  },
+  {
+   "id": "c8-22.6-i3",
+   "en": "National parks are strictly reserved areas where activities like forestry, grazing, and cultivation are not permitted.",
+   "ta": "தேசிய பூங்காக்கள் வனஉயிரிகளின் நன்மைக்காக கண்டிப்பாக ஒதுக்கப்பட்ட பகுதிகள், அங்கு மரம் வெட்டுதல், மேய்ச்சல், விவசாயம் அனுமதிக்கப்படாது.",
+   "probe_ta": "தேசிய பூங்காவுல தனியார் உரிமை அனுமதிக்கப்படுமா?",
+   "terms": [
+    "National park",
+    "Wildlife",
+    "Private ownership"
+   ],
+   "evidence": "Here, activities like forestry, grazing or cultivation are not permitted.",
+   "chunk_id": "en-c8-22.6-01",
+   "page": 269,
+   "evidence_score": 94.5
+  },
+  {
+   "id": "c8-22.6-i4",
+   "en": "Wildlife sanctuaries are protected areas reserved for animals where human activities like timber harvesting and private ownership are allowed.",
+   "ta": "வனஉயிரி சரணாலயங்கள் விலங்குகளின் பாதுகாப்புக்காக ஒதுக்கப்பட்டவை, அங்கு மரம் அறுவடை, வனப் பொருட்கள் சேகரிப்பு, தனியார் உரிமை அனுமதிக்கப்படும்.",
+   "probe_ta": "சரணாலயத்துல சுற்றுலாப் பயணிகள் வர அனுமதி இருக்கா?",
+   "terms": [
+    "Wildlife sanctuary",
+    "Human activities",
+    "Private ownership"
+   ],
+   "evidence": "Wildlife sanctuaries Sanctuary is a protected area which is reserved for the conservation of animals only.",
+   "chunk_id": "en-c8-22.6-05",
+   "page": 270,
+   "evidence_score": 72.6
+  },
+  {
+   "id": "c8-22.6-i5",
+   "en": "Ex-situ conservation is the conservation of wildlife outside their habitat, using strategies like zoos, botanical gardens, and tissue culture.",
+   "ta": "வாழ்விடத்திற்கு வெளியே வனஉயிரிகளை பாதுகாப்பது புறநிலை பாதுகாப்பு ஆகும், விலங்கியல் பூங்காக்கள், தாவரவியல் பூங்காக்கள், திசு வளர்ப்பு மூலம் இது செய்யப்படுகிறது.",
+   "probe_ta": "திசு வளர்ப்புல செடியை எப்படி வளர்க்குறாங்க?",
+   "terms": [
+    "Ex-situ conservation",
+    "Botanical gardens",
+    "Tissue culture"
+   ],
+   "evidence": "It is the conservation of wildlife outside their habitat.",
+   "chunk_id": "en-c8-22.6-12",
+   "page": 271,
+   "evidence_score": 96.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "Conservation",
+   "ta": "பாதுகாப்பு",
+   "source": "glossary"
+  },
+  {
+   "en": "Wildlife",
+   "ta": "வனஉயிரி",
+   "source": "glossary"
+  },
+  {
+   "en": "National park",
+   "ta": "தேசியபூங்கா",
+   "source": "glossary"
+  },
+  {
+   "en": "Endangered species",
+   "ta": "ஆபத்தான இனங்கள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Eco system",
+   "ta": "சூழியல் மண்டலம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-22.6-i1",
+   "ta": "எதிர்கால தலைமுறைக்கு ஏதாவது மிச்சம் வைக்க நாம இப்போ என்ன செய்யணும்?"
+  },
+  {
+   "idea_id": "c8-22.6-i2",
+   "ta": "தேசிய பூங்காவுல மரம் வெட்டவோ விவசாயம் செய்யவோ அனுமதி இருக்கா?"
+  },
+  {
+   "idea_id": "c8-22.6-i3",
+   "ta": "தேசிய பூங்காவுல தனியார் உரிமை அனுமதிக்கப்படுமா?"
+  },
+  {
+   "idea_id": "c8-22.6-i4",
+   "ta": "சரணாலயத்துல சுற்றுலாப் பயணிகள் வர அனுமதி இருக்கா?"
+  },
+  {
+   "idea_id": "c8-22.6-i5",
+   "ta": "திசு வளர்ப்புல செடியை எப்படி வளர்க்குறாங்க?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-22-q04",
+   "text": "Insitu conservation is________",
+   "part": "Choose the best answer.",
+   "printed_page": 274,
+   "unit_no": 22,
+   "part_no": 1,
+   "q_no": 4,
+   "options": [
+    "off site conservation",
+    "on site conservation",
+    "\u0007Both a and b",
+    "None of these"
+   ]
+  },
+  {
+   "id": "c8-22-q24",
+   "text": "Discuss the advantages of in-situ and ex-situ conservation.",
+   "part": "Answer in detail.",
+   "printed_page": 275,
+   "unit_no": 22,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  },
+  {
+   "id": "c8-22-q25",
+   "text": "Write about the types of conservation.",
+   "part": "Answer in detail.",
+   "printed_page": 275,
+   "unit_no": 22,
+   "part_no": 6,
+   "q_no": 3,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-22.6-01",
+   "en-c8-22.6-02",
+   "en-c8-22.6-03",
+   "en-c8-22.6-04",
+   "en-c8-22.6-05",
+   "en-c8-22.6-06",
+   "en-c8-22.6-07",
+   "en-c8-22.6-08",
+   "en-c8-22.6-09",
+   "en-c8-22.6-10",
+   "en-c8-22.6-11",
+   "en-c8-22.6-12"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d8236c4784909dddf1ae",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

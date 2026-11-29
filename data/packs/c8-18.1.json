@@ -1,0 +1,123 @@
+{
+ "id": "c8-18.1",
+ "section_id": "c8-18.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Life",
+ "section_no": "18.1",
+ "title_en": "Biological Organisation",
+ "title_ta": "உயிரியல் ஒருங்கமைவு",
+ "page": 205,
+ "pages": [
+  205
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-18.1-i1",
+   "en": "Biological organisation starts at the submicroscopic molecular level, passes through the microscopic cellular level and the organismic level, and finally ends in the ecosystem and the biosphere.",
+   "ta": "உயிரியல் ஒருங்கமைவு மூலக்கூறு நிலையில் தொடங்கி, செல் நிலையில் மற்றும் உயிரின நிலையில் கடந்து, இறுதியாக சுற்றுச்சூழல் மற்றும் உயிர்க்கோளத்தில் முடிகிறது.",
+   "probe_ta": "உயிரியல் ஒருங்கமைவு எந்தெந்த நிலைகளில் செல்கிறது?",
+   "terms": [
+    "biological organisation",
+    "ecosystem",
+    "biosphere"
+   ],
+   "evidence": "Finally it ends in ecosystem and the biosphere.",
+   "chunk_id": "en-c8-18.1-01",
+   "page": 205,
+   "evidence_score": 91.5
+  },
+  {
+   "id": "c8-18.1-i2",
+   "en": "Atoms are the lowest unit at the submicroscopic level while the cells are the smallest unit at the microscopic level, and atoms combine to form molecules which undergo chemical reaction to form organelles of the cells.",
+   "ta": "துணை நுண்ணிய அளவில் அணுக்கள் மிகச்சிறிய அலகு, நுண்ணிய அளவில் செல்கள் மிகச்சிறிய அலகு. அணுக்கள் இணைந்து மூலக்கூறுகளை உருவாக்குகின்றன, அவை வேதியியல் வினைக்கு உட்பட்டு செல்களின் உறுப்புகளை உருவாக்குகின்றன.",
+   "probe_ta": "துணை நுண்ணிய அளவில் மிகச்சிறிய அலகு எது, நுண்ணிய அளவில் மிகச்சிறிய அலகு எது?",
+   "terms": [
+    "atoms",
+    "molecules",
+    "organelles"
+   ],
+   "evidence": "Atoms combine to form molecule which undergo chemical reaction to form organelles of the cells.",
+   "chunk_id": "en-c8-18.1-01",
+   "page": 205,
+   "evidence_score": 98.9
+  },
+  {
+   "id": "c8-18.1-i3",
+   "en": "A group of similar cells meant for a specific function constitutes a tissue, several tissues together constitute an organ, many organs acting together constitute an organ system, and several organ systems together constitute the organism.",
+   "ta": "குறிப்பிட்ட செயல்பாட்டிற்காக ஒரே மாதிரியான செல்களின் குழு திசுவை உருவாக்குகிறது, பல திசுக்கள் சேர்ந்து ஒரு உறுப்பை உருவாக்குகின்றன, பல உறுப்புகள் சேர்ந்து ஒரு உறுப்பு மண்டலத்தை உருவாக்குகின்றன, பல உறுப்பு மண்டலங்கள் சேர்ந்து உயிரினத்தை உருவாக்குகின்றன.",
+   "probe_ta": "திசு, உறுப்பு, உறுப்பு மண்டலம் மற்றும் உயிரினம் ஆகியவற்றுக்கு இடையே உள்ள தொடர்பு என்ன?",
+   "terms": [
+    "tissue",
+    "organ",
+    "organ system",
+    "organism"
+   ],
+   "evidence": "Several organ systems together constitute the organism.",
+   "chunk_id": "en-c8-18.1-01",
+   "page": 205,
+   "evidence_score": 100.0
+  }
+ ],
+ "terms": [
+  {
+   "en": "biological organisation",
+   "ta": "உயிரியல் ஒருங்கமைவு",
+   "source": "glossary"
+  },
+  {
+   "en": "ecosystem",
+   "ta": "உயிர்க்கோளம்",
+   "source": "glossary"
+  },
+  {
+   "en": "biosphere",
+   "ta": "உயிர்க்கோளம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-18.1-i1",
+   "ta": "உயிரியல் ஒருங்கமைவு எந்தெந்த நிலைகளில் செல்கிறது?"
+  },
+  {
+   "idea_id": "c8-18.1-i2",
+   "ta": "துணை நுண்ணிய அளவில் மிகச்சிறிய அலகு எது, நுண்ணிய அளவில் மிகச்சிறிய அலகு எது?"
+  },
+  {
+   "idea_id": "c8-18.1-i3",
+   "ta": "திசு, உறுப்பு, உறுப்பு மண்டலம் மற்றும் உயிரினம் ஆகியவற்றுக்கு இடையே உள்ள தொடர்பு என்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-18.1-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "26f183928eef7b01090a",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-18.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

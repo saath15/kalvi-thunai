@@ -1,0 +1,110 @@
+{
+ "id": "c9-8.11",
+ "section_id": "c9-8.11",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 8,
+ "chapter_title": "Sound",
+ "section_no": "8.11",
+ "title_en": "Electrocardiogram (ECG)",
+ "title_ta": "எலக்ட்ரோகார்டியோகிராம் (ECG)",
+ "page": 98,
+ "pages": [
+  98
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-8.11-i1",
+   "en": "The electrocardiogram (ECG) is one of the simplest and oldest cardiac investigations available and can provide useful information for assessing cardiac patients.",
+   "ta": "எலக்ட்ரோகார்டியோகிராம் (ECG) என்பது கிடைக்கும் எளிமையான மற்றும் பழமையான இதய பரிசோதனைகளில் ஒன்றாகும், இது இதய நோயாளிகளின் மதிப்பீட்டிற்கு பயனுள்ள தகவல்களை வழங்குகிறது.",
+   "probe_ta": "ECG ஏன் இதய நோயாளிகளுக்கு முக்கியமானது?",
+   "terms": [
+    "ECG"
+   ],
+   "evidence": "The electrocardiogram (ECG) is one of the simplest and oldest cardiac investigations available.",
+   "chunk_id": "en-c9-8.11-01",
+   "page": 98,
+   "evidence_score": 99.5
+  },
+  {
+   "id": "c9-8.11-i2",
+   "en": "In ECG, the sound variation produced by the heart is converted into electric signals, making it a representation of the electrical activity of the heart muscle as it changes with time.",
+   "ta": "ECG-யில், இதயத்தால் உருவாக்கப்படும் ஒலி மாறுபாடு மின் சமிக்ஞைகளாக மாற்றப்படுகிறது, இதனால் இது நேரத்தைப் பொறுத்து மாறும் இதயத் தசையின் மின் செயல்பாட்டின் பிரதிநிதித்துவமாகிறது.",
+   "probe_ta": "ECG-யில் இதயத்தின் ஒலி எப்படி மின் சமிக்ஞையாக மாறுகிறது?",
+   "terms": [
+    "ECG"
+   ],
+   "evidence": "In ECG, the sound variation produced by heart is converted into electric signals.",
+   "chunk_id": "en-c9-8.11-01",
+   "page": 98,
+   "evidence_score": 95.1
+  },
+  {
+   "id": "c9-8.11-i3",
+   "en": "Usually it is printed on paper for easy analysis, and the sum of this electrical activity, when amplified and recorded for just a few seconds, is known as an ECG.",
+   "ta": "பொதுவாக இது எளிதான பகுப்பாய்விற்காக காகிதத்தில் அச்சிடப்படுகிறது, மேலும் இந்த மின் செயல்பாட்டின் கூடுதல், சில விநாடிகள் மட்டும் பெருக்கப்பட்டு பதிவு செய்யப்படும்போது ECG என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "ECG ஏன் காகிதத்தில் அச்சிடப்படுகிறது?",
+   "terms": [
+    "ECG"
+   ],
+   "evidence": "The sum of this electrical activity, when amplified and recorded for just a few seconds is known as an ECG.",
+   "chunk_id": "en-c9-8.11-01",
+   "page": 98,
+   "evidence_score": 99.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "ECG",
+   "ta": "எலக்ட்ரோகார்டியோகிராம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-8.11-i1",
+   "ta": "ECG ஏன் இதய நோயாளிகளுக்கு முக்கியமானது?"
+  },
+  {
+   "idea_id": "c9-8.11-i2",
+   "ta": "ECG-யில் இதயத்தின் ஒலி எப்படி மின் சமிக்ஞையாக மாறுகிறது?"
+  },
+  {
+   "idea_id": "c9-8.11-i3",
+   "ta": "ECG ஏன் காகிதத்தில் அச்சிடப்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-8.11-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:07+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "a8ec1a7e0971e8780b43",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.9",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-8.10",
+    "reason": "no sentence of this section supports the link (best 49 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

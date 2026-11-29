@@ -1,0 +1,40 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    # Keys are optional: the app starts and shows its main screen without a .env file.
+    # Compose 2.24+ skips a missing file when required is false.
+    env_file:
+      - path: .env
+        required: false
+    # Evaluation prototype for the hackathon: 18+ gate, fictional demo family, banner, noindex,
+    # and a separate empty family per browser. Remove both for a real family install.
+    environment:
+      KT_EVALUATION: "1"
+      KT_VOICE_PROVIDER: "gemini"  # use a Gemini key made only for this deployment
+      KT_DEMO_FAMILIES: "1"
+    # Hardening: unprivileged user (set in the Dockerfile), read-only root filesystem, no Linux
+    # capabilities, no privilege escalation. Only the named volumes below and /tmp are writable.
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      # Named volumes (not bind mounts) so the unprivileged user can write to them on a fresh start.
+      - kt-state:/app/data/state   # family profiles and sessions (SQLite)
+      - kt-cache:/app/data/cache   # run-time speech cache and research cache
+      - kt-index:/app/data/index   # full book search index, when an admin has ingested the books
+      - kt-book:/app/data/book     # ingested book text (never committed to the repository)
+      - kt-logs:/app/logs
+    restart: unless-stopped
+
+volumes:
+  kt-state:
+  kt-cache:
+  kt-index:
+  kt-book:
+  kt-logs:

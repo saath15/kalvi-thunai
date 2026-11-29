@@ -1,0 +1,126 @@
+{
+ "id": "c9-13.1",
+ "section_id": "c9-13.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 13,
+ "chapter_title": "Chemical Bonding",
+ "section_no": "13.1",
+ "title_en": "Kossel – Lewis approach to chemical bonds",
+ "title_ta": "கோசல்-லூயிஸ் அணுகுமுறை",
+ "page": 148,
+ "pages": [
+  148,
+  149,
+  150
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-13.1-i1",
+   "en": "Noble gases have stable electronic configurations and little or no tendency to combine with other elements, so their valency is zero.",
+   "ta": "உன்னத வாயுக்கள் நிலையான மின்னணு அமைப்பைக் கொண்டுள்ளன, மற்றவற்றுடன் சேரும் தன்மை இல்லாததால் அவற்றின் இணைதிறன் பூஜ்ஜியம்.",
+   "probe_ta": "உன்னத வாயுக்கள் ஏன் மற்றவற்றுடன் சேர்வதில்லை?",
+   "terms": [
+    "noble gases",
+    "electronic configuration",
+    "valency"
+   ],
+   "evidence": "Table 13.1 The electronic configurations of noble gases",
+   "chunk_id": "en-c9-13.1-01",
+   "page": 148,
+   "evidence_score": 69.1
+  },
+  {
+   "id": "c9-13.1-i2",
+   "en": "Atoms combine to form molecules because they have incomplete valence shells and tend to attain a stable electronic configuration of eight electrons, known as the Octet rule.",
+   "ta": "அணுக்கள் முழுமையற்ற வெளி ஓட்டைக் கொண்டுள்ளதால் எட்டு எலக்ட்ரான்கள் கொண்ட நிலையான அமைப்பை அடைய முயன்று மூலக்கூறுகளை உருவாக்குகின்றன, இது எண்ம விதி என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "எட்டு எலக்ட்ரான்கள் ஏன் நிலையான அமைப்பாகக் கருதப்படுகிறது?",
+   "terms": [
+    "Octet rule",
+    "valence shell"
+   ],
+   "evidence": "According to this, atoms of all elements, other than inert gases, combine to form molecules because they have incomplete valence shell and tend to attain a stable electronic configuration similar to noble gases.",
+   "chunk_id": "en-c9-13.1-03",
+   "page": 149,
+   "evidence_score": 84.7
+  },
+  {
+   "id": "c9-13.1-i3",
+   "en": "Atoms can combine either by transferring valence electrons from one atom to another or by sharing valence electrons to achieve a stable outer shell of eight electrons.",
+   "ta": "அணுக்கள் எட்டு எலக்ட்ரான்கள் கொண்ட நிலையான வெளி ஓட்டை அடைய ஒரு அணுவிலிருந்து மற்றொரு அணுவுக்கு எலக்ட்ரான்களை மாற்றியமைப்பதன் மூலமோ அல்லது பகிர்தல் மூலமோ இணைகின்றன.",
+   "probe_ta": "எலக்ட்ரான்களை மாற்றாமல் பகிர முடியுமா?",
+   "terms": [
+    "valence electrons",
+    "sharing"
+   ],
+   "evidence": "Atoms can combine either by transfer of valence electrons from one atom to another or by sharing of valence electrons in order to achieve the stable outer shell of eight electrons.",
+   "chunk_id": "en-c9-13.1-03",
+   "page": 149,
+   "evidence_score": 89.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "electronic configuration",
+   "ta": "மின்னணு அமைப்பு",
+   "source": "llm"
+  },
+  {
+   "en": "valency",
+   "ta": "இணைதிறன",
+   "source": "glossary"
+  },
+  {
+   "en": "Octet rule",
+   "ta": "எண்ம விதி",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-13.1-i1",
+   "ta": "உன்னத வாயுக்கள் ஏன் மற்றவற்றுடன் சேர்வதில்லை?"
+  },
+  {
+   "idea_id": "c9-13.1-i2",
+   "ta": "எட்டு எலக்ட்ரான்கள் ஏன் நிலையான அமைப்பாகக் கருதப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-13.1-i3",
+   "ta": "எலக்ட்ரான்களை மாற்றாமல் பகிர முடியுமா?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-13.1-01",
+   "en-c9-13.1-02",
+   "en-c9-13.1-03",
+   "en-c9-13.1-04",
+   "en-c9-13.1-05",
+   "en-c9-13.1-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:17+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "335b56d00336d9a50002",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-12.2",
+    "reason": "not an earlier section"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "c8-18.0",
+ "section_id": "c8-18.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 18,
+ "chapter_title": "Organisation of Life",
+ "section_no": "18.0",
+ "title_en": "Introduction",
+ "title_ta": "உயிரியல் ஒருங்கமைவு அறிமுகம்",
+ "page": 205,
+ "pages": [
+  205
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-18.0-i1",
+   "en": "Organisms are classified into prokaryotes and eukaryotes based on structural organization, where prokaryotes lack a true nucleus and eukaryotes have a well-defined nucleus covered by a membrane.",
+   "ta": "உயிரினங்களை புரோகேரியோட்டுகள் மற்றும் யூகேரியோட்டுகள் என்று கட்டமைப்பு அடிப்படையில் பிரிக்கலாம். புரோகேரியோட்டுகளில் உண்மையான உட்கரு இல்லை, யூகேரியோட்டுகளில் சவ்வு உள்ள உட்கரு உள்ளது.",
+   "probe_ta": "எந்த உயிரினங்களில் உண்மையான உட்கரு இல்லை, எந்த உயிரினங்களில் சவ்வு உள்ள உட்கரு உள்ளது?",
+   "terms": [
+    "prokaryotes",
+    "eukaryotes"
+   ],
+   "evidence": "These organisms are called prokaryotes.",
+   "chunk_id": "en-c8-18.0-01",
+   "page": 205,
+   "evidence_score": 71.8
+  },
+  {
+   "id": "c8-18.0-i2",
+   "en": "Unicellular organisms have a single cell body, such as yeasts and amoeba, while multicellular organisms like plants, animals and human beings are made of a large number of cells.",
+   "ta": "ஒற்றை உயிரணு உயிரினங்கள் ஒரு செல் உடலைக் கொண்டவை, எடுத்துக்காட்டாக ஈஸ்ட் மற்றும் அமீபா. பல உயிரணு உயிரினங்களான தாவரங்கள், விலங்குகள் மற்றும் மனிதர்கள் பல செல்களால் ஆனவை.",
+   "probe_ta": "ஒற்றை உயிரணு மற்றும் பல உயிரணு உயிரினங்களுக்கு இடையே உள்ள வேறுபாடு என்ன?",
+   "terms": [
+    "unicellular organisms",
+    "multicellular organisms"
+   ],
+   "evidence": "Organisms such as plants, animals and human beings are made of a large number of cells and they are called multicellular organisms.",
+   "chunk_id": "en-c8-18.0-01",
+   "page": 205,
+   "evidence_score": 74.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "prokaryotes",
+   "ta": "புரோகேரியோட்டுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "eukaryotes",
+   "ta": "யூகேரியோட்டுகள்",
+   "source": "llm"
+  },
+  {
+   "en": "unicellular organisms",
+   "ta": "ஒற்றை உயிரணு உயிரினங்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "multicellular organisms",
+   "ta": "பல உயிரணு உயிரினங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-18.0-i1",
+   "ta": "எந்த உயிரினங்களில் உண்மையான உட்கரு இல்லை, எந்த உயிரினங்களில் சவ்வு உள்ள உட்கரு உள்ளது?"
+  },
+  {
+   "idea_id": "c8-18.0-i2",
+   "ta": "ஒற்றை உயிரணு மற்றும் பல உயிரணு உயிரினங்களுக்கு இடையே உள்ள வேறுபாடு என்ன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-18.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c5bd1a9e8c629e79e738",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

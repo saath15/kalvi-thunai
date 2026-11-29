@@ -1,0 +1,201 @@
+{
+ "id": "c8-9.3",
+ "section_id": "c8-9.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Matter around Us",
+ "section_no": "9.3",
+ "title_en": "Compounds",
+ "title_ta": "சேர்மங்கள்",
+ "page": 99,
+ "pages": [
+  99,
+  100
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-9.3-i1",
+   "en": "A compound is a pure substance formed by the chemical combination of two or more elements in a fixed ratio by mass, and its properties differ from those of its constituent elements.",
+   "ta": "சேர்மம் என்பது இரண்டு அல்லது அதற்கு மேற்பட்ட தனிமங்கள் நிறையின் அடிப்படையில் நிலையான விகிதத்தில் வேதியியல் முறையில் இணைந்து உருவாகும் சுத்தமான பொருளாகும்; அதன் பண்புகள் அதன் கூறுகளின் பண்புகளிலிருந்து மாறுபட்டவை.",
+   "probe_ta": "தண்ணீர் எப்படி ஒரு சேர்மமாகிறது?",
+   "terms": [
+    "compound",
+    "elements",
+    "mass"
+   ],
+   "evidence": "A compound is a pure substance which is formed due to the chemical combination of two or more elements in a fixed ratio by mass.",
+   "chunk_id": "en-c8-9.3-01",
+   "page": 99,
+   "evidence_score": 92.6
+  },
+  {
+   "id": "c8-9.3-i2",
+   "en": "Compounds are classified as inorganic compounds obtained from non-living sources and organic compounds obtained from living sources.",
+   "ta": "சேர்மங்கள் உயிரற்ற மூலங்களிலிருந்து கிடைக்கும் கனிம சேர்மங்கள் மற்றும் உயிருள்ள மூலங்களிலிருந்து கிடைக்கும் கரிம சேர்மங்கள் என வகைப்படுத்தப்படுகின்றன.",
+   "probe_ta": "கரிம சேர்மங்கள் எங்கிருந்து கிடைக்கின்றன?",
+   "terms": [
+    "inorganic compounds",
+    "organic compounds"
+   ],
+   "evidence": "Inorganic compounds Compounds obtained from non living sources such as rock, minerals etc., are called inorganic compounds.",
+   "chunk_id": "en-c8-9.3-01",
+   "page": 99,
+   "evidence_score": 65.2
+  },
+  {
+   "id": "c8-9.3-i3",
+   "en": "Compounds exist in solid, liquid, and gaseous states, with examples such as silica and potassium hydroxide in solid state, water and acids in liquid state, and carbon dioxide and methane in gaseous state.",
+   "ta": "சேர்மங்கள் திட, திரவ மற்றும் வாயு நிலைகளில் காணப்படுகின்றன; சிலிக்கா போன்ற திட நிலை சேர்மங்கள், தண்ணீர் போன்ற திரவ நிலை சேர்மங்கள், மற்றும் கார்பன் டை ஆக்சைடு போன்ற வாயு நிலை சேர்மங்கள் இதற்கு எடுத்துக்காட்டுகள்.",
+   "probe_ta": "எல்லா சேர்மங்களும் ஒரே நிலையில் இருக்குமா?",
+   "terms": [
+    "compounds",
+    "states"
+   ],
+   "evidence": "Table 9.8 Compounds in liquid state",
+   "chunk_id": "en-c8-9.3-03",
+   "page": 99,
+   "evidence_score": 68.6
+  },
+  {
+   "id": "c8-9.3-i4",
+   "en": "Many compounds are used in daily life, such as water for drinking, sodium chloride as a dietary component and preservative, sucrose for sweets, sodium bicarbonate as a fire extinguisher and in baking, and calcium oxide for manufacturing cement and glass.",
+   "ta": "தண்ணீர் குடிப்பதற்கும் கரைப்பானாகவும், சோடியம் குளோரைடு உணவிலும் பதப்படுத்தியாகவும், சுக்ரோஸ் இனிப்புகளுக்கும் பழச்சாறுக்கும், சோடியம் பைகார்பனேட் தீயணைப்பானாகவும் பேக்கிங்கிலும், கால்சியம் ஆக்சைடு சிமெண்ட் மற்றும் கண்ணாடி தயாரிப்பிலும் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "சோடியம் பைகார்பனேட் எதற்குப் பயன்படுகிறது?",
+   "terms": [
+    "compound",
+    "uses"
+   ],
+   "evidence": "We use a number of compounds in our daily life.",
+   "chunk_id": "en-c8-9.3-07",
+   "page": 100,
+   "evidence_score": 61.9
+  }
+ ],
+ "terms": [
+  {
+   "en": "compound",
+   "ta": "சேர்மம்",
+   "source": "llm"
+  },
+  {
+   "en": "elements",
+   "ta": "தனிமங்கள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-9.3-i1",
+   "ta": "தண்ணீர் எப்படி ஒரு சேர்மமாகிறது?"
+  },
+  {
+   "idea_id": "c8-9.3-i2",
+   "ta": "கரிம சேர்மங்கள் எங்கிருந்து கிடைக்கின்றன?"
+  },
+  {
+   "idea_id": "c8-9.3-i3",
+   "ta": "எல்லா சேர்மங்களும் ஒரே நிலையில் இருக்குமா?"
+  },
+  {
+   "idea_id": "c8-9.3-i4",
+   "ta": "சோடியம் பைகார்பனேட் எதற்குப் பயன்படுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-9-q13",
+   "text": "\u0007Water contains _________ and _________ element. 5 ____________ is used as semiconductor.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 2,
+   "q_no": 4,
+   "options": []
+  },
+  {
+   "id": "c8-9-q15",
+   "text": "Write the constituent elements and their symbols for the following compounds.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 2,
+   "options": [
+    "Carbon monoxide",
+    "Washing soda"
+   ]
+  },
+  {
+   "id": "c8-9-q21",
+   "text": "Mention any three compounds that exist in liquid state.",
+   "part": "\u0007Answer very briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 4,
+   "q_no": 8,
+   "options": []
+  },
+  {
+   "id": "c8-9-q29",
+   "text": "Mention any four compounds and their uses.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 5,
+   "q_no": 7,
+   "options": []
+  },
+  {
+   "id": "c8-9-q31",
+   "text": "Mention the uses of the following compounds.",
+   "part": "\u0007Answer briefly.",
+   "printed_page": 102,
+   "unit_no": 9,
+   "part_no": 5,
+   "q_no": 9,
+   "options": [
+    "Baking soda",
+    "Bleaching powder",
+    "Quick lime"
+   ]
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-9.3-01",
+   "en-c8-9.3-02",
+   "en-c8-9.3-03",
+   "en-c8-9.3-04",
+   "en-c8-9.3-05",
+   "en-c8-9.3-06",
+   "en-c8-9.3-07",
+   "en-c8-9.3-08",
+   "en-c8-9.3-09",
+   "en-c8-9.3-10",
+   "en-c8-9.3-11"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "93ae153754296d5a11e0",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-9.1",
+    "reason": "no sentence of this section supports the link (best 60 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

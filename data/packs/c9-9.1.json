@@ -1,0 +1,142 @@
+{
+ "id": "c9-9.1",
+ "section_id": "c9-9.1",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 9,
+ "chapter_title": "Universe",
+ "section_no": "9.1",
+ "title_en": "Building block of the Universe",
+ "title_ta": "பிரபஞ்சத்தின் அடிப்படை கட்டமைப்பு",
+ "page": 102,
+ "pages": [
+  102,
+  103,
+  104
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-9.1-i1",
+   "en": "The basic constituent of the universe is luminous matter, specifically galaxies which are collections of billions of stars.",
+   "ta": "பிரபஞ்சத்தின் அடிப்படை கட்டமைப்பு ஒளிரும் பொருள், அதாவது கோடிக்கணக்கான நட்சத்திரங்கள் கொண்ட கேலக்ஸிகள்.",
+   "probe_ta": "பிரபஞ்சத்துல கோடிக்கணக்கான நட்சத்திரங்கள் இருக்குறதுனால அதுக்கு பேரு என்ன?",
+   "terms": [
+    "galaxies",
+    "luminous matter"
+   ],
+   "evidence": "The basic constituent of the universe is luminous matter i.e., galaxies which are really the collection of billions of stars.",
+   "chunk_id": "en-c9-9.1-01",
+   "page": 102,
+   "evidence_score": 87.8
+  },
+  {
+   "id": "c9-9.1-i2",
+   "en": "The universe contains everything that exists, including matter, energy, and time, and is currently expanding at a faster rate at its edge.",
+   "ta": "பிரபஞ்சத்துல இருக்குற எல்லா பொருளும், சக்தியும், நேரமும் இருக்கு, அது இப்போ வேகமா விரிவடையுது.",
+   "probe_ta": "பிரபஞ்சம் விரிவடையுதுன்னா, அதோட விளிம்புல வேகம் அதிகமா இருக்குமா?",
+   "terms": [
+    "observable universe",
+    "dark matter",
+    "dark energy"
+   ],
+   "evidence": "The universe contains everything that exists including the Earth, planets, stars, space, and galaxies.",
+   "chunk_id": "en-c9-9.1-01",
+   "page": 102,
+   "evidence_score": 78.9
+  },
+  {
+   "id": "c9-9.1-i3",
+   "en": "Scientists think the universe began with a massive explosion called the Big Bang, after which matter was ejected in all directions about 13.7 billion years ago.",
+   "ta": "பிரபஞ்சம் ஒரு பெரிய வெடிப்புல இருந்து ஆரம்பிச்சதுன்னு விஞ்ஞானிகள் நினைக்கிறாங்க, அதுக்கு பேரு Big Bang, இது 13.7 பில்லியன் வருஷத்துக்கு முன்னாடி நடந்துச்சு.",
+   "probe_ta": "Big Bang நடந்து 13.7 பில்லியன் வருஷம் ஆச்சா, அதுக்கு அப்புறம் என்ன நடந்துச்சு?",
+   "terms": [
+    "Big Bang"
+   ],
+   "evidence": "Scientists think that the universe began with the start of a massive explosion called the Big Bang.",
+   "chunk_id": "en-c9-9.1-02",
+   "page": 103,
+   "evidence_score": 89.4
+  },
+  {
+   "id": "c9-9.1-i4",
+   "en": "Galaxies are massive collections of gas, dust, and billions of stars, and are classified as spiral, elliptical, or irregular based on their appearance.",
+   "ta": "கேலக்ஸிகள் வாயு, தூசி, கோடிக்கணக்கான நட்சத்திரங்கள் கொண்ட பெரிய தொகுப்பு, இதோட வடிவத்தை வச்சு spiral, elliptical, irregular அப்படின்னு பிரிக்கலாம்.",
+   "probe_ta": "கேலக்ஸிகள் எப்படி மூணு வகையா பிரிக்கப்படுது?",
+   "terms": [
+    "spiral",
+    "elliptical",
+    "irregular"
+   ],
+   "evidence": "A galaxy is a massive collection of gas, dust, and billions of stars and their solar systems.",
+   "chunk_id": "en-c9-9.1-02",
+   "page": 103,
+   "evidence_score": 85.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "galaxy",
+   "ta": "கேலக்ஸி",
+   "source": "llm"
+  },
+  {
+   "en": "Big Bang",
+   "ta": "பிக் பேங்",
+   "source": "llm"
+  },
+  {
+   "en": "constellation",
+   "ta": "விண்மீன் கூட்டம்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-9.1-i1",
+   "ta": "பிரபஞ்சத்துல கோடிக்கணக்கான நட்சத்திரங்கள் இருக்குறதுனால அதுக்கு பேரு என்ன?"
+  },
+  {
+   "idea_id": "c9-9.1-i2",
+   "ta": "பிரபஞ்சம் விரிவடையுதுன்னா, அதோட விளிம்புல வேகம் அதிகமா இருக்குமா?"
+  },
+  {
+   "idea_id": "c9-9.1-i3",
+   "ta": "Big Bang நடந்து 13.7 பில்லியன் வருஷம் ஆச்சா, அதுக்கு அப்புறம் என்ன நடந்துச்சு?"
+  },
+  {
+   "idea_id": "c9-9.1-i4",
+   "ta": "கேலக்ஸிகள் எப்படி மூணு வகையா பிரிக்கப்படுது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-9.1-01",
+   "en-c9-9.1-02",
+   "en-c9-9.1-03",
+   "en-c9-9.1-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:09+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e048891f8ec24e10be80",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-9.0",
+    "reason": "no sentence of this section supports the link (best 57 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

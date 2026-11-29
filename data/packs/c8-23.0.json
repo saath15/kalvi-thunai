@@ -1,0 +1,118 @@
+{
+ "id": "c8-23.0",
+ "section_id": "c8-23.0",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Libre Office Calc",
+ "section_no": "23.0",
+ "title_en": "Introduction",
+ "title_ta": "லிப்ரே ஆபீஸ் கால்ச் அறிமுகம்",
+ "page": 276,
+ "pages": [
+  276
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-23.0-i1",
+   "en": "Libre Office Calc is one of the packages of Libre Office and is mainly developed for calculation.",
+   "ta": "லிப்ரே ஆபீஸ் கால்ச் என்பது லிப்ரே ஆபீஸ் தொகுப்புகளில் ஒன்று, இது கணக்கீடுகளுக்காக உருவாக்கப்பட்டது.",
+   "probe_ta": "லிப்ரே ஆபீஸ் கால்ச் எதற்காக முக்கியமாக உருவாக்கப்பட்டது?",
+   "terms": [
+    "Libre Office Calc",
+    "package"
+   ],
+   "evidence": "Libre Office Calc is one of the packages of Libre Office.",
+   "chunk_id": "en-c8-23.0-01",
+   "page": 276,
+   "evidence_score": 99.1
+  },
+  {
+   "id": "c8-23.0-i2",
+   "en": "Each page in Calc is called as spreadsheet, which consists of rows and columns.",
+   "ta": "கால்க்-ல் ஒவ்வொரு பக்கமும் ஸ்ப்ரெட்ஷீட் என்று அழைக்கப்படுகிறது, இது வரிசைகள் மற்றும் நெடுவரிசைகளைக் கொண்டது.",
+   "probe_ta": "ஸ்ப்ரெட்ஷீட் எதனால் ஆனது?",
+   "terms": [
+    "spreadsheet",
+    "rows",
+    "columns"
+   ],
+   "evidence": "Each page in Calc is called as spreadsheet.",
+   "chunk_id": "en-c8-23.0-01",
+   "page": 276,
+   "evidence_score": 98.8
+  },
+  {
+   "id": "c8-23.0-i3",
+   "en": "Libre Office Calc can be opened by clicking the Start Button or Libre Office Calc.",
+   "ta": "லிப்ரே ஆபீஸ் கால்ச்-ஐ ஸ்டார்ட் பட்டனை கிளிக் செய்வதன் மூலம் அல்லது லிப்ரே ஆபீஸ் கால்ச்-ஐ கிளிக் செய்வதன் மூலம் திறக்கலாம்.",
+   "probe_ta": "இதை எப்படி திறக்கலாம்?",
+   "terms": [
+    "Start Button"
+   ],
+   "evidence": "Click Libre Office Calc",
+   "chunk_id": "en-c8-23.0-01",
+   "page": 276,
+   "evidence_score": 85.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Libre Office Calc",
+   "ta": "லிப்ரே ஆபீஸ் கால்ச்",
+   "source": "llm"
+  },
+  {
+   "en": "spreadsheet",
+   "ta": "ஸ்ப்ரெட்ஷீட்",
+   "source": "llm"
+  },
+  {
+   "en": "rows",
+   "ta": "வரிசைகள்",
+   "source": "llm"
+  },
+  {
+   "en": "columns",
+   "ta": "நெடுவரிசைகள்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-23.0-i1",
+   "ta": "லிப்ரே ஆபீஸ் கால்ச் எதற்காக முக்கியமாக உருவாக்கப்பட்டது?"
+  },
+  {
+   "idea_id": "c8-23.0-i2",
+   "ta": "ஸ்ப்ரெட்ஷீட் எதனால் ஆனது?"
+  },
+  {
+   "idea_id": "c8-23.0-i3",
+   "ta": "இதை எப்படி திறக்கலாம்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-23.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e12984a4153703eba2a0",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

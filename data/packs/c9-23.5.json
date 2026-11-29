@@ -1,0 +1,123 @@
+{
+ "id": "c9-23.5",
+ "section_id": "c9-23.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.5",
+ "title_en": "Mushroom Cultivation",
+ "title_ta": "காளான் வளர்ப்பு",
+ "page": 277,
+ "pages": [
+  277
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.5-i1",
+   "en": "Mushroom cultivation is a technology of growing mushrooms using plant, animal, and industrial waste, and it is described as wealth out of waste technology.",
+   "ta": "காளான் வளர்ப்பு என்பது தாவர, விலங்கு மற்றும் தொழில்துறை கழிவுகளைப் பயன்படுத்தி காளான்களை வளர்க்கும் தொழில்நுட்பமாகும், இது கழிவிலிருந்து செல்வம் என்ற தொழில்நுட்பம் என்று அழைக்கப்படுகிறது.",
+   "probe_ta": "காளான் வளர்ப்பில் கழிவுகளை எப்படிப் பயன்படுத்துகிறார்கள்?",
+   "terms": [
+    "mushroom cultivation",
+    "basidiomycetes"
+   ],
+   "evidence": "Mushroom cultivation is a technology of growing mushrooms using plant, animal and industrial waste.",
+   "chunk_id": "en-c9-23.5-01",
+   "page": 277,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c9-23.5-i2",
+   "en": "The major stages of mushroom cultivation are composting, spawning, casing, pinning, harvesting, and preservation.",
+   "ta": "காளான் வளர்ப்பின் முக்கிய நிலைகள் உரம் தயாரித்தல், விதைத்தல், மூடுதல், மொட்டு உருவாதல், அறுவடை செய்தல் மற்றும் பாதுகாத்தல் ஆகும்.",
+   "probe_ta": "காளான் வளர்ப்பில் உரம் தயாரித்தல் என்றால் என்ன?",
+   "terms": [
+    "composting",
+    "spawning",
+    "casing",
+    "pinning"
+   ],
+   "evidence": "Major stages of mushroom cultivation are explained below.",
+   "chunk_id": "en-c9-23.5-01",
+   "page": 277,
+   "evidence_score": 80.8
+  },
+  {
+   "id": "c9-23.5-i3",
+   "en": "Mushrooms grow best in temperatures between 15°C and 23°C, and preservation methods include freezing, drying, canning, vacuum cooling, gamma radiation, and storing at 15°C.",
+   "ta": "காளான்கள் 15°C முதல் 23°C வரையிலான வெப்பநிலையில் சிறப்பாக வளரும், மேலும் பாதுகாக்கும் முறைகளில் உறைதல், உலர்த்துதல், கலனழடத்தல், வெற்றிட குளிரூட்டல், காமா கதிரியக்கம் மற்றும் 15°C இல் சேமித்தல் ஆகியவை அடங்கும்.",
+   "probe_ta": "காளான்களைப் பாதுகாக்க எந்தெந்த முறைகள் பயன்படுகின்றன?",
+   "terms": [
+    "Canning",
+    "Radiation",
+    "Preservation"
+   ],
+   "evidence": "(i) Freezing (ii) Drying (iii) Canning (iv) Vacuum Cooling (v) Gamma radiation and storing at 15°C.",
+   "chunk_id": "en-c9-23.5-01",
+   "page": 277,
+   "evidence_score": 84.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Canning",
+   "ta": "கலனழடத்தல்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.5-i1",
+   "ta": "காளான் வளர்ப்பில் கழிவுகளை எப்படிப் பயன்படுத்துகிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-23.5-i2",
+   "ta": "காளான் வளர்ப்பில் உரம் தயாரித்தல் என்றால் என்ன?"
+  },
+  {
+   "idea_id": "c9-23.5-i3",
+   "ta": "காளான்களைப் பாதுகாக்க எந்தெந்த முறைகள் பயன்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-23.0",
+   "reason": "Builds on the introduction to Economic Biology to introduce mushroom cultivation as an economic activity.",
+   "evidence": "Major stages of mushroom cultivation are explained below.",
+   "chunk_id": "en-c9-23.5-01",
+   "evidence_score": 61.4,
+   "title_en": "Introduction",
+   "class": 9,
+   "term": null,
+   "chapter": 23
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.5-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "8d209db772a43679372e",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-22.2",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "id": "c8-12.6",
+ "section_id": "c8-12.6",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.6",
+ "title_en": "Chemical formula or Molecular formula",
+ "title_ta": "வேதிவாய்பாடு அல்லது மூலக்கூறு வாய்பாடு",
+ "page": 131,
+ "pages": [
+  131,
+  132
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.6-i1",
+   "en": "A chemical formula is a shorthand notation that shows the actual number of atoms of each element present in a molecule of a substance.",
+   "ta": "ஒரு பொருளின் மூலக்கூறில் உள்ள ஒவ்வொரு தனிமத்தின் அணுக்களின் உண்மையான எண்ணிக்கையைக் காட்டும் சுருக்கமான குறியீடு தான் வேதிவாய்பாடு.",
+   "probe_ta": "இந்த சுருக்கக் குறியீட்டை எப்படி எழுதுறது?",
+   "terms": [
+    "chemical formula",
+    "molecule",
+    "atoms"
+   ],
+   "evidence": "It shows the actual number of atoms of each element present in a molecule of a substance.",
+   "chunk_id": "en-c8-12.6-01",
+   "page": 131,
+   "evidence_score": 99.4
+  },
+  {
+   "id": "c8-12.6-i2",
+   "en": "To write a chemical formula, write element symbols side by side with the positive radical on the left and negative radical on the right, write valencies as superscripts, reduce to simplest ratio, interchange valencies, and write as subscripts, omitting '1'.",
+   "ta": "வேதிவாய்பாட்டை எழுத, நேர்மறை ரேடிக்கலை இடதுபுறமும் எதிர்மறை ரேடிக்கலை வலதுபுறமும் வைத்து, அவற்றின் இணைதிறனை மேல் குறியீடாக எழுதி, சுருக்கி, மாற்றி கீழ்க்கோடிட்ட எண்களாக எழுத வேண்டும்; '1' என்ற எண் மேல் குறியீட்டில் தவிர்க்கப்படும்.",
+   "probe_ta": "கால்சியம் குளோரைடுக்கு இந்த படிகளை எப்படி பயன்படுத்துறது?",
+   "terms": [
+    "valencies",
+    "superscript",
+    "subscripts"
+   ],
+   "evidence": "Write down the symbols of elements/ ions side by side so that the positive radical is on the left and the negative radical is on the right hand side.",
+   "chunk_id": "en-c8-12.6-01",
+   "page": 131,
+   "evidence_score": 75.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "chemical formula",
+   "ta": "வேதிவாய்பாடு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.6-i1",
+   "ta": "இந்த சுருக்கக் குறியீட்டை எப்படி எழுதுறது?"
+  },
+  {
+   "idea_id": "c8-12.6-i2",
+   "ta": "கால்சியம் குளோரைடுக்கு இந்த படிகளை எப்படி பயன்படுத்துறது?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-12.5",
+   "reason": "This section uses the concept of ions and their charges (positive/negative radicals) to write chemical formulas.",
+   "evidence": "Write down the symbols of elements/ ions side by side so that the positive radical is on the left and the negative radical is on the right hand side.",
+   "chunk_id": "en-c8-12.6-01",
+   "evidence_score": 100.0,
+   "title_en": "Ions",
+   "class": 8,
+   "term": null,
+   "chapter": 12
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-12-q15",
+   "text": "Write the chemical formula for the following compounds",
+   "part": "Answer the following.",
+   "printed_page": 137
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-12.6-01",
+   "en-c8-12.6-02",
+   "en-c8-12.6-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:41+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "c925654f8f076e18f4ce",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

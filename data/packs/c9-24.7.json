@@ -1,0 +1,141 @@
+{
+ "id": "c9-24.7",
+ "section_id": "c9-24.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 24,
+ "chapter_title": "Environmental Science",
+ "section_no": "24.7",
+ "title_en": "IUCN (International Union for Conservation of Nature and Natural Resources)",
+ "title_ta": "",
+ "page": 298,
+ "pages": [
+  298,
+  299,
+  300
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-24.7-i1",
+   "en": "IUCN is an international organization working in the field of nature conservation and sustainable use of natural resources, and is the global authority on the status of the natural world and the measures needed to safeguard it.",
+   "ta": "IUCN என்பது இயற்கை பாதுகாப்பு மற்றும் இயற்கை வளங்களின் நிலையான பயன்பாட்டுத் துறையில் செயல்படும் ஒரு சர்வதேச அமைப்பாகும், மேலும் இது இயற்கை உலகின் நிலை மற்றும் அதைப் பாதுகாப்பதற்கான நடவடிக்கைகள் குறித்த உலகளாவிய அதிகார அமைப்பாகும்.",
+   "probe_ta": "இயற்கை வளங்களை நிலையாகப் பயன்படுத்த IUCN எப்படி உதவுகிறது?",
+   "terms": [
+    "IUCN",
+    "nature conservation",
+    "natural resources"
+   ],
+   "evidence": "IUCN is an international organization working in the field of nature conservation and sustainable use of natural resources.",
+   "chunk_id": "en-c9-24.7-01",
+   "page": 298,
+   "evidence_score": 99.6
+  },
+  {
+   "id": "c9-24.7-i2",
+   "en": "The organization is best known for compiling and publishing the IUCN red list of threatened species, which assesses the conservation status of species worldwide.",
+   "ta": "இந்த அமைப்பு உலகளவில் சிற்றினங்களின் பாதுகாப்பு நிலையை மதிப்பிடும் IUCN சிவப்புப் பட்டியலைத் தொகுத்து வெளியிடுவதற்காகப் பரவலாக அறியப்படுகிறது.",
+   "probe_ta": "அச்சுறுத்தப்பட்ட சிற்றினங்களின் நிலையை IUCN எப்படி மதிப்பிடுகிறது?",
+   "terms": [
+    "IUCN red list",
+    "threatened species",
+    "conservation status"
+   ],
+   "evidence": "The organization is best known to the wider public for compiling and publishing the IUCN red list of threatened species, which assesses the conservation status of species worldwide.",
+   "chunk_id": "en-c9-24.7-01",
+   "page": 298,
+   "evidence_score": 89.8
+  },
+  {
+   "id": "c9-24.7-i3",
+   "en": "India accounts for 7-8% of all recorded species with only 2.4% of the world’s land area, and four of 34 globally identified biodiversity hotspots are found in India: The Himalayas, The Western ghats, The North-East, and The Nicobar islands.",
+   "ta": "உலக நிலப்பரப்பில் 2.4% மட்டுமே உள்ள இந்தியா, பதிவு செய்யப்பட்ட அனைத்து சிற்றினங்களில் 7-8% பங்களிக்கிறது, மேலும் உலகளவில் அடையாளம் காணப்பட்ட 34 பல்லுயிர் முக்கியப் பகுதிகளில் நான்கு இந்தியாவில் உள்ளன: இமயமலை, மேற்குத் தொடர்ச்சி மலை, வடகிழக்கு மற்றும் நிகோபார் தீவுகள்.",
+   "probe_ta": "இந்தியாவில் உள்ள பல்லுயிர் முக்கியப் பகுதிகள் எவை?",
+   "terms": [
+    "biodiversity hotspots",
+    "species",
+    "ecosystems"
+   ],
+   "evidence": "Four of 34 globally identified biodiversity hotspots are found in India.",
+   "chunk_id": "en-c9-24.7-01",
+   "page": 298,
+   "evidence_score": 98.6
+  },
+  {
+   "id": "c9-24.7-i4",
+   "en": "India became a state member of IUCN in 1969, through the Ministry of Environment, Forest and Climate change (MoEFCC).",
+   "ta": "இந்தியா 1969 ஆம் ஆண்டில் சுற்றுச்சூழல், வனம் மற்றும் காலநிலை மாற்றம் அமைச்சகம் (MoEFCC) மூலம் IUCN இன் மாநில உறுப்பினராக மாறியது.",
+   "probe_ta": "இந்தியா எப்போது IUCN இல் உறுப்பினராக இணைந்தது?",
+   "terms": [
+    "state member",
+    "MoEFCC"
+   ],
+   "evidence": "They are: The Himalayas The Western ghats The North-East The Nicobar islands India became state member of IUCN in 1969, through the Ministry of Environment, Forest and Climate change(MoEFCC).",
+   "chunk_id": "en-c9-24.7-01",
+   "page": 298,
+   "evidence_score": 98.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "biodiversity hotspots",
+   "ta": "பல்லுயிர் முக்கியப் பகுதிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "red list",
+   "ta": "சிவப்புப் பட்டியல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-24.7-i1",
+   "ta": "இயற்கை வளங்களை நிலையாகப் பயன்படுத்த IUCN எப்படி உதவுகிறது?"
+  },
+  {
+   "idea_id": "c9-24.7-i2",
+   "ta": "அச்சுறுத்தப்பட்ட சிற்றினங்களின் நிலையை IUCN எப்படி மதிப்பிடுகிறது?"
+  },
+  {
+   "idea_id": "c9-24.7-i3",
+   "ta": "இந்தியாவில் உள்ள பல்லுயிர் முக்கியப் பகுதிகள் எவை?"
+  },
+  {
+   "idea_id": "c9-24.7-i4",
+   "ta": "இந்தியா எப்போது IUCN இல் உறுப்பினராக இணைந்தது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-24.7-01",
+   "en-c9-24.7-02",
+   "en-c9-24.7-03",
+   "en-c9-24.7-04",
+   "en-c9-24.7-05",
+   "en-c9-24.7-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:03+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "d7470e88b3bcae819f67",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-24.0",
+    "reason": "no sentence of this section supports the link (best 50 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

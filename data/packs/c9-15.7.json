@@ -1,0 +1,164 @@
+{
+ "id": "c9-15.7",
+ "section_id": "c9-15.7",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.7",
+ "title_en": "Plastics – Catenated long chain carbon compounds",
+ "title_ta": "15.7 பிளாஸ்டிக்ஸ் – கேடனேட்டட் நீண்ட சங்கிலி கார்பன் சேர்மங்கள்",
+ "page": 178,
+ "pages": [
+  178,
+  180
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.7-i1",
+   "en": "Plastics are a major class of catenated organic carbon compounds made from long chain organic compounds called polymer resins with chemical additives that give them different properties.",
+   "ta": "பிளாஸ்டிக்ஸ் என்பவை கேடனேட்டட் ஆர்கானிக் கார்பன் சேர்மங்கள் ஆகும்; இவை பாலிமர் ரெசின்கள் எனப்படும் நீண்ட சங்கிலி ஆர்கானிக் சேர்மங்களில் இருந்து உருவாக்கப்படுகின்றன.",
+   "probe_ta": "பிளாஸ்டிக் பொருட்களை வெவ்வேறு பண்புகளுடன் உருவாக்க என்ன சேர்க்கிறார்கள்?",
+   "terms": [
+    "catenation",
+    "polymers",
+    "resins"
+   ],
+   "evidence": "Plastics are a major class of catenated organic carbon compounds.",
+   "chunk_id": "en-c9-15.7-01",
+   "page": 178,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c9-15.7-i2",
+   "en": "Plastics take a very long time to fully break down in nature because the microbes that break them down are too few, and a lot of plastic ends up polluting the environment.",
+   "ta": "பிளாஸ்டிக் பொருட்கள் இயற்கையில் சிதைவதற்கு மிக நீண்ட நேரம் ஆகிறது, ஏனெனில் அவற்றை சிதைக்கும் நுண்ணுயிரிகள் இயற்கையில் மிகக் குறைவாகவே உள்ளன.",
+   "probe_ta": "பிளாஸ்டிக் குப்பைகளை இயற்கையில் சிதைக்க போதுமான நுண்ணுயிரிகள் ஏன் இல்லை?",
+   "terms": [
+    "microbes",
+    "pollution"
+   ],
+   "evidence": "Plastics take a very long time to fully � break down in nature.",
+   "chunk_id": "en-c9-15.7-01",
+   "page": 178,
+   "evidence_score": 97.6
+  },
+  {
+   "id": "c9-15.7-i3",
+   "en": "The resin code represents the type of polymer used to make the plastic and was designed in 1988 as a uniform way of classifying different types of plastic to help recyclers in the sorting process.",
+   "ta": "ரெசின் குறியீடு பிளாஸ்டிக் தயாரிக்க பயன்படுத்தப்பட்ட பாலிமர் வகையை குறிக்கிறது, இது 1988 இல் உருவாக்கப்பட்டு பிளாஸ்டிக் வகைகளை பிரித்தறிய உதவுகிறது.",
+   "probe_ta": "பிளாஸ்டிக் பொருட்களில் ரெசின் குறியீடு எங்கே இருக்கும்?",
+   "terms": [
+    "resin code",
+    "polymer"
+   ],
+   "evidence": "The resin code represents the type of polymer used to make the plastic.",
+   "chunk_id": "en-c9-15.7-02",
+   "page": 178,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c9-15.7-i4",
+   "en": "Resin codes #1 to #6 each identify a certain type of plastic often used in products, while resin code #7 is a category for every other plastic that does not fit into categories #1 to #6.",
+   "ta": "ரெசின் குறியீடுகள் 1 முதல் 6 வரை குறிப்பிட்ட பிளாஸ்டிக் வகைகளை குறிக்கின்றன, 7 என்பது மற்ற வகைகளை குறிக்கிறது.",
+   "probe_ta": "ரெசின் குறியீடு 7 எந்த வகையான பிளாஸ்டிக்கை குறிக்கிறது?",
+   "terms": [
+    "resin codes"
+   ],
+   "evidence": "Resin codes #1 to #6 each identify a certain type of plastic that is often used in products.",
+   "chunk_id": "en-c9-15.7-03",
+   "page": 178,
+   "evidence_score": 94.9
+  },
+  {
+   "id": "c9-15.7-i5",
+   "en": "Some types of plastics contain harmful chemical additives such as heavy metals, phthalates, dioxins, styrene, and Bisphenol A, which are not good for human health.",
+   "ta": "சில பிளாஸ்டிக் வகைகளில் கன உலோகங்கள், தாலேட்டுகள், டைஆக்சின்கள், ஸ்டைரீன் மற்றும் பிஸ்பெனால் ஏ போன்ற தீங்கு விளைவிக்கும் இரசாயனங்கள் சேர்க்கப்படுகின்றன.",
+   "probe_ta": "PVC பிளாஸ்டிக்கை எரிக்கும்போது என்ன நச்சு வாயு வெளியேறுகிறது?",
+   "terms": [
+    "chemical additives",
+    "toxic"
+   ],
+   "evidence": "PC plastic contains Bisphenol A (BPA).",
+   "chunk_id": "en-c9-15.7-04",
+   "page": 180,
+   "evidence_score": 60.5
+  }
+ ],
+ "terms": [
+  {
+   "en": "catenation",
+   "ta": "சுய ச்ககபபிழணபபு",
+   "source": "glossary"
+  },
+  {
+   "en": "polymers",
+   "ta": "பாலிமர்கள்",
+   "source": "llm"
+  },
+  {
+   "en": "resin code",
+   "ta": "கரசின (பிசின) க்காடு",
+   "source": "glossary"
+  },
+  {
+   "en": "toxic",
+   "ta": "ேஞ்சு",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.7-i1",
+   "ta": "பிளாஸ்டிக் பொருட்களை வெவ்வேறு பண்புகளுடன் உருவாக்க என்ன சேர்க்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c9-15.7-i2",
+   "ta": "பிளாஸ்டிக் குப்பைகளை இயற்கையில் சிதைக்க போதுமான நுண்ணுயிரிகள் ஏன் இல்லை?"
+  },
+  {
+   "idea_id": "c9-15.7-i3",
+   "ta": "பிளாஸ்டிக் பொருட்களில் ரெசின் குறியீடு எங்கே இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-15.7-i4",
+   "ta": "ரெசின் குறியீடு 7 எந்த வகையான பிளாஸ்டிக்கை குறிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-15.7-i5",
+   "ta": "PVC பிளாஸ்டிக்கை எரிக்கும்போது என்ன நச்சு வாயு வெளியேறுகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.7-01",
+   "en-c9-15.7-02",
+   "en-c9-15.7-03",
+   "en-c9-15.7-04",
+   "en-c9-15.7-05"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:23+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "dd799705815eac99fb03",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-15.6",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

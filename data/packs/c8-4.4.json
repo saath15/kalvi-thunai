@@ -1,0 +1,105 @@
+{
+ "id": "c8-4.4",
+ "section_id": "c8-4.4",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Heat",
+ "section_no": "4.4",
+ "title_en": "Calorimeter",
+ "title_ta": "வெப்பமானி கருவி",
+ "page": 40,
+ "pages": [
+  40
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-4.4-i1",
+   "en": "A calorimeter is a device used to measure the amount of heat gained or lost by a substance, consisting of a metallic vessel in an insulating jacket with a thermometer and stirrer.",
+   "ta": "வெப்பமானி கருவி என்பது ஒரு பொருளின் வெப்ப ஆற்றல் பெறுதல் அல்லது இழப்பளவை அளவிடும் கருவியாகும், இது உலோகக் கலன், வெப்ப இழப்பைத் தடுக்கும் உறை, வெப்பமானி, கலக்கி ஆகியவற்றைக் கொண்டது.",
+   "probe_ta": "வெப்ப ஆற்றலை அளக்க என்ன கருவி பயன்படுத்துறாங்க?",
+   "terms": [
+    "calorimeter",
+    "insulating jacket"
+   ],
+   "evidence": "A calorimeter is a device used to measure the amount of heat gained or lost by a substance.",
+   "chunk_id": "en-c8-4.4-01",
+   "page": 40,
+   "evidence_score": 99.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "calorimeter",
+   "ta": "வெப்பமானி கருவி",
+   "source": "llm"
+  },
+  {
+   "en": "insulating jacket",
+   "ta": "வெப்ப இழப்பைத் தடுக்கும் உறை",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-4.4-i1",
+   "ta": "வெப்ப ஆற்றலை அளக்க என்ன கருவி பயன்படுத்துறாங்க?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-4.3",
+   "reason": "Builds on the concept of calorimetry and measuring heat capacity introduced in the previous section.",
+   "evidence": "Using this device we can measure the heat capacity of the liquid in the container.",
+   "chunk_id": "en-c8-4.4-01",
+   "evidence_score": 100.0,
+   "title_en": "Calorimetry",
+   "class": 8,
+   "term": null,
+   "chapter": 4
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-4-q07",
+   "text": "A calorimeter is a device used to measure the________.",
+   "part": "Fill in the blanks.",
+   "printed_page": 43,
+   "unit_no": 4,
+   "part_no": 2,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-4-q28",
+   "text": "With the help of a neat diagram, explain the working of a calorimeter.",
+   "part": "Answer in detail.",
+   "printed_page": 44,
+   "unit_no": 4,
+   "part_no": 7,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c8-4.4-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:40+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "187c24f85c536fc1e8b6",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

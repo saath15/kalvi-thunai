@@ -1,0 +1,9 @@
+Vendored so voice activity detection works with no CDN. Copied unchanged from npm packages.
+
+@ricky0123/vad-web 0.0.31 (ISC licence)
+  bundle.min.js, bundle.min.js.LICENSE.txt, vad.worklet.bundle.min.js, silero_vad_v5.onnx
+  (Silero VAD v5 model, MIT licence, snakers4/silero-vad)
+onnxruntime-web 1.31.1 (MIT licence, Microsoft)
+  ort.wasm.min.js, ort-wasm-simd-threaded.mjs, ort-wasm-simd-threaded.wasm
+
+Loaded lazily by static/voice.js only after the first Talk tap.

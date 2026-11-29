@@ -1,0 +1,151 @@
+{
+ "id": "c9-1.4",
+ "section_id": "c9-1.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 1,
+ "chapter_title": "Measurement",
+ "section_no": "1.4",
+ "title_en": "Unit Prefixes",
+ "title_ta": "அலகு முன்னொட்டுகள்",
+ "page": 4,
+ "pages": [
+  4
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-1.4-i1",
+   "en": "Unit prefixes are symbols placed before a unit symbol to specify the order of magnitude of a quantity, useful for expressing very large and very small quantities.",
+   "ta": "அலகு முன்னொட்டுகள் என்பவை ஒரு அளவின் அளவை குறிப்பிட அலகு குறியீட்டிற்கு முன் வைக்கப்படும் குறியீடுகள், இவை மிகப் பெரிய மற்றும் மிகச் சிறிய அளவுகளை வெளிப்படுத்த பயனுள்ளதாக இருக்கும்.",
+   "probe_ta": "மிகப் பெரிய அளவுகளை வெளிப்படுத்த முன்னொட்டுகள் ஏன் தேவை?",
+   "terms": [
+    "unit prefixes",
+    "order of magnitude"
+   ],
+   "evidence": "Unit prefixes are the symbols placed before the symbol of a unit to specify the order of magnitude of the quantity.",
+   "chunk_id": "en-c9-1.4-01",
+   "page": 4,
+   "evidence_score": 88.0
+  },
+  {
+   "id": "c9-1.4-i2",
+   "en": "A unit prefix stands for a specific positive or negative power of 10, such as kilo (k) in kilometer.",
+   "ta": "ஒரு அலகு முன்னொட்டு என்பது 10 இன் ஒரு குறிப்பிட்ட நேர்மறை அல்லது எதிர்மறை அடுக்குக்கு சமம், எடுத்துக்காட்டாக கிலோமீட்டரில் கிலோ (k).",
+   "probe_ta": "கிலோ என்ற முன்னொட்டு எந்த அடுக்கைக் குறிக்கிறது?",
+   "terms": [
+    "unit prefix",
+    "power of 10"
+   ],
+   "evidence": "A unit prefix stands for a specific positive or negative power of 10.",
+   "chunk_id": "en-c9-1.4-01",
+   "page": 4,
+   "evidence_score": 99.3
+  },
+  {
+   "id": "c9-1.4-i3",
+   "en": "Symbols of units named after scientists should be written with an initial capital letter, while small letters are used for units not derived from a proper noun.",
+   "ta": "அறிவியலாளர்களின் பெயரால் அழைக்கப்படும் அலகுகளின் குறியீடுகள் முதல் எழுத்து பெரிய எழுத்தாக எழுதப்பட வேண்டும், அதே சமயம் பெயர்ச்சொல்லில் இருந்து பெறப்படாத அலகுகளுக்கு சிறிய எழுத்துக்கள் பயன்படுத்தப்படுகின்றன.",
+   "probe_ta": "நியூட்டன் என்ற அலகின் குறியீடு எப்படி எழுத வேண்டும்?",
+   "terms": [
+    "symbol",
+    "unit"
+   ],
+   "evidence": "Small letters are used as symbols for units not derived from a proper noun.",
+   "chunk_id": "en-c9-1.4-03",
+   "page": 4,
+   "evidence_score": 92.1
+  },
+  {
+   "id": "c9-1.4-i4",
+   "en": "No full stop or other punctuation marks should be used within or at the end of unit symbols, and symbols are not expressed in plural form.",
+   "ta": "அலகு குறியீடுகளுக்குள் அல்லது முடிவில் முழு நிறுத்தம் அல்லது பிற நிறுத்தற்குறிகள் பயன்படுத்தப்படக்கூடாது, மேலும் குறியீடுகள் பன்மை வடிவத்தில் வெளிப்படுத்தப்படக்கூடாது.",
+   "probe_ta": "10 கிலோ என்பதை எப்படி எழுத வேண்டும்?",
+   "terms": [
+    "symbol",
+    "punctuation"
+   ],
+   "evidence": "No full stop or other punctuation marks should be used within or at the end of symbols.",
+   "chunk_id": "en-c9-1.4-03",
+   "page": 4,
+   "evidence_score": 95.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Unit prefix",
+   "ta": "அலகு முன்னொட்டு",
+   "source": "llm"
+  },
+  {
+   "en": "Power of 10",
+   "ta": "10 இன் அடுக்கு",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-1.4-i1",
+   "ta": "மிகப் பெரிய அளவுகளை வெளிப்படுத்த முன்னொட்டுகள் ஏன் தேவை?"
+  },
+  {
+   "idea_id": "c9-1.4-i2",
+   "ta": "கிலோ என்ற முன்னொட்டு எந்த அடுக்கைக் குறிக்கிறது?"
+  },
+  {
+   "idea_id": "c9-1.4-i3",
+   "ta": "நியூட்டன் என்ற அலகின் குறியீடு எப்படி எழுத வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-1.4-i4",
+   "ta": "10 கிலோ என்பதை எப்படி எழுத வேண்டும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-1.2",
+   "reason": "Builds on the SI system of units.",
+   "evidence": "Unit prefixes are the symbols placed before the symbol of a unit to specify the order of magnitude of the quantity.",
+   "chunk_id": "en-c9-1.4-01",
+   "evidence_score": 60.6,
+   "title_en": "SI System of Units",
+   "class": 9,
+   "term": null,
+   "chapter": 1
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-1.4-01",
+   "en-c9-1.4-02",
+   "en-c9-1.4-03",
+   "en-c9-1.4-04"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "2a29ea815d20b78a27dd",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.0",
+    "reason": "no sentence of this section supports the link (best 46 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-1.1",
+    "reason": "no sentence of this section supports the link (best 49 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

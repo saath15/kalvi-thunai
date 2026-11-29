@@ -1,0 +1,188 @@
+{
+ "id": "c9-17.3",
+ "section_id": "c9-17.3",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Animal Kingdom",
+ "section_no": "17.3",
+ "title_en": "Chordata",
+ "title_ta": "முதுகுநாண் விலங்குகள்",
+ "page": 204,
+ "pages": [
+  204,
+  205,
+  206,
+  207,
+  208,
+  209
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-17.3-i1",
+   "en": "Chordates are characterized by the presence of a notochord, a dorsal nerve cord, and paired gill pouches, and all chordates are triploblastic and coelomate animals.",
+   "ta": "Chordates என்பவை முதுகு ோண், முதுகு நரம்பு நாண் மற்றும் இணை செவுள் பைகள் ஆகியவற்றைக் கொண்டுள்ளன, மேலும் அனைத்து chordates-ம் மூடுககு மற்றும் உடற்குழி உள்ள விலங்குகள் ஆகும்.",
+   "probe_ta": "chordates-ன் முக்கிய பண்புகள் யாவை?",
+   "terms": [
+    "Chordata",
+    "notochord"
+   ],
+   "evidence": "All chordates are triploblastic and coelomate animals.",
+   "chunk_id": "en-c9-17.3-01",
+   "page": 204,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-17.3-i2",
+   "en": "Phylum Chordata is divided into Prochordata and Vertebrata, where prochordates are considered the forerunners of vertebrates, and prochordata is classified into Urochordata and Cephalochordata based on the nature of the notochord.",
+   "ta": "க்தாகுதி Chordata என்பது Prochordata மற்றும் Vertebrata எனப் பிரிக்கப்பட்டுள்ளது, இதில் prochordates என்பவை முதுகெலும்பிகளின் முன்னோடிகளாகக் கருதப்படுகின்றன, மேலும் notochord-ன் தன்மையைப் பொறுத்து prochordata ஆனது Urochordata மற்றும் Cephalochordata என வகைப்படுத்தப்படுகிறது.",
+   "probe_ta": "prochordates மற்றும் vertebrates-க்கு என்ன தொடர்பு?",
+   "terms": [
+    "Phylum Chordata",
+    "Prochordata",
+    "Vertebrata"
+   ],
+   "evidence": "The prochordates are considered as the forerunners of vertebrates.",
+   "chunk_id": "en-c9-17.3-01",
+   "page": 204,
+   "evidence_score": 92.4
+  },
+  {
+   "id": "c9-17.3-i3",
+   "en": "Vertebrata are grouped into six classes: Cyclostomes are jawless vertebrates, Fishes are poikilothermic aquatic vertebrates with jaws, Amphibia are the first four-legged vertebrates with dual adaptation to land and water, and Reptilia are fully adapted to live on land with horny scales.",
+   "ta": "Vertebrata ஆறு வகுப்புகளாகப் பிரிக்கப்பட்டுள்ளன: Cyclostomes என்பவை தாடை இல்லாத முதுகெலும்பிகள், Fishes என்பவை குளிர இரத்த நீர்வாழ் முதுகெலும்பிகள், Amphibia என்பவை நிலம் மற்றும் நீரில் வாழும் முதல் நான்கு கால் முதுகெலும்பிகள், மற்றும் Reptilia என்பவை நிலத்தில் வாழ முழுமையாகத் தகவமைக்கப்பட்ட, கொம்பு போன்ற செதில்கள் கொண்டவை.",
+   "probe_ta": "reptiles-ன் உடல் உறை என்ன?",
+   "terms": [
+    "Vertebrata",
+    "Cyclostomata",
+    "Pisces",
+    "Amphibia"
+   ],
+   "evidence": "Fishes are poikilothermic (cold-blooded), aquatic vertebrates with jaws.",
+   "chunk_id": "en-c9-17.3-02",
+   "page": 205,
+   "evidence_score": 76.4
+  },
+  {
+   "id": "c9-17.3-i4",
+   "en": "Aves or birds are homeothermic animals with adaptations for flight, having a spindle-shaped body, feathers, forelimbs modified into wings, pneumatic bones filled with air to reduce weight, and they lay large yolk-laden eggs with hard calcareous shells.",
+   "ta": "Aves அல்லது பறவைகள் பறப்பதற்குத் தகவமைக்கப்பட்ட வெப்ப இரத்த விலங்குகள் ஆகும், இவை முட்டை வடிவ உடலைக் கொண்டுள்ளன, இறகுகள் உள்ளன, முன் கால்கள் இறக்கைகளாக மாற்றப்பட்டுள்ளன, உடல் எடையைக் குறைக்க காற்றால் நிரப்பப்பட்ட pneumatic bones உள்ளன, மேலும் கடினமான calcareous ஓடு கொண்ட பெரிய மஞ்சள் கரு முட்டைகளை இடுகின்றன.",
+   "probe_ta": "பறவைகளின் எலும்புகள் எப்படி இருக்கும்?",
+   "terms": [
+    "Aves",
+    "pneumatic bones"
+   ],
+   "evidence": "They lay large yolk laden eggs.",
+   "chunk_id": "en-c9-17.3-03",
+   "page": 205,
+   "evidence_score": 93.5
+  },
+  {
+   "id": "c9-17.3-i5",
+   "en": "Mammals are warm-blooded animals covered with hairs, having sweat and sebaceous glands, a four-chambered heart, breathing through lungs, and except for egg-laying mammals like platypus, most give birth to young ones and possess a placenta.",
+   "ta": "Mammals என்பவை வெப்ப இரத்த விலங்குகள் ஆகும், இவை முடிகளைக் கொண்டுள்ளன, வியர்வை மற்றும் sebaceous (எண்ணெய்) சுரப்பிகளைக் கொண்டுள்ளன, நான்கு அறை இதயத்தைக் கொண்டுள்ளன, நுரையீரல்கள் வழியாக மூச்சு விடுகின்றன, மேலும் முட்டை இடும் platypus போன்றவற்றைத் தவிர, பெரும்பாலானவை குட்டிகளை ஈனுகின்றன மற்றும் தனித்துவமான கருப்பையோடு (placenta) உள்ளன.",
+   "probe_ta": "பாலூட்டிகளின் இதயத்தில் எத்தனை அறைகள் உள்ளன?",
+   "terms": [
+    "Mammals",
+    "placenta"
+   ],
+   "evidence": "The skin is covered with hairs.",
+   "chunk_id": "en-c9-17.3-04",
+   "page": 206,
+   "evidence_score": 77.4
+  }
+ ],
+ "terms": [
+  {
+   "en": "Mammals",
+   "ta": "பாலூட்டிகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Amphibian",
+   "ta": "குளிர இரத்த முதுகெலும்பி விலங்கு",
+   "source": "glossary"
+  },
+  {
+   "en": "Coelomates",
+   "ta": "உடற்குழி உள்ள விலங்குகள்",
+   "source": "glossary"
+  },
+  {
+   "en": "Pseudocoleomates",
+   "ta": "போலியான உடற்குழி",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-17.3-i1",
+   "ta": "chordates-ன் முக்கிய பண்புகள் யாவை?"
+  },
+  {
+   "idea_id": "c9-17.3-i2",
+   "ta": "prochordates மற்றும் vertebrates-க்கு என்ன தொடர்பு?"
+  },
+  {
+   "idea_id": "c9-17.3-i3",
+   "ta": "reptiles-ன் உடல் உறை என்ன?"
+  },
+  {
+   "idea_id": "c9-17.3-i4",
+   "ta": "பறவைகளின் எலும்புகள் எப்படி இருக்கும்?"
+  },
+  {
+   "idea_id": "c9-17.3-i5",
+   "ta": "பாலூட்டிகளின் இதயத்தில் எத்தனை அறைகள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c9-17.2",
+   "reason": "Builds on the characteristics of invertebrate phyla described earlier",
+   "evidence": "List five characteristic features of fishes.",
+   "chunk_id": "en-c9-17.3-09",
+   "evidence_score": 64.2,
+   "title_en": "Invertebrata",
+   "class": 9,
+   "term": null,
+   "chapter": 17
+  }
+ ],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-17.3-01",
+   "en-c9-17.3-02",
+   "en-c9-17.3-03",
+   "en-c9-17.3-04",
+   "en-c9-17.3-05",
+   "en-c9-17.3-06",
+   "en-c9-17.3-07",
+   "en-c9-17.3-08",
+   "en-c9-17.3-09",
+   "en-c9-17.3-10"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:35+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "f3cc0739dc79c4edd097",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-17.1",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

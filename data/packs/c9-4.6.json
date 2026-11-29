@@ -1,0 +1,169 @@
+{
+ "id": "c9-4.6",
+ "section_id": "c9-4.6",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 4,
+ "chapter_title": "Electric Charge and Electric Current",
+ "section_no": "4.6",
+ "title_en": "Dangers of electricity and precautions to be taken",
+ "title_ta": "மின்சாரத்தின் ஆபத்துகள் மற்றும் எடுக்க வேண்டிய முன்னெச்சரிக்கைகள்",
+ "page": 47,
+ "pages": [
+  47,
+  48,
+  49,
+  50,
+  51
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-4.6-i1",
+   "en": "Damaged insulation and bare wires are dangerous, so safety glows should be used and one should stand on an insulating stool or rubber slippers while handling electricity.",
+   "ta": "சேதமடைந்த இன்சுலேஷன் மற்றும் திறந்த வயர்கள் ஆபத்தானவை, எனவே மின்சாரத்தைக் கையாளும் போது சேஃப்டி குளோப்ஸ் பயன்படுத்தி இன்சுலேட்டிங் ஸ்டூல் அல்லது ரப்பர் செருப்புகளில் நிற்க வேண்டும்.",
+   "probe_ta": "மின்சார வேலையைச் செய்யும்போது ரப்பர் செருப்பு ஏன் போட வேண்டும்?",
+   "terms": [
+    "insulation",
+    "safety glows"
+   ],
+   "evidence": "Damaged insulation: Do not touch the bare wire.",
+   "chunk_id": "en-c9-4.6-01",
+   "page": 47,
+   "evidence_score": 75.9
+  },
+  {
+   "id": "c9-4.6-i2",
+   "en": "Too many electrical devices should not be connected to a single socket, and appliances must be used according to their power rating such as AC point, TV point, or microwave oven point.",
+   "ta": "ஒரே எலக்ட்ரிக்கல் சாக்கெட்டில் அதிக டிவைஸ்களை இணைக்கக் கூடாது, மேலும் சாதனங்களை அவற்றின் பவர் ரேட்டிங்கிற்கு ஏற்ப பயன்படுத்த வேண்டும்.",
+   "probe_ta": "டிவியும் ஏசி-யும் ஒரே சாக்கெட்டில் இணைத்தால் என்ன ஆகும்?",
+   "terms": [
+    "power rating",
+    "electrical socket"
+   ],
+   "evidence": "Inappropriate use of electrical appliances: Always use the electrical appliances according to the power rating of the device like ac point, TV point, microwave oven point etc.",
+   "chunk_id": "en-c9-4.6-01",
+   "page": 47,
+   "evidence_score": 68.4
+  },
+  {
+   "id": "c9-4.6-i3",
+   "en": "Moisture and dampness must be kept away from places with electricity because water reduces the body's resistance and leads to electric current leakage.",
+   "ta": "ஈரப்பதம் உள்ள இடங்களை மின்சாரம் உள்ள இடத்திலிருந்து விலக்கி வைக்க வேண்டும், ஏனெனில் தண்ணீர் உடலில் உள்ள ரெசிஸ்டன்ஸைக் குறைத்து கரண்ட் லீக்கேஜ் ஏற்படச் செய்யும்.",
+   "probe_ta": "ஈரமான இடத்தில் கரண்ட் கசிவு ஏன் அதிகமாகிறது?",
+   "terms": [
+    "resistance",
+    "leakage"
+   ],
+   "evidence": "Environment with moisture and dampness: Keep the place, where there is electricity, out of moisture and wetness as it will lead to leakage of electric current. sockets are to be",
+   "chunk_id": "en-c9-4.6-01",
+   "page": 47,
+   "evidence_score": 60.9
+  },
+  {
+   "id": "c9-4.6-i4",
+   "en": "Sockets must be kept away from little children who do not know the dangers of electricity.",
+   "ta": "மின்சாரத்தின் ஆபத்துகளை அறியாத சிறு குழந்தைகளின் கைக்கு எட்டாதவாறு சாக்கெட்டுகளை வைக்க வேண்டும்.",
+   "probe_ta": "சிறு குழந்தைகள் சாக்கெட்டைத் தொட்டால் என்ன ஆபத்து வரும்?",
+   "terms": [
+    "sockets"
+   ],
+   "evidence": "is electricity, out of moisture and wetness as it will lead to leakage of electric current. sockets are to be kept away from the reach of little children who do",
+   "chunk_id": "en-c9-4.6-01",
+   "page": 47,
+   "evidence_score": 63.3
+  },
+  {
+   "id": "c9-4.6-i5",
+   "en": "The resistance of a dry human body is about 1,00,000 ohm, but because of water in the body, the resistance is reduced to a few hundred ohm, making the normal human body a good conductor of electricity.",
+   "ta": "உலர்ந்த மனித உடலின் ரெசிஸ்டன்ஸ் 1,00,000 ohm ஆக இருக்கும், ஆனால் உடலில் தண்ணீர் இருப்பதால் அது சில நூறு ohm ஆகக் குறைந்து, மனித உடல் மின்சாரத்தின் நல்ல கண்டக்டராக மாறுகிறது.",
+   "probe_ta": "உலர்ந்த உடலை விட ஈரமான உடல் ஏன் மின்சாரத்தை எளிதாகக் கடத்துகிறது?",
+   "terms": [
+    "resistance",
+    "conductor"
+   ],
+   "evidence": "Resistance of a dry human body is about 1,00,000 ohm.",
+   "chunk_id": "en-c9-4.6-01",
+   "page": 47,
+   "evidence_score": 98.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Alternating current",
+   "ta": "மாறு மினகனாடடம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Direct current",
+   "ta": "கேர மினகனாடடம்",
+   "source": "glossary"
+  },
+  {
+   "en": "Resistance",
+   "ta": "மின்தடங்கல்",
+   "source": "llm"
+  },
+  {
+   "en": "Insulation",
+   "ta": "இன்சுலேஷன்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-4.6-i1",
+   "ta": "மின்சார வேலையைச் செய்யும்போது ரப்பர் செருப்பு ஏன் போட வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-4.6-i2",
+   "ta": "டிவியும் ஏசி-யும் ஒரே சாக்கெட்டில் இணைத்தால் என்ன ஆகும்?"
+  },
+  {
+   "idea_id": "c9-4.6-i3",
+   "ta": "ஈரமான இடத்தில் கரண்ட் கசிவு ஏன் அதிகமாகிறது?"
+  },
+  {
+   "idea_id": "c9-4.6-i4",
+   "ta": "சிறு குழந்தைகள் சாக்கெட்டைத் தொட்டால் என்ன ஆபத்து வரும்?"
+  },
+  {
+   "idea_id": "c9-4.6-i5",
+   "ta": "உலர்ந்த உடலை விட ஈரமான உடல் ஏன் மின்சாரத்தை எளிதாகக் கடத்துகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-4.6-01",
+   "en-c9-4.6-02",
+   "en-c9-4.6-03",
+   "en-c9-4.6-04",
+   "en-c9-4.6-05",
+   "en-c9-4.6-06",
+   "en-c9-4.6-07",
+   "en-c9-4.6-08"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:52:43+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "44e2b3087a6375b4cfbd",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-4.1",
+    "reason": "no sentence of this section supports the link (best 54 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

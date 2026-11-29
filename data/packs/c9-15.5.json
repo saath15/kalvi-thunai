@@ -1,0 +1,119 @@
+{
+ "id": "c9-15.5",
+ "section_id": "c9-15.5",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 15,
+ "chapter_title": "Carbon and Its Compounds",
+ "section_no": "15.5",
+ "title_en": "Chemical properties of Carbon and its compounds",
+ "title_ta": "கார்பன் மற்றும் அதன் சேர்மங்களின் வேதியியல் பண்புகள்",
+ "page": 177,
+ "pages": [
+  177
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-15.5-i1",
+   "en": "Elemental carbon undergoes no reaction at room temperature and limited reactions at elevated temperatures, but its compounds undergo a large number of reactions even at room temperature.",
+   "ta": "தனிம கார்பன் அறை வெப்பநிலையில் எந்த வினையும் புரியாது மற்றும் அதிக வெப்பநிலையில் சில வினைகளை மட்டுமே புரியும், ஆனால் அதன் சேர்மங்கள் அறை வெப்பநிலையிலும் அதிக எண்ணிக்கையிலான வினைகளை புரியும்.",
+   "probe_ta": "கார்பன் அறை வெப்பநிலையில் ஏன் வினைபுரியாது?",
+   "terms": [
+    "elemental carbon",
+    "compounds"
+   ],
+   "evidence": "But its compounds undergo large number of reactions even at room temperature.",
+   "chunk_id": "en-c9-15.5-01",
+   "page": 177,
+   "evidence_score": 97.4
+  },
+  {
+   "id": "c9-15.5-i2",
+   "en": "Carbon combines with oxygen to form carbon monoxide and carbon dioxide with evolution of heat, and organic carbon compounds undergo combustion to form oxides and steam with evolution of heat and flame.",
+   "ta": "கார்பன் ஆக்ஸிஜனுடன் இணைந்து கார்பன் மோனாக்சைடு மற்றும் கார்பன் டை ஆக்சைடை உருவாக்கி வெப்பத்தை வெளியிடுகிறது, மேலும் கரிம கார்பன் சேர்மங்கள் ஆக்சிஜனேற்றம் அடைந்து ஆக்சைடுகள் மற்றும் நீராவியை உருவாக்கி வெப்பத்தையும் தீயையும் வெளியிடுகின்றன.",
+   "probe_ta": "கார்பன் ஆக்ஸிஜனுடன் வினைபுரியும்போது என்ன உருவாகிறது?",
+   "terms": [
+    "carbon monoxide",
+    "carbon dioxide",
+    "combustion"
+   ],
+   "evidence": "Carbon combines with oxygen to form its oxides like carbon monoxide (CO) and carbon dioxide (CO2) with evolution of heat.",
+   "chunk_id": "en-c9-15.5-01",
+   "page": 177,
+   "evidence_score": 86.9
+  },
+  {
+   "id": "c9-15.5-i3",
+   "en": "At elevated temperatures, carbon reacts with sulphur to form carbon disulphide and with metals like iron, tungsten and titanium to form their carbides.",
+   "ta": "அதிக வெப்பநிலையில், கார்பன் சல்பருடன் வினைபுரிந்து கார்பன் டைசல்பைடையும், இரும்பு, டங்ஸ்டன் மற்றும் டைட்டானியம் போன்ற உலோகங்களுடன் வினைபுரிந்து அவற்றின் கார்பைடுகளையும் உருவாக்குகிறது.",
+   "probe_ta": "கார்பன் உலோகங்களுடன் வினைபுரிந்து என்ன உருவாகிறது?",
+   "terms": [
+    "carbon disulphide",
+    "carbides"
+   ],
+   "evidence": "C(s) + 2S(g) → CS2(g) At elevated temperatures, carbon reacts with some metals like iron, tungsten, titanium, etc. to form their carbides.",
+   "chunk_id": "en-c9-15.5-01",
+   "page": 177,
+   "evidence_score": 69.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "carbon monoxide",
+   "ta": "கார்பன் மோனாக்சைடு",
+   "source": "llm"
+  },
+  {
+   "en": "carbon dioxide",
+   "ta": "கார்பன் டை ஆக்சைடு",
+   "source": "llm"
+  },
+  {
+   "en": "combustion",
+   "ta": "எரிதல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-15.5-i1",
+   "ta": "கார்பன் அறை வெப்பநிலையில் ஏன் வினைபுரியாது?"
+  },
+  {
+   "idea_id": "c9-15.5-i2",
+   "ta": "கார்பன் ஆக்ஸிஜனுடன் வினைபுரியும்போது என்ன உருவாகிறது?"
+  },
+  {
+   "idea_id": "c9-15.5-i3",
+   "ta": "கார்பன் உலோகங்களுடன் வினைபுரிந்து என்ன உருவாகிறது?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-15.5-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:26+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "66dee3ce47e64c1b0287",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-15.3",
+    "reason": "no sentence of this section supports the link (best 48 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

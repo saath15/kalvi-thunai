@@ -1,0 +1,189 @@
+{
+ "id": "c8-3.3",
+ "section_id": "c8-3.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 3,
+ "chapter_title": "Light",
+ "section_no": "3.3",
+ "title_en": "Images formed by Spherical Mirrors",
+ "title_ta": "கோளக ஆடிகளில் தோன்றும் பிம்பங்கள்",
+ "page": 25,
+ "pages": [
+  25
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-3.3-i1",
+   "en": "Images formed by spherical mirrors are of two types: real images that can be formed on a screen, and virtual images that cannot be formed on a screen.",
+   "ta": "கோளக ஆடிகள் உருவாக்கும் பிம்பங்கள் இரு வகைப்படும்: திரையில் படக்கூடிய மெய் பிம்பம் மற்றும் திரையில் பட முடியாத மாய பிம்பம்.",
+   "probe_ta": "மெய் பிம்பம் திரையில் ஏன் படுகிறது?",
+   "terms": [
+    "real image",
+    "virtual image"
+   ],
+   "evidence": "Images formed by spherical mirrors are of two types: real image and virtual image.",
+   "chunk_id": "en-c8-3.3-01",
+   "page": 25,
+   "evidence_score": 88.3
+  },
+  {
+   "id": "c8-3.3-i2",
+   "en": "The image formed by a convex mirror is always erect, virtual, and diminished in size, so it cannot be projected on a screen.",
+   "ta": "குவி ஆடலால் உருவாகும் பிம்பம் எப்போதும் நேராகவும், மாயமாகவும், சிறிய அளவிலும் இருக்கும்; எனவே அதைத் திரையில் படச் செய்ய முடியாது.",
+   "probe_ta": "குவி ஆடலின் பிம்பம் ஏன் எப்போதும் சிறியதாக இருக்கிறது?",
+   "terms": [
+    "convex mirror",
+    "diminished"
+   ],
+   "evidence": "Image formed by a convex mirror is always erect, virtual and diminished in size.",
+   "chunk_id": "en-c8-3.3-01",
+   "page": 25,
+   "evidence_score": 98.8
+  },
+  {
+   "id": "c8-3.3-i3",
+   "en": "Concave mirrors form a real image and can catch it on a screen, but they show different image types depending on the position of the object.",
+   "ta": "குழி ஆடலால் மெய் பிம்பம் உருவாகிறது மற்றும் அதைப் திரையில் படச் செய்ய முடியும்; ஆனால் பொருளின் இடத்தை பொறுத்து வெவ்வேறு பிம்பங்கள் உருவாகும்.",
+   "probe_ta": "பொருளை அருகில் வைத்தால் குழி ஆடலில் பிம்பம் எப்படி மாறும்?",
+   "terms": [
+    "concave mirror",
+    "real image"
+   ],
+   "evidence": "Concave mirrors form a real image and it can be caught on a screen.",
+   "chunk_id": "en-c8-3.3-01",
+   "page": 25,
+   "evidence_score": 89.9
+  },
+  {
+   "id": "c8-3.3-i4",
+   "en": "When the object is placed between the focus and the pole of a concave mirror, it forms a virtual and erect image.",
+   "ta": "குழி ஆடலின் குவியத்திற்கும் துருவத்திற்கும் இடையே பொருள் வைக்கப்பட்டால், அது மாய மற்றும் நேர் பிம்பத்தை உருவாக்கும்.",
+   "probe_ta": "குழி ஆடலில் மாய பிம்பம் எப்போது உருவாகும்?",
+   "terms": [
+    "focus",
+    "pole",
+    "virtual image"
+   ],
+   "evidence": "In this position, it forms a virtual and erect image.",
+   "chunk_id": "en-c8-3.3-01",
+   "page": 25,
+   "evidence_score": 82.6
+  }
+ ],
+ "terms": [
+  {
+   "en": "real image",
+   "ta": "மெய் பிம்பம்",
+   "source": "llm"
+  },
+  {
+   "en": "virtual image",
+   "ta": "மாய பிம்பம்",
+   "source": "llm"
+  },
+  {
+   "en": "concave mirror",
+   "ta": "குழி ஆடல்",
+   "source": "llm"
+  },
+  {
+   "en": "convex mirror",
+   "ta": "குவி ஆடல்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-3.3-i1",
+   "ta": "மெய் பிம்பம் திரையில் ஏன் படுகிறது?"
+  },
+  {
+   "idea_id": "c8-3.3-i2",
+   "ta": "குவி ஆடலின் பிம்பம் ஏன் எப்போதும் சிறியதாக இருக்கிறது?"
+  },
+  {
+   "idea_id": "c8-3.3-i3",
+   "ta": "பொருளை அருகில் வைத்தால் குழி ஆடலில் பிம்பம் எப்படி மாறும்?"
+  },
+  {
+   "idea_id": "c8-3.3-i4",
+   "ta": "குழி ஆடலில் மாய பிம்பம் எப்போது உருவாகும்?"
+  }
+ ],
+ "prerequisites": [
+  {
+   "section_id": "c8-3.2",
+   "reason": "This section uses the terms focus and pole which are defined in the terms related to spherical mirrors section.",
+   "evidence": "Find out the reason.",
+   "chunk_id": "en-c8-3.3-02",
+   "evidence_score": 60.0,
+   "title_en": "Terms related to Spherical Mirrors",
+   "class": 8,
+   "term": null,
+   "chapter": 3
+  }
+ ],
+ "exercise_questions": [
+  {
+   "id": "c8-3-q06",
+   "text": "If the image and object distance is same, then the object is placed at",
+   "part": "\u0007Choose the best answer.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 1,
+   "q_no": 6,
+   "options": [
+    "infinity",
+    "at F",
+    "between f and P",
+    "at C Radius of Curvature Distance between the center of the sphere and the vertex. Reflection Bouncing back of the light rays as they fall on the smooth, shiny and polished surface. Refraction of light Bending of light about the normal, at the point of incidence; as it passes from one transparent medium to another. Refractive index Ratio of the speed of light in the air to the speed of light in that particular medium."
+   ]
+  },
+  {
+   "id": "c8-3-q10",
+   "text": "Nature of the images formed by a convex mirror is ___________.",
+   "part": "\u0007Fill in the blanks.",
+   "printed_page": 33,
+   "unit_no": 3,
+   "part_no": 2,
+   "q_no": 3,
+   "options": []
+  },
+  {
+   "id": "c8-3-q19",
+   "text": "Explain the images formed by a concave mirror.",
+   "part": "Answer in detail.",
+   "printed_page": 34,
+   "unit_no": 3,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-3.3-01",
+   "en-c8-3.3-02",
+   "en-c8-3.3-03",
+   "en-c8-3.3-04",
+   "en-c8-3.3-05",
+   "en-c8-3.3-06"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:34+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "6f053ce37000a461df8e",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

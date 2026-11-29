@@ -1,0 +1,168 @@
+{
+ "id": "c9-23.14",
+ "section_id": "c9-23.14",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 23,
+ "chapter_title": "Economic Biology",
+ "section_no": "23.14",
+ "title_en": "Apiculture",
+ "title_ta": "23.14 அபிகல்ச்சர்",
+ "page": 285,
+ "pages": [
+  285,
+  286,
+  287,
+  288
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-23.14-i1",
+   "en": "Apiculture is the rearing of honey bees for honey and is also called bee keeping, which is a profitable rural based industry.",
+   "ta": "அபிகல்ச்சர் என்பது தேன் உற்பத்திக்கு தேனீக்களை வளர்ப்பதாகும், இது ஒரு லாபகரமான கிராமப்புற தொழிலாகும்.",
+   "probe_ta": "தேனீக்களை வளர்ப்பதை வேறு எப்படி அழைப்பார்கள்?",
+   "terms": [
+    "apiculture",
+    "bee keeping",
+    "honey"
+   ],
+   "evidence": "Apiculture is the rearing of honey bee for honey.",
+   "chunk_id": "en-c9-23.14-01",
+   "page": 285,
+   "evidence_score": 98.0
+  },
+  {
+   "id": "c9-23.14-i2",
+   "en": "A honey bee colony consists of three types of individuals: the queen bee, the drones, and the worker bees, each with distinct roles.",
+   "ta": "தேன்கூட்டில் ராணி தேனீ, ஆண் தேனீக்கள் மற்றும் வேலைக்கார தேனீக்கள் என மூன்று வகைகள் உள்ளன.",
+   "probe_ta": "தேன்கூட்டில் எத்தனை வகையான தேனீக்கள் உள்ளன?",
+   "terms": [
+    "queen bee",
+    "drones",
+    "worker bees"
+   ],
+   "evidence": "There are three types of individuals in an honey bee colony namely the queen bee, the drones and the worker bees.",
+   "chunk_id": "en-c9-23.14-01",
+   "page": 285,
+   "evidence_score": 70.6
+  },
+  {
+   "id": "c9-23.14-i3",
+   "en": "The comb of the bees is formed mainly by the secretion of the wax glands present in the abdomen of the worker bee, and it is a vertical sheet of wax with a double layer of hexagonal cells.",
+   "ta": "வேலைக்கார தேனீயின் வயிற்றில் உள்ள மெழுகு சுரப்பிகளால் கூடு உருவாகிறது, இது அறுகோண செல்களைக் கொண்ட செங்குத்து மெழுகுத் தகடாகும்.",
+   "probe_ta": "தேன்கூடு எந்த பொருளால் உருவாகிறது?",
+   "terms": [
+    "wax glands",
+    "comb",
+    "hexagonal cells"
+   ],
+   "evidence": "A comb is a vertical sheet of wax with double layer of hexagonal cells.",
+   "chunk_id": "en-c9-23.14-01",
+   "page": 285,
+   "evidence_score": 94.2
+  },
+  {
+   "id": "c9-23.14-i4",
+   "en": "Honey bees suck nectar from flowers, which passes to the honey sac where sucrose mixes with acidic secretion and enzymatic action converts it into honey stored in the hive.",
+   "ta": "தேனீக்கள் பூக்களிலிருந்து தேன் உறிஞ்சி தேன் பைக்குச் செல்கிறது, அங்கு நொதி செயலின் மூலம் அது தேனாக மாறி கூட்டில் சேமிக்கப்படுகிறது.",
+   "probe_ta": "பூவின் தேன் எப்படி தேனாக மாறுகிறது?",
+   "terms": [
+    "nectar",
+    "honey sac",
+    "enzymatic action"
+   ],
+   "evidence": "The nectar passes to the honey sac.",
+   "chunk_id": "en-c9-23.14-02",
+   "page": 285,
+   "evidence_score": 77.1
+  },
+  {
+   "id": "c9-23.14-i5",
+   "en": "Honey is a sweet, viscous, edible natural food product containing dextrose, sucrose, amino acids, B-complex vitamins, and minerals, and it has antiseptic and antibacterial properties.",
+   "ta": "தேனில் இனிப்பு தரும் சர்க்கரைகள், அமினோ அமிலங்கள், வைட்டமின்கள் மற்றும் தாதுக்கள் உள்ளன, மேலும் இது கிருமி நாசினி பண்புகளைக் கொண்டுள்ளது.",
+   "probe_ta": "தேனில் என்னென்ன சத்துக்கள் உள்ளன?",
+   "terms": [
+    "amino acids",
+    "B-complex vitamins",
+    "antiseptic"
+   ],
+   "evidence": "Honey: Honey is a sweet, viscous, edible natural food product.",
+   "chunk_id": "en-c9-23.14-02",
+   "page": 285,
+   "evidence_score": 93.1
+  }
+ ],
+ "terms": [
+  {
+   "en": "Apiculture",
+   "ta": "அபிகல்ச்சர்",
+   "source": "llm"
+  },
+  {
+   "en": "Species",
+   "ta": "சிற்றினம்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-23.14-i1",
+   "ta": "தேனீக்களை வளர்ப்பதை வேறு எப்படி அழைப்பார்கள்?"
+  },
+  {
+   "idea_id": "c9-23.14-i2",
+   "ta": "தேன்கூட்டில் எத்தனை வகையான தேனீக்கள் உள்ளன?"
+  },
+  {
+   "idea_id": "c9-23.14-i3",
+   "ta": "தேன்கூடு எந்த பொருளால் உருவாகிறது?"
+  },
+  {
+   "idea_id": "c9-23.14-i4",
+   "ta": "பூவின் தேன் எப்படி தேனாக மாறுகிறது?"
+  },
+  {
+   "idea_id": "c9-23.14-i5",
+   "ta": "தேனில் என்னென்ன சத்துக்கள் உள்ளன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-23.14-01",
+   "en-c9-23.14-02",
+   "en-c9-23.14-03",
+   "en-c9-23.14-04",
+   "en-c9-23.14-05",
+   "en-c9-23.14-06",
+   "en-c9-23.14-07"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:58+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "e4aca2dca7ec3435ea17",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-23.13",
+    "reason": "no sentence of this section supports the link (best 47 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c9-23.17.2",
+    "reason": "not an earlier section"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

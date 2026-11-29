@@ -1,0 +1,91 @@
+{
+ "id": "c8-12.3",
+ "section_id": "c8-12.3",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 12,
+ "chapter_title": "Atomic Structure",
+ "section_no": "12.3",
+ "title_en": "Thomson’s Atom Model",
+ "title_ta": "தாம்சனின் அணு மாதிரி",
+ "page": 128,
+ "pages": [
+  128
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-12.3-i1",
+   "en": "J.J. Thomson proposed that the shape of an atom resembles a sphere having a radius of the order of 10-10 m, with positively charged particles uniformly distributed and electrons arranged such that the atom is electrically neutral.",
+   "ta": "ஜே.ஜே. தாம்சன் அணுவின் வடிவம் 10-10 மீட்டர் ஆரமுள்ள கோளத்தை ஒத்திருக்கிறது என்று முன்மொழிந்தார், அதில் நேர்மின் சுமை கொண்ட துகள்கள் சீராகப் பரவியுள்ளன மற்றும் அணுவை மின் நடுநிலையாக்கும் வகையில் எலக்ட்ரான்கள் அமைக்கப்பட்டுள்ளன.",
+   "probe_ta": "தாம்சனின் அணு மாதிரி எப்படி இருக்கும்?",
+   "terms": [
+    "plum pudding model",
+    "electrically neutral"
+   ],
+   "evidence": "Thomson proposed that the shape of an atom resembles a sphere having a radius of the order of 10-10 m.",
+   "chunk_id": "en-c8-12.3-01",
+   "page": 128,
+   "evidence_score": 99.0
+  },
+  {
+   "id": "c8-12.3-i2",
+   "en": "Thomson’s model failed to explain how the positively charged sphere is shielded from the negatively charged electrons without getting neutralised, and it failed to explain the presence of the neutral particle neutron.",
+   "ta": "தாம்சனின் மாதிரி நேர்மின் கோளம் எதிர்மின் எலக்ட்ரான்களால் நடுநிலையாக்கப்படாமல் எவ்வாறு பாதுகாக்கப்படுகின்றது என்பதை விளக்கத் தவறிவிட்டது, மேலும் நடுநிலைத் துகளான நியூட்ரானின் இருப்பையும் விளக்கத் தவறிவிட்டது.",
+   "probe_ta": "தாம்சனின் அணு மாதிரி ஏன் முழுமையாக வெற்றி பெறவில்லை?",
+   "terms": [
+    "plum pudding model",
+    "neutron"
+   ],
+   "evidence": "Thomson’s model failed to explain how the positively charged sphere is shielded from the negatively charged electrons without getting neutralised.",
+   "chunk_id": "en-c8-12.3-01",
+   "page": 128,
+   "evidence_score": 99.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "plum pudding model",
+   "ta": "பிளம் புட்டிங் மாதிரி",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-12.3-i1",
+   "ta": "தாம்சனின் அணு மாதிரி எப்படி இருக்கும்?"
+  },
+  {
+   "idea_id": "c8-12.3-i2",
+   "ta": "தாம்சனின் அணு மாதிரி ஏன் முழுமையாக வெற்றி பெறவில்லை?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-12.3-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:40:38+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "ec25021e4a9a8307c213",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-12.2",
+    "reason": "no sentence of this section supports the link (best 55 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use.",
+  "revalidated_from_cache": true
+ }
+}

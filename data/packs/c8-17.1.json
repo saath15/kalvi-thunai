@@ -1,0 +1,243 @@
+{
+ "id": "c8-17.1",
+ "section_id": "c8-17.1",
+ "book_id": "c08-sci-en",
+ "class": 8,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 17,
+ "chapter_title": "Plant Kingdom",
+ "section_no": "17.1",
+ "title_en": "Algae",
+ "title_ta": "பாசிகள்",
+ "page": 192,
+ "pages": [
+  192,
+  193
+ ],
+ "key_ideas": [
+  {
+   "id": "c8-17.1-i1",
+   "en": "Algae are chlorophyll-bearing, simple, primitive autotrophic plants whose body is not differentiated into root, stem, and leaf, and they belong to thallophyta.",
+   "ta": "பாசிகள் குளோரோபில் கொண்ட, எளிய மற்றும் பழமையான ஆட்டோட்ரோபிக் தாவரங்கள்; இவற்றின் தாவர உடல் வேர், தண்டு, இலை என பிரிக்கப்படவில்லை, மேலும் இவை தாலோபைட்டாவைச் சேர்ந்தவை.",
+   "probe_ta": "பாசிகளின் தாவர உடல் எப்படி இருக்கும், வேர் மற்றும் இலை இருக்குமா?",
+   "terms": [
+    "Algae",
+    "thallophyta",
+    "autotrophs"
+   ],
+   "evidence": "They are chlorophyll bearing, simple and primitive plants.",
+   "chunk_id": "en-c8-17.1-01",
+   "page": 192,
+   "evidence_score": 81.8
+  },
+  {
+   "id": "c8-17.1-i2",
+   "en": "Most algae live in aquatic regions, which can be fresh water or marine water, while very few can survive in wet soil, and some minute floating algae are called phytoplankton.",
+   "ta": "பெரும்பாலான பாசிகள் நன்னீர் அல்லது கடல் நீர் போன்ற நீர்வாழ் பகுதிகளில் வாழ்கின்றன; மிகச் சில ஈரமான மண்ணில் வாழும்; மற்றும் சில மிகச்சிறிய மிதக்கும் பாசிகள் பைட்டோபிளாங்க்டன் என அழைக்கப்படுகின்றன.",
+   "probe_ta": "பாசிகள் பெரும்பாலும் எங்கு வாழும், மிதக்கும் பாசிகளை என்னவென்று சொல்வார்கள்?",
+   "terms": [
+    "phytoplankton",
+    "aquatic region"
+   ],
+   "evidence": "These algae are called phytoplankton.",
+   "chunk_id": "en-c8-17.1-01",
+   "page": 192,
+   "evidence_score": 92.8
+  },
+  {
+   "id": "c8-17.1-i3",
+   "en": "Algae reproduce by three methods: vegetative reproduction by fragmentation, asexual reproduction by spore formation, and sexual reproduction by fusion of gametes.",
+   "ta": "பாசிகள் மூன்று முறைகளில் இனப்பெருக்கம் செய்கின்றன: துண்டாக்கப்படுதல் மூலம் தாவர இனப்பெருக்கம், வித்திகள் உருவாக்கம் மூலம் பாலினமற்ற இனப்பெருக்கம், மற்றும் கேமீட்டுகளின் இணைவு மூலம் பாலின இனப்பெருக்கம்.",
+   "probe_ta": "பாசிகள் எப்படி மூன்று வழிகளில் இனப்பெருக்கம் செய்யும்?",
+   "terms": [
+    "spore formation",
+    "gametes",
+    "fragmentation"
+   ],
+   "evidence": "Algae reproduces by three methods.",
+   "chunk_id": "en-c8-17.1-01",
+   "page": 192,
+   "evidence_score": 97.0
+  },
+  {
+   "id": "c8-17.1-i4",
+   "en": "Algae are classified into different classes based on the pigments they contain, such as phycocyanin, chlorophyll, fucoxanthin, and phycoerythrin, with corresponding reserve food materials like cyanophycean starch, starch, laminarian starch and mannitol, and floridian starch.",
+   "ta": "பாசிகள் அவற்றில் உள்ள நிறமிகளின் அடிப்படையில் வெவ்வேறு வகுப்புகளாகப் பிரிக்கப்படுகின்றன, உதாரணமாக சயனோப்சைனின், குளோரோபில், ஃபூகோசாந்தின், பைக்கோஎரித்ரின் போன்றவை, மேலும் அவற்றின் சேமிப்பு உணவுப் பொருட்களான சயனோப்சைனியன் ஸ்டார்ச், ஸ்டார்ச், லேமினேரியன் ஸ்டார்ச் மற்றும் மானிட்டால், ஃபிளோரிடியன் ஸ்டார்ச் ஆகியவை வேறுபடுகின்றன.",
+   "probe_ta": "நிறமிகளின் அடிப்படையில் பாசிகளை எப்படி நான்கு வகுப்புகளாகப் பிரித்திருக்கிறார்கள்?",
+   "terms": [
+    "pigments",
+    "cyanophyceae",
+    "chlorophyceae",
+    "phaeophyceae"
+   ],
+   "evidence": "Algae are classified into different classes based on the pigments.",
+   "chunk_id": "en-c8-17.1-01",
+   "page": 192,
+   "evidence_score": 99.2
+  },
+  {
+   "id": "c8-17.1-i5",
+   "en": "Algae are consumed as food by people in Japan, England, and India, and some are used as animal feed, to fix atmospheric nitrogen in soil, to extract agar agar and iodine, and Chlorella pyrenoidosa is used in space travel to remove CO2 and decompose human wastes.",
+   "ta": "ஜப்பான், இங்கிலாந்து மற்றும் இந்தியாவில் மக்கள் சில பாசிகளை உணவாக உட்கொள்கின்றனர்; சில விலங்குகளுக்கு உணவாகவும் பயன்படுகின்றன; நீலப்பச்சை பாசிகள் வளிமண்டல நைட்ரஜனை மண்ணில் நிலைநிறுத்தி வளத்தை அதிகரிக்கின்றன; சில சிவப்பு பாசிகளிலிருந்து அகார் அகார் எடுக்கப்படுகிறது; பழுப்பு பாசிகளிலிருந்து அயோடின் பெறப்படுகிறது; மேலும் குளோரெல்லா பைரினோடோசா விண்வெளிப் பயணத்தில் CO2 ஐ அகற்றவும் மனித கழிவுகளை சிதைக்கவும் பயன்படுகிறது.",
+   "probe_ta": "பாசிகள் மனிதர்களுக்கும் விலங்குகளுக்கும் உணவாகவும், விண்வெளிப் பயணத்திலும் எப்படிப் பயன்படுகின்றன?",
+   "terms": [
+    "nitrogen fixation",
+    "agar agar",
+    "iodine"
+   ],
+   "evidence": "Chlorella pyrenoidosa is used in space travel to get rid of CO2 and to decompose human wastes.",
+   "chunk_id": "en-c8-17.1-03",
+   "page": 193,
+   "evidence_score": 91.7
+  }
+ ],
+ "terms": [
+  {
+   "en": "Algae",
+   "ta": "பாசிகள்",
+   "source": "llm"
+  },
+  {
+   "en": "Thallus",
+   "ta": "தாலஸ்",
+   "source": "llm"
+  },
+  {
+   "en": "Phycology",
+   "ta": "பைக்காலஜி",
+   "source": "llm"
+  },
+  {
+   "en": "Phytoplankton",
+   "ta": "பைட்டோபிளாங்க்டன்",
+   "source": "llm"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c8-17.1-i1",
+   "ta": "பாசிகளின் தாவர உடல் எப்படி இருக்கும், வேர் மற்றும் இலை இருக்குமா?"
+  },
+  {
+   "idea_id": "c8-17.1-i2",
+   "ta": "பாசிகள் பெரும்பாலும் எங்கு வாழும், மிதக்கும் பாசிகளை என்னவென்று சொல்வார்கள்?"
+  },
+  {
+   "idea_id": "c8-17.1-i3",
+   "ta": "பாசிகள் எப்படி மூன்று வழிகளில் இனப்பெருக்கம் செய்யும்?"
+  },
+  {
+   "idea_id": "c8-17.1-i4",
+   "ta": "நிறமிகளின் அடிப்படையில் பாசிகளை எப்படி நான்கு வகுப்புகளாகப் பிரித்திருக்கிறார்கள்?"
+  },
+  {
+   "idea_id": "c8-17.1-i5",
+   "ta": "பாசிகள் மனிதர்களுக்கும் விலங்குகளுக்கும் உணவாகவும், விண்வெளிப் பயணத்திலும் எப்படிப் பயன்படுகின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [
+  {
+   "id": "c8-17-q02",
+   "text": "Floridian starch is a reserve food material of",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 2,
+   "options": [
+    "Chloroplyceae",
+    "Phaeophyceae",
+    "Rhodophyceae",
+    "Cyanophyceae"
+   ]
+  },
+  {
+   "id": "c8-17-q03",
+   "text": "An example for colonial form of algae is",
+   "part": "\u0007 Choose the best answer.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 1,
+   "q_no": 3,
+   "options": [
+    "Oscillatoria",
+    "Nostac",
+    "Volvox",
+    "Chlorella"
+   ]
+  },
+  {
+   "id": "c8-17-q14",
+   "text": "Brown algae belongs to _________class.",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 5,
+   "options": []
+  },
+  {
+   "id": "c8-17-q15",
+   "text": "Agar Agar is obtained from ________algae.",
+   "part": "�Fill in the blanks.",
+   "printed_page": 202,
+   "unit_no": 17,
+   "part_no": 2,
+   "q_no": 6,
+   "options": []
+  },
+  {
+   "id": "c8-17-q30",
+   "text": "Define - Thallus.",
+   "part": "�Answer very briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 5,
+   "q_no": 1,
+   "options": []
+  },
+  {
+   "id": "c8-17-q36",
+   "text": "Write any three economic importance of algae.",
+   "part": "�Answer briefly.",
+   "printed_page": 203,
+   "unit_no": 17,
+   "part_no": 6,
+   "q_no": 2,
+   "options": []
+  }
+ ],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm, from the Tamil-medium book title",
+  "source_chunks": [
+   "en-c8-17.1-01",
+   "en-c8-17.1-02",
+   "en-c8-17.1-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T12:41:57+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "878016717283d1e7074f",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c8-17.0",
+    "reason": "no sentence of this section supports the link (best 52 < 60)"
+   },
+   {
+    "what": "prerequisite",
+    "section_id": "c8-16.4",
+    "reason": "no sentence of this section supports the link (best 49 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

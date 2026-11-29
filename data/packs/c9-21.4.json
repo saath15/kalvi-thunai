@@ -1,0 +1,139 @@
+{
+ "id": "c9-21.4",
+ "section_id": "c9-21.4",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 21,
+ "chapter_title": "Nutrition and Health",
+ "section_no": "21.4",
+ "title_en": "Food Preservation",
+ "title_ta": "உணவு பாதுகாத்தல்",
+ "page": 250,
+ "pages": [
+  250,
+  251
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-21.4-i1",
+   "en": "Food preservation is the process of preventing food from decay or spoilage by storing it in a condition fit for future use, to increase shelf life, retain colour and nutritive value, increase supply and decrease wastage.",
+   "ta": "உணவு பாதுகாத்தல் என்பது உணவை சிதைவு அல்லது கெட்டுப்போவதிலிருந்து தடுக்கும் செயல்முறையாகும்; இது எதிர்கால பயன்பாட்டிற்கு ஏற்ற நிலையில் சேமிக்கப்படுகிறது, மேலும் சேமிப்பு ஆயுளை அதிகரிக்கவும், நிறம் மற்றும் ஊட்டச்சத்தை தக்கவைக்கவும், விநியோகத்தை அதிகரிக்கவும், வீணாவதை குறைக்கவும் பயன்படுகிறது.",
+   "probe_ta": "உணவை ஏன் பாதுகாத்தல் வேண்டும்?",
+   "terms": [
+    "food preservation",
+    "shelf life"
+   ],
+   "evidence": "Food preservation is the process of prevention of food from decay or spoilage, by storing in a condition fit for future use.",
+   "chunk_id": "en-c9-21.4-01",
+   "page": 250,
+   "evidence_score": 95.9
+  },
+  {
+   "id": "c9-21.4-i2",
+   "en": "Drying is the process of preserving food by removing water or moisture content, which inhibits the growth of microorganisms such as bacteria, yeasts and moulds.",
+   "ta": "உலர்த்துதல் என்பது உணவில் உள்ள நீர் அல்லது ஈரப்பதத்தை அகற்றுவதன் மூலம் பாதுகாக்கும் செயல்முறையாகும்; இது பாக்டீரியா, ஈஸ்ட் மற்றும் பூஞ்சை போன்ற நுண்ணுயிரிகளின் வளர்ச்சியைத் தடுக்கிறது.",
+   "probe_ta": "உலர்த்துதல் எப்படி உணவை பாதுகாக்கிறது?",
+   "terms": [
+    "drying",
+    "microorganisms"
+   ],
+   "evidence": "Drying inhibits the growth of microorganism such as bacteria, yeasts and moulds.",
+   "chunk_id": "en-c9-21.4-01",
+   "page": 250,
+   "evidence_score": 95.5
+  },
+  {
+   "id": "c9-21.4-i3",
+   "en": "Pasteurization is a heat treatment process for liquid food products like milk and beverages, involving boiling milk to 63°C for about 30 minutes and suddenly cooling to destroy microbes.",
+   "ta": "பாஸ்டுரைசேஷன் என்பது பால் மற்றும் பானங்கள் போன்ற திரவ உணவுப் பொருட்களுக்கான வெப்ப சிகிச்சை செயல்முறையாகும்; இது பாலை சுமார் 30 நிமிடங்களுக்கு 63°C வரை கொதிக்க வைத்து திடீரென குளிரூட்டி நுண்ணுயிரிகளை அழிக்கிறது.",
+   "probe_ta": "பாஸ்டுரைசேஷன் முறையில் பால் எப்படி சுத்திகரிக்கப்படுகிறது?",
+   "terms": [
+    "pasteurization",
+    "microbes"
+   ],
+   "evidence": "Pasteurization: Pasteurization is a process of heat treatment of liquid food products. e.g.",
+   "chunk_id": "en-c9-21.4-02",
+   "page": 250,
+   "evidence_score": 74.2
+  },
+  {
+   "id": "c9-21.4-i4",
+   "en": "Adding salt removes moisture content by osmosis, preventing bacterial growth and reducing microbial enzyme activity, while adding oil in pickles prevents air contact so microorganisms cannot grow.",
+   "ta": "உப்பை சேர்ப்பது ஆஸ்மோசிஸ் மூலம் உணவில் உள்ள ஈரப்பதத்தை அகற்றி, பாக்டீரியா வளர்ச்சியைத் தடுக்கிறது மற்றும் நுண்ணுயிர் நொதி செயல்பாட்டைக் குறைக்கிறது; எண்ணெய் சேர்ப்பது ஊறுகாயில் காற்றோடு தொடர்பைத் தடுத்து நுண்ணுயிரிகள் வளர்வதைத் தடுக்கிறது.",
+   "probe_ta": "உப்பும் எண்ணெயும் உணவை எப்படி பாதுகாக்கின்றன?",
+   "terms": [
+    "osmosis",
+    "preservatives"
+   ],
+   "evidence": "Addition of salt removes the moisture content in the food by the process of osmosis.",
+   "chunk_id": "en-c9-21.4-03",
+   "page": 251,
+   "evidence_score": 70.2
+  }
+ ],
+ "terms": [
+  {
+   "en": "Food preservation",
+   "ta": "உணவு பாதுகாத்தல்",
+   "source": "llm"
+  },
+  {
+   "en": "Pasteurization",
+   "ta": "பாஸ்டுரைசேஷன்",
+   "source": "glossary"
+  },
+  {
+   "en": "Preservatives",
+   "ta": "பாதுகாப்பிட்கள்",
+   "source": "glossary"
+  }
+ ],
+ "probes": [
+  {
+   "idea_id": "c9-21.4-i1",
+   "ta": "உணவை ஏன் பாதுகாத்தல் வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-21.4-i2",
+   "ta": "உலர்த்துதல் எப்படி உணவை பாதுகாக்கிறது?"
+  },
+  {
+   "idea_id": "c9-21.4-i3",
+   "ta": "பாஸ்டுரைசேஷன் முறையில் பால் எப்படி சுத்திகரிக்கப்படுகிறது?"
+  },
+  {
+   "idea_id": "c9-21.4-i4",
+   "ta": "உப்பும் எண்ணெயும் உணவை எப்படி பாதுகாக்கின்றன?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-21.4-01",
+   "en-c9-21.4-02",
+   "en-c9-21.4-03"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:53:49+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "4f4ff219be657990a068",
+  "dropped": [
+   {
+    "what": "prerequisite",
+    "section_id": "c9-21.3",
+    "reason": "no sentence of this section supports the link (best 53 < 60)"
+   }
+  ],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}

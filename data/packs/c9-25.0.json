@@ -1,0 +1,114 @@
+{
+ "id": "c9-25.0",
+ "section_id": "c9-25.0",
+ "book_id": "c09-sci-en",
+ "class": 9,
+ "term": null,
+ "medium": "en",
+ "subject": "science",
+ "chapter": 25,
+ "chapter_title": "LibreOffice Impress",
+ "section_no": "25.0",
+ "title_en": "Introduction",
+ "title_ta": "அறிமுகம்",
+ "page": 302,
+ "pages": [
+  302
+ ],
+ "key_ideas": [
+  {
+   "id": "c9-25.0-i1",
+   "en": "LibreOffice Impress is a user-friendly software used to create presentations with text effects, graphics, sound, and animation to make them interesting and effective for the audience.",
+   "ta": "LibreOffice Impress என்பது பயனர் எளிதாகப் பயன்படுத்தக்கூடிய software ஆகும், இது பார்வையாளர்களுக்கு சுவாரஸ்யமான மற்றும் பயனுள்ள presentation உருவாக்க text effect, graphics, sound மற்றும் animation ஆகியவற்றைப் பயன்படுத்துகிறது.",
+   "probe_ta": "இந்த software-ஐப் பயன்படுத்தி presentation-ஐ எப்படி சுவாரஸ்யமாக மாற்றுவது?",
+   "terms": [
+    "LibreOffice Impress",
+    "presentation",
+    "animation"
+   ],
+   "evidence": "LibreOffice Impress is a software that is used to create a presentation with text effect, graphics, sound to make it interesting and effective for the audience.",
+   "chunk_id": "en-c9-25.0-01",
+   "page": 302,
+   "evidence_score": 82.1
+  },
+  {
+   "id": "c9-25.0-i2",
+   "en": "A colourful presentation containing text, photos, pictures, sound, and animation will amaze the viewers and make them more interested in listening to the presentation.",
+   "ta": "Text, photos, picture, sound மற்றும் animation கொண்ட வண்ணமயமான presentation பார்வையாளர்களை ஆச்சரியப்படுத்தி, presentation-ஐக் கேட்க அவர்களை மேலும் ஆர்வமுள்ளவர்களாக மாற்றும்.",
+   "probe_ta": "பார்வையாளர்களை presentation-ஐக் கேட்க வைக்க என்னென்ன கூறுகள் சேர்க்க வேண்டும்?",
+   "terms": [
+    "graphics",
+    "sound"
+   ],
+   "evidence": "A colourful presentation containing text, photos, picture, sound and animation will amaze the viewers and make them more interested to listen to the presentation.",
+   "chunk_id": "en-c9-25.0-01",
+   "page": 302,
+   "evidence_score": 95.7
+  },
+  {
+   "id": "c9-25.0-i3",
+   "en": "Animation is the process of creating movement for an object.",
+   "ta": "Animation என்பது ஒரு பொருளுக்கு இயக்கத்தை உருவாக்கும் செயல்முறையாகும்.",
+   "probe_ta": "Animation மூலம் பொருளுக்கு என்ன நடக்கிறது?",
+   "terms": [
+    "Animation"
+   ],
+   "evidence": "Animation is the process of creating movement for an object.",
+   "chunk_id": "en-c9-25.0-01",
+   "page": 302,
+   "evidence_score": 100.0
+  },
+  {
+   "id": "c9-25.0-i4",
+   "en": "To start LibreOffice Impress, one must click the Start button, then All Programs, and then click the LibreOffice Impress option.",
+   "ta": "LibreOffice Impress-ஐத் தொடங்க, Start button-ஐ click செய்து, All Programs-ஐ click செய்து, LibreOffice Impress option-ஐ click செய்ய வேண்டும்.",
+   "probe_ta": "இந்த software-ஐத் திறக்க எத்தனை படிகளைப் பின்பற்ற வேண்டும்?",
+   "terms": [
+    "Start button",
+    "All Programs"
+   ],
+   "evidence": "Click the Start button.",
+   "chunk_id": "en-c9-25.0-01",
+   "page": 302,
+   "evidence_score": 95.7
+  }
+ ],
+ "terms": [],
+ "probes": [
+  {
+   "idea_id": "c9-25.0-i1",
+   "ta": "இந்த software-ஐப் பயன்படுத்தி presentation-ஐ எப்படி சுவாரஸ்யமாக மாற்றுவது?"
+  },
+  {
+   "idea_id": "c9-25.0-i2",
+   "ta": "பார்வையாளர்களை presentation-ஐக் கேட்க வைக்க என்னென்ன கூறுகள் சேர்க்க வேண்டும்?"
+  },
+  {
+   "idea_id": "c9-25.0-i3",
+   "ta": "Animation மூலம் பொருளுக்கு என்ன நடக்கிறது?"
+  },
+  {
+   "idea_id": "c9-25.0-i4",
+   "ta": "இந்த software-ஐத் திறக்க எத்தனை படிகளைப் பின்பற்ற வேண்டும்?"
+  }
+ ],
+ "prerequisites": [],
+ "exercise_questions": [],
+ "story_bank": [],
+ "provenance": {
+  "title_ta_source": "llm",
+  "source_chunks": [
+   "en-c9-25.0-01"
+  ],
+  "model": "sarvam-105b-conversations",
+  "provider": "sarvam",
+  "compiled_at": "2026-11-28T17:54:03+00:00",
+  "prompt_version": 4,
+  "batched": true,
+  "evidence": "picked by code: best-matching single sentence of the cited chunk",
+  "source_hash": "1e37717eae14ce6dba67",
+  "dropped": [],
+  "needs_proofreading": true,
+  "note": "Key ideas, Tamil text, probes and stories were drafted by a language model from the cited chunks; a Tamil-speaking teacher must proofread them before use."
+ }
+}
